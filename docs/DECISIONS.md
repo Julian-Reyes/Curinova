@@ -371,6 +371,13 @@ Once the writer and verifier sessions are done, a lesson is ready for founder re
 - **Accepted gap:** an excerpt edited after verification is not re-matched on a machine without the snapshot. The review panel shows the quote and source link, without the surrounding passage.
 - Replaces D18's "re-verification needs the authoring machine" for review. A recorded "checked" mark per excerpt was considered and not built.
 
+### D31 · Batch 3 diagrams: a less realistic style, one ChatGPT chat — Founder (2026-11-24)
+
+Batch 3's "How it works" pictures use the D23 diagram slot and process, with two changes.
+
+- **Style between realistic and cartoon:** clean textbook illustration with outlines and soft shading, instead of batch 2's realistic museum-infographic look. The founder approved it on the hiccups sample. The style line is in `docs/content/HOW_IT_WORKS_PROMPTS.md` under "Batch 3".
+- **One ChatGPT chat** for all batch 3 diagrams and their fixes, instead of a fresh chat per prompt.
+
 ### P6 measurements (M2, 2026-10-25, before D11)
 
 Measured with Playwright on all 20 sample lessons (86–105-word bodies plus the takeaway), counting cards whose text fits with no inner scrolling. "Discover" has about 52px more room than trail mode, which shows a trail header.

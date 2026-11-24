@@ -75,6 +75,23 @@
       "accuracyReviewedBy": null,
       "addedAt": "2026-11-18",
       "hash": "c691bae3"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "Uma lagartixa vista de baixo, andando no teto; um zoom na ponta de um dedo mostra um tapete denso de cerdas minúsculas, e outro mostra uma cerda se abrindo em muitas espátulas achatadas encostadas na superfície, presas por uma atração fraca entre moléculas.",
+        "en": "A gecko seen from below as it walks across a ceiling; a zoom on one toe tip shows a dense carpet of tiny setae, and a second zoom shows one seta splitting into many flat spatulae pressed against the surface, held by a weak pull between molecules."
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-11-24"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-11-24",
+      "hash": "4dbf9b8f"
     }
   }
 }

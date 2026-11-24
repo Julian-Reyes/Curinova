@@ -1,4 +1,4 @@
-# "How it works" diagram prompts (53 lessons)
+# "How it works" diagram prompts (53 lessons, plus batch 3)
 
 ChatGPT prompts for the pictures in Go Deeper's **How it works** box. All 53 were generated on 2026-11-10 by Claude Code on the founder's ChatGPT account and checked for accuracy before being kept; the prompts below are the versions that worked, with any correction folded in.
 
@@ -15,6 +15,33 @@ ChatGPT prompts for the pictures in Go Deeper's **How it works** box. All 53 wer
 4. Save as `<lesson>_diagram.png` and run `pnpm media:add <folder>`; then fill in alt text and the origin in the lesson's `concept.json`.
 
 The old SVG reference pictures stay in `docs/content/how-it-works/` for comparison.
+
+## Batch 3 (36 lessons, started 2026-11-24)
+
+The founder asked for a style between realistic and cartoon this time, not the realistic house style below. Use the batch 3 style line instead, and generate all batch 3 diagrams in **one** ChatGPT chat (founder, 2026-11-24), sending each new prompt or fix there.
+
+- **Check animals foot by foot.** Enlarge the full-size image and count legs and toes on each foot, and look for forked toes (two pads on one stem). ChatGPT drew the gecko with five legs, then four toes, then six; it fixes best when told the one foot and the one toe to change.
+- **Done:** `gecko_feet`, `hiccups` (added 2026-11-24, waiting for **Images checked** in `/_review`).
+
+### Batch 3 style (add to every batch 3 prompt)
+
+```text
+Style: clean educational textbook illustration, halfway between realistic and cartoon: smooth simplified shapes with clean outlines, soft gentle shading and smooth colour fills, accurate anatomy, like a modern biology textbook or a polished explainer video; not photorealistic, no fine fur or scale texture, and not childish. Calm natural colours. Wide landscape, exactly twice as wide as tall, with nothing important near the edges. Absolutely no text, letters, numbers, labels, logos or watermarks; arrows and dashed lines are fine. Reply only with the image.
+```
+
+### Animal superpowers
+
+#### gecko_feet: How do geckos walk on ceilings?
+
+- **Prompt:** `How a gecko clings to a ceiling. On the left, one green gecko seen from directly below as it walks upside down across a pale ceiling, in a natural symmetrical walking pose, head pointing right. Anatomy must be correct: exactly four legs (two front, two back), each foot with exactly five slender toes spread in a fan, each toe ending in a widened pad with fine crosswise ridges; one tail. A small dashed circle around one toe pad leads to a round magnified inset in the middle: the underside of that toe pad covered in a dense carpet of tiny hairs, like a fine brush. A dashed line from one single hair leads to a second round inset on the right: that hair branching at its tip into many tiny flat-tipped branches like a broccoli head, the flat tips pressed right against the ceiling surface, with small faint double-headed arrows between the tips and the surface showing a weak pull. No glue droplets, no suction cups. The whole gecko, including its tail, fits inside the picture with a margin. Clean light background.`
+- **Check:** Four legs, five separate toes on every foot (no forks); no glue or suction cups. It took three fixes, one foot at a time.
+
+### Why your body does weird things
+
+#### hiccups: Why do we get hiccups?
+
+- **Prompt:** `What happens in a hiccup. A calm, simplified side-view cross-section of an adult's head, neck and upper body, facing right, skin in a soft neutral tone. Inside: the two lungs in soft pink, and under them the dome-shaped diaphragm muscle highlighted in warm orange, shown flattening downward with a short bold arrow pointing down beneath it; a faint dashed outline above it shows its relaxed dome position. A light blue stream of air rushes in through the mouth and down the windpipe, with small arrows pointing inward. In the throat, the vocal cords are highlighted, and a dashed line leads to a round magnified inset on the right showing the two vocal folds seen from above snapping shut, with small motion lines. A thin yellow dashed line, a nerve, runs from the base of the brain down the neck to the diaphragm, with a small spark where it meets the muscle. Friendly and clean, not gory.`
+- **Check:** The diaphragm flattens downward and air flows in; the vocal folds are closed. ChatGPT drew a three-quarter front view instead of a side cross-section, which the founder kept. This was the sample the founder approved for the style.
 
 ## House style (add to every prompt)
 

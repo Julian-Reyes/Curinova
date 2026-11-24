@@ -33,7 +33,7 @@ The founder is moving from the MacBook to the Mac mini. Work is on branch **`con
 
 **4. Not started yet** (ask before starting):
 
-- "How it works" diagrams for all 36 batch-3 lessons, made the D23 way, one trail at a time (Animal superpowers first was suggested).
+- "How it works" diagrams for the batch-3 lessons: **started 2026-11-24** (D31), in a style between realistic and cartoon, all in one ChatGPT chat. `gecko_feet` and `hiccups` are done; the other 34 are next, one trail at a time, starting with Animal superpowers.
 - Pompeii pictures (7 lessons).
 - A one-click "Approve text" button in `/_review` was offered, so the founder's review is only pictures. Not approved yet.
 - `content:sources fetch` crashes the whole run when one page's body read times out. The fix (move the body read inside the error handling in `tools/content-pipeline/src/sources/fetch.ts`) was offered, not approved.
@@ -161,7 +161,8 @@ Plan approved 2026-10-28 (D18). Three build sessions, then a C1 pilot.
 
 - All 36 lessons passed the writer and verifier sessions and are ready for founder review on any machine (D30). What is left is mainly pictures.
 - **Open picture picks:** the founder is choosing real photos to replace fake-looking AI pictures (sloth, gecko, hummingbird, goosebumps arm) on a private comparison page in their claude.ai artifacts: **https://claude.ai/artifact/4jiAXBDDCwJu4fMBkFn41V** ("Picture Picks: Batch 3 Animals"). Every candidate's Commons link, credit and license, plus the next steps, are in `docs/content/IMAGE_PROMPTS_BATCH_3.md` under "In progress".
-- **Not started:** "How it works" diagrams for all 36 batch-3 lessons (the How it works box shows a placeholder until then), and the Pompeii pictures.
+- **"How it works" diagrams:** 2 of 36 done (`gecko_feet`, `hiccups`, D31); the other lessons show a placeholder until theirs are added.
+- **Not started:** the Pompeii pictures.
 
 ### Review tool `/_review` (session 3, 2026-10-30)
 

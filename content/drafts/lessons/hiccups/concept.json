@@ -75,6 +75,23 @@
       "accuracyReviewedBy": null,
       "addedAt": "2026-11-18",
       "hash": "a5561a4a"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "Por dentro do corpo num soluço: um nervo faz o diafragma, sob os pulmões, se contrair de repente para baixo, o ar entra pela boca, e um zoom na garganta mostra as cordas vocais se fechando num golpe, que faz o “hic”.",
+        "en": "Inside the body during a hiccup: a nerve makes the diaphragm under the lungs suddenly pull down, air rushes in through the mouth, and a zoom on the throat shows the vocal cords snapping shut, which makes the “hic”."
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-11-24"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-11-24",
+      "hash": "d0e93cba"
     }
   }
 }
