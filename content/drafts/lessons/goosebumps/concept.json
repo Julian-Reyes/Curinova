@@ -83,6 +83,23 @@
       "accuracyReviewedBy": null,
       "addedAt": "2026-11-18",
       "hash": "69734af7"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "Um braço arrepiado no frio e um corte da pele com dois pelos: um deitado, com o musculozinho relaxado, e outro em pé, com o músculo contraído por um nervo, levantando um calombo na pele.",
+        "en": "An arm with goosebumps in the cold and a cross-section of skin with two hairs: one lying flat with its tiny muscle relaxed, and one standing up, its muscle contracted by a nerve, raising a bump on the skin."
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-11-24"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-11-24",
+      "hash": "da85f972"
     }
   }
 }

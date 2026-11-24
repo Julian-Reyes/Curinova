@@ -31,5 +31,24 @@
       }
     }
   ],
-  "variants": ["pt-BR", "en"]
+  "variants": ["pt-BR", "en"],
+  "media": {
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "Quatro cortes do mesmo terreno: uma figura deitada na rua é coberta de cinzas; séculos depois resta um vazio com sua forma na cinza endurecida; um arqueólogo despeja gesso por um furo; e a figura de gesso é revelada sobre a rua antiga.",
+        "en": "Four cross-sections of the same ground: a figure lying in the street is covered by ash; centuries later a hollow in its shape remains in the hardened ash; an archaeologist pours plaster down a hole; and the plaster figure is uncovered on the old street."
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-11-24"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-11-24",
+      "hash": "fa1b6494"
+    }
+  }
 }

@@ -31,5 +31,24 @@
       }
     }
   ],
-  "variants": ["pt-BR", "en"]
+  "variants": ["pt-BR", "en"],
+  "media": {
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "Quatro passos: um rolo de papiro carbonizado, o rolo sendo escaneado por um feixe de raios X, um modelo 3D em espiral das camadas na tela e uma camada desenrolada virtualmente, onde um programa destaca traços de tinta em laranja, ao lado de uma estudante no laptop.",
+        "en": "Four steps: a carbonised papyrus scroll, the scroll being scanned by an X-ray beam, a 3D spiral model of its layers on screen and one layer virtually unrolled, where a program highlights ink strokes in orange, beside a student at a laptop."
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-11-24"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-11-24",
+      "hash": "76d32c69"
+    }
+  }
 }

@@ -86,6 +86,23 @@
       "accuracyReviewedBy": null,
       "addedAt": "2026-11-18",
       "hash": "20e60756"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "Uma sala de aula em Bolonha: um professor dá aula sentado numa cadeira alta, e à frente um estudante lhe entrega uma bolsa de moedas, ao lado do reitor estudantil com seu bastão e de um colega com um pergaminho de regras com selo.",
+        "en": "A lecture hall in Bologna: a teacher lectures from a raised chair, and in front a student hands him a purse of coins, beside the student rector with his staff and a classmate holding a sealed parchment of rules."
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-11-24"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-11-24",
+      "hash": "39e2be61"
     }
   }
 }

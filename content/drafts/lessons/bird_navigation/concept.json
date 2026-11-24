@@ -83,6 +83,23 @@
       "accuracyReviewedBy": null,
       "addedAt": "2026-11-18",
       "hash": "1242729b"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "Um pisco voando do dia para a noite, com linhas tracejadas ligando-o ao Sol, a uma estrela e às linhas do campo magnético da Terra, e um zoom no olho, onde a luz encontra o campo magnético.",
+        "en": "A robin flying from day into night, with dashed lines linking it to the Sun, to a star and to Earth's magnetic field lines, and a zoom on its eye, where light meets the magnetic field."
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-11-24"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-11-24",
+      "hash": "730c6d55"
     }
   }
 }

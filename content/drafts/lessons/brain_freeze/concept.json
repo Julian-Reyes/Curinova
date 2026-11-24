@@ -75,6 +75,23 @@
       "accuracyReviewedBy": null,
       "addedAt": "2026-11-18",
       "hash": "01418bbd"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "Corte de uma cabeça tomando sorvete: o frio no céu da boca, um nervo subindo até a testa, uma artéria na frente do cérebro se dilatando e a dor na testa, com um zoom na artéria estreita e depois alargada.",
+        "en": "Cutaway of a head eating ice cream: cold on the roof of the mouth, a nerve running up to the forehead, an artery at the front of the brain widening and pain in the forehead, with a zoom on the artery narrow and then widened."
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-11-24"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-11-24",
+      "hash": "a22931f3"
     }
   }
 }

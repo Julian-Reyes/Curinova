@@ -75,6 +75,23 @@
       "accuracyReviewedBy": null,
       "addedAt": "2026-11-18",
       "hash": "ba215802"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "Uma pessoa sentada de pernas cruzadas: no joelho de cima, um nervo e um vaso apertados, e a perna e o pé abaixo ficam azulados; um zoom mostra o nervo espremido, com fibras apagadas e outras soltando faíscas, e outro mostra o pé formigando.",
+        "en": "A person sitting with crossed legs: at the upper knee a nerve and a blood vessel are squeezed, and the leg and foot below turn bluish; one zoom shows the pinched nerve, with some fibres silent and others sparking, and another shows the foot tingling."
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-11-24"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-11-24",
+      "hash": "cb9c6614"
     }
   }
 }

@@ -78,6 +78,23 @@
       "accuracyReviewedBy": null,
       "addedAt": "2026-11-18",
       "hash": "69f3c92e"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "Mapa com uma rota dourada da Índia a Bagdá, depois pelo norte da África até a costa da Argélia e daí a Pisa e à Espanha, com um estudioso indiano, um sábio árabe, um jovem mercador italiano aprendendo num porto e, em Pisa, o mesmo homem com um livro, deixando o ábaco de lado.",
+        "en": "Map with a golden route from India to Baghdad, then along North Africa to the coast of Algeria and on to Pisa and Spain, with an Indian scholar, an Arab scholar, a young Italian merchant learning at a harbour and, in Pisa, the same man with a book, pushing the abacus aside."
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-11-24"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-11-24",
+      "hash": "b6a72465"
     }
   }
 }

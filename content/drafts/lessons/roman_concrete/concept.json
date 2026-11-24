@@ -78,6 +78,23 @@
       "accuracyReviewedBy": null,
       "addedAt": "2026-11-18",
       "hash": "2a0add5f"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "Um quebra-mar romano no mar, com um zoom no concreto, onde a água do mar faz crescer cristais nos poros, e outro zoom numa rachadura que chega a um grão de cal e se fecha com mineral branco.",
+        "en": "A Roman harbour wall in the sea, with a zoom on the concrete, where seawater grows crystals in the pores, and another zoom on a crack that reaches a lump of lime and is sealed with white mineral."
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-11-24"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-11-24",
+      "hash": "919f43f7"
     }
   }
 }

@@ -83,6 +83,23 @@
       "accuracyReviewedBy": null,
       "addedAt": "2026-11-18",
       "hash": "307508d6"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "Uma mão numa tigela de água morna, com as pontas dos dedos enrugadas, e dois zooms da ponta de um dedo: antes, lisa e com vasos largos; depois, com os vasos estreitados por um nervo e a pele dobrada em sulcos.",
+        "en": "A hand in a bowl of warm water with wrinkled fingertips, and two zooms of one fingertip: before, smooth with wide blood vessels; after, with the vessels narrowed by a nerve and the skin folded into grooves."
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-11-24"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-11-24",
+      "hash": "dbbee321"
     }
   }
 }

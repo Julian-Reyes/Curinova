@@ -78,6 +78,23 @@
       "accuracyReviewedBy": null,
       "addedAt": "2026-11-18",
       "hash": "cea08593"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "Uma linha do berço à velhice: muitas lápides pequenas no começo, pelas crianças que morriam, depois poucos jovens, uma multidão de adultos e um grupo de idosos; a média, marcada por uma balança, cai num ponto onde quase não há ninguém.",
+        "en": "A line from the cradle to old age: many small gravestones at the start, for the children who died, then a few young adults, a crowd of adults and a group of elderly people; the average, marked by a scale, falls where almost nobody is."
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-11-24"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-11-24",
+      "hash": "87424f5f"
     }
   }
 }

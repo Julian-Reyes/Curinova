@@ -83,6 +83,23 @@
       "accuracyReviewedBy": null,
       "addedAt": "2026-11-18",
       "hash": "cd2a6862"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "Uma preguiça pendurada num galho comendo folhas, com um corte mostrando o estômago cheio de folhas fermentando, um zoom no pelo com algas verdes e uma mariposa, e uma seta até o pé da árvore, onde ela desce para fazer as necessidades.",
+        "en": "A sloth hanging from a branch eating leaves, with a cutaway of its stomach full of fermenting leaves, a zoom on its fur with green algae and a moth, and an arrow down to the foot of the tree, where it climbs down to relieve itself."
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-11-24"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-11-24",
+      "hash": "b5d559ac"
     }
   }
 }

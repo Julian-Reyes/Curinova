@@ -31,5 +31,24 @@
       }
     }
   ],
-  "variants": ["pt-BR", "en"]
+  "variants": ["pt-BR", "en"],
+  "media": {
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "Um balcão de comida de rua em Pompeia, com grandes potes de barro embutidos no tampo e, na frente, pinturas de dois patos pendurados, um galo e um cachorro na coleira; o cozinheiro serve ensopado aos fregueses e um zoom mostra um pote em corte.",
+        "en": "A street-food counter in Pompeii, with large clay jars set into its top and, on the front, paintings of two hanging ducks, a rooster and a dog on a lead; the cook serves stew to customers and a zoom shows a jar in cross-section."
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-11-24"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-11-24",
+      "hash": "14c456f5"
+    }
+  }
 }

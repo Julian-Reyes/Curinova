@@ -31,5 +31,24 @@
       }
     }
   ],
-  "variants": ["pt-BR", "en"]
+  "variants": ["pt-BR", "en"],
+  "media": {
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "A baía de Nápoles na erupção: do terraço em Miseno, um jovem romano vê o Vesúvio soltar uma coluna de cinzas em forma de pinheiro, cinzas e pedras caem sobre Pompeia, uma avalanche quente desce em direção a Herculano e galeras atravessam a baía.",
+        "en": "The Bay of Naples during the eruption: from a terrace at Misenum, a young Roman watches Vesuvius send up a pine-shaped column of ash, ash and stones fall on Pompeii, a hot avalanche races toward Herculaneum and galleys cross the bay."
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-11-24"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-11-24",
+      "hash": "760f285c"
+    }
+  }
 }

@@ -377,6 +377,7 @@ Batch 3's "How it works" pictures use the D23 diagram slot and process, with two
 
 - **Style between realistic and cartoon:** clean textbook illustration with outlines and soft shading, instead of batch 2's realistic museum-infographic look. The founder approved it on the hiccups sample. The style line is in `docs/content/HOW_IT_WORKS_PROMPTS.md` under "Batch 3".
 - **One ChatGPT chat** for all batch 3 diagrams and their fixes, instead of a fresh chat per prompt.
+- **Deviation (same day):** two chats in a row stopped answering after about 8 to 10 images (prompts sent, no reply, even after a reload or a nudge), so from `arabic_numerals` on each lesson got its own fresh chat, with its fixes sent there. The style line did not change. Recorded for the founder to confirm.
 
 ### P6 measurements (M2, 2026-10-25, before D11)
 

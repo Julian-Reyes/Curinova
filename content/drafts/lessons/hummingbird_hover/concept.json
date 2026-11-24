@@ -75,6 +75,23 @@
       "accuracyReviewedBy": null,
       "addedAt": "2026-11-18",
       "hash": "344fa7b2"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "Um beija-flor parado no ar diante de uma flor, com o caminho da ponta da asa em forma de oito, e dois zooms da asa: na batida para baixo uma seta grande de sustentação, na batida para cima, com a asa virada, uma seta menor.",
+        "en": "A hummingbird hovering at a flower, with its wingtip tracing a figure eight, and two zooms of the wing: a big lift arrow on the down-stroke, and a smaller one on the up-stroke, with the wing turned over."
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-11-24"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-11-24",
+      "hash": "2d9c47aa"
     }
   }
 }

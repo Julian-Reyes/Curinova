@@ -86,6 +86,23 @@
       "accuracyReviewedBy": null,
       "addedAt": "2026-11-18",
       "hash": "f7ae9c89"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "Corte de uma torre de igreja medieval: um peso desce preso a uma corda enrolada num tambor, que gira uma roda dentada controlada por uma barra que balança, e um martelo toca o sino; um zoom mostra o mecanismo, e na praça as pessoas olham para cima.",
+        "en": "Cutaway of a medieval church tower: a weight falls on a rope wound round a drum, which turns a toothed wheel held back by a swinging bar, and a hammer strikes the bell; a zoom shows the mechanism, and people in the square look up."
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-11-24"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-11-24",
+      "hash": "2111af7e"
     }
   }
 }

@@ -86,6 +86,23 @@
       "accuracyReviewedBy": null,
       "addedAt": "2026-11-18",
       "hash": "b9ce0427"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "Numa sala de aula medieval, um professor aponta a Terra redonda no centro de uma esfera armilar, com um manuscrito mostrando o globo; ao lado, em sépia, um escritor do século 19 imagina uma Terra achatada com um navio caindo da borda.",
+        "en": "In a medieval classroom, a teacher points to the round Earth at the centre of an armillary sphere, with a manuscript showing the globe; beside it, in sepia, a 19th-century writer imagines a flat Earth with a ship falling off the edge."
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-11-24"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-11-24",
+      "hash": "c86fab0c"
     }
   }
 }

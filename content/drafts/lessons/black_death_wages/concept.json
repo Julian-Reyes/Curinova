@@ -78,6 +78,23 @@
       "accuracyReviewedBy": null,
       "addedAt": "2026-11-18",
       "hash": "6be54af9"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "A mesma aldeia antes e depois da peste: antes, uma fila de trabalhadores recebe uma moeda cada; depois, com poucos trabalhadores e casas vazias, o senhor oferece três moedas, outro senhor acena com um saco de dinheiro e um funcionário mostra uma lei que ninguém obedece.",
+        "en": "The same village before and after the plague: before, a queue of workers is paid one coin each; after, with few workers and empty houses, the lord offers three coins, another lord beckons with a bag of money and an official holds up a law nobody obeys."
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-11-24"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-11-24",
+      "hash": "6c1781ff"
     }
   }
 }

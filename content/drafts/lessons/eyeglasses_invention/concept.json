@@ -78,6 +78,23 @@
       "accuracyReviewedBy": null,
       "addedAt": "2026-11-18",
       "hash": "633dffc5"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "Um frade lendo com os primeiros óculos, duas lentes rebitadas sem hastes, e uma pedra de leitura sobre o livro; dois zooms mostram o olho: sem lente, os raios se encontram atrás do olho e a página fica borrada; com a lente convexa, eles se encontram no fundo do olho e a página fica nítida.",
+        "en": "A friar reading with the first spectacles, two riveted lenses with no arms, and a reading stone on the book; two zooms of the eye: without a lens the rays meet behind the eye and the page is blurry; with a convex lens they meet at the back of the eye and the page is sharp."
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-11-24"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-11-24",
+      "hash": "fce37ba7"
     }
   }
 }

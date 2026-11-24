@@ -86,6 +86,23 @@
       "accuracyReviewedBy": null,
       "addedAt": "2026-11-18",
       "hash": "d7f185a4"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "A oficina de Gutenberg em quatro passos: um tipógrafo monta as letras de metal, outro passa tinta com bonecas de couro, um terceiro puxa a barra da prensa de madeira e as folhas impressas secam penduradas ao lado de uma pilha de páginas iguais; um zoom mostra um tipo de metal.",
+        "en": "Gutenberg's workshop in four steps: a typesetter lines up metal letters, another inks them with leather balls, a third pulls the bar of the wooden press, and printed sheets dry on cords beside a stack of identical pages; a zoom shows one metal type."
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-11-24"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-11-24",
+      "hash": "50e4c49e"
     }
   }
 }

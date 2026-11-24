@@ -86,6 +86,23 @@
       "accuracyReviewedBy": null,
       "addedAt": "2026-11-18",
       "hash": "c4cf423a"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "Corte de uma casa de banho medieval: pessoas em tinas de madeira, uma atendente despejando água quente, um caldeirão no fogo e, ao lado, uma padaria cujo forno aquece a água; na rua, um pregoeiro toca o sino.",
+        "en": "Cutaway of a medieval bathhouse: people in wooden tubs, an attendant pouring hot water, a cauldron over a fire and, next door, a bakery whose oven heats the water; in the street, a crier rings a bell."
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-11-24"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-11-24",
+      "hash": "9a457af6"
     }
   }
 }

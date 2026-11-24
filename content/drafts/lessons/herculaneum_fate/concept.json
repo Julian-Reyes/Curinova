@@ -31,5 +31,24 @@
       }
     }
   ],
-  "variants": ["pt-BR", "en"]
+  "variants": ["pt-BR", "en"],
+  "media": {
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "Corte do terreno com o Vesúvio ao fundo: Pompeia coberta por uma camada fina de pedra-pomes cinza, e Herculano, à beira-mar, enterrada sob uma camada de lama vulcânica marrom muito mais funda, com arcos na antiga praia e um zoom em móveis de madeira carbonizados que mantiveram a forma.",
+        "en": "Cross-section of the ground with Vesuvius behind: Pompeii under a thin layer of grey pumice, and seaside Herculaneum buried under a much deeper layer of brown volcanic mud, with arches on the old beach and a zoom on charred wooden furniture that kept its shape."
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-11-24"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-11-24",
+      "hash": "9e8018cf"
+    }
+  }
 }

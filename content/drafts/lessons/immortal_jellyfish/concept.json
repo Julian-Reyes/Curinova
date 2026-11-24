@@ -75,6 +75,23 @@
       "accuracyReviewedBy": null,
       "addedAt": "2026-11-18",
       "hash": "920d4ecf"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "O ciclo de vida da água-viva imortal: a medusa adulta solta a larva, a larva vira uma colônia de pólipos, os pólipos soltam novas medusas, e setas laranja mostram o atalho em que a medusa encolhe numa bola de células que volta a formar pólipos.",
+        "en": "The immortal jellyfish's life cycle: the adult releases a larva, the larva grows into a polyp colony, the polyps bud new jellyfish, and orange arrows show the shortcut where the adult shrinks into a ball of cells that grows back into polyps."
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-11-24"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-11-24",
+      "hash": "ea19d0ca"
     }
   }
 }

@@ -86,6 +86,23 @@
       "accuracyReviewedBy": null,
       "addedAt": "2026-11-18",
       "hash": "1e21a2e8"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "Mapa do Mediterrâneo ocidental: uma galera romana leva o latim de Roma à Península Ibérica, que fica vermelha; depois setas verdes descem do noroeste da península pela costa atlântica, onde hoje é Portugal.",
+        "en": "Map of the western Mediterranean: a Roman galley carries Latin from Rome to the Iberian Peninsula, which turns red; then green arrows run south from the peninsula's north-west along the Atlantic coast, where Portugal is today."
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-11-24"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-11-24",
+      "hash": "fcc45029"
     }
   }
 }

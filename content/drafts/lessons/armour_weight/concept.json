@@ -78,6 +78,23 @@
       "accuracyReviewedBy": null,
       "addedAt": "2026-11-18",
       "hash": "7c847a40"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "O mesmo cavaleiro de armadura completa três vezes: montando sozinho no cavalo, correndo, com setas mostrando o peso espalhado pelo corpo, e levantando-se do chão.",
+        "en": "The same knight in full armour three times: mounting his horse unaided, running, with arrows showing the weight spread over his body, and getting up from the ground."
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-11-24"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-11-24",
+      "hash": "b76fb30d"
     }
   }
 }

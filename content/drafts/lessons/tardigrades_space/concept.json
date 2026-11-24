@@ -75,6 +75,23 @@
       "accuracyReviewedBy": null,
       "addedAt": "2026-11-18",
       "hash": "a4659db5"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "Um tardígrado ativo sobre o musgo seca e vira uma bolinha enrugada; em órbita sobre a Terra, uma cápsula aberta leva vários deles, e os que recebem os raios violeta do Sol ficam pálidos, enquanto os que estão na sombra continuam bem.",
+        "en": "An active tardigrade on moss dries out into a wrinkled ball; in orbit above Earth, an open capsule carries several of them, and those hit by the Sun's violet rays look pale while those in the shade stay healthy."
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-11-24"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-11-24",
+      "hash": "ca2c9ae1"
     }
   }
 }

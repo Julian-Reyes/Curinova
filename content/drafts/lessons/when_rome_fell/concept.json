@@ -86,6 +86,23 @@
       "accuracyReviewedBy": null,
       "addedAt": "2026-11-18",
       "hash": "7324b6e0"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "Mapa do Império Romano dividido ao meio: a metade ocidental cinza, com uma coroa caída perto de Roma, e a oriental dourada, com uma coroa sobre Constantinopla; embaixo, uma faixa cinza curta termina numa coluna quebrada e uma dourada vai muito mais longe, até as muralhas da cidade.",
+        "en": "Map of the Roman Empire split in two: the western half grey, with a fallen crown near Rome, and the eastern half gold, with a crown over Constantinople; below, a short grey ribbon ends at a broken column and a gold one runs much further, to the city's walls."
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-11-24"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-11-24",
+      "hash": "bf73b926"
     }
   }
 }

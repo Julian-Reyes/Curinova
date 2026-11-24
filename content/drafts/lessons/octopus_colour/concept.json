@@ -83,6 +83,23 @@
       "accuracyReviewedBy": null,
       "addedAt": "2026-11-18",
       "hash": "a37ebcba"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "Um polvo sobre uma pedra, com um zoom na pele cheia de bolsinhas de pigmento, umas fechadas e outras abertas, e outro zoom numa única bolsa, fechada e depois esticada pelos músculos em volta, ligados a um nervo.",
+        "en": "An octopus on a rock, with a zoom on its skin full of pigment sacs, some closed and some open, and another zoom on a single sac, closed and then stretched open by the muscles around it, wired to a nerve."
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-11-24"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-11-24",
+      "hash": "12a0392d"
     }
   }
 }

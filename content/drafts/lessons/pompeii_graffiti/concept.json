@@ -23,5 +23,24 @@
       }
     }
   ],
-  "variants": ["pt-BR", "en"]
+  "variants": ["pt-BR", "en"],
+  "media": {
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "Um muro numa rua de Pompeia: um pintor de letreiros pinta um aviso vermelho numa escada, uma mulher risca desenhos no reboco, como um gladiador, um barco e uma caricatura, um menino desenha um gladiador a carvão e dois homens riem do muro.",
+        "en": "A wall on a Pompeii street: a signwriter on a ladder paints a red notice, a woman scratches drawings into the plaster, such as a gladiator, a ship and a caricature, a boy draws a gladiator in charcoal and two men laugh at the wall."
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-11-24"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-11-24",
+      "hash": "8501d3a8"
+    }
+  }
 }

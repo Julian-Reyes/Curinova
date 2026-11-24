@@ -78,6 +78,23 @@
       "accuracyReviewedBy": null,
       "addedAt": "2026-11-18",
       "hash": "89c26f52"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "Corte de uma estrada romana sobre um aterro: pedras grandes na base, pedra britada com cal, uma camada de tijolo moído e, no topo, blocos de lava encaixados, com a superfície abaulada levando a chuva para valas dos dois lados.",
+        "en": "Cross-section of a Roman road on a raised bank: large stones at the base, broken stone in lime, a layer of crushed brick and, on top, fitted lava blocks, with a curved surface shedding rain into ditches on both sides."
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-11-24"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-11-24",
+      "hash": "d7fb2d03"
     }
   }
 }

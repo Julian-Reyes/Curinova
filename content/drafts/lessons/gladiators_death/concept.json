@@ -86,6 +86,23 @@
       "accuracyReviewedBy": null,
       "addedAt": "2026-11-18",
       "hash": "704457bf"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "Numa arena romana, um gladiador derrotado ajoelhado ergue um dedo pedindo clemência, um árbitro segura o vencedor, a plateia agita panos brancos e o patrocinador dos jogos, no camarote, decide.",
+        "en": "In a Roman arena, a defeated gladiator kneels and raises one finger to ask for mercy, a referee holds back the winner, the crowd waves white cloths and the sponsor of the games decides from his box."
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-11-24"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-11-24",
+      "hash": "ac14773d"
     }
   }
 }

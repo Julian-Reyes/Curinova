@@ -31,5 +31,24 @@
       }
     }
   ],
-  "variants": ["pt-BR", "en"]
+  "variants": ["pt-BR", "en"],
+  "media": {
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "Três cenas: um navio do século 19 leva caixotes e um pedaço de pintura romana da baía de Nápoles ao Rio de Janeiro; um palácio-museu pega fogo à noite; e restauradores remontam os fragmentos de uma pintura romana numa mesa.",
+        "en": "Three scenes: a 19th-century ship carries crates and a piece of Roman wall painting from the Bay of Naples to Rio de Janeiro; a palace museum burns at night; and restorers piece together the fragments of a Roman wall painting on a table."
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-11-24"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-11-24",
+      "hash": "dad9eddd"
+    }
+  }
 }

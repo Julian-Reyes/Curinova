@@ -75,6 +75,23 @@
       "accuracyReviewedBy": null,
       "addedAt": "2026-11-18",
       "hash": "d6521255"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "Uma mulher boceja e o bocejo passa para os outros por setas cada vez mais finas: o filho e o cachorro bocejam forte, um amigo começa a bocejar, uma conhecida boceja pouco e um estranho lendo um livro nem boceja.",
+        "en": "A woman yawns and the yawn spreads through ever thinner arrows: her son and her dog yawn widely, a friend starts to yawn, an acquaintance barely yawns and a stranger reading a book does not yawn at all."
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-11-24"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-11-24",
+      "hash": "0c31f417"
     }
   }
 }

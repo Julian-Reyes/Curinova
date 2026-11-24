@@ -78,6 +78,23 @@
       "accuracyReviewedBy": null,
       "addedAt": "2026-11-18",
       "hash": "b797ca46"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "Uma linha do tempo em três cenas: capacetes de bronze com chifres deixados num pântano na Idade do Bronze; um guerreiro viking com capacete de ferro simples, sem chifres; e um cantor de ópera do século 19 com chifres no palco.",
+        "en": "A timeline in three scenes: horned bronze helmets left in a bog in the Bronze Age; a Viking warrior in a plain iron helmet with no horns; and a 19th-century opera singer wearing horns on stage."
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-11-24"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-11-24",
+      "hash": "d0ed3a86"
     }
   }
 }
