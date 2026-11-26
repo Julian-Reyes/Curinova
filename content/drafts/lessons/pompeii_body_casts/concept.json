@@ -49,6 +49,60 @@
       "accuracyReviewedBy": null,
       "addedAt": "2026-11-24",
       "hash": "fa1b6494"
+    },
+    "deeper": {
+      "width": 1200,
+      "height": 700,
+      "alt": {
+        "pt-BR": "Moldes de gesso de vítimas deitadas no chão do Jardim dos Fugitivos, em Pompeia, atrás de um vidro",
+        "en": "Plaster casts of victims lying on the ground in Pompeii's Garden of the Fugitives, behind glass"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Sparrow (麻雀)",
+        "platform": "Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pompeii_casts_07.jpg"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-11-26",
+      "hash": "205bf7bf"
+    },
+    "discover": {
+      "width": 1024,
+      "height": 1820,
+      "alt": {
+        "pt-BR": "O molde de gesso de uma vítima de Pompeia sentada, com os joelhos dobrados e as mãos no rosto, sobre fundo preto",
+        "en": "The plaster cast of a Pompeii victim sitting with knees drawn up and hands over the face, on a black background"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Jebulon",
+        "platform": "Wikimedia Commons",
+        "license": "CC0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cast_sitting_victim_Pompeii.jpg"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-11-26",
+      "hash": "305b8c01"
+    },
+    "review": {
+      "width": 1000,
+      "height": 562,
+      "alt": {
+        "pt-BR": "Os arcos externos do anfiteatro de Pompeia na luz quente do fim de tarde, com pinheiros-mansos atrás",
+        "en": "The outer arches of Pompeii's amphitheatre in warm evening light, with umbrella pines behind"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Marco Ober",
+        "platform": "Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Amphitheatre_of_Pompeii,_Exterior,_Sunset.jpg"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-11-26",
+      "hash": "12612c1b"
     }
   }
 }

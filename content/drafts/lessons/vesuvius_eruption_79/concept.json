@@ -49,6 +49,60 @@
       "accuracyReviewedBy": null,
       "addedAt": "2026-11-24",
       "hash": "760f285c"
+    },
+    "deeper": {
+      "width": 1200,
+      "height": 700,
+      "alt": {
+        "pt-BR": "O Último Dia de Pompeia, pintura de Karl Briullov de 1833: pessoas apavoradas fogem enquanto prédios e estátuas desabam sob um céu vermelho",
+        "en": "The Last Day of Pompeii, a painting by Karl Bryullov from 1833: terrified people flee as buildings and statues fall under a red sky"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Karl Bryullov",
+        "platform": "Wikimedia Commons",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Karl_Brullov_-_The_Last_Day_of_Pompeii_-_Google_Art_Project.jpg"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-11-26",
+      "hash": "f725b939"
+    },
+    "discover": {
+      "width": 1024,
+      "height": 1821,
+      "alt": {
+        "pt-BR": "Uma estátua de bronze de Apolo (cópia da original) no Templo de Apolo, em Pompeia, com o Vesúvio atrás das ruínas",
+        "en": "A bronze statue of Apollo (a copy of the original) at the Temple of Apollo in Pompeii, with Mount Vesuvius behind the ruins"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Stephen Chappell (Chappsnet)",
+        "platform": "Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sanctuary_of_Apollo,_Pompeii.jpg"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-11-26",
+      "hash": "9b7928e6"
+    },
+    "review": {
+      "width": 1000,
+      "height": 562,
+      "alt": {
+        "pt-BR": "A silhueta do Vesúvio do outro lado da baía de Nápoles ao nascer do sol",
+        "en": "The silhouette of Mount Vesuvius across the Bay of Naples at sunrise"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Stiller Beobachter",
+        "platform": "Wikimedia Commons",
+        "license": "CC BY 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vesuvio_Sunrise_-_Flickr_-_Stiller_Beobachter.jpg"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-11-26",
+      "hash": "a81d81c6"
     }
   }
 }

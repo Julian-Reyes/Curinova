@@ -49,6 +49,60 @@
       "accuracyReviewedBy": null,
       "addedAt": "2026-11-24",
       "hash": "dad9eddd"
+    },
+    "deeper": {
+      "width": 1200,
+      "height": 700,
+      "alt": {
+        "pt-BR": "Pintura do século 19 da fragata Constituição chegando ao Rio de Janeiro em 1843 com Teresa Cristina, cercada de navios enfeitados",
+        "en": "A 19th-century painting of the frigate Constituição arriving in Rio de Janeiro in 1843 with Teresa Cristina, surrounded by decorated ships"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Unknown artist, Museu Histórico Nacional (Brasiliana Iconográfica)",
+        "platform": "Wikimedia Commons",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chegada_da_Fragata_Constitui%C3%A7%C3%A3o_ao_Rio_de_Janeiro,_da_cole%C3%A7%C3%A3o_Museu_Hist%C3%B3rico_Nacional.jpg"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-11-26",
+      "hash": "18430bba"
+    },
+    "discover": {
+      "width": 1024,
+      "height": 1821,
+      "alt": {
+        "pt-BR": "O Museu Nacional, antigo palácio imperial na Quinta da Boa Vista, no Rio de Janeiro, emoldurado por palmeiras",
+        "en": "The National Museum of Brazil, the former imperial palace in Rio de Janeiro's Quinta da Boa Vista, framed by palm trees"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Fabiokhaled",
+        "platform": "Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Museu_Nacional_do_Rio_de_Janeiro_MN-UFRJ.jpg"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-11-26",
+      "hash": "160f87b0"
+    },
+    "review": {
+      "width": 1000,
+      "height": 562,
+      "alt": {
+        "pt-BR": "Um lago sinuoso no parque da Quinta da Boa Vista, no Rio de Janeiro, com gramados e palmeiras",
+        "en": "A winding lake in the Quinta da Boa Vista park in Rio de Janeiro, with lawns and palm trees"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Celso Abreu",
+        "platform": "Wikimedia Commons",
+        "license": "CC BY 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Museu_Nacional,_UFRJ_-_Quinta_da_Boa_Vista_7.jpg"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-11-26",
+      "hash": "3a269743"
     }
   }
 }

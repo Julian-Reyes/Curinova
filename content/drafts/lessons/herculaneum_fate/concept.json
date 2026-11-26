@@ -49,6 +49,60 @@
       "accuracyReviewedBy": null,
       "addedAt": "2026-11-24",
       "hash": "9e8018cf"
+    },
+    "deeper": {
+      "width": 1200,
+      "height": 700,
+      "alt": {
+        "pt-BR": "Venezianas de madeira carbonizada de Herculano, ainda no lugar numa parede",
+        "en": "Carbonised wooden window shutters from Herculaneum, still in place in a wall"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Jebulon",
+        "platform": "Wikimedia Commons",
+        "license": "CC0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ancient_roman_burnt_window_shutters_Herculaneum.jpg"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-11-26",
+      "hash": "47cc87e4"
+    },
+    "discover": {
+      "width": 1024,
+      "height": 1821,
+      "alt": {
+        "pt-BR": "As casas escavadas de Herculano no fundo de um buraco profundo, com árvores no nível do chão atual, lá no alto",
+        "en": "The excavated houses of Herculaneum at the bottom of a deep pit, with trees at the modern ground level high above"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Norbert Nagel",
+        "platform": "Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Herculaneum_-_Ercolano_-_Campania_-_Italy_-_July_9th_2013_-_28.jpg"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-11-26",
+      "hash": "861da768"
+    },
+    "review": {
+      "width": 1000,
+      "height": 562,
+      "alt": {
+        "pt-BR": "Uma rua ensolarada de Herculano ao lado da Casa do Grande Portal, com suas colunas de tijolo",
+        "en": "A sunny street in Herculaneum beside the House of the Great Portal, with its brick columns"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Bernard Gagnon",
+        "platform": "Wikimedia Commons",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Casa_del_Gran_Portale_(Herculaneum)_01.jpg"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-11-26",
+      "hash": "1f93efef"
     }
   }
 }

@@ -49,6 +49,60 @@
       "accuracyReviewedBy": null,
       "addedAt": "2026-11-24",
       "hash": "76d32c69"
+    },
+    "deeper": {
+      "width": 1200,
+      "height": 700,
+      "alt": {
+        "pt-BR": "O jardim da Getty Villa, na Califórnia, uma cópia moderna da Vila dos Papiros, com seu longo espelho d’água e a colunata",
+        "en": "The garden of the Getty Villa in California, a modern copy of the Villa of the Papyri, with its long pool and colonnade"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Dale Cruse",
+        "platform": "Wikimedia Commons",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Getty_Villa_-_Outer_Peristyle_Garden_-_Pacific_Palisades.jpg"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-11-26",
+      "hash": "731e928c"
+    },
+    "discover": {
+      "width": 1024,
+      "height": 1820,
+      "alt": {
+        "pt-BR": "Um rolo de papiro carbonizado de Herculano, preto e enrugado como um pedaço de carvão",
+        "en": "A carbonised papyrus scroll from Herculaneum, black and wrinkled like a lump of charcoal"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Sara Stabile, Francesca Palermo, Inna Bukreeva and others",
+        "platform": "Wikimedia Commons",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Herculaneum_papyri.jpg"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-11-26",
+      "hash": "dd79b641"
+    },
+    "review": {
+      "width": 1000,
+      "height": 562,
+      "alt": {
+        "pt-BR": "Detalhe de um capitel coríntio esculpido de Pompeia, com folhas de acanto e volutas",
+        "en": "Close-up of a carved Corinthian capital from Pompeii, with acanthus leaves and curling volutes"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Commonists",
+        "platform": "Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Corinthian_capital_in_Pompeii.jpg"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-11-26",
+      "hash": "a9f55b35"
     }
   }
 }

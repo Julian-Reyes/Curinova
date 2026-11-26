@@ -41,6 +41,60 @@
       "accuracyReviewedBy": null,
       "addedAt": "2026-11-24",
       "hash": "8501d3a8"
+    },
+    "deeper": {
+      "width": 1200,
+      "height": 700,
+      "alt": {
+        "pt-BR": "Um navio a vela riscado no reboco de uma parede em Pompeia",
+        "en": "A sailing ship scratched into the plaster of a wall in Pompeii"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Jebulon",
+        "platform": "Wikimedia Commons",
+        "license": "CC0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Engraved_boat_Pompeii.jpg"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-11-26",
+      "hash": "e5b9f869"
+    },
+    "discover": {
+      "width": 1024,
+      "height": 1821,
+      "alt": {
+        "pt-BR": "Grandes letras vermelhas pintadas de um aviso antigo numa parede rebocada em Pompeia",
+        "en": "Large red painted letters of an ancient notice on a plastered wall in Pompeii"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Diego Delso",
+        "platform": "Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Antigua_ciudad_de_Pompeya,_Italia,_2023-03-27,_DD_224.jpg"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-11-26",
+      "hash": "e6ff3d2d"
+    },
+    "review": {
+      "width": 1000,
+      "height": 562,
+      "alt": {
+        "pt-BR": "O pátio de uma casa de Pompeia, cercado de colunas vermelhas e brancas em volta de um tanque no jardim",
+        "en": "The courtyard of a Pompeii house, ringed by red and white columns around a garden pool"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Diego Delso",
+        "platform": "Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Antigua_ciudad_de_Pompeya,_Italia,_2023-03-27,_DD_182-184_HDR.jpg"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-11-26",
+      "hash": "f4b137f7"
     }
   }
 }
