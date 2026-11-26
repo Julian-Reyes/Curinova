@@ -9,10 +9,12 @@ import {
   QuizFileSchema,
   SourceSchema,
   TopicsFileSchema,
+  mediaKey,
   type Claim,
   type Cluster,
   type Concept,
   type LessonVariant,
+  type LessonImage,
   type Locale,
   type MediaSlot,
   type QuizQuestion,
@@ -20,6 +22,8 @@ import {
 } from '@lumen/domain';
 import * as prettier from 'prettier';
 import { checkDrafts } from '../drafts/check';
+import { candidatePath, isInUse, loadCandidates, slotOf } from '../media/candidates';
+import { fileHash, processImage } from '../media/process';
 import { normalizeText } from '../sources/fetch';
 import { readSnapshot } from '../sources/store';
 import { loadTree, type ContentTree } from '../validate/tree';
@@ -27,6 +31,7 @@ import { validateContent, type Issue } from '../validate/validate';
 import { locateClaims, textFields } from './claims';
 import type {
   ActionResult,
+  CandidateView,
   LessonEdit,
   LessonLocaleView,
   LessonView,
@@ -66,7 +71,8 @@ const snapshotsOf = (ctx: ReviewContext) =>
 
 /**
  * Absolute path of a repo-relative path, refusing anything outside content/ (the review tool
- * only ever reads and writes the content directory).
+ * reads and writes the content directory; the only exceptions are reading candidate pictures
+ * from .media-candidates/ and writing a chosen one's WebP files to apps/web/public/media/, D32).
  */
 export function contentPath(repoRoot: string, rel: string): string {
   const root = resolve(repoRoot, CONTENT);
@@ -508,6 +514,24 @@ export async function loadLesson(ctx: ReviewContext, rawKey: string): Promise<Le
     }
   }
   const log = await readLog(ctx.repoRoot);
+  const candidates: LessonView['candidates'] = {};
+  let candidatesError: string | null = null;
+  try {
+    const set = await loadCandidates(ctx.repoRoot, key);
+    for (const slot of MEDIA_SLOTS) {
+      const list = set?.slots[slot];
+      if (!list?.length) continue;
+      candidates[slot] = list.map((c): CandidateView => ({
+        file: c.file,
+        alt: c.alt,
+        origin: c.origin,
+        note: c.note,
+        inUse: isInUse(concept.media?.[slot], c),
+      }));
+    }
+  } catch (error) {
+    candidatesError = error instanceof Error ? error.message : String(error);
+  }
   return {
     key,
     concept,
@@ -520,6 +544,8 @@ export async function loadLesson(ctx: ReviewContext, rawKey: string): Promise<Le
     notes: log.filter((line) => line.conceptId === concept.id && line.note !== null),
     errors,
     blockers: blockersFor(drafts, errors),
+    candidates,
+    candidatesError,
   };
 }
 
@@ -683,6 +709,8 @@ export async function runAction(ctx: ReviewContext, action: ReviewAction): Promi
   if (!concept) return fail(`no lesson "${key}"`);
   const changes: Changes = new Map();
   let notes: { path: string; append: string; header: string } | undefined;
+  /** Files outside content/ to write once the content change is in (a new picture). */
+  let afterCommit: (() => Promise<void>) | undefined;
   let message: string;
   const log = (locale: Locale | null, claimId: string | null, note: string | null) =>
     appendLog(ctx, {
@@ -872,6 +900,54 @@ export async function runAction(ctx: ReviewContext, action: ReviewAction): Promi
       break;
     }
 
+    case 'use-candidate': {
+      // Swaps a slot's picture for one of the curator's candidates (D32): processed exactly
+      // like `pnpm media:add`, with the candidate's own credit and alt text, and marked
+      // unchecked so the founder looks at it. Every copy of the concept (draft, library)
+      // gets it, as the WebP files are shared.
+      let slot: MediaSlot;
+      try {
+        slot = slotOf(action.file);
+      } catch (error) {
+        return fail((error as Error).message);
+      }
+      const set = await loadCandidates(ctx.repoRoot, key);
+      const candidate = set?.slots[slot]?.find((c) => c.file === action.file);
+      if (!candidate) return fail(`no candidate ${action.file} for ${key}`);
+      if (mediaKey(concept.id) !== key)
+        return fail(`lesson folder "${key}" does not match its concept ID ${concept.id}`);
+      const copies = [
+        { path: conceptPath(DRAFTS, key), c: conceptIn(state.drafts, key) },
+        { path: conceptPath(CONTENT, key), c: conceptIn(state.library, key) },
+      ].filter((x): x is { path: string; c: Concept } => x.c !== undefined);
+      if (copies.every(({ c }) => isInUse(c.media?.[slot], candidate)))
+        return fail(`${action.file} is already the ${slot} picture`);
+      const out = await processImage(
+        await readFile(candidatePath(ctx.repoRoot, key, action.file)),
+        slot,
+        0,
+      );
+      const image: LessonImage = {
+        width: out.width,
+        height: out.height,
+        alt: candidate.alt,
+        origin: candidate.origin,
+        accuracyReviewedBy: null,
+        addedAt: now.slice(0, 10),
+        hash: fileHash(out.full),
+      };
+      for (const { path, c } of copies)
+        changes.set(path, { ...c, media: { ...c.media, [slot]: image } } satisfies Concept);
+      afterCommit = async () => {
+        const dir = join(ctx.repoRoot, 'apps/web/public/media', key);
+        await mkdir(dir, { recursive: true });
+        await writeFile(join(dir, `${slot}.webp`), out.full);
+        await writeFile(join(dir, `${slot}-sm.webp`), out.small);
+      };
+      message = `Now using ${action.file} as the ${slot} picture.`;
+      break;
+    }
+
     case 'publish': {
       const blockers = publishBlockers(state, key, hasOpenDrafts(state, key));
       if (blockers.length > 0) return fail(`can't publish: ${blockers.join('; ')}`);
@@ -893,9 +969,12 @@ export async function runAction(ctx: ReviewContext, action: ReviewAction): Promi
   const issues = await commit(ctx, state, changes, notes ? { notes } : {});
   if (issues.length > 0)
     return fail('Nothing was written: the change would make the content invalid.', issues);
+  await afterCommit?.();
   const locale = 'locale' in action ? action.locale : null;
   const claimId = 'claimId' in action ? action.claimId : null;
-  await log(locale, claimId, 'note' in action ? action.note.trim() : null);
+  const logNote =
+    'note' in action ? action.note.trim() : action.type === 'use-candidate' ? action.file : null;
+  await log(locale, claimId, logNote);
   return { ok: true, message };
 }
 

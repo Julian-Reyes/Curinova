@@ -379,6 +379,15 @@ Batch 3's "How it works" pictures use the D23 diagram slot and process, with two
 - **One ChatGPT chat** for all batch 3 diagrams and their fixes, instead of a fresh chat per prompt.
 - **Deviation (same day):** two chats in a row stopped answering after about 8 to 10 images (prompts sent, no reply, even after a reload or a nudge), so from `arabic_numerals` on each lesson got its own fresh chat, with its fixes sent there. The style line did not change. Recorded for the founder to confirm.
 
+### D32 · Picture options in `/_review` — Founder (2026-11-26)
+
+The founder asked for more picture options on a lesson's review page, in case they don't like the first pick. Each image slot in `/_review` can now list **Picture options**: the curator's candidates, cropped to the slot's shape (Discover with the card's shade), each with its credit and a **Use this one** button. Using one processes it exactly like `pnpm media:add`, writes its credit and alt text to the lesson, marks it unchecked, and logs the swap. The one in use is marked, so going back is one click.
+
+- **Where candidates live:** `.media-candidates/<lesson>/candidates.json` plus `<slot>-<n>.jpg|png|webp`, git-ignored. They are full-size third-party originals, already cropped to the slot, so they never enter the repository; only the processed WebP of the one in use does. Each entry has its own `origin` and alt text in both languages, so nothing is left to fill in. The format is checked (`tools/content-pipeline/src/media/candidates.ts`); a broken file shows its reason on the page instead of hiding the options.
+- **Shared processing:** the resize and WebP code moved from `media/add.ts` to `media/process.ts`, so `media:add` and **Use this one** make identical files.
+- **Exception to D20:** the review tool now also reads `.media-candidates/` and writes the chosen picture's WebP to `apps/web/public/media/`. Everything else it writes is still under `content/`.
+- **Same change, founder request:** approving with the mouse no longer scrolls the page back to the top. The scroll-to-focus effect now runs only when the focused item changes, not on every reload after an action, and a mouse approval moves the keyboard focus to that claim.
+
 ### P6 measurements (M2, 2026-10-25, before D11)
 
 Measured with Playwright on all 20 sample lessons (86–105-word bodies plus the takeaway), counting cards whose text fits with no inner scrolling. "Discover" has about 52px more room than trail mode, which shows a trail header.

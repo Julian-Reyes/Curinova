@@ -7,6 +7,7 @@ import type {
 
 export type {
   ActionResult,
+  CandidateView,
   ClaimLocation,
   LessonEdit,
   LessonLocaleView,
@@ -29,6 +30,11 @@ async function json<T>(response: Response): Promise<T> {
     throw new Error(message);
   }
   return body as T;
+}
+
+/** A candidate picture (D32), served from the git-ignored .media-candidates/ folder. */
+export function candidateUrl(key: string, file: string): string {
+  return `${API}/candidate?key=${encodeURIComponent(key)}&file=${encodeURIComponent(file)}`;
 }
 
 export async function fetchQueue(): Promise<Queue> {

@@ -2,8 +2,11 @@ import type {
   Claim,
   Cluster,
   Concept,
+  ImageOrigin,
+  LessonImage,
   LessonVariant,
   Locale,
+  MediaSlot,
   QuizQuestion,
   Source,
   Topic,
@@ -105,6 +108,17 @@ export interface LessonLocaleView {
   support: Record<string, SupportView[]>;
 }
 
+/** One candidate picture for a slot (D32), as /_review shows it. */
+export interface CandidateView {
+  /** File name in .media-candidates/<lesson>/, e.g. "discover-2.jpg". */
+  file: string;
+  alt: LessonImage['alt'];
+  origin: ImageOrigin;
+  note?: string | undefined;
+  /** True when the slot's current image is this candidate. */
+  inUse: boolean;
+}
+
 export interface LessonView {
   key: string;
   concept: Concept;
@@ -123,6 +137,10 @@ export interface LessonView {
   notes: ReviewLogLine[];
   errors: Issue[];
   blockers: string[];
+  /** Other pictures the curator found for each slot (D32); empty when there are none. */
+  candidates: Partial<Record<MediaSlot, CandidateView[]>>;
+  /** Why the candidates couldn't be read (a broken candidates.json), or null. */
+  candidatesError: string | null;
 }
 
 /** Text fields a reviewer may edit. IDs, excerpts and sources are never editable. */
@@ -169,6 +187,7 @@ export type ReviewAction =
       ms: number;
     }
   | { type: 'check-images'; key: string; ms: number }
+  | { type: 'use-candidate'; key: string; file: string; ms: number }
   | { type: 'publish'; key: string; ms: number };
 
 /** An action as the screen builds it, before the time on the lesson screen is added. */
