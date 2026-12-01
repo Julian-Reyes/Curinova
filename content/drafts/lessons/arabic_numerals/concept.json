@@ -25,24 +25,6 @@
   ],
   "variants": ["pt-BR", "en"],
   "media": {
-    "deeper": {
-      "width": 1200,
-      "height": 700,
-      "alt": {
-        "pt-BR": "Página do Códice Vigilano, um manuscrito espanhol de 976, com uma linha dos primeiros algarismos indo-arábicos escritos na Europa Ocidental",
-        "en": "Page of the Codex Vigilanus, a Spanish manuscript of 976, with a row of the earliest Hindu–Arabic digits written in Western Europe"
-      },
-      "origin": {
-        "kind": "licensed",
-        "creator": "Vigila and Sarracino (scribes), Real Biblioteca del Monasterio de El Escorial",
-        "platform": "Wikimedia Commons",
-        "license": "CC0",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Codex_Vigilanus-f12v_(RBME_d-I-2).jpg"
-      },
-      "accuracyReviewedBy": null,
-      "addedAt": "2026-11-18",
-      "hash": "18edb279"
-    },
     "discover": {
       "width": 1024,
       "height": 1820,
@@ -57,9 +39,27 @@
         "license": "Public domain",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Houghton_Typ_520.03.736_-_Margarita_philosophica.jpg"
       },
-      "accuracyReviewedBy": null,
+      "accuracyReviewedBy": "Julian",
       "addedAt": "2026-11-18",
       "hash": "0b25b0e1"
+    },
+    "deeper": {
+      "width": 1200,
+      "height": 700,
+      "alt": {
+        "pt-BR": "Página do Códice Vigilano, um manuscrito espanhol de 976, com uma linha dos primeiros algarismos indo-arábicos escritos na Europa Ocidental",
+        "en": "Page of the Codex Vigilanus, a Spanish manuscript of 976, with a row of the earliest Hindu–Arabic digits written in Western Europe"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Vigila and Sarracino (scribes), Real Biblioteca del Monasterio de El Escorial",
+        "platform": "Wikimedia Commons",
+        "license": "CC0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Codex_Vigilanus-f12v_(RBME_d-I-2).jpg"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-11-18",
+      "hash": "18edb279"
     },
     "review": {
       "width": 1000,
@@ -75,7 +75,7 @@
         "license": "Pexels License",
         "sourceUrl": "https://www.pexels.com/photo/close-up-shot-of-books-on-the-wooden-shelves-8391464/"
       },
-      "accuracyReviewedBy": null,
+      "accuracyReviewedBy": "Julian",
       "addedAt": "2026-11-18",
       "hash": "69f3c92e"
     },
@@ -92,7 +92,7 @@
         "createdBy": "Claude Code, on the founder’s ChatGPT account",
         "createdAt": "2026-11-24"
       },
-      "accuracyReviewedBy": null,
+      "accuracyReviewedBy": "Julian",
       "addedAt": "2026-11-24",
       "hash": "b6a72465"
     }

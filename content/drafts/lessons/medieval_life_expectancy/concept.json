@@ -25,24 +25,6 @@
   ],
   "variants": ["pt-BR", "en"],
   "media": {
-    "deeper": {
-      "width": 1200,
-      "height": 700,
-      "alt": {
-        "pt-BR": "Detalhe de uma pintura de Domenico Ghirlandaio, de cerca de 1490, com um homem idoso de vermelho diante de uma janela com paisagem",
-        "en": "Detail of a painting by Domenico Ghirlandaio, about 1490, of an elderly man in red before a window onto a landscape"
-      },
-      "origin": {
-        "kind": "licensed",
-        "creator": "Domenico Ghirlandaio",
-        "platform": "Wikimedia Commons",
-        "license": "Public domain",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ghirlandaio,_Domenico_-_An_Old_Man_and_His_Grandson_-_Louvre_-_Google_Art_Project.jpg"
-      },
-      "accuracyReviewedBy": null,
-      "addedAt": "2026-11-18",
-      "hash": "5113d641"
-    },
     "discover": {
       "width": 1024,
       "height": 1821,
@@ -57,9 +39,27 @@
         "license": "Public domain",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jan_van_Eyck_-_Kardinal_Niccol%C3%B2_Albergati_-_Google_Art_Project.jpg"
       },
-      "accuracyReviewedBy": null,
+      "accuracyReviewedBy": "Julian",
       "addedAt": "2026-11-18",
       "hash": "1a3d490c"
+    },
+    "deeper": {
+      "width": 1200,
+      "height": 700,
+      "alt": {
+        "pt-BR": "Detalhe de uma pintura de Domenico Ghirlandaio, de cerca de 1490, com um homem idoso de vermelho diante de uma janela com paisagem",
+        "en": "Detail of a painting by Domenico Ghirlandaio, about 1490, of an elderly man in red before a window onto a landscape"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Domenico Ghirlandaio",
+        "platform": "Wikimedia Commons",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ghirlandaio,_Domenico_-_An_Old_Man_and_His_Grandson_-_Louvre_-_Google_Art_Project.jpg"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-11-18",
+      "hash": "5113d641"
     },
     "review": {
       "width": 1000,
@@ -75,7 +75,7 @@
         "license": "Pexels License",
         "sourceUrl": "https://www.pexels.com/photo/charming-rural-thatched-cottages-in-summer-38214079/"
       },
-      "accuracyReviewedBy": null,
+      "accuracyReviewedBy": "Julian",
       "addedAt": "2026-11-18",
       "hash": "cea08593"
     },
@@ -92,7 +92,7 @@
         "createdBy": "Claude Code, on the founder’s ChatGPT account",
         "createdAt": "2026-11-24"
       },
-      "accuracyReviewedBy": null,
+      "accuracyReviewedBy": "Julian",
       "addedAt": "2026-11-24",
       "hash": "87424f5f"
     }

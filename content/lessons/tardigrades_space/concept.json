@@ -1,0 +1,97 @@
+{
+  "id": "concept_tardigrades_space",
+  "topicId": "nature",
+  "clusterId": "cluster_animal_superpowers",
+  "clusterOrder": 4,
+  "tags": ["tardigrade", "space", "extremophiles", "astrobiology"],
+  "difficulty": "beginner",
+  "related": [
+    {
+      "conceptId": "concept_immortal_jellyfish",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Outro animal que desafia os limites da sobrevivência.",
+        "en": "Another animal that pushes the limits of survival."
+      }
+    },
+    {
+      "conceptId": "concept_marcos_pontes",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Outro viajante da órbita: o primeiro astronauta brasileiro, que foi ao espaço em 2006.",
+        "en": "Another orbital traveller: Brazil’s first astronaut, who flew in 2006."
+      }
+    }
+  ],
+  "variants": ["pt-BR", "en"],
+  "media": {
+    "discover": {
+      "width": 1024,
+      "height": 1820,
+      "alt": {
+        "pt-BR": "Ilustração de um tardígrado, um animal microscópico de corpo roliço e oito patas curtas com garras, andando sobre um ramo de musgo",
+        "en": "Illustration of a tardigrade, a microscopic animal with a plump body and eight short clawed legs, walking along a strand of moss"
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-11-18"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-11-18",
+      "hash": "aa63538f"
+    },
+    "deeper": {
+      "width": 1200,
+      "height": 700,
+      "alt": {
+        "pt-BR": "Ilustração de uma pequena cápsula espacial não tripulada, em forma de bola, em órbita acima da Terra",
+        "en": "Illustration of a small uncrewed, ball-shaped space capsule in orbit above Earth"
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-11-18"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-11-18",
+      "hash": "77bdeab5"
+    },
+    "review": {
+      "width": 1000,
+      "height": 562,
+      "alt": {
+        "pt-BR": "Ilustração em close de um tufo de musgo verde e úmido sobre uma pedra, com gotinhas de água",
+        "en": "Illustration of a close-up of a cushion of damp green moss on a rock, with tiny water droplets"
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-11-18"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-11-18",
+      "hash": "a4659db5"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "Um tardígrado ativo sobre o musgo seca e vira uma bolinha enrugada; em órbita sobre a Terra, uma cápsula aberta leva vários deles, e os que recebem os raios violeta do Sol ficam pálidos, enquanto os que estão na sombra continuam bem.",
+        "en": "An active tardigrade on moss dries out into a wrinkled ball; in orbit above Earth, an open capsule carries several of them, and those hit by the Sun's violet rays look pale while those in the shade stay healthy."
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-11-24"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-11-24",
+      "hash": "ca2c9ae1"
+    }
+  }
+}

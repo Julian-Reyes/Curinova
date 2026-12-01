@@ -33,23 +33,6 @@
   ],
   "variants": ["pt-BR", "en"],
   "media": {
-    "deeper": {
-      "width": 1200,
-      "height": 700,
-      "alt": {
-        "pt-BR": "Ilustração de um bando de gansos voando baixo sobre o mar ao pôr do sol, cada um com as asas numa posição diferente",
-        "en": "Illustration of a flock of geese flying low over the sea at sunset, each with its wings in a different position"
-      },
-      "origin": {
-        "kind": "generated",
-        "tool": "ChatGPT (Plus)",
-        "createdBy": "Claude Code, on the founder’s ChatGPT account",
-        "createdAt": "2026-11-18"
-      },
-      "accuracyReviewedBy": null,
-      "addedAt": "2026-11-18",
-      "hash": "1dfe45d6"
-    },
     "discover": {
       "width": 1024,
       "height": 1820,
@@ -63,9 +46,26 @@
         "createdBy": "Claude Code, on the founder’s ChatGPT account",
         "createdAt": "2026-11-18"
       },
-      "accuracyReviewedBy": null,
+      "accuracyReviewedBy": "Julian",
       "addedAt": "2026-11-18",
       "hash": "5de1c039"
+    },
+    "deeper": {
+      "width": 1200,
+      "height": 700,
+      "alt": {
+        "pt-BR": "Ilustração de um bando de gansos voando baixo sobre o mar ao pôr do sol, cada um com as asas numa posição diferente",
+        "en": "Illustration of a flock of geese flying low over the sea at sunset, each with its wings in a different position"
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-11-18"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-11-18",
+      "hash": "1dfe45d6"
     },
     "review": {
       "width": 1000,
@@ -80,7 +80,7 @@
         "createdBy": "Claude Code, on the founder’s ChatGPT account",
         "createdAt": "2026-11-18"
       },
-      "accuracyReviewedBy": null,
+      "accuracyReviewedBy": "Julian",
       "addedAt": "2026-11-18",
       "hash": "1242729b"
     },
@@ -97,7 +97,7 @@
         "createdBy": "Claude Code, on the founder’s ChatGPT account",
         "createdAt": "2026-11-24"
       },
-      "accuracyReviewedBy": null,
+      "accuracyReviewedBy": "Julian",
       "addedAt": "2026-11-24",
       "hash": "730c6d55"
     }

@@ -1,0 +1,89 @@
+{
+  "id": "concept_hiccups",
+  "topicId": "body",
+  "clusterId": "cluster_body_weird_things",
+  "clusterOrder": 1,
+  "tags": ["body", "reflexes", "breathing", "evolution"],
+  "difficulty": "beginner",
+  "related": [
+    {
+      "conceptId": "concept_knuckle_cracking",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Outro barulho estranho do corpo, com uma explicação que também já foi debatida.",
+        "en": "Another odd body noise whose explanation was also long debated."
+      }
+    }
+  ],
+  "variants": ["pt-BR", "en"],
+  "media": {
+    "discover": {
+      "width": 1024,
+      "height": 1820,
+      "alt": {
+        "pt-BR": "Ilustração de uma pessoa vista de costas numa cozinha à noite, segurando um copo d'água sob a luz de uma luminária",
+        "en": "Illustration of a person seen from behind in a kitchen at night, holding a glass of water under a pendant lamp"
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-11-18"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-11-18",
+      "hash": "c71d1bbe"
+    },
+    "deeper": {
+      "width": 1200,
+      "height": 700,
+      "alt": {
+        "pt-BR": "Ilustração de um tronco humano translúcido mostrando os pulmões e o coração apoiados no diafragma, um músculo em forma de cúpula, com o fígado e o estômago logo abaixo",
+        "en": "Illustration of a translucent human torso showing the lungs and heart resting on the dome-shaped diaphragm muscle, with the liver and stomach just below"
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-11-18"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-11-18",
+      "hash": "98745a0f"
+    },
+    "review": {
+      "width": 1000,
+      "height": 562,
+      "alt": {
+        "pt-BR": "Ilustração de um copo d'água sobre uma mesa de madeira na luz da manhã",
+        "en": "Illustration of a glass of water on a wooden table in morning light"
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-11-18"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-11-18",
+      "hash": "a5561a4a"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "Por dentro do corpo num soluço: um nervo faz o diafragma, sob os pulmões, se contrair de repente para baixo, o ar entra pela boca, e um zoom na garganta mostra as cordas vocais se fechando num golpe, que faz o “hic”.",
+        "en": "Inside the body during a hiccup: a nerve makes the diaphragm under the lungs suddenly pull down, air rushes in through the mouth, and a zoom on the throat shows the vocal cords snapping shut, which makes the “hic”."
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-11-24"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-11-24",
+      "hash": "d0e93cba"
+    }
+  }
+}

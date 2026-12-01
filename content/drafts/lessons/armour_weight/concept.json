@@ -25,24 +25,6 @@
   ],
   "variants": ["pt-BR", "en"],
   "media": {
-    "deeper": {
-      "width": 1200,
-      "height": 700,
-      "alt": {
-        "pt-BR": "Armaduras completas de cavaleiro e de cavalo expostas numa sala de museu",
-        "en": "Full suits of armour for a knight and his horse on display in a museum hall"
-      },
-      "origin": {
-        "kind": "licensed",
-        "creator": "Ott Maidre",
-        "platform": "Pexels",
-        "license": "Pexels License",
-        "sourceUrl": "https://www.pexels.com/photo/medieval-armor-2046779/"
-      },
-      "accuracyReviewedBy": null,
-      "addedAt": "2026-11-18",
-      "hash": "aafd1c7b"
-    },
     "discover": {
       "width": 1024,
       "height": 1820,
@@ -57,9 +39,27 @@
         "license": "Pexels License",
         "sourceUrl": "https://www.pexels.com/photo/intricately-engraved-medieval-armor-helmet-31350032/"
       },
-      "accuracyReviewedBy": null,
+      "accuracyReviewedBy": "Julian",
       "addedAt": "2026-11-18",
       "hash": "cdcab1bc"
+    },
+    "deeper": {
+      "width": 1200,
+      "height": 700,
+      "alt": {
+        "pt-BR": "Armaduras completas de cavaleiro e de cavalo expostas numa sala de museu",
+        "en": "Full suits of armour for a knight and his horse on display in a museum hall"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Ott Maidre",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/medieval-armor-2046779/"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-11-18",
+      "hash": "aafd1c7b"
     },
     "review": {
       "width": 1000,
@@ -75,7 +75,7 @@
         "license": "Pexels License",
         "sourceUrl": "https://www.pexels.com/photo/chateau-de-villeconin-13218076/"
       },
-      "accuracyReviewedBy": null,
+      "accuracyReviewedBy": "Julian",
       "addedAt": "2026-11-18",
       "hash": "7c847a40"
     },
@@ -92,7 +92,7 @@
         "createdBy": "Claude Code, on the founder’s ChatGPT account",
         "createdAt": "2026-11-24"
       },
-      "accuracyReviewedBy": null,
+      "accuracyReviewedBy": "Julian",
       "addedAt": "2026-11-24",
       "hash": "b76fb30d"
     }

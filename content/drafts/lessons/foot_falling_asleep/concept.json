@@ -25,23 +25,6 @@
   ],
   "variants": ["pt-BR", "en"],
   "media": {
-    "deeper": {
-      "width": 1200,
-      "height": 700,
-      "alt": {
-        "pt-BR": "Ilustração de uma perna humana translúcida mostrando em amarelo o nervo que desce pela coxa e contorna o lado de fora do joelho até o pé",
-        "en": "Illustration of a translucent human leg showing in yellow the nerve that runs down the thigh and around the outside of the knee to the foot"
-      },
-      "origin": {
-        "kind": "generated",
-        "tool": "ChatGPT (Plus)",
-        "createdBy": "Claude Code, on the founder’s ChatGPT account",
-        "createdAt": "2026-11-18"
-      },
-      "accuracyReviewedBy": null,
-      "addedAt": "2026-11-18",
-      "hash": "bcbf2b68"
-    },
     "discover": {
       "width": 1024,
       "height": 1820,
@@ -55,9 +38,26 @@
         "createdBy": "Claude Code, on the founder’s ChatGPT account",
         "createdAt": "2026-11-18"
       },
-      "accuracyReviewedBy": null,
+      "accuracyReviewedBy": "Julian",
       "addedAt": "2026-11-18",
       "hash": "1a70df5d"
+    },
+    "deeper": {
+      "width": 1200,
+      "height": 700,
+      "alt": {
+        "pt-BR": "Ilustração de uma perna humana translúcida mostrando em amarelo o nervo que desce pela coxa e contorna o lado de fora do joelho até o pé",
+        "en": "Illustration of a translucent human leg showing in yellow the nerve that runs down the thigh and around the outside of the knee to the foot"
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-11-18"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-11-18",
+      "hash": "bcbf2b68"
     },
     "review": {
       "width": 1000,
@@ -72,7 +72,7 @@
         "createdBy": "Claude Code, on the founder’s ChatGPT account",
         "createdAt": "2026-11-18"
       },
-      "accuracyReviewedBy": null,
+      "accuracyReviewedBy": "Julian",
       "addedAt": "2026-11-18",
       "hash": "ba215802"
     },
@@ -89,7 +89,7 @@
         "createdBy": "Claude Code, on the founder’s ChatGPT account",
         "createdAt": "2026-11-24"
       },
-      "accuracyReviewedBy": null,
+      "accuracyReviewedBy": "Julian",
       "addedAt": "2026-11-24",
       "hash": "cb9c6614"
     }

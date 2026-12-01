@@ -25,24 +25,6 @@
   ],
   "variants": ["pt-BR", "en"],
   "media": {
-    "deeper": {
-      "width": 1200,
-      "height": 700,
-      "alt": {
-        "pt-BR": "Detalhe de um retábulo de Conrad von Soest, de 1403, com um apóstolo segurando óculos de aro redondo diante dos olhos para ler um livro",
-        "en": "Detail of a 1403 altarpiece by Conrad von Soest of an apostle holding round spectacles to his eyes to read a book"
-      },
-      "origin": {
-        "kind": "licensed",
-        "creator": "Conrad von Soest; photo by dierck schaefer",
-        "platform": "Wikimedia Commons",
-        "license": "CC BY 2.0",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pfingsten-Wildunger-Altar-Konrad-von-Soest.jpg"
-      },
-      "accuracyReviewedBy": null,
-      "addedAt": "2026-11-18",
-      "hash": "3073ab24"
-    },
     "discover": {
       "width": 1024,
       "height": 1820,
@@ -57,9 +39,27 @@
         "license": "Public domain",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tommaso_da_modena,_ritratti_di_domenicani_(Ugo_di_Provenza)_1352_150cm,_treviso,_ex_convento_di_san_niccol%C3%B2,_sala_del_capitolo.jpg"
       },
-      "accuracyReviewedBy": null,
+      "accuracyReviewedBy": "Julian",
       "addedAt": "2026-11-18",
       "hash": "88f52c87"
+    },
+    "deeper": {
+      "width": 1200,
+      "height": 700,
+      "alt": {
+        "pt-BR": "Detalhe de um retábulo de Conrad von Soest, de 1403, com um apóstolo segurando óculos de aro redondo diante dos olhos para ler um livro",
+        "en": "Detail of a 1403 altarpiece by Conrad von Soest of an apostle holding round spectacles to his eyes to read a book"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Conrad von Soest; photo by dierck schaefer",
+        "platform": "Wikimedia Commons",
+        "license": "CC BY 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pfingsten-Wildunger-Altar-Konrad-von-Soest.jpg"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-11-18",
+      "hash": "3073ab24"
     },
     "review": {
       "width": 1000,
@@ -75,7 +75,7 @@
         "license": "Pexels License",
         "sourceUrl": "https://www.pexels.com/photo/interior-view-of-wells-cathedral-nave-in-england-31269286/"
       },
-      "accuracyReviewedBy": null,
+      "accuracyReviewedBy": "Julian",
       "addedAt": "2026-11-18",
       "hash": "633dffc5"
     },
@@ -92,7 +92,7 @@
         "createdBy": "Claude Code, on the founder’s ChatGPT account",
         "createdAt": "2026-11-24"
       },
-      "accuracyReviewedBy": null,
+      "accuracyReviewedBy": "Julian",
       "addedAt": "2026-11-24",
       "hash": "fce37ba7"
     }

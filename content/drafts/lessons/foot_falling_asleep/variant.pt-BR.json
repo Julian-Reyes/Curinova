@@ -69,7 +69,7 @@
         }
       ],
       "autoVerdict": "supported",
-      "humanVerdict": "pending"
+      "humanVerdict": "approved"
     },
     {
       "id": "c2",
@@ -86,7 +86,7 @@
         }
       ],
       "autoVerdict": "supported",
-      "humanVerdict": "pending"
+      "humanVerdict": "approved"
     },
     {
       "id": "c3",
@@ -99,7 +99,7 @@
         }
       ],
       "autoVerdict": "supported",
-      "humanVerdict": "pending"
+      "humanVerdict": "approved"
     },
     {
       "id": "c4",
@@ -116,7 +116,7 @@
         }
       ],
       "autoVerdict": "supported",
-      "humanVerdict": "pending"
+      "humanVerdict": "approved"
     },
     {
       "id": "c5",
@@ -133,7 +133,7 @@
         }
       ],
       "autoVerdict": "supported",
-      "humanVerdict": "pending"
+      "humanVerdict": "approved"
     },
     {
       "id": "c6",
@@ -150,7 +150,7 @@
         }
       ],
       "autoVerdict": "supported",
-      "humanVerdict": "pending"
+      "humanVerdict": "approved"
     },
     {
       "id": "c7",
@@ -163,7 +163,7 @@
         }
       ],
       "autoVerdict": "supported",
-      "humanVerdict": "pending"
+      "humanVerdict": "approved"
     },
     {
       "id": "c8",
@@ -184,7 +184,7 @@
         }
       ],
       "autoVerdict": "supported",
-      "humanVerdict": "pending"
+      "humanVerdict": "approved"
     },
     {
       "id": "c9",
@@ -197,7 +197,7 @@
         }
       ],
       "autoVerdict": "supported",
-      "humanVerdict": "pending"
+      "humanVerdict": "approved"
     },
     {
       "id": "c10",
@@ -210,7 +210,7 @@
         }
       ],
       "autoVerdict": "supported",
-      "humanVerdict": "pending"
+      "humanVerdict": "approved"
     },
     {
       "id": "c11",
@@ -227,7 +227,7 @@
         }
       ],
       "autoVerdict": "supported",
-      "humanVerdict": "pending"
+      "humanVerdict": "approved"
     },
     {
       "id": "c12",
@@ -248,7 +248,7 @@
         }
       ],
       "autoVerdict": "supported",
-      "humanVerdict": "pending"
+      "humanVerdict": "approved"
     }
   ],
   "sourceIds": [
@@ -269,11 +269,11 @@
     "promptVersion": "write-v1",
     "runId": "2026-11-13-cluster_body_weird_things"
   },
-  "reviewStatus": "draft",
+  "reviewStatus": "reviewed",
   "publicationStatus": "draft",
   "reviewedBy": null,
   "reviewedAt": null,
   "reviewAfter": null,
   "publishedAt": null,
-  "updatedAt": "2026-11-13T00:00:00Z"
+  "updatedAt": "2026-11-24T20:10:56.770Z"
 }

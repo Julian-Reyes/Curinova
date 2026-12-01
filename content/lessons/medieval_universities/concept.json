@@ -1,0 +1,108 @@
+{
+  "id": "concept_medieval_universities",
+  "topicId": "history",
+  "clusterId": "cluster_medieval_inventions",
+  "clusterOrder": 2,
+  "tags": ["middle-ages", "inventions", "universities", "coimbra", "brazil"],
+  "difficulty": "beginner",
+  "related": [
+    {
+      "conceptId": "concept_mechanical_clocks",
+      "type": "next",
+      "reason": {
+        "pt-BR": "Da sala de aula para a torre: como os relógios mecânicos mudaram as horas.",
+        "en": "From the lecture hall to the tower: how mechanical clocks changed the hours."
+      }
+    },
+    {
+      "conceptId": "concept_flat_earth_myth",
+      "type": "related",
+      "reason": {
+        "pt-BR": "O livro de astronomia mais usado nas universidades medievais ensinava que a Terra é redonda.",
+        "en": "The most popular astronomy textbook in medieval universities taught that the Earth is round."
+      }
+    },
+    {
+      "conceptId": "concept_court_in_rio_1808",
+      "type": "related",
+      "reason": {
+        "pt-BR": "As primeiras escolas superiores do Rio surgiram depois que a corte chegou, em 1808.",
+        "en": "Rio’s first higher schools appeared after the court arrived in 1808."
+      }
+    }
+  ],
+  "variants": ["pt-BR", "en"],
+  "media": {
+    "discover": {
+      "width": 1024,
+      "height": 1820,
+      "alt": {
+        "pt-BR": "Iluminura de Laurentius de Voltolina, do século 14, com estudantes de roupas coloridas assistindo a uma aula em Bolonha",
+        "en": "14th-century illumination by Laurentius de Voltolina of students in colourful robes attending a lecture in Bologna"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Laurentius de Voltolina, Kupferstichkabinett, Staatliche Museen zu Berlin",
+        "platform": "Wikimedia Commons",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Laurentius_de_Voltolina_Vorlesung_vor_Studenten_-_Min_1233_-_Kupferstichkabinett_Berlin.jpg"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-11-18",
+      "hash": "19b090be"
+    },
+    "deeper": {
+      "width": 1200,
+      "height": 700,
+      "alt": {
+        "pt-BR": "Mob Quad, o pátio medieval de pedra do Merton College, em Oxford",
+        "en": "Mob Quad, the medieval stone courtyard of Merton College, Oxford"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Tom Murphy VII",
+        "platform": "Wikimedia Commons",
+        "license": "CC BY-SA 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mob_Quad.jpg"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-11-18",
+      "hash": "fdfff45c"
+    },
+    "review": {
+      "width": 1000,
+      "height": 562,
+      "alt": {
+        "pt-BR": "Arco de pedra gótico que leva a um pátio, em Oxford",
+        "en": "A Gothic stone archway leading to a courtyard in Oxford"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "sailko",
+        "platform": "Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Merton_college,_mob_quad_02.JPG"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-11-18",
+      "hash": "20e60756"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "Uma sala de aula em Bolonha: um professor dá aula sentado numa cadeira alta, e à frente um estudante lhe entrega uma bolsa de moedas, ao lado do reitor estudantil com seu bastão e de um colega com um pergaminho de regras com selo.",
+        "en": "A lecture hall in Bologna: a teacher lectures from a raised chair, and in front a student hands him a purse of coins, beside the student rector with his staff and a classmate holding a sealed parchment of rules."
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-11-24"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-11-24",
+      "hash": "39e2be61"
+    }
+  }
+}
