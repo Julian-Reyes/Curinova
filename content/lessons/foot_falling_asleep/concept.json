@@ -2,10 +2,18 @@
   "id": "concept_foot_falling_asleep",
   "topicId": "body",
   "clusterId": "cluster_body_weird_things",
-  "clusterOrder": 3,
+  "clusterOrder": 6,
   "tags": ["body", "nerves", "circulation"],
   "difficulty": "beginner",
   "related": [
+    {
+      "conceptId": "concept_wrinkly_fingers",
+      "type": "background",
+      "reason": {
+        "pt-BR": "Outro caso em que nervos e vasos mudam o que sentimos: os dedos enrugados.",
+        "en": "Another case of nerves and blood vessels changing what we feel: wrinkly fingers."
+      }
+    },
     {
       "conceptId": "concept_knuckle_cracking",
       "type": "related",

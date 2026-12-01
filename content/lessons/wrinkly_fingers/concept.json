@@ -1,0 +1,106 @@
+{
+  "id": "concept_wrinkly_fingers",
+  "topicId": "body",
+  "clusterId": "cluster_body_weird_things",
+  "clusterOrder": 5,
+  "tags": ["body", "skin", "nerves", "water"],
+  "difficulty": "beginner",
+  "related": [
+    {
+      "conceptId": "concept_brain_freeze",
+      "type": "background",
+      "reason": {
+        "pt-BR": "Outra reação em que vasos sanguíneos se contraem: o “cérebro congelado”.",
+        "en": "Another reaction where blood vessels narrow: brain freeze."
+      }
+    },
+    {
+      "conceptId": "concept_foot_falling_asleep",
+      "type": "next",
+      "reason": {
+        "pt-BR": "Mais uma esquisitice comandada por nervos: o pé que “dorme”.",
+        "en": "One more oddity run by nerves: a foot that “falls asleep”."
+      }
+    },
+    {
+      "conceptId": "concept_skin_renewal",
+      "type": "related",
+      "reason": {
+        "pt-BR": "A pele dos dedos também se renova o tempo todo.",
+        "en": "The skin on your fingers is also renewing itself all the time."
+      }
+    }
+  ],
+  "variants": ["pt-BR", "en"],
+  "media": {
+    "discover": {
+      "width": 1024,
+      "height": 1820,
+      "alt": {
+        "pt-BR": "Água caindo nas mãos em concha de uma pessoa, contra um fundo escuro de folhagem",
+        "en": "Water pouring into a person's cupped hands against a dark background of leaves"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Austin Kehmeier",
+        "platform": "Unsplash",
+        "license": "Unsplash License",
+        "sourceUrl": "https://unsplash.com/photos/water-drop-on-persons-hand-k-_7Z5z5--Q"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-01",
+      "hash": "c68e6bbe"
+    },
+    "deeper": {
+      "width": 1200,
+      "height": 700,
+      "alt": {
+        "pt-BR": "Ilustração de uma mão pegando uma pedrinha lisa no fundo de um riacho de água limpa",
+        "en": "Illustration of a hand picking up a smooth pebble from the bed of a clear stream"
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-11-18"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-11-18",
+      "hash": "f418d7b5"
+    },
+    "review": {
+      "width": 1000,
+      "height": 562,
+      "alt": {
+        "pt-BR": "Ilustração de uma banheira branca cheia de água num banheiro iluminado e tranquilo",
+        "en": "Illustration of a white bathtub full of water in a calm, softly lit bathroom"
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-11-18"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-11-18",
+      "hash": "307508d6"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "Uma mão numa tigela de água morna, com as pontas dos dedos enrugadas, e dois zooms da ponta de um dedo: antes, lisa e com vasos largos; depois, com os vasos estreitados por um nervo e a pele dobrada em sulcos.",
+        "en": "A hand in a bowl of warm water with wrinkled fingertips, and two zooms of one fingertip: before, smooth with wide blood vessels; after, with the vessels narrowed by a nerve and the skin folded into grooves."
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-11-24"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-11-24",
+      "hash": "dbbee321"
+    }
+  }
+}

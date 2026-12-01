@@ -17,9 +17,17 @@
     "concept_eyeglasses_invention",
     "concept_medieval_universities",
     "concept_mechanical_clocks",
-    "concept_arabic_numerals"
+    "concept_arabic_numerals",
+    "concept_gutenberg_press"
   ],
   "links": [
+    {
+      "clusterId": "cluster_middle_ages_myths",
+      "reason": {
+        "pt-BR": "Mais sobre a Idade Média de verdade, longe dos mitos que todo mundo repete.",
+        "en": "More about the real Middle Ages, far from the myths everyone repeats."
+      }
+    },
     {
       "clusterId": "cluster_brazil_capitals",
       "reason": {

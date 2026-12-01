@@ -412,10 +412,10 @@
     "runId": "2026-11-16-cluster_pompeii"
   },
   "reviewStatus": "reviewed",
-  "publicationStatus": "draft",
+  "publicationStatus": "published",
   "reviewedBy": "Julian",
   "reviewedAt": "2026-12-01T12:34:54.065Z",
   "reviewAfter": "2027-11-01T00:00:00Z",
-  "publishedAt": null,
-  "updatedAt": "2026-12-01T12:34:54.065Z"
+  "publishedAt": "2026-12-01T13:29:23.076Z",
+  "updatedAt": "2026-12-01T13:29:23.076Z"
 }

@@ -47,7 +47,7 @@
         "license": "Public domain",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Laurentius_de_Voltolina_Vorlesung_vor_Studenten_-_Min_1233_-_Kupferstichkabinett_Berlin.jpg"
       },
-      "accuracyReviewedBy": null,
+      "accuracyReviewedBy": "Julian",
       "addedAt": "2026-11-18",
       "hash": "19b090be"
     },
@@ -55,19 +55,19 @@
       "width": 1200,
       "height": 700,
       "alt": {
-        "pt-BR": "Mob Quad, o pátio medieval de pedra do Merton College, em Oxford",
-        "en": "Mob Quad, the medieval stone courtyard of Merton College, Oxford"
+        "pt-BR": "A Divinity School de Oxford, sala de aulas e exames do século 15, com teto de pedra em abóbadas rendilhadas",
+        "en": "Oxford's Divinity School, a 15th-century hall for lectures and exams, with an intricate stone vaulted ceiling"
       },
       "origin": {
         "kind": "licensed",
-        "creator": "Tom Murphy VII",
+        "creator": "Diliff",
         "platform": "Wikimedia Commons",
-        "license": "CC BY-SA 2.0",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mob_Quad.jpg"
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Divinity_School_Interior_2,_Bodleian_Library,_Oxford,_UK_-_Diliff.jpg"
       },
-      "accuracyReviewedBy": null,
-      "addedAt": "2026-11-18",
-      "hash": "fdfff45c"
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-01",
+      "hash": "50d766b2"
     },
     "review": {
       "width": 1000,
@@ -83,7 +83,7 @@
         "license": "CC BY-SA 3.0",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Merton_college,_mob_quad_02.JPG"
       },
-      "accuracyReviewedBy": null,
+      "accuracyReviewedBy": "Julian",
       "addedAt": "2026-11-18",
       "hash": "20e60756"
     },
@@ -100,7 +100,7 @@
         "createdBy": "Claude Code, on the founder’s ChatGPT account",
         "createdAt": "2026-11-24"
       },
-      "accuracyReviewedBy": null,
+      "accuracyReviewedBy": "Julian",
       "addedAt": "2026-11-24",
       "hash": "39e2be61"
     }

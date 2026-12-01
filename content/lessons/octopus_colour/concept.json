@@ -2,7 +2,7 @@
   "id": "concept_octopus_colour",
   "topicId": "nature",
   "clusterId": "cluster_animal_superpowers",
-  "clusterOrder": 1,
+  "clusterOrder": 2,
   "tags": ["octopus", "camouflage", "colour", "vision"],
   "difficulty": "beginner",
   "related": [
@@ -12,6 +12,14 @@
       "reason": {
         "pt-BR": "Do disfarce instantâneo ao voo parado: o beija-flor.",
         "en": "From instant disguise to standing still in mid-air: the hummingbird."
+      }
+    },
+    {
+      "conceptId": "concept_gecko_feet",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Outro truque que depende de estruturas microscópicas na pele.",
+        "en": "Another trick that depends on microscopic structures in the skin."
       }
     },
     {

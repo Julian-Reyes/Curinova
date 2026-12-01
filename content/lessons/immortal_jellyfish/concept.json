@@ -2,7 +2,7 @@
   "id": "concept_immortal_jellyfish",
   "topicId": "nature",
   "clusterId": "cluster_animal_superpowers",
-  "clusterOrder": 5,
+  "clusterOrder": 6,
   "tags": ["jellyfish", "ageing", "ocean", "regeneration"],
   "difficulty": "beginner",
   "related": [
@@ -29,35 +29,37 @@
       "width": 1024,
       "height": 1820,
       "alt": {
-        "pt-BR": "Ilustração de uma minúscula água-viva transparente com o centro vermelho-alaranjado e uma franja de tentáculos finos, flutuando na água azul-escura",
-        "en": "Illustration of a tiny transparent jellyfish with a red-orange centre and a fringe of fine tentacles, drifting in dark blue water"
+        "pt-BR": "Dezenas de minúsculas águas-vivas Turritopsis flutuando na água escura do Aquário de Kamo, no Japão",
+        "en": "Dozens of tiny Turritopsis jellyfish drifting in dark water at Kamo Aquarium, Japan"
       },
       "origin": {
-        "kind": "generated",
-        "tool": "ChatGPT (Plus)",
-        "createdBy": "Claude Code, on the founder’s ChatGPT account",
-        "createdAt": "2026-11-18"
+        "kind": "licensed",
+        "creator": "Totti",
+        "platform": "Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Turritopsis_nutricula_Kamo.jpg"
       },
-      "accuracyReviewedBy": null,
-      "addedAt": "2026-11-18",
-      "hash": "89487d1f"
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-01",
+      "hash": "41d7783a"
     },
     "deeper": {
       "width": 1200,
       "height": 700,
       "alt": {
-        "pt-BR": "Ilustração de várias águas-vivas minúsculas de centro vermelho flutuando em profundidades diferentes entre partículas de plâncton",
-        "en": "Illustration of several tiny red-centred jellyfish drifting at different depths among specks of plankton"
+        "pt-BR": "Uma Turritopsis rubra, parente próxima da água-viva imortal, vista de lado, com o centro vermelho e a franja de tentáculos",
+        "en": "A Turritopsis rubra, a close relative of the immortal jellyfish, seen from the side with its red centre and fringe of tentacles"
       },
       "origin": {
-        "kind": "generated",
-        "tool": "ChatGPT (Plus)",
-        "createdBy": "Claude Code, on the founder’s ChatGPT account",
-        "createdAt": "2026-11-18"
+        "kind": "licensed",
+        "creator": "Tony Wills",
+        "platform": "Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Turritopsis_rubra_10893102.jpg"
       },
-      "accuracyReviewedBy": null,
-      "addedAt": "2026-11-18",
-      "hash": "ca836fdb"
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-01",
+      "hash": "b85d97c4"
     },
     "review": {
       "width": 1000,
@@ -72,7 +74,7 @@
         "createdBy": "Claude Code, on the founder’s ChatGPT account",
         "createdAt": "2026-11-18"
       },
-      "accuracyReviewedBy": null,
+      "accuracyReviewedBy": "Julian",
       "addedAt": "2026-11-18",
       "hash": "920d4ecf"
     },
@@ -89,7 +91,7 @@
         "createdBy": "Claude Code, on the founder’s ChatGPT account",
         "createdAt": "2026-11-24"
       },
-      "accuracyReviewedBy": null,
+      "accuracyReviewedBy": "Julian",
       "addedAt": "2026-11-24",
       "hash": "ea19d0ca"
     }

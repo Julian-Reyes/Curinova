@@ -7,6 +7,14 @@
   "difficulty": "beginner",
   "related": [
     {
+      "conceptId": "concept_gutenberg_press",
+      "type": "next",
+      "reason": {
+        "pt-BR": "Foi a imprensa que deu aos algarismos o formato que eles têm hoje.",
+        "en": "Printing gave our digits the shapes they have today."
+      }
+    },
+    {
       "conceptId": "concept_eyeglasses_invention",
       "type": "related",
       "reason": {

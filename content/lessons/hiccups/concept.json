@@ -7,6 +7,14 @@
   "difficulty": "beginner",
   "related": [
     {
+      "conceptId": "concept_goosebumps",
+      "type": "next",
+      "reason": {
+        "pt-BR": "Outro reflexo que o corpo faz sozinho: o arrepio.",
+        "en": "Another reflex your body runs on its own: goosebumps."
+      }
+    },
+    {
       "conceptId": "concept_knuckle_cracking",
       "type": "related",
       "reason": {

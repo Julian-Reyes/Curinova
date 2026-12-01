@@ -2,10 +2,19 @@
   "id": "concept_medieval_life_expectancy",
   "topicId": "history",
   "clusterId": "cluster_middle_ages_myths",
-  "clusterOrder": 4,
+  "clusterOrder": 5,
   "tags": ["middle-ages", "myths", "demography", "health"],
   "difficulty": "intermediate",
-  "related": [],
+  "related": [
+    {
+      "conceptId": "concept_medieval_bathing",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Outro mito que pinta a vida medieval pior do que os registros mostram.",
+        "en": "Another myth that paints medieval life worse than the records show."
+      }
+    }
+  ],
   "variants": ["pt-BR", "en"],
   "media": {
     "discover": {

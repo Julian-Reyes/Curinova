@@ -7,6 +7,14 @@
   "difficulty": "beginner",
   "related": [
     {
+      "conceptId": "concept_when_rome_fell",
+      "type": "next",
+      "reason": {
+        "pt-BR": "Depois das arenas, a pergunta maior: quando o império acabou?",
+        "en": "After the arenas, the bigger question: when did the empire end?"
+      }
+    },
+    {
       "conceptId": "concept_armour_weight",
       "type": "related",
       "reason": {
@@ -29,19 +37,19 @@
       "width": 1024,
       "height": 1820,
       "alt": {
-        "pt-BR": "Detalhe de um mosaico romano do século 4, com um gladiador de pé segurando uma espada",
-        "en": "Detail of a 4th-century Roman mosaic of a gladiator standing with a sword raised"
+        "pt-BR": "Mosaico romano da Casa dos Gladiadores, em Kourion, no Chipre: um gladiador de capacete ao lado de um árbitro",
+        "en": "Roman mosaic from the House of the Gladiators at Kourion, Cyprus: a helmeted gladiator beside a referee"
       },
       "origin": {
         "kind": "licensed",
-        "creator": "Roman mosaic, 4th century (Galleria Borghese); photo by Daderot",
+        "creator": "Diego Delso",
         "platform": "Wikimedia Commons",
-        "license": "Public domain",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gladiators,_fragment,_Roman,_300-400_AD,_marble_and_limestone_mosaic_-_Galleria_Borghese_-_Rome,_Italy_-_DSC04925.jpg"
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Casa_de_los_Gladiadores,_Antigua_Curio,_Chipre,_2021-12-14,_DD_64.jpg"
       },
       "accuracyReviewedBy": "Julian",
-      "addedAt": "2026-11-18",
-      "hash": "417b04a2"
+      "addedAt": "2026-12-01",
+      "hash": "389770dd"
     },
     "deeper": {
       "width": 1200,

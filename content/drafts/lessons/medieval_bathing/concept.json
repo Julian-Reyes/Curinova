@@ -33,24 +33,6 @@
   ],
   "variants": ["pt-BR", "en"],
   "media": {
-    "deeper": {
-      "width": 1200,
-      "height": 700,
-      "alt": {
-        "pt-BR": "Tina de banho de madeira na reconstrução de uma casa de banhos medieval num museu ao ar livre na Alemanha",
-        "en": "Wooden bathtub in a reconstructed medieval bathhouse at an open-air museum in Germany"
-      },
-      "origin": {
-        "kind": "licensed",
-        "creator": "Nneuni",
-        "platform": "Wikimedia Commons",
-        "license": "CC BY 4.0",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bleiberg_Badehaus_Waschzuber_20260711.jpg"
-      },
-      "accuracyReviewedBy": null,
-      "addedAt": "2026-11-18",
-      "hash": "74e1a477"
-    },
     "discover": {
       "width": 1024,
       "height": 1820,
@@ -65,9 +47,27 @@
         "license": "CC0",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer,_Bath_House,_c._1496-1497,_NGA_49056.jpg"
       },
-      "accuracyReviewedBy": null,
+      "accuracyReviewedBy": "Julian",
       "addedAt": "2026-11-18",
       "hash": "a7689d51"
+    },
+    "deeper": {
+      "width": 1200,
+      "height": 700,
+      "alt": {
+        "pt-BR": "Iluminura do Códice Manesse, de cerca de 1310: um cavaleiro numa banheira de madeira, servido por mulheres, com um caldeirão de água esquentando no fogo",
+        "en": "Illumination from the Codex Manesse, about 1310: a knight in a wooden tub, attended by women, with a cauldron of water heating over a fire"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Master of the Codex Manesse (Additional Painter I)",
+        "platform": "Wikimedia Commons",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Codex_Manesse_046v_Jakob_von_Warte.jpg"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-01",
+      "hash": "beb26ea2"
     },
     "review": {
       "width": 1000,
@@ -83,7 +83,7 @@
         "license": "Pexels License",
         "sourceUrl": "https://www.pexels.com/photo/historic-timber-framed-architecture-in-goslar-germany-38529828/"
       },
-      "accuracyReviewedBy": null,
+      "accuracyReviewedBy": "Julian",
       "addedAt": "2026-11-18",
       "hash": "c4cf423a"
     },
@@ -100,7 +100,7 @@
         "createdBy": "Claude Code, on the founder’s ChatGPT account",
         "createdAt": "2026-11-24"
       },
-      "accuracyReviewedBy": null,
+      "accuracyReviewedBy": "Julian",
       "addedAt": "2026-11-24",
       "hash": "9a457af6"
     }

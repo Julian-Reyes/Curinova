@@ -13,7 +13,14 @@
     "pt-BR": "Soluço, arrepio, bocejo contagioso: o que está por trás das esquisitices do corpo.",
     "en": "Hiccups, goosebumps, contagious yawns: what’s behind your body’s odd habits."
   },
-  "conceptIds": ["concept_hiccups", "concept_brain_freeze", "concept_foot_falling_asleep"],
+  "conceptIds": [
+    "concept_hiccups",
+    "concept_goosebumps",
+    "concept_contagious_yawning",
+    "concept_brain_freeze",
+    "concept_wrinkly_fingers",
+    "concept_foot_falling_asleep"
+  ],
   "links": [
     {
       "clusterId": "cluster_body_renews",
