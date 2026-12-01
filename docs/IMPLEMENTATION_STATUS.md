@@ -155,12 +155,10 @@ Plan approved 2026-10-28 (D18). Three build sessions, then a C1 pilot.
 | Review tool `/_review` and a fixture dry run (D20)                                                                                              | ✅ session 3 |
 | C1 pilot: all five sample trails (22 lessons) reviewed and published, live 2026-11-03                                                           | ✅           |
 
-### Batch 3 (in review on `content/batch-3`, 2026-11-19)
+### Batch 3 (published, merged into `main` 2026-12-01)
 
-- All 36 lessons passed the writer and verifier sessions and are ready for founder review on any machine (D30). What is left is mainly pictures.
-- **Open picture picks:** the founder is choosing real photos to replace fake-looking AI pictures (sloth, gecko, hummingbird, goosebumps arm) on a private comparison page in their claude.ai artifacts: **https://claude.ai/artifact/4jiAXBDDCwJu4fMBkFn41V** ("Picture Picks: Batch 3 Animals"). Every candidate's Commons link, credit and license, plus the next steps, are in `docs/content/IMAGE_PROMPTS_BATCH_3.md` under "In progress".
-- **"How it works" diagrams:** all 36 done on 2026-11-24 (D31), in the style between realistic and cartoon, waiting for **Images checked** in `/_review`. Three are flagged for a closer look (`hummingbird_hover`, `herculaneum_fate`, `pompeii_in_brazil`); the reasons and every prompt are in `docs/content/HOW_IT_WORKS_PROMPTS.md` under "Batch 3". ChatGPT chats stop answering after about 8 to 10 images, so the last 11 were made one chat per lesson (D31 deviation).
-- **Pompeii pictures:** all 21 added on 2026-11-26 (real photos and public-domain paintings from Wikimedia Commons, credited), waiting for **Images checked**. Each slot also has two or three **picture options** in `/_review` with **Use this one** (D32); the list and notes are in `docs/content/IMAGE_PROMPTS_BATCH_3.md` under "Already done".
+- All 36 lessons are reviewed and published with real or AI pictures and "How it works" diagrams (D29–D32). Fake-looking AI animal and body pictures were replaced by real photos the founder chose in `/_review`; the credits are in `docs/content/IMAGE_PROMPTS_BATCH_3.md` under "Already done".
+- The Black Death lesson was reframed at the founder's request as "Did the Black Death make life better for the survivors?" (same sources and claims).
 
 ### Review tool `/_review` (session 3, 2026-10-30)
 

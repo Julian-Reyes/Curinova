@@ -2,7 +2,7 @@
 
 ChatGPT prompts and photo search briefs for every picture slot in the six batch 3 trails (D29). Same workflow, house style and slots as `docs/content/IMAGE_PROMPTS.md`; read its **How to use** section first and paste its **house style** once at the start of each ChatGPT chat.
 
-**Order:** the lessons are verified drafts awaiting review. `pnpm media:add` writes to the draft (`content/drafts/lessons/`), and approving a lesson carries its pictures into the library. Make a lesson's pictures, run `pnpm media:add <folder>`, look at them in `/_review`, replace any you don't like (same file name, run it again), then press **Images checked**.
+**Status (2026-12-01):** all 36 lessons are published with their pictures; the briefs stay for replacing a picture later. **Order (when this batch was in review):** the lessons were verified drafts awaiting review. `pnpm media:add` writes to the draft (`content/drafts/lessons/`), and approving a lesson carries its pictures into the library. Make a lesson's pictures, run `pnpm media:add <folder>`, look at them in `/_review`, replace any you don't like (same file name, run it again), then press **Images checked**.
 
 **Slots:** _Discover_ is the full-screen card (9:16, white title over the bottom). _Deeper_ is the Go Deeper hero (cropped to 12:7). _Review_ is the quiz picture (cropped to 16:9) and **must not give the answer away**; each Review line says what to avoid, taken from the lesson's three quiz answers.
 
@@ -11,33 +11,6 @@ ChatGPT prompts and photo search briefs for every picture slot in the six batch 
 **Real photos** (Pexels, Unsplash, Wikimedia Commons, The Met Open Access): download the full-size original from the source page and keep the page link for the credit. On Commons, check the license (public domain, CC0, CC BY or CC BY-SA) and the author. A Discover source shorter than 9:16 is pre-cropped to 9:16 around the subject before `media:add`; never use the blurred fill. Use `-up20` (or another percentage) on a Discover file name to lift the subject above the title.
 
 **AI origin record:** `{ "kind": "generated", "tool": "ChatGPT (Plus)", "createdBy": "Founder", "createdAt": "<date>" }`, plus alt text in pt-BR and en.
-
-## In progress: real photos to replace fake-looking AI pictures (founder, 2026-11-19)
-
-The founder judged these ChatGPT pictures too fake-looking for a learning app and wants real photos instead (AI is still fine where it looks real, e.g. Amazon survival's dolphin, ants and frogs). Two real candidates per slot, all from Wikimedia Commons, are on a private comparison page in the founder's claude.ai artifacts ("Picture Picks: Batch 3 Animals", https://claude.ai/artifact/4jiAXBDDCwJu4fMBkFn41V) with each option cropped like the app crops it. **Next step:** the founder picks A, B or AI per slot; then download the chosen **full-size originals** from the Commons pages below, pre-crop Discover sources to 9:16 around the animal, run `pnpm media:add`, and fill in `origin` (`kind: "licensed"`, creator, `platform: "Wikimedia Commons"`, license, `sourceUrl`) and new alt text in both languages. Not judged yet (ask the founder): bird_navigation, immortal_jellyfish, octopus_colour, tardigrades_space, and the goosebumps fox.
-
-| Lesson / slot              | Option | Commons page                                                                                                                                                                                        | Creator                   | License       | Size                                  |
-| -------------------------- | ------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------- | ------------- | ------------------------------------- |
-| sloth_slow_life discover   | A      | [Bradypus.jpg](https://commons.wikimedia.org/wiki/File:Bradypus.jpg)                                                                                                                                | Stefan Laube (Tauchgurke) | Public domain | 1536×2048                             |
-| sloth_slow_life discover   | B      | [Brown-throated sloth … (9372893872).jpg](<https://commons.wikimedia.org/wiki/File:Brown-throated_sloth_(Bradypus_variegatus)_(9372893872).jpg>)                                                    | Pavel Kirillov            | CC BY-SA 2.0  | 3240×4320                             |
-| sloth_slow_life deeper     | A      | [Brown-throated three-toed sloth female face.JPG](https://commons.wikimedia.org/wiki/File:Brown-throated_three-toed_sloth_female_face.JPG)                                                          | Charles J. Sharp          | CC BY-SA 3.0  | 3997×2665                             |
-| sloth_slow_life deeper     | B      | [Brown-throated sloth … female 2.jpg](<https://commons.wikimedia.org/wiki/File:Brown-throated_sloth_(Bradypus_variegatus)_female_2.jpg>)                                                            | Charles J. Sharp          | CC BY-SA 4.0  | 4743×3162                             |
-| gecko_feet discover        | A      | [Hemidactylus mabouia … e02.jpg](https://commons.wikimedia.org/wiki/File:Hemidactylus_mabouia_in_Coulibistrie,_Dominica_e02.jpg)                                                                    | Postdlf                   | CC BY-SA 3.0  | 2208×3496                             |
-| gecko_feet discover        | B      | [Hemidactylus mabouia … e01.jpg](https://commons.wikimedia.org/wiki/File:Hemidactylus_mabouia_in_Coulibistrie,_Dominica_e01.jpg)                                                                    | Postdlf                   | CC BY-SA 3.0  | 1926×2928                             |
-| gecko_feet deeper          | A      | [Lamellae.jpg](https://commons.wikimedia.org/wiki/File:Lamellae.jpg)                                                                                                                                | FurryScaly                | CC BY-SA 2.0  | 2020×1944                             |
-| gecko_feet deeper          | B      | [Foot of Hemidactylus frenatus.jpg](https://commons.wikimedia.org/wiki/File:Foot_of_Hemidactylus_frenatus.jpg)                                                                                      | Wee Hong                  | CC BY-SA 4.0  | 2592×1944                             |
-| gecko_feet review          | A      | [Asian House Gecko close up from bangalore.jpg](https://commons.wikimedia.org/wiki/File:Asian_House_Gecko_close_up_from_bangalore.jpg)                                                              | Firos AK                  | CC BY-SA 4.0  | 5184×3456                             |
-| gecko_feet review          | B      | [Hemidactylus mabouia (Dominica).jpg](<https://commons.wikimedia.org/wiki/File:Hemidactylus_mabouia_(Dominica).jpg>)                                                                                | Hans Hillewaert           | CC BY-SA 4.0  | 2400×1800                             |
-| hummingbird_hover discover | A      | [Eupetomena macroura 428.jpg](https://commons.wikimedia.org/wiki/File:Eupetomena_macroura_428.jpg)                                                                                                  | Dario Sanches             | CC BY-SA 2.0  | 1952×1736 (a little small for a card) |
-| hummingbird_hover discover | B      | [Tawny-bellied hermit … in flight San Isidro.jpg](<https://commons.wikimedia.org/wiki/File:Tawny-bellied_hermit_(Phaethornis_syrmatophorus)_in_flight_San_Isidro.jpg>)                              | Charles J. Sharp          | CC BY-SA 4.0  | 3806×3806                             |
-| hummingbird_hover deeper   | A      | [Fawn-breasted brilliant … in flight Paz de las Aves 2.jpg](<https://commons.wikimedia.org/wiki/File:Fawn-breasted_brilliant_(Heliodoxa_rubinoides_aequatorialis)_in_flight_Paz_de_las_Aves_2.jpg>) | Charles J. Sharp          | CC BY-SA 4.0  | 5057×3371                             |
-| hummingbird_hover deeper   | B      | [Eugenes spectabilis in Costa Rica 01.jpg](https://commons.wikimedia.org/wiki/File:Eugenes_spectabilis_in_Costa_Rica_01.jpg)                                                                        | Bernard Gagnon            | CC0           | 4329×2886                             |
-| hummingbird_hover review   | A      | [Fronte violeta.jpg](https://commons.wikimedia.org/wiki/File:Fronte_violeta.jpg)                                                                                                                    | RafaelMenegucci           | CC BY-SA 4.0  | 4343×3257                             |
-| hummingbird_hover review   | B      | [Thalurania glaucopis-10.jpg](https://commons.wikimedia.org/wiki/File:Thalurania_glaucopis-10.jpg)                                                                                                  | Dario Sanches             | CC BY-SA 2.0  | 2485×2005                             |
-| goosebumps discover        | A      | [Goose bumps on arm of female at beach.jpg](https://commons.wikimedia.org/wiki/File:Goose_bumps_on_arm_of_female_at_beach.jpg)                                                                      | Pilettes                  | CC BY-SA 3.0  | 2848×2136                             |
-| goosebumps discover        | B      | [2003-09-17 Goose bumps.jpg](https://commons.wikimedia.org/wiki/File:2003-09-17_Goose_bumps.jpg)                                                                                                    | Ildar Sagdejev (Specious) | CC BY-SA 3.0  | 1908×1743 (a little small for a card) |
-
-Before adding, re-read each chosen file's Commons page for the exact author and license, as the rules above require.
 
 ## History trails: briefs (all four trails done)
 
@@ -80,7 +53,7 @@ Middle Ages, medieval inventions and Rome got their real pictures on 2026-11-18,
 - **Review:** A medieval village of thatched cottages _(AI ok)_. _Don't show: children, graves or cradles, old people, numbers._
 - **Search:** Commons: "Ages of Man medieval", "medieval tomb effigy England".
 
-#### black_death_wages: Why did wages soar after the Black Death?
+#### black_death_wages: Did the Black Death make life better for the survivors?
 
 - **Discover:** The burial of plague victims in Tournai, from Gilles Li Muisis's chronicle, 1349 (Commons, public domain).
 - **Deeper:** Medieval peasants harvesting or ploughing, e.g. the Luttrell Psalter or the _Très Riches Heures_ (Commons, public domain).
@@ -213,6 +186,33 @@ Middle Ages, medieval inventions and Rome got their real pictures on 2026-11-18,
 - **Search:** Commons: "Museu Nacional Rio de Janeiro", "Teresa Cristina".
 
 ## Already done
+
+### Real photos replacing fake-looking AI pictures, and other replacements (2026-11-19 to 2026-12-01)
+
+The founder judged several ChatGPT pictures too fake-looking for a learning app and asked for real photos (AI is still fine where it looks real, e.g. Amazon survival's dolphin, ants and frogs); a few history pictures were also replaced (Gutenberg's Discover was hard to read under the white title, the bathing Go Deeper looked poor). Claude curated options from Wikimedia Commons (Featured and Quality images first) and Unsplash into `/_review` (D32); the founder chose each one with **Use this one**. Final picks:
+
+- **sloth_slow_life discover:** A brown-throated three-toed sloth clinging to a tree trunk in the forest, looking at the camera. [Charles J. Sharp](https://commons.wikimedia.org/wiki/File:Brown-throated_three-toed_sloth_female.JPG), Wikimedia Commons, CC BY-SA 3.0.
+- **sloth_slow_life deeper:** A three-toed sloth bringing a leaf to its mouth with its long, hooked claws. [Christian Mehlführer](https://commons.wikimedia.org/wiki/File:MC_Drei-Finger-Faultier.jpg), Wikimedia Commons, CC BY 2.5.
+- **hummingbird_hover discover:** A hummingbird hovering face-on with its wings spread, beside a yellow flower. [Guy Churchward](<https://commons.wikimedia.org/wiki/File:Hummingbird_In_Flight_(54423828737).jpg>), Wikimedia Commons, CC BY 2.0.
+- **hummingbird_hover deeper:** A violet sabrewing hovering side-on, its wings raised high above its back. [Charles J. Sharp](<https://commons.wikimedia.org/wiki/File:Violet_sabrewing_(Campylopterus_hemileucurus_mellitus)_male_in_flight.jpg>), Wikimedia Commons, CC BY-SA 4.0.
+- **hummingbird_hover review:** A violet-capped woodnymph perched on a thin branch, its green feathers shining. [RafaelMenegucci](https://commons.wikimedia.org/wiki/File:Fronte_violeta.jpg), Wikimedia Commons, CC BY-SA 4.0.
+- **gecko_feet discover:** A green day gecko peeking over the edge of a backlit leaf, the shadows of its toes showing through the leaf. [Brocken Inaglory](https://commons.wikimedia.org/wiki/File:Gold_dust_day_gecko.JPG), Wikimedia Commons, CC BY-SA 3.0.
+- **gecko_feet deeper:** Close-up of the underside of a gecko's foot, each wide toe crossed by rows of fine ridges. [FurryScaly](https://commons.wikimedia.org/wiki/File:Lamellae.jpg), Wikimedia Commons, CC BY-SA 2.0.
+- **gecko_feet review:** A bright green giant day gecko resting on a log in the sun in Madagascar. [Diego Delso](<https://commons.wikimedia.org/wiki/File:Gecko_diurno_grande_de_Madagascar_(Phelsuma_grandis),_Nosy_Komba,_Madagascar,_2025-09-12,_DD_30.jpg>), Wikimedia Commons, CC BY-SA 4.0.
+- **goosebumps discover:** Close-up of an arm in sunlight, its fine hairs standing on end. [Pilettes](https://commons.wikimedia.org/wiki/File:Goose_bumps_on_arm_of_female_at_beach.jpg), Wikimedia Commons, CC BY-SA 3.0.
+- **goosebumps deeper:** An arctic fox asleep curled into its own tail, its fur thick and fluffy. [Rama](https://commons.wikimedia.org/wiki/File:Alopex_lagopus_IMG_9019.JPG), Wikimedia Commons, CC BY-SA 2.0 fr.
+- **goosebumps review:** People walking down a tree-lined avenue on a misty, frosty morning. [Basotxerri](https://commons.wikimedia.org/wiki/File:Vitoria_-_Parque_de_Ol%C3%A1rizu_-_Niebla_y_cencellada_-BT-_01.jpg), Wikimedia Commons, CC BY-SA 4.0.
+- **contagious_yawning discover:** A newborn baby yawning with its mouth wide open, lying on a yellow sheet. [Martin Falbisoner](https://commons.wikimedia.org/wiki/File:Yawning_Infant,_August_2018.jpg), Wikimedia Commons, CC BY-SA 4.0.
+- **contagious_yawning review:** A hand setting down a cup of coffee on a wooden café table in warm light. [Shixart1985](https://commons.wikimedia.org/wiki/File:Warm_cup_of_coffee_on_a_table_at_a_cafe.jpg), Wikimedia Commons, CC BY 2.0.
+- **wrinkly_fingers discover:** Water pouring into a person's cupped hands against a dark background of leaves. [Austin Kehmeier](https://unsplash.com/photos/water-drop-on-persons-hand-k-_7Z5z5--Q), Unsplash, Unsplash License.
+- **immortal_jellyfish discover:** Dozens of tiny Turritopsis jellyfish drifting in dark water at Kamo Aquarium, Japan. [Totti](https://commons.wikimedia.org/wiki/File:Turritopsis_nutricula_Kamo.jpg), Wikimedia Commons, CC BY-SA 4.0.
+- **immortal_jellyfish deeper:** A Turritopsis rubra, a close relative of the immortal jellyfish, seen from the side with its red centre and fringe of tentacles. [Tony Wills](https://commons.wikimedia.org/wiki/File:Turritopsis_rubra_10893102.jpg), Wikimedia Commons, CC BY-SA 4.0.
+- **gutenberg_press discover:** Bronze statue of Johannes Gutenberg in Mainz, Germany. [Berthold Werner](https://commons.wikimedia.org/wiki/File:Mainz_Gutenbergdenkmal_BW_2012-08-18_17-22-22.JPG), Wikimedia Commons, CC BY-SA 3.0.
+- **medieval_bathing deeper:** Illumination from the Codex Manesse, about 1310: a knight in a wooden tub, attended by women, with a cauldron of water heating over a fire. [Master of the Codex Manesse (Additional Painter I)](https://commons.wikimedia.org/wiki/File:Codex_Manesse_046v_Jakob_von_Warte.jpg), Wikimedia Commons, Public domain.
+- **gladiators_death discover:** Roman mosaic from the House of the Gladiators at Kourion, Cyprus: a helmeted gladiator beside a referee. [Diego Delso](https://commons.wikimedia.org/wiki/File:Casa_de_los_Gladiadores,_Antigua_Curio,_Chipre,_2021-12-14,_DD_64.jpg), Wikimedia Commons, CC BY-SA 4.0.
+- **medieval_universities deeper:** Oxford's Divinity School, a 15th-century hall for lectures and exams, with an intricate stone vaulted ceiling. [Diliff](https://commons.wikimedia.org/wiki/File:Divinity_School_Interior_2,_Bodleian_Library,_Oxford,_UK_-_Diliff.jpg), Wikimedia Commons, CC BY-SA 3.0.
+
+Notes: the immortal jellyfish Discover shows _Turritopsis_ (the right genus) and the Go Deeper shows _T. rubra_, a close relative of _T. dohrnii_; the alt text says so. The wrinkly-fingers Discover is a scene photo (water pouring into hands), since free libraries have almost no real photos of wrinkled fingertips. Not changed: bird_navigation, octopus_colour, tardigrades_space and the other AI pictures the founder kept.
 
 ### Pompeii: a city frozen in time (real pictures, 2026-11-26)
 
