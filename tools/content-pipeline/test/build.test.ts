@@ -45,6 +45,17 @@ describe('content:build (D16)', () => {
     expect(files.size).toBe(5);
   });
 
+  it('leaves fact-check claims out of the topic files (review data only)', () => {
+    const docs = docsWithImage();
+    expect((get<Json>(docs, PT).claims as unknown[]).length).toBeGreaterThan(0);
+    const { manifest, files } = build(docs);
+    const topic = JSON.parse(files.get(manifest.topics.topic_a?.['pt-BR'] ?? '') ?? '{}') as {
+      variants: { claims: unknown[] }[];
+    };
+    expect(topic.variants.length).toBeGreaterThan(0);
+    for (const v of topic.variants) expect(v.claims).toEqual([]);
+  });
+
   it('a changed image only changes the media list (and the manifest)', () => {
     const before = build(docsWithImage('aaaa1111'));
     const after = build(docsWithImage('bbbb2222'));

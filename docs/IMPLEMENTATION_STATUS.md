@@ -150,6 +150,7 @@ Plan approved 2026-10-28 (D18). Three build sessions, then a C1 pilot.
 | ----------------------------------------------------------------------------------------------------------------------------------------------- | ------------ |
 | `content:build` (D16 split files, image list, budgets) + app loading                                                                            | ✅ session 1 |
 | `content:stats`, `content:due-review`                                                                                                           | ✅ session 1 |
+| Content size: claims left out of phone files (first visit 238 KB of 350); topics on demand next (D16)                                           | ✅ step 1    |
 | Sources (`content:sources` refs, fetch, refetch), `content:check-drafts`, `content:check-links`, `content:dedupe`, writer/verifier instructions | ✅ session 2 |
 | Review tool `/_review` and a fixture dry run (D20)                                                                                              | ✅ session 3 |
 | C1 pilot: all five sample trails (22 lessons) reviewed and published, live 2026-11-03                                                           | ✅           |

@@ -85,9 +85,11 @@ export function buildContent(
   const topics: ContentManifest['topics'] = {};
   for (const topic of lib.topics) {
     for (const locale of LOCALES) {
-      const variants = lib.variants.filter(
-        (v) => v.locale === locale && topicOf.get(v.conceptId) === topic.id,
-      );
+      // Fact-check claims are review data (/_review reads the source files); the app never
+      // shows them, and they were about 70% of each lesson's size, so phones don't get them.
+      const variants = lib.variants
+        .filter((v) => v.locale === locale && topicOf.get(v.conceptId) === topic.id)
+        .map((v) => ({ ...v, claims: [] }));
       if (variants.length === 0) continue;
       const file: TopicFile = {
         variants,
