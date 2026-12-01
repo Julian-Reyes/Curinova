@@ -21,6 +21,14 @@
         "pt-BR": "Limpos, sim. Mas morriam todos aos 30?",
         "en": "Clean, yes. But did they all die at 30?"
       }
+    },
+    {
+      "conceptId": "concept_black_death_wages",
+      "type": "related",
+      "reason": {
+        "pt-BR": "A Peste Negra aparece entre as possíveis razões do fim dos banhos.",
+        "en": "The Black Death is among the possible reasons the baths closed."
+      }
     }
   ],
   "variants": ["pt-BR", "en"],

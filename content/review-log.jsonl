@@ -595,3 +595,9 @@
 {"at":"2026-12-01T16:32:25.478Z","reviewer":"Julian","conceptId":"concept_medieval_universities","locale":null,"action":"use-candidate","claimId":null,"note":"deeper-1.jpg","ms":62236}
 {"at":"2026-12-01T16:32:30.464Z","reviewer":"Julian","conceptId":"concept_medieval_universities","locale":null,"action":"check-images","claimId":null,"note":null,"ms":67189}
 {"at":"2026-12-01T16:32:37.032Z","reviewer":"Julian","conceptId":"concept_medieval_universities","locale":null,"action":"publish","claimId":null,"note":null,"ms":0}
+{"at":"2026-12-01T17:00:39.212Z","reviewer":"Julian","conceptId":"concept_black_death_wages","locale":"pt-BR","action":"approve-claims","claimId":null,"note":null,"ms":8457}
+{"at":"2026-12-01T17:00:44.157Z","reviewer":"Julian","conceptId":"concept_black_death_wages","locale":"en","action":"approve-claims","claimId":null,"note":null,"ms":13391}
+{"at":"2026-12-01T17:00:46.332Z","reviewer":"Julian","conceptId":"concept_black_death_wages","locale":"pt-BR","action":"approve-locale","claimId":null,"note":null,"ms":15574}
+{"at":"2026-12-01T17:00:48.660Z","reviewer":"Julian","conceptId":"concept_black_death_wages","locale":"en","action":"approve-locale","claimId":null,"note":null,"ms":17309}
+{"at":"2026-12-01T17:01:05.883Z","reviewer":"Julian","conceptId":"concept_black_death_wages","locale":null,"action":"check-images","claimId":null,"note":null,"ms":12591}
+{"at":"2026-12-01T17:01:11.280Z","reviewer":"Julian","conceptId":"concept_black_death_wages","locale":null,"action":"publish","claimId":null,"note":null,"ms":0}

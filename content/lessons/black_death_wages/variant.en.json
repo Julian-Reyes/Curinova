@@ -2,45 +2,49 @@
   "id": "lesson_black_death_wages__en",
   "conceptId": "concept_black_death_wages",
   "locale": "en",
-  "slug": "why-did-wages-soar-after-the-black-death",
-  "title": "Why did wages soar after the Black Death?",
-  "hook": "With millions dead, there weren’t enough hands to work, and not even a royal law could hold wages down.",
-  "summary": "The Black Death killed a huge share of the population, and the shortage of workers pushed wages up despite laws meant to freeze them.",
-  "cardText": "The plague killed an estimated 30% to 60% of Europeans. With fewer hands to do the work, wages rose, even though laws tried to freeze them.",
+  "slug": "did-the-black-death-make-life-better-for-the-survivors",
+  "title": "Did the Black Death make life better for the survivors?",
+  "hook": "It killed perhaps half of Europe. Survivors who demanded a raise could end up in the stocks, and they got one anyway.",
+  "summary": "For a while, yes: with workers scarce, survivors won higher pay and more freedom, even when England threatened them with jail for demanding more, though historians say the gains did not last.",
+  "cardText": "For a while, yes. Workers were so scarce that survivors won higher pay and more freedom, even after England threatened those who demanded more with the stocks or jail.",
   "cardBlocks": [
     {
       "type": "paragraph",
-      "text": "Between 1347 and 1352, the Black Death swept through Europe. Historians estimate it killed 30% to 60% of the population, though the exact figure is still debated. With so many people gone, there weren’t enough hands to work the fields, and the survivors started charging more. One English chronicler grumbled that humble folk would only agree to work for triple wages."
+      "text": "Between 1347 and 1352, the Black Death killed an estimated 30% to 60% of Europe’s people. Suddenly the survivors had something lords badly needed: their labour. A chronicler at Rochester, in England, grumbled that humble folk would barely agree to work unless they were paid triple."
     },
     {
       "type": "paragraph",
-      "text": "Landowners fought back. In England, the 1349 Ordinance and the 1351 Statute of Labourers tried to freeze wages at pre-plague levels. But many workers ignored them, went looking for better pay, and wages rose."
+      "text": "England’s answer was to outlaw the raise. The 1351 Statute of Labourers held the daily pay of carpenters, masons and other trades at pre-plague rates, and anyone who refused to obey could be put in the stocks or sent to jail. Court records show workers leaving their jobs and towns for better pay anyway. Wages rose, and inequality fell."
     },
     {
       "type": "takeaway",
-      "text": "After the Black Death, workers were scarce; they charged more, and wages rose despite the laws."
+      "text": "Scarce workers won higher pay and more freedom after the plague, despite a law that threatened them with jail."
     }
   ],
   "deepDiveBlocks": [
     {
       "type": "heading",
-      "text": "A law against pay rises"
+      "text": "More freedom, not just more money"
     },
     {
       "type": "paragraph",
-      "text": "The text of the 1351 Statute complains that servants would only work for double or triple what they used to earn. The law fixed daily rates for trades such as carpenters and masons, and anyone who refused to obey could be put in the stocks or sent to jail. Even so, court records show workers leaving their jobs or their towns in search of higher wages. The Statute was probably the workers’ main grievance in the Peasants’ Revolt of 1381."
-    },
-    {
-      "type": "paragraph",
-      "text": "Not every gain lasted. According to historians Ada Palmer and Eleanor Janega, what peasants and artisans won in the decades after the plague did not survive the following centuries."
+      "text": "A serf was a peasant bound to a lord: he could not permanently leave his holding or village without permission. After the plague, workers pushed for higher wages and the freedom to move, and churchmen, knights and other powerful men were willing to give in. In western Europe, the labour shortage and the peasant uprisings of the 14th and 15th centuries favoured replacing serfs with free peasants. Elsewhere, serfdom lasted far longer: in Russia, serfs only gained personal freedom in 1861."
     },
     {
       "type": "heading",
-      "text": "Serfdom weakens"
+      "text": "A law worth revolting over"
     },
     {
       "type": "paragraph",
-      "text": "A serf was a peasant bound to a lord: he could not permanently leave his holding or village without permission. In western Europe, the labour shortage and the peasant uprisings of the 14th and 15th centuries favoured replacing serfs with free peasants. Elsewhere, serfdom lasted much longer: in Russia, serfs only gained personal freedom in 1861."
+      "text": "The Statute’s own text complains that servants would only work for double or triple what they used to earn. It was probably the main grievance of farm labourers and town workers in the Peasants’ Revolt of 1381, three decades later."
+    },
+    {
+      "type": "heading",
+      "text": "Better, but not for long"
+    },
+    {
+      "type": "paragraph",
+      "text": "According to historians Ada Palmer and Eleanor Janega, what peasants and artisans won in the decades after the plague did not survive the following centuries."
     },
     {
       "type": "heading",
@@ -73,7 +77,7 @@
         }
       ],
       "autoVerdict": "supported",
-      "humanVerdict": "pending"
+      "humanVerdict": "approved"
     },
     {
       "id": "c2",
@@ -94,7 +98,7 @@
         }
       ],
       "autoVerdict": "supported",
-      "humanVerdict": "pending"
+      "humanVerdict": "approved"
     },
     {
       "id": "c3",
@@ -107,7 +111,7 @@
         }
       ],
       "autoVerdict": "supported",
-      "humanVerdict": "pending"
+      "humanVerdict": "approved"
     },
     {
       "id": "c4",
@@ -128,11 +132,11 @@
         }
       ],
       "autoVerdict": "supported",
-      "humanVerdict": "pending"
+      "humanVerdict": "approved"
     },
     {
       "id": "c5",
-      "text": "Workers pushed for higher wages and more freedom to move, and wages rose.",
+      "text": "Workers pushed for higher wages and more freedom to move, and received them because churchmen, knights and other powerful men were willing to concede; wages rose and inequality lessened.",
       "highStakes": false,
       "support": [
         {
@@ -145,7 +149,7 @@
         }
       ],
       "autoVerdict": "supported",
-      "humanVerdict": "pending"
+      "humanVerdict": "approved"
     },
     {
       "id": "c6",
@@ -158,7 +162,7 @@
         }
       ],
       "autoVerdict": "supported",
-      "humanVerdict": "pending"
+      "humanVerdict": "approved"
     },
     {
       "id": "c7",
@@ -171,7 +175,7 @@
         }
       ],
       "autoVerdict": "supported",
-      "humanVerdict": "pending"
+      "humanVerdict": "approved"
     },
     {
       "id": "c8",
@@ -184,7 +188,7 @@
         }
       ],
       "autoVerdict": "supported",
-      "humanVerdict": "pending"
+      "humanVerdict": "approved"
     },
     {
       "id": "c9",
@@ -201,7 +205,7 @@
         }
       ],
       "autoVerdict": "supported",
-      "humanVerdict": "pending"
+      "humanVerdict": "approved"
     },
     {
       "id": "c10",
@@ -214,7 +218,7 @@
         }
       ],
       "autoVerdict": "supported",
-      "humanVerdict": "pending"
+      "humanVerdict": "approved"
     },
     {
       "id": "c11",
@@ -227,7 +231,7 @@
         }
       ],
       "autoVerdict": "supported",
-      "humanVerdict": "pending"
+      "humanVerdict": "approved"
     },
     {
       "id": "c12",
@@ -240,7 +244,7 @@
         }
       ],
       "autoVerdict": "supported",
-      "humanVerdict": "pending"
+      "humanVerdict": "approved"
     },
     {
       "id": "c13",
@@ -257,7 +261,7 @@
         }
       ],
       "autoVerdict": "supported",
-      "humanVerdict": "pending"
+      "humanVerdict": "approved"
     },
     {
       "id": "c14",
@@ -270,7 +274,7 @@
         }
       ],
       "autoVerdict": "supported",
-      "humanVerdict": "pending"
+      "humanVerdict": "approved"
     },
     {
       "id": "c15",
@@ -295,7 +299,7 @@
         }
       ],
       "autoVerdict": "supported",
-      "humanVerdict": "pending"
+      "humanVerdict": "approved"
     },
     {
       "id": "c16",
@@ -316,7 +320,7 @@
         }
       ],
       "autoVerdict": "supported",
-      "humanVerdict": "pending"
+      "humanVerdict": "approved"
     }
   ],
   "sourceIds": [
@@ -332,17 +336,17 @@
     "q_black_death_wages_2__en",
     "q_black_death_wages_3__en"
   ],
-  "contentLicense": "pending",
+  "contentLicense": "all-rights-reserved",
   "generation": {
     "model": "claude-code (claude-opus-5-5)",
     "promptVersion": "write-v1",
     "runId": "2026-11-13-cluster_middle_ages_myths"
   },
-  "reviewStatus": "draft",
-  "publicationStatus": "draft",
-  "reviewedBy": null,
-  "reviewedAt": null,
+  "reviewStatus": "reviewed",
+  "publicationStatus": "published",
+  "reviewedBy": "Julian",
+  "reviewedAt": "2026-12-01T17:00:48.660Z",
   "reviewAfter": null,
-  "publishedAt": null,
-  "updatedAt": "2026-11-13T00:00:00Z"
+  "publishedAt": "2026-12-01T17:01:11.280Z",
+  "updatedAt": "2026-12-01T17:01:11.280Z"
 }

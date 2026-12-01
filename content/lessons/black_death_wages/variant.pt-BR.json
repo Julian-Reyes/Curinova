@@ -2,45 +2,49 @@
   "id": "lesson_black_death_wages__pt-BR",
   "conceptId": "concept_black_death_wages",
   "locale": "pt-BR",
-  "slug": "por-que-os-salarios-dispararam-depois-da-peste-negra",
-  "title": "Por que os salários dispararam depois da Peste Negra?",
-  "hook": "Com milhões de mortos, faltou gente para trabalhar, e nem uma lei do rei segurou os salários.",
-  "summary": "A Peste Negra matou uma parte enorme da população, e a falta de trabalhadores fez os salários subirem, apesar de leis que tentaram congelá-los.",
-  "cardText": "A peste matou de 30% a 60% dos europeus, segundo estimativas. Com menos braços para trabalhar, os salários subiram, mesmo com leis que tentavam congelá-los.",
+  "slug": "a-peste-negra-melhorou-a-vida-de-quem-sobreviveu",
+  "title": "A Peste Negra melhorou a vida de quem sobreviveu?",
+  "hook": "Ela matou talvez metade da Europa. Quem exigia aumento podia parar no tronco, e mesmo assim conseguiu.",
+  "summary": "Por um tempo, sim: com poucos trabalhadores, os sobreviventes conseguiram salários maiores e mais liberdade, mesmo com a Inglaterra ameaçando com cadeia quem exigisse mais, mas historiadoras dizem que os ganhos não duraram.",
+  "cardText": "Por um tempo, sim. Faltava tanta gente para trabalhar que os sobreviventes conseguiram salários maiores e mais liberdade, mesmo com a Inglaterra ameaçando com tronco ou cadeia quem exigisse mais.",
   "cardBlocks": [
     {
       "type": "paragraph",
-      "text": "Entre 1347 e 1352, a Peste Negra varreu a Europa. Historiadores estimam que ela matou de 30% a 60% da população, embora o número exato ainda seja discutido. Com tanta gente a menos, faltou quem trabalhasse nos campos, e os sobreviventes passaram a cobrar mais. Um cronista inglês reclamou que os humildes só aceitavam servir por salário triplicado."
+      "text": "Entre 1347 e 1352, a Peste Negra matou de 30% a 60% dos europeus, segundo estimativas. De repente, os sobreviventes tinham algo de que os senhores precisavam muito: seu trabalho. Um cronista de Rochester, na Inglaterra, reclamou que os humildes mal aceitavam servir, a não ser por salário triplicado."
     },
     {
       "type": "paragraph",
-      "text": "Os senhores reagiram. Na Inglaterra, a Ordenança de 1349 e o Estatuto dos Trabalhadores de 1351 tentaram congelar os salários nos níveis de antes da peste. Mas muitos trabalhadores desobedeceram, foram atrás de pagamento melhor, e os salários subiram."
+      "text": "A resposta da Inglaterra foi proibir o aumento. O Estatuto dos Trabalhadores de 1351 prendeu as diárias de carpinteiros, pedreiros e outros ofícios aos valores de antes da peste, e quem se recusasse a cumpri-lo podia ir para o tronco ou para a cadeia. Mesmo assim, registros de tribunais mostram trabalhadores largando o emprego e saindo da vila atrás de pagamento melhor. Os salários subiram, e a desigualdade diminuiu."
     },
     {
       "type": "takeaway",
-      "text": "Depois da Peste Negra faltaram trabalhadores; eles cobraram mais, e os salários subiram apesar das leis."
+      "text": "Com poucos trabalhadores, os sobreviventes da peste ganharam mais e ficaram mais livres, apesar de uma lei que os ameaçava com cadeia."
     }
   ],
   "deepDiveBlocks": [
     {
       "type": "heading",
-      "text": "Uma lei contra o aumento"
+      "text": "Mais liberdade, não só mais dinheiro"
     },
     {
       "type": "paragraph",
-      "text": "O texto do Estatuto de 1351 reclama que os empregados só aceitavam servir pelo dobro ou pelo triplo do que ganhavam antes. A lei tabelava as diárias de ofícios como carpinteiro e pedreiro, e quem se recusasse a cumpri-la podia ir para o tronco ou para a cadeia. Mesmo assim, registros de tribunais mostram trabalhadores que largavam o emprego ou saíam da vila atrás de salários maiores. O Estatuto foi, provavelmente, a principal queixa dos trabalhadores na Revolta Camponesa de 1381."
-    },
-    {
-      "type": "paragraph",
-      "text": "Nem tudo durou. Segundo as historiadoras Ada Palmer e Eleanor Janega, os ganhos de camponeses e artesãos nas décadas após a peste não sobreviveram aos séculos seguintes."
+      "text": "O servo era um camponês preso ao senhor: não podia deixar de vez sua terra ou sua aldeia sem permissão. Depois da peste, os trabalhadores pressionaram por salários maiores e pela liberdade de ir e vir, e clérigos, cavaleiros e outros poderosos aceitaram ceder. Na Europa Ocidental, a falta de trabalhadores e as revoltas camponesas dos séculos XIV e XV favoreceram a troca de servos por camponeses livres. Em outros lugares, a servidão durou muito mais: na Rússia, os servos só ganharam liberdade pessoal em 1861."
     },
     {
       "type": "heading",
-      "text": "O enfraquecimento da servidão"
+      "text": "Uma lei que levou à revolta"
     },
     {
       "type": "paragraph",
-      "text": "O servo era um camponês preso ao senhor: não podia deixar de vez sua terra ou sua aldeia sem permissão. Na Europa Ocidental, a falta de trabalhadores e as revoltas camponesas dos séculos XIV e XV favoreceram a troca de servos por camponeses livres. Em outros lugares, a servidão durou muito mais: na Rússia, os servos só ganharam liberdade pessoal em 1861."
+      "text": "O próprio texto do Estatuto reclama que os empregados só aceitavam servir pelo dobro ou pelo triplo do que ganhavam antes. A lei foi, provavelmente, a principal queixa dos trabalhadores do campo e das cidades na Revolta Camponesa de 1381, três décadas depois."
+    },
+    {
+      "type": "heading",
+      "text": "Melhor, mas não por muito tempo"
+    },
+    {
+      "type": "paragraph",
+      "text": "Segundo as historiadoras Ada Palmer e Eleanor Janega, os ganhos de camponeses e artesãos nas décadas após a peste não sobreviveram aos séculos seguintes."
     },
     {
       "type": "heading",
@@ -73,7 +77,7 @@
         }
       ],
       "autoVerdict": "supported",
-      "humanVerdict": "pending"
+      "humanVerdict": "approved"
     },
     {
       "id": "c2",
@@ -94,7 +98,7 @@
         }
       ],
       "autoVerdict": "supported",
-      "humanVerdict": "pending"
+      "humanVerdict": "approved"
     },
     {
       "id": "c3",
@@ -107,7 +111,7 @@
         }
       ],
       "autoVerdict": "supported",
-      "humanVerdict": "pending"
+      "humanVerdict": "approved"
     },
     {
       "id": "c4",
@@ -128,11 +132,11 @@
         }
       ],
       "autoVerdict": "supported",
-      "humanVerdict": "pending"
+      "humanVerdict": "approved"
     },
     {
       "id": "c5",
-      "text": "Os trabalhadores pressionaram por salários maiores e mais liberdade de movimento, e os salários subiram.",
+      "text": "Os trabalhadores pressionaram por salários maiores e mais liberdade de ir e vir, e conseguiram, porque clérigos, cavaleiros e outros poderosos aceitaram ceder; os salários subiram e a desigualdade diminuiu.",
       "highStakes": false,
       "support": [
         {
@@ -145,7 +149,7 @@
         }
       ],
       "autoVerdict": "supported",
-      "humanVerdict": "pending"
+      "humanVerdict": "approved"
     },
     {
       "id": "c6",
@@ -158,7 +162,7 @@
         }
       ],
       "autoVerdict": "supported",
-      "humanVerdict": "pending"
+      "humanVerdict": "approved"
     },
     {
       "id": "c7",
@@ -171,7 +175,7 @@
         }
       ],
       "autoVerdict": "supported",
-      "humanVerdict": "pending"
+      "humanVerdict": "approved"
     },
     {
       "id": "c8",
@@ -184,7 +188,7 @@
         }
       ],
       "autoVerdict": "supported",
-      "humanVerdict": "pending"
+      "humanVerdict": "approved"
     },
     {
       "id": "c9",
@@ -201,7 +205,7 @@
         }
       ],
       "autoVerdict": "supported",
-      "humanVerdict": "pending"
+      "humanVerdict": "approved"
     },
     {
       "id": "c10",
@@ -214,7 +218,7 @@
         }
       ],
       "autoVerdict": "supported",
-      "humanVerdict": "pending"
+      "humanVerdict": "approved"
     },
     {
       "id": "c11",
@@ -227,7 +231,7 @@
         }
       ],
       "autoVerdict": "supported",
-      "humanVerdict": "pending"
+      "humanVerdict": "approved"
     },
     {
       "id": "c12",
@@ -240,7 +244,7 @@
         }
       ],
       "autoVerdict": "supported",
-      "humanVerdict": "pending"
+      "humanVerdict": "approved"
     },
     {
       "id": "c13",
@@ -257,7 +261,7 @@
         }
       ],
       "autoVerdict": "supported",
-      "humanVerdict": "pending"
+      "humanVerdict": "approved"
     },
     {
       "id": "c14",
@@ -270,7 +274,7 @@
         }
       ],
       "autoVerdict": "supported",
-      "humanVerdict": "pending"
+      "humanVerdict": "approved"
     },
     {
       "id": "c15",
@@ -295,7 +299,7 @@
         }
       ],
       "autoVerdict": "supported",
-      "humanVerdict": "pending"
+      "humanVerdict": "approved"
     },
     {
       "id": "c16",
@@ -316,7 +320,7 @@
         }
       ],
       "autoVerdict": "supported",
-      "humanVerdict": "pending"
+      "humanVerdict": "approved"
     }
   ],
   "sourceIds": [
@@ -332,17 +336,17 @@
     "q_black_death_wages_2__pt-BR",
     "q_black_death_wages_3__pt-BR"
   ],
-  "contentLicense": "pending",
+  "contentLicense": "all-rights-reserved",
   "generation": {
     "model": "claude-code (claude-opus-5-5)",
     "promptVersion": "write-v1",
     "runId": "2026-11-13-cluster_middle_ages_myths"
   },
-  "reviewStatus": "draft",
-  "publicationStatus": "draft",
-  "reviewedBy": null,
-  "reviewedAt": null,
+  "reviewStatus": "reviewed",
+  "publicationStatus": "published",
+  "reviewedBy": "Julian",
+  "reviewedAt": "2026-12-01T17:00:46.332Z",
   "reviewAfter": null,
-  "publishedAt": null,
-  "updatedAt": "2026-11-13T00:00:00Z"
+  "publishedAt": "2026-12-01T17:01:11.280Z",
+  "updatedAt": "2026-12-01T17:01:11.280Z"
 }
