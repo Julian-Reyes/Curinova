@@ -3,6 +3,7 @@ import { mkdir, mkdtemp, readdir, readFile, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { dirname, join, resolve } from 'node:path';
 import type { LessonVariant, QuizQuestion } from '@lumen/domain';
+import sharp from 'sharp';
 import { describe, expect, it } from 'vitest';
 import {
   REVIEW_LOG,
@@ -591,6 +592,95 @@ describe('image accuracy check', () => {
     });
     expect((await loadQueue(ctx)).imagesToCheck).toEqual([]);
     expect(await libraryErrors(root)).toEqual([]);
+  });
+});
+
+describe('candidate pictures (D32)', () => {
+  const draftConcept = 'content/drafts/lessons/a2/concept.json';
+  const candidate = (file: string, n: number) => ({
+    file,
+    alt: { 'pt-BR': `Real opção ${String(n)}`, en: `Real option ${String(n)}` },
+    origin: {
+      kind: 'licensed',
+      creator: `Real Photographer ${String(n)}`,
+      platform: 'Wikimedia Commons',
+      license: 'CC BY-SA 4.0',
+      sourceUrl: `https://commons.wikimedia.org/wiki/File:Real_${String(n)}.jpg`,
+    },
+  });
+  async function withCandidates(root: string, slots: Json) {
+    const dir = join(root, '.media-candidates/a2');
+    await mkdir(dir, { recursive: true });
+    for (const file of ['deeper-1.png', 'deeper-2.png'])
+      await sharp({ create: { width: 240, height: 140, channels: 3, background: '#a34' } })
+        .png()
+        .toFile(join(dir, file));
+    await writeFile(join(dir, 'candidates.json'), JSON.stringify({ lesson: 'a2', slots }));
+  }
+
+  it("lists a slot's candidates and swaps one in, processed with its credit and alt text", async () => {
+    const { ctx, root } = await setup();
+    await withCandidates(root, {
+      deeper: [candidate('deeper-1.png', 1), candidate('deeper-2.png', 2)],
+    });
+    const before = await loadLesson(ctx, 'a2');
+    expect(before?.candidatesError).toBeNull();
+    expect(before?.candidates.deeper?.map((c) => [c.file, c.inUse])).toEqual([
+      ['deeper-1.png', false],
+      ['deeper-2.png', false],
+    ]);
+
+    expect(await act(ctx, { type: 'use-candidate', key: 'a2', file: 'deeper-2.png' })).toEqual({
+      ok: true,
+      message: 'Now using deeper-2.png as the deeper picture.',
+    });
+    const deeper = ((await read(root, draftConcept)).media as Record<string, Json>).deeper;
+    expect(deeper).toMatchObject({
+      width: 1200,
+      height: 700,
+      alt: candidate('deeper-2.png', 2).alt,
+      origin: candidate('deeper-2.png', 2).origin,
+      accuracyReviewedBy: null,
+      addedAt: '2026-10-30',
+    });
+    const webp = join(root, 'apps/web/public/media/a2/deeper.webp');
+    expect(await sharp(webp).metadata()).toMatchObject({
+      format: 'webp',
+      width: 1200,
+      height: 700,
+    });
+    expect(existsSync(join(root, 'apps/web/public/media/a2/deeper-sm.webp'))).toBe(true);
+    expect((await loadLesson(ctx, 'a2'))?.candidates.deeper?.map((c) => c.inUse)).toEqual([
+      false,
+      true,
+    ]);
+    expect((await readLog(root)).map((l) => [l.action, l.note])).toEqual([
+      ['use-candidate', 'deeper-2.png'],
+    ]);
+
+    expect(
+      (await act(ctx, { type: 'use-candidate', key: 'a2', file: 'deeper-2.png' })).message,
+    ).toMatch(/already the deeper picture/);
+    expect((await act(ctx, { type: 'use-candidate', key: 'a2', file: 'deeper-1.png' })).ok).toBe(
+      true,
+    );
+  });
+
+  it('refuses unknown or oddly named files, and reports a broken candidates.json', async () => {
+    const { ctx, root } = await setup();
+    await withCandidates(root, { deeper: [candidate('deeper-1.png', 1)] });
+    expect(
+      (await act(ctx, { type: 'use-candidate', key: 'a2', file: 'deeper-3.png' })).message,
+    ).toMatch(/no candidate deeper-3.png/);
+    expect(
+      (await act(ctx, { type: 'use-candidate', key: 'a2', file: '../../concept.json' })).message,
+    ).toMatch(/not a candidate file name/);
+    expect(existsSync(join(root, 'apps/web/public/media'))).toBe(false);
+
+    await withCandidates(root, { review: [candidate('deeper-1.png', 1)] });
+    const lesson = await loadLesson(ctx, 'a2');
+    expect(lesson?.candidates).toEqual({});
+    expect(lesson?.candidatesError).toMatch(/deeper-1.png is listed under review/);
   });
 });
 

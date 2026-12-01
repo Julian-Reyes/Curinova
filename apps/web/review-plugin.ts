@@ -1,11 +1,19 @@
+import { readFile } from 'node:fs/promises';
 import type { IncomingMessage, ServerResponse } from 'node:http';
-import { resolve } from 'node:path';
+import { extname, resolve } from 'node:path';
 import type { Plugin } from 'vite';
+import type * as Candidates from '../../tools/content-pipeline/src/media/candidates';
 import type * as Review from '../../tools/content-pipeline/src/review/review';
 import type { ReviewAction } from '../../tools/content-pipeline/src/review/types';
 
 export const REVIEW_API = '/__review/api';
 const MAX_BODY = 1_000_000;
+const IMAGE_TYPES: Record<string, string> = {
+  '.jpg': 'image/jpeg',
+  '.jpeg': 'image/jpeg',
+  '.png': 'image/png',
+  '.webp': 'image/webp',
+};
 
 function send(res: ServerResponse, status: number, body: unknown) {
   res.statusCode = status;
@@ -27,14 +35,17 @@ async function readJson(req: IncomingMessage): Promise<unknown> {
 
 /**
  * The review tool's file access (D20), on the dev server only (`apply: 'serve'`): JSON at
- * /__review/api/{queue,lesson,action}. The operations live in tools/content-pipeline and
+ * /__review/api/{queue,lesson,action}, plus /candidate?key=&file= serving a candidate
+ * picture from the git-ignored .media-candidates/ folder (D32). The operations live in tools/content-pipeline and
  * are loaded with ssrLoadModule, because Vite loads this config with Node, which cannot
  * resolve the domain package's extensionless TypeScript imports (see content-plugin.ts).
- * They only read and write the repository's content/ directory.
+ * They read and write the repository's content/ directory (and a chosen candidate's WebP in
+ * apps/web/public/media/).
  */
 export function lumenReview(): Plugin {
   const repoRoot = resolve(import.meta.dirname, '../..');
   const modulePath = resolve(repoRoot, 'tools/content-pipeline/src/review/review.ts');
+  const candidatesPath = resolve(repoRoot, 'tools/content-pipeline/src/media/candidates.ts');
   return {
     name: 'lumen-review',
     apply: 'serve',
@@ -50,6 +61,14 @@ export function lumenReview(): Plugin {
           } else if (req.method === 'GET' && url.pathname === '/lesson') {
             const lesson = await review.loadLesson(ctx, url.searchParams.get('key') ?? '');
             send(res, lesson ? 200 : 404, lesson ?? { message: 'no such lesson' });
+          } else if (req.method === 'GET' && url.pathname === '/candidate') {
+            const candidates = (await server.ssrLoadModule(candidatesPath)) as typeof Candidates;
+            const file = url.searchParams.get('file') ?? '';
+            const abs = candidates.candidatePath(repoRoot, url.searchParams.get('key') ?? '', file);
+            res.statusCode = 200;
+            res.setHeader('content-type', IMAGE_TYPES[extname(file).toLowerCase()] ?? 'image/jpeg');
+            res.setHeader('cache-control', 'no-store');
+            res.end(await readFile(abs));
           } else if (req.method === 'POST' && url.pathname === '/action') {
             const result = await review.runAction(ctx, (await readJson(req)) as ReviewAction);
             send(res, result.ok ? 200 : 422, result);

@@ -1,6 +1,6 @@
 # Implementation status
 
-Last updated: 2026-11-16 (M5 done, D28; the accounts milestone is next, D27).
+Last updated: 2026-12-01 (M5 done, D28; batch 3 published, all 36 lessons; lesson text loaded on demand is next, D16; then the accounts milestone, D27).
 
 | Milestone                            | Status                          |
 | ------------------------------------ | ------------------------------- |
@@ -10,6 +10,33 @@ Last updated: 2026-11-16 (M5 done, D28; the accounts milestone is next, D27).
 | M3 — Content pipeline tooling        | Pilot and batch 2 published     |
 | M4 — Public web and growth surface   | ✅ Done (2026-11-13)            |
 | M5 — Offline, polish, beta readiness | ✅ Done (2026-11-16, D28)       |
+
+## Next session: start here (handoff from the founder's MacBook, 2026-11-19)
+
+The founder is moving from the MacBook to the Mac mini. Work is on branch **`content/batch-3`**, pushed to GitHub.
+
+**1. Set up the Mac mini.**
+
+- `git checkout content/batch-3 && git pull`, then `pnpm install`. The MacBook was missing `satori` (link-preview images) until a fresh install, and `pnpm dev` failed with `Cannot find package 'satori'`.
+- `pnpm dev`, then open the review tool at http://localhost:5273/\_review. All 36 batch-3 lessons should show as reviewable. The Mac mini has the original source snapshots, so its check-drafts may show fewer warnings than the MacBook did.
+
+**2. Finish the picture picks** (the founder's current task).
+
+- The founder is choosing real photos to replace fake-looking AI pictures on a private comparison page: https://claude.ai/artifact/4jiAXBDDCwJu4fMBkFn41V ("Picture Picks: Batch 3 Animals"). Nine slots: sloth (discover, deeper), gecko (discover, deeper, review), hummingbird (discover, deeper, review), goosebumps (discover). Each has options A, B (real photos) and AI (keep the current picture).
+- The founder will paste picks such as `sloth_slow_life discover: A`. For each pick that isn't AI: open its Commons page from the table in `docs/content/IMAGE_PROMPTS_BATCH_3.md` ("In progress"), re-read the author and license there, and download the **full-size original**. Pre-crop Discover sources to 9:16 around the animal (never the blurred fill), name files `<lesson>_<slot>.jpg`, and run `pnpm media:add <folder>`. Then fill in `origin` (`"kind": "licensed"`, creator, `"platform": "Wikimedia Commons"`, license, `sourceUrl`) and new alt text in pt-BR and en in the draft's `concept.json`. Show the founder the result in `/_review`, then run `pnpm content:validate` and a Prettier check (image-only changes need nothing else), and commit. Move finished slots to "Already done" in the briefs doc.
+
+**3. What the founder decided on 2026-11-19** (keep to these):
+
+- **Review means pictures.** Once the writer and verifier sessions are done, the text is trusted. The founder's review is mainly the pictures (D30).
+- **AI pictures are judged by how real they look.** Fake-looking animals and body close-ups get real photos; AI is fine where it looks real (the Amazon survival dolphin, ants and frogs stay) and for diagrams. Don't composite real animals onto new backgrounds. Bird navigation, immortal jellyfish, octopus, tardigrade and the goosebumps fox haven't been judged yet: ask the founder.
+- **Offer choices side by side.** For new pictures, show options in the app's real frames (like the comparison page) instead of picking alone.
+
+**4. Not started yet** (ask before starting):
+
+- A one-click "Approve text" button in `/_review` was offered, so the founder's review is only pictures. Not approved yet.
+- `content:sources fetch` crashes the whole run when one page's body read times out. The fix (move the body read inside the error handling in `tools/content-pipeline/src/sources/fetch.ts`) was offered, not approved.
+
+**Never push without the founder's OK** (each push needs its own).
 
 ## M1 — Foundation
 
@@ -123,21 +150,30 @@ Plan approved 2026-10-28 (D18). Three build sessions, then a C1 pilot.
 | ----------------------------------------------------------------------------------------------------------------------------------------------- | ------------ |
 | `content:build` (D16 split files, image list, budgets) + app loading                                                                            | ✅ session 1 |
 | `content:stats`, `content:due-review`                                                                                                           | ✅ session 1 |
+| Content size: claims left out of phone files (first visit 238 KB of 350); topics on demand next (D16)                                           | ✅ step 1    |
 | Sources (`content:sources` refs, fetch, refetch), `content:check-drafts`, `content:check-links`, `content:dedupe`, writer/verifier instructions | ✅ session 2 |
 | Review tool `/_review` and a fixture dry run (D20)                                                                                              | ✅ session 3 |
 | C1 pilot: all five sample trails (22 lessons) reviewed and published, live 2026-11-03                                                           | ✅           |
+
+### Batch 3 (in review on `content/batch-3`, 2026-11-19)
+
+- All 36 lessons passed the writer and verifier sessions and are ready for founder review on any machine (D30). What is left is mainly pictures.
+- **Open picture picks:** the founder is choosing real photos to replace fake-looking AI pictures (sloth, gecko, hummingbird, goosebumps arm) on a private comparison page in their claude.ai artifacts: **https://claude.ai/artifact/4jiAXBDDCwJu4fMBkFn41V** ("Picture Picks: Batch 3 Animals"). Every candidate's Commons link, credit and license, plus the next steps, are in `docs/content/IMAGE_PROMPTS_BATCH_3.md` under "In progress".
+- **"How it works" diagrams:** all 36 done on 2026-11-24 (D31), in the style between realistic and cartoon, waiting for **Images checked** in `/_review`. Three are flagged for a closer look (`hummingbird_hover`, `herculaneum_fate`, `pompeii_in_brazil`); the reasons and every prompt are in `docs/content/HOW_IT_WORKS_PROMPTS.md` under "Batch 3". ChatGPT chats stop answering after about 8 to 10 images, so the last 11 were made one chat per lesson (D31 deviation).
+- **Pompeii pictures:** all 21 added on 2026-11-26 (real photos and public-domain paintings from Wikimedia Commons, credited), waiting for **Images checked**. Each slot also has two or three **picture options** in `/_review` with **Use this one** (D32); the list and notes are in `docs/content/IMAGE_PROMPTS_BATCH_3.md` under "Already done".
 
 ### Review tool `/_review` (session 3, 2026-10-30)
 
 Plan: `docs/M3_REVIEW_TOOL_PLAN.md`; how to use it: `docs/CONTENT_PIPELINE.md`.
 
-| Item                                                                                                                                                                       | Where                                                                            |
-| -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------- |
-| Review operations: queue, lesson, approve claim/locale, edit, reject, note, publish (per lesson), log, trail sync                                                          | `tools/content-pipeline/src/review/`                                             |
-| Dev-only API `/__review/api/*` (content/ only)                                                                                                                             | `apps/web/review-plugin.ts`                                                      |
-| Queue and lesson screens; app components with progress writes off; keyboard flow                                                                                           | `apps/web/app/dev/review/`                                                       |
-| Route only outside production builds                                                                                                                                       | `apps/web/app/routes.ts`                                                         |
-| Tests: operations on temp folders, fixture-trail dry run, keyboard flow, production route list (13 + 8 new tests, including a held-back related link restored on approval) | `tools/content-pipeline/test/review.test.ts`, `apps/web/app/dev/review/*.test.*` |
+| Item                                                                                                                                                                       | Where                                                                                  |
+| -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- |
+| Review operations: queue, lesson, approve claim/locale, edit, reject, note, publish (per lesson), log, trail sync                                                          | `tools/content-pipeline/src/review/`                                                   |
+| Dev-only API `/__review/api/*` (content/ only)                                                                                                                             | `apps/web/review-plugin.ts`                                                            |
+| Queue and lesson screens; app components with progress writes off; keyboard flow                                                                                           | `apps/web/app/dev/review/`                                                             |
+| Route only outside production builds                                                                                                                                       | `apps/web/app/routes.ts`                                                               |
+| Picture options per image slot with "Use this one"; candidates in git-ignored `.media-candidates/` (D32, 2026-11-26)                                                       | `tools/content-pipeline/src/media/candidates.ts`, `apps/web/app/dev/review/Lesson.tsx` |
+| Tests: operations on temp folders, fixture-trail dry run, keyboard flow, production route list (13 + 8 new tests, including a held-back related link restored on approval) | `tools/content-pipeline/test/review.test.ts`, `apps/web/app/dev/review/*.test.*`       |
 
 Pictures are checked for accuracy with "Images checked" on each lesson (D20, 2026-11-04). Known limitations: Claims carry no position in the text, so highlighting is on the best-matching sentence; a claim with no good match is shown only in the list. A source whose snapshot can't be re-created on a machine blocks its lessons there.
 

@@ -100,12 +100,18 @@ test('offline, a saved lesson and its quiz work, and the progress stays (§16 E2
   await expect(page.getByRole('status').getByText('Saved to Library')).toBeVisible();
   await activeCard(page).getByRole('button', { name: 'Quiz', exact: true }).click();
   const dialog = page.getByRole('dialog');
-  await expect(dialog.getByText('Question 1 of 2')).toBeVisible();
-  for (let i = 0; i < 2; i += 1) {
+  // The number of questions depends on which lesson comes first (2 or 3).
+  const progress = dialog.getByText(/^Question 1 of \d$/);
+  await expect(progress).toBeVisible();
+  const total = Number((await progress.textContent())?.match(/of (\d)/)?.[1]);
+  expect(total).toBeGreaterThanOrEqual(2);
+  for (let i = 0; i < total; i += 1) {
     await dialog.locator('ul button').first().click();
-    await dialog.getByRole('button', { name: i === 0 ? 'Next question' : 'See result' }).click();
+    await dialog
+      .getByRole('button', { name: i < total - 1 ? 'Next question' : 'See result' })
+      .click();
   }
-  await expect(dialog.getByText(/You got \d of 2/)).toBeVisible();
+  await expect(dialog.getByText(new RegExp(`You got \\d of ${String(total)}`))).toBeVisible();
   await dialog.getByRole('button', { name: 'Done' }).click();
 
   await context.setOffline(false);
@@ -113,7 +119,7 @@ test('offline, a saved lesson and its quiz work, and the progress stays (§16 E2
   await page.getByRole('navigation').getByRole('link', { name: 'Library' }).click();
   await expect(page.locator('main ul li').filter({ hasText: title })).toHaveCount(1);
   await page.getByRole('navigation').getByRole('link', { name: 'You' }).click();
-  await expect(page.getByText(/of 2 answers/)).toBeVisible();
+  await expect(page.getByText(new RegExp(`of ${String(total)} answers`))).toBeVisible();
 });
 
 test('offline, a public page says so and links to the app', async ({ page, context }) => {

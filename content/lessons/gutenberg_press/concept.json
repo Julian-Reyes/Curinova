@@ -1,0 +1,108 @@
+{
+  "id": "concept_gutenberg_press",
+  "topicId": "history",
+  "clusterId": "cluster_medieval_inventions",
+  "clusterOrder": 5,
+  "tags": ["middle-ages", "inventions", "printing", "books", "brazil"],
+  "difficulty": "beginner",
+  "related": [
+    {
+      "conceptId": "concept_court_in_rio_1808",
+      "type": "related",
+      "reason": {
+        "pt-BR": "A primeira gráfica oficial do Brasil chegou junto com a corte portuguesa, em 1808.",
+        "en": "Brazil’s first official press arrived with the Portuguese court in 1808."
+      }
+    },
+    {
+      "conceptId": "concept_eyeglasses_invention",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Mais livros, mais leitores: a imprensa aumentou a procura por óculos.",
+        "en": "More books, more readers: printing raised the demand for glasses."
+      }
+    },
+    {
+      "conceptId": "concept_arabic_numerals",
+      "type": "background",
+      "reason": {
+        "pt-BR": "A imprensa ajudou a fixar o formato dos algarismos que usamos.",
+        "en": "Printing helped fix the shapes of the digits we use."
+      }
+    }
+  ],
+  "variants": ["pt-BR", "en"],
+  "media": {
+    "discover": {
+      "width": 1024,
+      "height": 1820,
+      "alt": {
+        "pt-BR": "Estátua de bronze de Johannes Gutenberg em Mainz, na Alemanha",
+        "en": "Bronze statue of Johannes Gutenberg in Mainz, Germany"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Berthold Werner",
+        "platform": "Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mainz_Gutenbergdenkmal_BW_2012-08-18_17-22-22.JPG"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-01",
+      "hash": "763ca7ab"
+    },
+    "deeper": {
+      "width": 1200,
+      "height": 700,
+      "alt": {
+        "pt-BR": "Caixa de tipos móveis de metal com uma linha de texto montada num componedor",
+        "en": "A case of metal movable type with a line of text set in a composing stick"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Willi Heidelbach",
+        "platform": "Wikimedia Commons",
+        "license": "CC BY 2.5",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Metal_movable_type.jpg"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-11-18",
+      "hash": "ca29b002"
+    },
+    "review": {
+      "width": 1000,
+      "height": 562,
+      "alt": {
+        "pt-BR": "Catedral de Mainz, na Alemanha, com suas torres de arenito vermelho",
+        "en": "Mainz Cathedral, Germany, with its red sandstone towers"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Markus Winkler",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/facade-of-the-mainz-cathedral-in-mainz-germany-10179266/"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-11-18",
+      "hash": "d7f185a4"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "A oficina de Gutenberg em quatro passos: um tipógrafo monta as letras de metal, outro passa tinta com bonecas de couro, um terceiro puxa a barra da prensa de madeira e as folhas impressas secam penduradas ao lado de uma pilha de páginas iguais; um zoom mostra um tipo de metal.",
+        "en": "Gutenberg's workshop in four steps: a typesetter lines up metal letters, another inks them with leather balls, a third pulls the bar of the wooden press, and printed sheets dry on cords beside a stack of identical pages; a zoom shows one metal type."
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-11-24"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-11-24",
+      "hash": "50e4c49e"
+    }
+  }
+}

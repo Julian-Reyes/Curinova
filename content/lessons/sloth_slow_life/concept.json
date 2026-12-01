@@ -1,0 +1,107 @@
+{
+  "id": "concept_sloth_slow_life",
+  "topicId": "nature",
+  "clusterId": "cluster_animal_superpowers",
+  "clusterOrder": 4,
+  "tags": ["sloth", "mammals", "metabolism", "atlantic-forest", "brazil"],
+  "difficulty": "beginner",
+  "related": [
+    {
+      "conceptId": "concept_bird_navigation",
+      "type": "next",
+      "reason": {
+        "pt-BR": "De quem quase não sai do lugar a quem cruza continentes: as aves migratórias.",
+        "en": "From an animal that barely moves to birds that cross continents."
+      }
+    },
+    {
+      "conceptId": "concept_hummingbird_hover",
+      "type": "contrast",
+      "reason": {
+        "pt-BR": "O oposto em gasto de energia, mas os dois sabem baixar o metabolismo.",
+        "en": "The opposite in energy use, yet both know how to turn their metabolism down."
+      }
+    },
+    {
+      "conceptId": "concept_leafcutter_farming",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Outra parceria entre bicho e outro ser vivo: formigas que cultivam fungo.",
+        "en": "Another partnership between an animal and another organism: ants that farm fungus."
+      }
+    }
+  ],
+  "variants": ["pt-BR", "en"],
+  "media": {
+    "discover": {
+      "width": 1024,
+      "height": 1820,
+      "alt": {
+        "pt-BR": "Uma preguiça-de-três-dedos agarrada ao tronco de uma árvore na floresta, olhando para a câmera",
+        "en": "A brown-throated three-toed sloth clinging to a tree trunk in the forest, looking at the camera"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Charles J. Sharp",
+        "platform": "Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brown-throated_three-toed_sloth_female.JPG"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-01",
+      "hash": "d43668d7"
+    },
+    "deeper": {
+      "width": 1200,
+      "height": 700,
+      "alt": {
+        "pt-BR": "Uma preguiça-de-três-dedos levando uma folha à boca com suas longas garras em gancho",
+        "en": "A three-toed sloth bringing a leaf to its mouth with its long, hooked claws"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Christian Mehlführer",
+        "platform": "Wikimedia Commons",
+        "license": "CC BY 2.5",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:MC_Drei-Finger-Faultier.jpg"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-01",
+      "hash": "fc55716b"
+    },
+    "review": {
+      "width": 1000,
+      "height": 562,
+      "alt": {
+        "pt-BR": "Ilustração da copa da floresta amazônica vista de cima ao amanhecer, com névoa entre as árvores e uma árvore mais alta no centro",
+        "en": "Illustration of the Amazon rainforest canopy seen from above at dawn, with mist between the trees and one taller tree in the centre"
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-11-18"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-11-18",
+      "hash": "cd2a6862"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "Uma preguiça pendurada num galho comendo folhas, com um corte mostrando o estômago cheio de folhas fermentando, um zoom no pelo com algas verdes e uma mariposa, e uma seta até o pé da árvore, onde ela desce para fazer as necessidades.",
+        "en": "A sloth hanging from a branch eating leaves, with a cutaway of its stomach full of fermenting leaves, a zoom on its fur with green algae and a moth, and an arrow down to the foot of the tree, where it climbs down to relieve itself."
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-11-24"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-11-24",
+      "hash": "b5d559ac"
+    }
+  }
+}

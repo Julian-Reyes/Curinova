@@ -1,4 +1,4 @@
-# "How it works" diagram prompts (53 lessons)
+# "How it works" diagram prompts (53 lessons, plus batch 3)
 
 ChatGPT prompts for the pictures in Go Deeper's **How it works** box. All 53 were generated on 2026-11-10 by Claude Code on the founder's ChatGPT account and checked for accuracy before being kept; the prompts below are the versions that worked, with any correction folded in.
 
@@ -15,6 +15,216 @@ ChatGPT prompts for the pictures in Go Deeper's **How it works** box. All 53 wer
 4. Save as `<lesson>_diagram.png` and run `pnpm media:add <folder>`; then fill in alt text and the origin in the lesson's `concept.json`.
 
 The old SVG reference pictures stay in `docs/content/how-it-works/` for comparison.
+
+## Batch 3 (36 lessons, started 2026-11-24)
+
+The founder asked for a style between realistic and cartoon this time, not the realistic house style below. Use the batch 3 style line instead. The founder asked for **one** ChatGPT chat for all of batch 3 (2026-11-24), but a chat stops answering after about 8 to 10 images (the prompt is sent and no reply ever comes, even after a reload), so after `when_rome_fell` each lesson got its own fresh chat, with its fixes sent there.
+
+- **Check animals foot by foot.** Enlarge the full-size image and count legs and toes on each foot, and look for forked toes (two pads on one stem). ChatGPT drew the gecko with five legs, then four toes, then six; it fixes best when told the one foot and the one toe to change.
+- **Check history scenes for anachronisms.** ChatGPT added a Viking ship and the Colosseum to 218 BC, electric footlights to 1876, the finished Leaning Tower to 1202 and modern borders to old maps. Name the object and what to draw instead.
+- **If a prompt gets no reply,** send "Please generate the image described in my last message." If that also gets nothing, start a new chat.
+- **Done:** all 36 (`gecko_feet` and `hiccups` first, the other 34 the same day), added 2026-11-24 and waiting for **Images checked** in `/_review`. The originals are in `~/Downloads/lumen-diagrams/final/` on the MacBook, and every try is in `~/Downloads/lumen-diagrams/tries/`.
+- **For the founder's review:** `hummingbird_hover` (the black stroke-direction arrows in the insets are vague), `herculaneum_fate` (after three tries, either Herculaneum's layer is clearly deeper but Pompeii's pumice only covers the roofs, or the other way round; `tries/herculaneum_fate_try2.png` is the alternative) and `pompeii_in_brazil` (the wall painting is invented, not the real "Dragon and Two Dolphins"; its alt text stays generic).
+
+For the history and Pompeii lessons the style line said "like a modern history textbook" (or "science textbook") instead of "biology textbook", and "Warm historical colours" where it fitted.
+
+### Batch 3 style (add to every batch 3 prompt)
+
+```text
+Style: clean educational textbook illustration, halfway between realistic and cartoon: smooth simplified shapes with clean outlines, soft gentle shading and smooth colour fills, accurate anatomy, like a modern biology textbook or a polished explainer video; not photorealistic, no fine fur or scale texture, and not childish. Calm natural colours. Wide landscape, exactly twice as wide as tall, with nothing important near the edges. Absolutely no text, letters, numbers, labels, logos or watermarks; arrows and dashed lines are fine. Reply only with the image.
+```
+
+### Animal superpowers
+
+#### gecko_feet: How do geckos walk on ceilings?
+
+- **Prompt:** `How a gecko clings to a ceiling. On the left, one green gecko seen from directly below as it walks upside down across a pale ceiling, in a natural symmetrical walking pose, head pointing right. Anatomy must be correct: exactly four legs (two front, two back), each foot with exactly five slender toes spread in a fan, each toe ending in a widened pad with fine crosswise ridges; one tail. A small dashed circle around one toe pad leads to a round magnified inset in the middle: the underside of that toe pad covered in a dense carpet of tiny hairs, like a fine brush. A dashed line from one single hair leads to a second round inset on the right: that hair branching at its tip into many tiny flat-tipped branches like a broccoli head, the flat tips pressed right against the ceiling surface, with small faint double-headed arrows between the tips and the surface showing a weak pull. No glue droplets, no suction cups. The whole gecko, including its tail, fits inside the picture with a margin. Clean light background.`
+- **Check:** Four legs, five separate toes on every foot (no forks); no glue or suction cups. It took three fixes, one foot at a time.
+
+#### bird_navigation: How do migrating birds find their way?
+
+- **Prompt:** `How a migrating bird finds its way. A small songbird, like a European robin, in flight across the middle of the picture, seen from the side, heading right, with correct anatomy: two wings, two legs tucked under, one beak. The sky behind it changes smoothly from day on the left to night on the right. On the left, a bright sun with a thin dashed line running from the sun to the bird's head. On the right, a starry night sky with a small cluster of stars around one brighter star, with a thin dashed line from that star to the bird's head. Below the bird, the curved horizon of the Earth, with several faint curved lines arcing over it like the lines of a magnetic field, and a thin dashed line from those lines to the bird. A dashed circle around the bird's eye leads to a round magnified inset at the top right: a simplified eye with a soft glow at the back, where light meets the magnetic field lines. Clean light background.`
+- **Check:** Sun, star and field lines all linked to the bird; two wings, two legs. Kept on the first try.
+
+#### hummingbird_hover: How does a hummingbird hover in mid-air?
+
+- **Prompt:** `How a hummingbird hovers. On the left, a hummingbird with a green back and a red throat hovering in front of a single tubular red flower, seen from the side, body tilted upright, beak at the flower's opening; two wings, two tiny feet, short tail. Wings as soft motion blur, with a thin dashed line tracing the wingtip's path as a flat figure-eight. On the right, two round insets of one wing from the side. First: the down-stroke, with a large bold upward lift arrow. Second: the up-stroke, the same wing flipped over and sweeping back, with an upward arrow about one third the size of the first. A thin dashed line connects the bird to each inset. Clean light background.`
+- **Check:** The up-stroke arrow is visibly smaller but not tiny (the lesson gives 75% and 25%). Fixes: flower cut off at the edge, feathers too detailed, then the arrow too small. The stroke-direction arrows in the insets stayed vague after three tries.
+
+#### immortal_jellyfish: Is there an animal that never dies of old age?
+
+- **Prompt:** `The life cycle of the immortal jellyfish, Turritopsis, underwater, as a loop: the adult jellyfish (a transparent bell with a red-orange stomach and fine tentacles) releases a fuzzy oval larva; the larva settles and grows into a small branching polyp colony on a rock; the polyps bud off new jellyfish. Highlighted with glowing orange arrows, the special step: from the adult jellyfish down to a shrunken ball of cells on the seabed, and from that ball back to a new polyp colony. Soft blue-green water, sandy seabed.`
+- **Check:** The arrows must run adult, larva, polyp, adult. The first try had the blue arrows backwards (polyp to larva to adult).
+
+#### octopus_colour: How does an octopus change colour in a blink?
+
+- **Prompt:** `How an octopus changes colour. On the left, a whole octopus resting on a rock: one mantle, two eyes, exactly eight arms with suckers. Its skin changes colour in a wave from pale cream to reddish-brown. A small dashed circle on its skin leads to a round inset in the middle: skin seen from above, dotted with pigment sacs, some shrunk to dark dots and others stretched into wide red, yellow and brown discs. A dashed line leads to a second inset on the right showing one sac twice: closed, a tiny dot ringed by relaxed muscle fibres like spokes; open, stretched into a wide disc with the spokes pulled tight and outward arrows; a thin yellow nerve reaches each one. Clean light background.`
+- **Check:** Eight arms (count the tips). The first try was too realistic and textured.
+
+#### sloth_slow_life: How do sloths live so slowly?
+
+- **Prompt:** `How a sloth lives slowly. A tall rainforest tree with a branch near the top; a brown-throated three-toed sloth hangs from it, each limb ending in exactly three long curved claws, greenish fur, chewing a leaf. A cutaway on its belly shows a large stomach packed with leaf pieces and a few bubbles. A dashed circle on its fur leads to a round inset at the top right: hairs with tiny green algae cells and one small moth. A long dashed arrow runs down the trunk to the forest floor, where the same sloth sits small beside a shallow hole it has dug. Clean light background with soft foliage.`
+- **Check:** Three claws on every limb; nothing touching the edges (the first try's claws touched the top).
+
+#### tardigrades_space: Can a tardigrade survive in space?
+
+- **Prompt:** `How a tardigrade survives in space. On the left, an active tardigrade on a damp moss leaf, seen from the side: plump translucent segmented body, tube-like mouth, exactly eight stubby clawed legs (four pairs). A curved arrow with evaporating water drops leads to the same tardigrade dried out into a small wrinkled barrel with legs and head pulled in. A second arrow leads into space: a small round capsule orbiting above the Earth, its lid open, with a tray of dried tardigrades. The Sun sends wavy violet rays at the tray; those shaded by a small cover look healthy, those in the rays look pale.`
+- **Check:** Four legs on the near side and none on the dried barrels. Fixes: the Sun cut off at the corner, then five near-side legs.
+
+### Why your body does weird things
+
+#### hiccups: Why do we get hiccups?
+
+- **Prompt:** `What happens in a hiccup. A calm, simplified side-view cross-section of an adult's head, neck and upper body, facing right, skin in a soft neutral tone. Inside: the two lungs in soft pink, and under them the dome-shaped diaphragm muscle highlighted in warm orange, shown flattening downward with a short bold arrow pointing down beneath it; a faint dashed outline above it shows its relaxed dome position. A light blue stream of air rushes in through the mouth and down the windpipe, with small arrows pointing inward. In the throat, the vocal cords are highlighted, and a dashed line leads to a round magnified inset on the right showing the two vocal folds seen from above snapping shut, with small motion lines. A thin yellow dashed line, a nerve, runs from the base of the brain down the neck to the diaphragm, with a small spark where it meets the muscle. Friendly and clean, not gory.`
+- **Check:** The diaphragm flattens downward and air flows in; the vocal folds are closed. ChatGPT drew a three-quarter front view instead of a side cross-section, which the founder kept. This was the sample the founder approved for the style.
+
+#### brain_freeze: What is brain freeze?
+
+- **Prompt:** `What happens in a brain freeze. A side-view cross-section of a young person's head, facing right, holding a spoonful of ice cream at their open mouth. Inside: the brain, and an icy blue cold patch on the roof of the mouth with tiny snowflakes. A thin yellow nerve runs from it up to the forehead. At the front of the brain, one red artery is highlighted, wider in the middle, with small outward arrows. The middle of the forehead glows with soft red rings. A dashed line leads to a round inset on the right showing that artery narrow, then widened. Friendly, not gory. Clean light background.`
+- **Check:** Cold on the palate, pain in the forehead, the artery widening. Kept on the first try.
+
+#### contagious_yawning: Why is yawning contagious?
+
+- **Prompt:** `How a yawn spreads. Five figures in a row: a woman yawning widely; close beside her, her teenage son also yawning; a friend beginning to yawn; a casual acquaintance further away with only a slight yawn; a stranger reading a book, not yawning. Curved dashed arrows carry the yawn from the woman: thick to her son, thinner to the friend, thin to the acquaintance, and very faint, fading out, to the stranger. A small dog at her feet also yawning. Clean light background.`
+- **Check:** Arrows thin out with social distance. Kept on the first try.
+
+#### foot_falling_asleep: Why does your foot "fall asleep"?
+
+- **Prompt:** `Why a foot falls asleep. An adult sitting on a chair, side view, one leg crossed over the other knee. The crossed leg is a soft cutaway: a yellow nerve wraps around the outer side of the knee where it rests on the other knee, with a thin red vessel beside it, both squeezed narrow by two small inward arrows. Below the squeeze the nerve is grey and the lower leg and foot are pale bluish. A dashed circle leads to a round inset: the nerve as a pinched bundle of fibres, some dark and silent, others sparking. A curved arrow leads to a second inset: the same foot after uncrossing, with tiny prickly sparkles for pins and needles. Clean light background.`
+- **Check:** Only the crossed leg is affected; the first try tinted the supporting leg blue too.
+
+#### goosebumps: Why do we get goosebumps?
+
+- **Prompt:** `How goosebumps form. On the left, a bare forearm with goosebumps and tiny snowflakes above it. A dashed circle leads to a large skin cross-section with two hair follicles. Left, relaxed: the hair slanted almost flat, its tiny strap-shaped muscle long and relaxed, the skin flat. Right, contracted: the muscle shorter, thicker and red, pulling the hair upright, the skin raised in a small bump. A thin yellow nerve fibre comes from below and touches the contracted muscle, with a small spark. Clean light background.`
+- **Check:** The muscle sits on the side the hair slopes toward (as in Gray's Anatomy). Kept on the first try.
+
+#### wrinkly_fingers: Why do fingers wrinkle in water?
+
+- **Prompt:** `Why fingers wrinkle in water. On the left, a relaxed hand resting in a bowl of warm water with gentle steam, thumb and four fingers, wrinkled fingertips. A dashed circle around one fingertip leads to two round cross-section insets. Before: a plump smooth fingertip with wide red vessels. After: the vessels much narrower, the pulp slightly shrunk and the skin folded into grooves; a thin yellow nerve runs to the vessels with small sparks and inward arrows. A small arrow between the insets. Clean light background.`
+- **Check:** The whole bowl inside the frame (the first try cut it off); thumb plus four fingers; vessels clearly thinner after.
+
+### Rome: what lasted
+
+#### gladiators_death: Did gladiators fight to the death?
+
+- **Prompt:** `How a Roman gladiator fight could end without a death. Inside a sunlit amphitheatre, on the sand: a winner with a rectangular shield and crested helmet lowers his sword; the loser kneels with his shield on the ground, raising one index finger to ask for mercy; between them, a referee in a white tunic with a long staff holds the winner back. The crowd waves white cloths. In a decorated box, the sponsor of the games in a white toga leans forward with an open hand raised, deciding. No blood, no wounds, no thumbs-down.`
+- **Check:** No thumbs-down, no gore. Kept on the first try (the referee holds the winner by the shield rather than the sword arm).
+
+#### latin_to_portuguese: How did Latin turn into Portuguese?
+
+- **Prompt:** `How Latin became Portuguese, as an illustrated map of the western Mediterranean with accurate geography and no modern borders. From Rome, a red dashed arrow with a small Roman galley crosses west to the Iberian Peninsula, which takes a soft red tint. The north-west corner of the peninsula glows green, and green arrows run south from it along the Atlantic side to the south coast, the land that is Portugal today. Small Roman soldiers and farmers by the red arrow; medieval knights and a cart by the green arrows. Parchment land, soft blue sea.`
+- **Check:** The ship must be a Roman galley (oars, ram, square sail) and Rome must not show the Colosseum: the first try had both wrong.
+
+#### roman_concrete: Why is Roman concrete still standing?
+
+- **Prompt:** `Why Roman concrete lasts. On the left, a Roman harbour wall in the sea. A dashed circle below the waterline leads to a large round inset: grey mortar with chunks of reddish volcanic rock and brick, small white lime lumps and pores where seawater has seeped in, with pale blue plate- and needle-shaped crystals growing inside them. A dashed line from a lime lump leads to a second inset showing a crack in two steps: a thin crack reaching a lime lump with water trickling in, then the crack sealed with white mineral. Clean light background.`
+- **Check:** Crystals in the pores; the crack sealed at a lime lump. Kept on the first try.
+
+#### roman_roads: How did Roman roads last 2,000 years?
+
+- **Prompt:** `How a Roman road was built, as a cutaway block of road running into an Italian countryside with cypresses. Layers from the bottom: fist-sized stones; broken stone in lime mortar; crushed brick and pottery in lime; and on top large, tightly fitted, many-sided dark lava paving stones. The surface is higher in the middle, with kerb stones, and the road sits on a raised bank of earth with a shallow ditch along each side. Light rain, and blue arrows show water running off the surface into the ditches.`
+- **Check:** Raised on a bank, not sunk in a trench; polygonal paving; a Roman villa, not a farmhouse (all three wrong in the first try).
+
+#### when_rome_fell: When did the Roman Empire fall?
+
+- **Prompt:** `When the Roman Empire fell, in two parts. Top two-thirds: a map of the Mediterranean, the empire split by a dashed line through the Balkans to Libya; the western half faded grey with a toppled crown near Rome, the eastern half bright gold with a shining crown over Constantinople, drawn as a small walled city with domes. Bottom third: two ribbons like a timeline without numbers, both starting at the same point on the left: a short grey one ending at a broken column, and a gold one about three times longer ending at massive city walls. Parchment land, soft blue sea.`
+- **Check:** Both ribbons start together (the first try started the gold one where the grey ended); Italy shaped like a boot. Made in a new chat after the batch 3 chat stopped answering.
+
+### Middle Ages myths
+
+#### armour_weight: Could knights in armour barely move?
+
+- **Prompt:** `How well a knight could move in armour. The same knight in 15th-century plate armour three times on a grassy field: mounting a horse on his own, one foot in the stirrup, no crane or ladder; running with long strides, with small downward arrows spread evenly over his shoulders, chest, hips, arms and legs; and getting up from the ground with one hand and one knee. The horse has four legs.`
+- **Check:** No help to mount; the weight arrows spread over the body. Kept on the first try.
+
+#### black_death_wages: Why did wages soar after the Black Death?
+
+- **Prompt:** `Why wages rose after the Black Death, as the same English village and wheat field before and after. Before: many peasants harvesting and a long queue in front of a landowner who hands each one a single coin. After: only three workers, wheat left standing, cottages boarded up with no chimney smoke; the landowner holds out three coins, a second landowner beckons another worker with a bag of coins, and an official holds up a sealed parchment that everyone ignores. No bodies, no illness shown.`
+- **Check:** The scroll has no readable text. Kept on the first try (the clothes lean Tudor).
+
+#### flat_earth_myth: Did medieval people think the Earth was flat?
+
+- **Prompt:** `Medieval scholars knew the Earth was round. Left two-thirds: a medieval university classroom; a teacher points at the small round Earth at the centre of a brass armillary sphere, students on benches, and an illuminated manuscript showing a round Earth inside circles with only decorative lines for writing. Right third, behind a dashed line, in sepia like an old engraving: a 19th-century writer at a desk by an oil lamp, imagining a flat disc-shaped Earth with a ship tipping over its edge.`
+- **Check:** No text in the manuscript. Kept on the first try.
+
+#### horned_helmets: Did Vikings wear horned helmets?
+
+- **Prompt:** `Where the horned Viking helmet came from, as three scenes along a timeline arrow. Bronze Age: two bronze ceremonial helmets with long curved horns, small eyes and a beak, left as an offering at a misty Danish bog. Viking Age: a warrior with a round shield in a plain rounded iron cap with a spectacle-like eye guard and no horns, a longship on a fjord behind. 19th century: an opera singer on stage in a horned costume helmet, with a painter at an easel.`
+- **Check:** No horns on the Viking. The first try had electric footlights in 1876; gas flames now.
+
+#### medieval_bathing: Did people in the Middle Ages never bathe?
+
+- **Prompt:** `A medieval town bathhouse as a cutaway with the front wall removed: townspeople bathing modestly in round wooden tubs, seen from the shoulders up; an attendant pouring hot water; a worker stoking a fire under a copper cauldron; next door, a bakery whose brick oven sends wavy orange heat arrows through the shared wall to the bath water. Outside, a crier rings a hand bell and two people walk in carrying towels. Fully modest, no nudity, no signs.`
+- **Check:** Modest; the bakery heats the water. Kept on the first try.
+
+#### medieval_life_expectancy: Did people in the Middle Ages die at 30?
+
+- **Prompt:** `Why the medieval average age of death was so low. A horizontal path like a timeline without numbers, from a cradle on the left to an old man with a stick on the right. At the start, a dense cluster of small plain grave markers with flowers (no bodies); then a few young adults; then a big crowd of middle-aged adults; then a smaller group of elderly people. A thin dashed vertical line topped by a small balance scale rises about one third of the way along, in the near-empty gap: the average falls where hardly anyone is.`
+- **Check:** The grave markers carry only a small cross; the first try had letter-like carvings.
+
+### Medieval inventions
+
+#### arabic_numerals: Why do we write "Arabic" numerals?
+
+- **Prompt:** `How our digits travelled to Europe, as a map from India on the right to Spain and Italy on the left. A glowing golden dashed route runs from India to Baghdad, along North Africa to the coast of Algeria, then north to Pisa, with a branch into Spain. Along it: an Indian scholar writing on palm leaves; an Arab scholar with a book and an astrolabe in Baghdad; a young Italian merchant's son learning from an Arab teacher at an Algerian harbour; in Pisa, the same man grown up with a thick book, an old abacus pushed aside. Parchment land, no text or digits anywhere.`
+- **Check:** No borders and no Leaning Tower (both in the first try). The geography is only approximate.
+
+#### eyeglasses_invention: Who invented eyeglasses?
+
+- **Prompt:** `How the first eyeglasses helped people read. An elderly friar reading by candlelight, holding up the earliest spectacles: two round convex lenses riveted together with no arms; a glass reading stone on the page. Two round insets of an eye looking at a page: without glasses, the rays meet behind the back of the eye and a small page icon is blurry; with a convex lens in front, the rays meet on the back of the eye and the page is sharp.`
+- **Check:** Focus behind the eye without the lens, on the retina with it. Kept on the first try.
+
+#### gutenberg_press: How did Gutenberg's press spread books so fast?
+
+- **Prompt:** `How Gutenberg's workshop worked, around 1450, as four steps joined by arrows: a typesetter at a slanted type case lines up metal letters in a composing stick; a worker inks the locked type with two leather ink balls; a printer pulls the long bar of a big wooden screw press; printed sheets dry on cords and a stack of identical pages sits beside a bound book. A round inset shows one metal type block. Printed pages show only grey lines too small to read.`
+- **Check:** No readable letters. Kept on the first try.
+
+#### mechanical_clocks: How did mechanical clocks change the day?
+
+- **Prompt:** `How a medieval tower clock worked, around 1300. A stone church tower as a cutaway: a bronze bell with a hammer at the top; below, an iron frame where a heavy weight hangs on a rope wound round a drum, falling slowly down a shaft; the drum turns a toothed wheel that catches on a vertical rod with two small flags (the verge), topped by a swinging bar with a weight at each end (the foliot). A dashed circle leads to an inset of the verge and foliot. No clock face or hands. Townspeople and a monk look up as the bell rings.`
+- **Check:** No dial or hands. Kept on the first try (the crown wheel is drawn as an ordinary gear).
+
+#### medieval_universities: Why are universities a medieval idea?
+
+- **Prompt:** `How the first university worked in medieval Bologna, where the students were in charge. A vaulted lecture hall: a teacher lectures from a raised canopied chair; students from many lands sit on benches with books. In front, a student hands the teacher a purse of coins as his pay, beside the elected student rector in a red robe with a staff of office and a classmate holding a parchment of rules with a red seal. Bologna's brick towers through the window. Only faint lines in the books.`
+- **Check:** The student pays the teacher. Kept on the first try.
+
+### Pompeii
+
+#### herculaneum_fate: Why was Herculaneum's fate different?
+
+- **Prompt:** `Why Herculaneum's fate was different, as a cross-section through the ground with a quiet Vesuvius behind. Left, Pompeii: houses buried in light grey pumice up to their roofs, with a short dashed double-headed arrow. Right, seaside Herculaneum: houses buried under a layer of solid brown volcanic mud about three times deeper, with a much longer arrow, and arched stone vaults on the old shore. A dashed circle in one house leads to an inset of blackened wooden furniture that kept its shape: a cradle, a bed and a door with nails. No people, no skeletons.`
+- **Check:** Pompeii's houses must be inside the pumice and Herculaneum's layer much deeper. Three tries never got both at once: try 2 has the houses filled but the layer only 1.5 times deeper, try 3 (kept) is about four times deeper but the pumice only covers the roofs.
+
+#### herculaneum_scrolls_ai: How is AI reading the burned scrolls?
+
+- **Prompt:** `How scientists read a burned scroll without opening it, as four steps: a black, cracked carbonised papyrus scroll on a padded stand; the scroll in a scanner with an X-ray beam from a ring-shaped machine; on a monitor, a glowing 3D spiral of its layers with one highlighted; on a second monitor, that layer virtually unrolled flat, with faint ink strokes highlighted in orange that form no real letters. A young student at a laptop beside them.`
+- **Check:** No readable letters on the screens. Kept on the first try.
+
+#### pompeii_body_casts: How were Pompeii's body casts made?
+
+- **Prompt:** `How the Pompeii plaster casts were made, as four cross-section panels through the same ground, calm and respectful: a simple featureless grey figure curled on an old Roman street, being covered by ash; centuries later, only a hollow in its shape inside the hardened ash, with a few bone fragments; an archaeologist on the surface pours liquid plaster down a small hole into the hollow; workers dig down to reveal the white plaster figure on the old street. The street stays at the bottom, the ash above it, and earth and grass on top.`
+- **Check:** The layer order. The first try put the paved street on top, with the hollow under it.
+
+#### pompeii_graffiti: What does Pompeii's graffiti say?
+
+- **Prompt:** `A Pompeii street wall as a noticeboard before the eruption: a signwriter on a ladder paints a large red notice shown only as abstract red brush strokes; townspeople have scratched drawings into the plaster (a gladiator, a ship, a caricature face, a heart) and a woman scratches another; a child draws a gladiator in charcoal; two men laugh and point. Shops behind, Vesuvius quiet and green. No readable text.`
+- **Check:** No real letters; no smoke on Vesuvius (the first try had a plume).
+
+#### pompeii_in_brazil: Is there a piece of Pompeii in Brazil?
+
+- **Prompt:** `How pieces of Pompeii reached Brazil and survived a fire, in three scenes: a 19th-century sailing frigate with crates and a framed fragment of Roman wall painting crosses from the Bay of Naples to the bay of Rio de Janeiro; a pale neoclassical palace museum burning at night, firefighters spraying water; restorers in white coats piecing together the fragments of a Roman wall painting with a dark background, about half reassembled. No flags.`
+- **Check:** Kept on the first try. The painting is invented (a dolphin and an octopus), not the real "Dragon and Two Dolphins", so the alt text only says "a Roman wall painting".
+
+#### pompeii_street_food: Did Romans eat fast food?
+
+- **Prompt:** `A Roman street-food counter, a thermopolium, in Pompeii at lunchtime: an L-shaped masonry counter with large clay jars sunk into its top, some steaming; its front painted with two mallard ducks hanging upside down, a rooster and a dog on a lead. A cook ladles stew; amphorae and a brazier behind; customers eat, pay and wait; a small dog sleeps in a corner. A round inset shows one jar in cross-section. Vesuvius quiet in the distance. No signs.`
+- **Check:** The counter paintings match the lesson. Kept on the first try.
+
+#### vesuvius_eruption_79: What happened the day Vesuvius erupted?
+
+- **Prompt:** `The eruption of Vesuvius in AD 79 across the Bay of Naples. On the right, Vesuvius sends up a huge ash column that spreads flat at the top like an umbrella pine; the wind carries the cloud south-east, where ash and pumice rain on walled Pompeii. On the near slope a glowing avalanche of hot gas and ash races toward seaside Herculaneum. On the far left, at Misenum, a young Roman in a toga watches from a terrace, and Roman galleys row across the bay toward the volcano.`
+- **Check:** Misenum across the bay, Pompeii under the ash cloud, the flow heading to Herculaneum. Kept on the first try; it shows the daytime column and the night-time flows together.
 
 ## House style (add to every prompt)
 

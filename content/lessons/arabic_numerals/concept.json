@@ -1,0 +1,100 @@
+{
+  "id": "concept_arabic_numerals",
+  "topicId": "history",
+  "clusterId": "cluster_medieval_inventions",
+  "clusterOrder": 4,
+  "tags": ["middle-ages", "inventions", "mathematics", "numerals", "fibonacci"],
+  "difficulty": "beginner",
+  "related": [
+    {
+      "conceptId": "concept_gutenberg_press",
+      "type": "next",
+      "reason": {
+        "pt-BR": "Foi a imprensa que deu aos algarismos o formato que eles têm hoje.",
+        "en": "Printing gave our digits the shapes they have today."
+      }
+    },
+    {
+      "conceptId": "concept_eyeglasses_invention",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Outra novidade que se espalhou pelas cidades italianas por volta de 1300.",
+        "en": "Another novelty that spread through Italian cities around 1300."
+      }
+    }
+  ],
+  "variants": ["pt-BR", "en"],
+  "media": {
+    "discover": {
+      "width": 1024,
+      "height": 1820,
+      "alt": {
+        "pt-BR": "Xilogravura de 1503 com a Aritmética entre dois homens: um calcula com algarismos escritos e o outro com fichas num ábaco",
+        "en": "1503 woodcut of Arithmetic standing between two men: one calculates with written digits, the other with counters on an abacus"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Gregor Reisch (author), Houghton Library",
+        "platform": "Wikimedia Commons",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Houghton_Typ_520.03.736_-_Margarita_philosophica.jpg"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-11-18",
+      "hash": "0b25b0e1"
+    },
+    "deeper": {
+      "width": 1200,
+      "height": 700,
+      "alt": {
+        "pt-BR": "Página do Códice Vigilano, um manuscrito espanhol de 976, com uma linha dos primeiros algarismos indo-arábicos escritos na Europa Ocidental",
+        "en": "Page of the Codex Vigilanus, a Spanish manuscript of 976, with a row of the earliest Hindu–Arabic digits written in Western Europe"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Vigila and Sarracino (scribes), Real Biblioteca del Monasterio de El Escorial",
+        "platform": "Wikimedia Commons",
+        "license": "CC0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Codex_Vigilanus-f12v_(RBME_d-I-2).jpg"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-11-18",
+      "hash": "18edb279"
+    },
+    "review": {
+      "width": 1000,
+      "height": 562,
+      "alt": {
+        "pt-BR": "Lombadas de livros antigos encadernados em couro, com ornamentos dourados",
+        "en": "Spines of old leather-bound books with gold tooling"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Mikhail Nilov",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/close-up-shot-of-books-on-the-wooden-shelves-8391464/"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-11-18",
+      "hash": "69f3c92e"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "Mapa com uma rota dourada da Índia a Bagdá, depois pelo norte da África até a costa da Argélia e daí a Pisa e à Espanha, com um estudioso indiano, um sábio árabe, um jovem mercador italiano aprendendo num porto e, em Pisa, o mesmo homem com um livro, deixando o ábaco de lado.",
+        "en": "Map with a golden route from India to Baghdad, then along North Africa to the coast of Algeria and on to Pisa and Spain, with an Indian scholar, an Arab scholar, a young Italian merchant learning at a harbour and, in Pisa, the same man with a book, pushing the abacus aside."
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-11-24"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-11-24",
+      "hash": "b6a72465"
+    }
+  }
+}

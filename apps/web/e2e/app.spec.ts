@@ -16,16 +16,22 @@ test.describe('guest learner in Portuguese (§16 E2E 1)', () => {
 
     await activeCard(page).getByRole('button', { name: 'Quiz', exact: true }).click();
     const dialog = page.getByRole('dialog');
-    await expect(dialog.getByText('Pergunta 1 de 2')).toBeVisible();
+    // The number of questions depends on which lesson comes first (2 or 3).
+    const progress = dialog.getByText(/^Pergunta 1 de \d$/);
+    await expect(progress).toBeVisible();
+    const total = Number((await progress.textContent())?.match(/de (\d)/)?.[1]);
+    expect(total).toBeGreaterThanOrEqual(2);
     // Answer every question; feedback is shown and announced.
-    for (let i = 0; i < 2; i += 1) {
+    for (let i = 0; i < total; i += 1) {
       await dialog.locator('ul button').first().click();
       await expect(dialog.getByText(/Isso mesmo!|Não foi dessa vez/)).toBeVisible();
       await dialog
-        .getByRole('button', { name: i === 0 ? 'Próxima pergunta' : 'Ver resultado' })
+        .getByRole('button', { name: i < total - 1 ? 'Próxima pergunta' : 'Ver resultado' })
         .click();
     }
-    await expect(dialog.getByText(/Você acertou \d de 2/)).toBeVisible();
+    await expect(
+      dialog.getByText(new RegExp(`Você acertou \\d de ${String(total)}`)),
+    ).toBeVisible();
     await expect(dialog.getByText(/voltam amanhã na aba Revisar/)).toBeVisible();
     await dialog.getByRole('button', { name: 'Concluir' }).click();
 
@@ -44,7 +50,7 @@ test.describe('guest learner in Portuguese (§16 E2E 1)', () => {
         ),
       )
       .toBeGreaterThanOrEqual(1);
-    await expect(page.getByText(/de 2 respostas/)).toBeVisible();
+    await expect(page.getByText(new RegExp(`de ${String(total)} respostas`))).toBeVisible();
     await page
       .getByRole('link', { name: /Revisar/ })
       .first()

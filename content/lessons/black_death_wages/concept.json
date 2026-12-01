@@ -1,0 +1,100 @@
+{
+  "id": "concept_black_death_wages",
+  "topicId": "history",
+  "clusterId": "cluster_middle_ages_myths",
+  "clusterOrder": 6,
+  "tags": ["middle-ages", "black-death", "economy", "plague"],
+  "difficulty": "intermediate",
+  "related": [
+    {
+      "conceptId": "concept_medieval_life_expectancy",
+      "type": "background",
+      "reason": {
+        "pt-BR": "Como a morte de crianças e as doenças pesavam na vida medieval.",
+        "en": "How child deaths and disease weighed on medieval life."
+      }
+    },
+    {
+      "conceptId": "concept_medieval_bathing",
+      "type": "related",
+      "reason": {
+        "pt-BR": "O medo de doenças também ajudou a fechar as casas de banho.",
+        "en": "Fear of disease also helped close the bathhouses."
+      }
+    }
+  ],
+  "variants": ["pt-BR", "en"],
+  "media": {
+    "discover": {
+      "width": 1024,
+      "height": 1821,
+      "alt": {
+        "pt-BR": "Pintura mural de uma dança da morte numa igreja medieval de Inkoo, na Finlândia, com um esqueleto conduzindo um homem pela mão",
+        "en": "Dance of Death wall painting in a medieval church in Inkoo, Finland, with a skeleton leading a man by the hand"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Ninaras",
+        "platform": "Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dance_of_Death,_Mural_in_Inkoo_Church,_Finland_01.jpg"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-11-18",
+      "hash": "9a08faf7"
+    },
+    "deeper": {
+      "width": 1200,
+      "height": 700,
+      "alt": {
+        "pt-BR": "Afresco de cerca de 1400 na Torre Aquila, em Trento, com camponeses colhendo uvas e operando uma prensa de vinho",
+        "en": "Fresco from about 1400 in the Torre Aquila, Trento, of peasants picking grapes and working a wine press"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Harrie Gielen",
+        "platform": "Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vendemmia_torre_aquila.jpg"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-11-18",
+      "hash": "50182232"
+    },
+    "review": {
+      "width": 1000,
+      "height": 562,
+      "alt": {
+        "pt-BR": "Campo de trigo dourado com uma pequena casa ao longe, junto a uma fileira de árvores",
+        "en": "Golden wheat field with a small cottage in the distance by a line of trees"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Helena Jankovičová Kováčová",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/golden-wheat-field-with-distant-cottage-in-summer-38220072/"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-11-18",
+      "hash": "6be54af9"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "A mesma aldeia antes e depois da peste: antes, uma fila de trabalhadores recebe uma moeda cada; depois, com poucos trabalhadores e casas vazias, o senhor oferece três moedas, outro senhor acena com um saco de dinheiro e um funcionário mostra uma lei que ninguém obedece.",
+        "en": "The same village before and after the plague: before, a queue of workers is paid one coin each; after, with few workers and empty houses, the lord offers three coins, another lord beckons with a bag of money and an official holds up a law nobody obeys."
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-11-24"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-11-24",
+      "hash": "6c1781ff"
+    }
+  }
+}

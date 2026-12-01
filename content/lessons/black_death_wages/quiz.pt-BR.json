@@ -1,0 +1,78 @@
+[
+  {
+    "id": "q_black_death_wages_1__pt-BR",
+    "questionGroupId": "qg_black_death_wages_1",
+    "conceptId": "concept_black_death_wages",
+    "locale": "pt-BR",
+    "prompt": "Os ganhos dos sobreviventes da Peste Negra duraram?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Não: historiadoras dizem que não sobreviveram aos séculos seguintes"
+      },
+      {
+        "id": "b",
+        "text": "Sim: duram até hoje"
+      },
+      {
+        "id": "c",
+        "text": "Não houve ganhos: os salários caíram depois da peste"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "As historiadoras Ada Palmer e Eleanor Janega argumentam que as conquistas de camponeses e artesãos se perderam nos séculos seguintes.",
+    "claimIds": ["c11"],
+    "status": "reviewed"
+  },
+  {
+    "id": "q_black_death_wages_2__pt-BR",
+    "questionGroupId": "qg_black_death_wages_2",
+    "conceptId": "concept_black_death_wages",
+    "locale": "pt-BR",
+    "prompt": "Com o que o Estatuto dos Trabalhadores de 1351 ameaçava quem se recusasse a cumpri-lo?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Tronco ou cadeia"
+      },
+      {
+        "id": "b",
+        "text": "Expulsão da Inglaterra"
+      },
+      {
+        "id": "c",
+        "text": "Perda das terras para a Igreja"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Quem desobedecesse podia passar três dias ou mais no tronco, ou ir para a cadeia. Muitos, mesmo assim, saíam atrás de pagamento melhor.",
+    "misconception": "A lei tentava segurar os salários: eles subiram apesar dela, não por causa dela.",
+    "claimIds": ["c8", "c9"],
+    "status": "reviewed"
+  },
+  {
+    "id": "q_black_death_wages_3__pt-BR",
+    "questionGroupId": "qg_black_death_wages_3",
+    "conceptId": "concept_black_death_wages",
+    "locale": "pt-BR",
+    "prompt": "Que parte da população europeia a Peste Negra matou, segundo as estimativas?",
+    "options": [
+      {
+        "id": "a",
+        "text": "De 30% a 60%, com grandes diferenças entre regiões"
+      },
+      {
+        "id": "b",
+        "text": "Menos de 5%"
+      },
+      {
+        "id": "c",
+        "text": "Mais de 90%"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Historiadores estimam de 30% a 60%, e um estudo com pólen mostrou que algumas regiões quase não foram atingidas.",
+    "claimIds": ["c1", "c16"],
+    "status": "reviewed"
+  }
+]

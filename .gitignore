@@ -16,3 +16,6 @@ apps/web/public/content/
 content/sources/.snapshots/
 .cache/
 apps/web/public/og/
+
+# Candidate lesson pictures (D32): full-size third-party originals, never committed
+.media-candidates/

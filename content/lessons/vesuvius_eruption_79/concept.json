@@ -1,0 +1,108 @@
+{
+  "id": "concept_vesuvius_eruption_79",
+  "topicId": "history",
+  "clusterId": "cluster_pompeii",
+  "clusterOrder": 1,
+  "tags": ["pompeii", "vesuvius", "ancient-rome", "volcanoes", "pliny"],
+  "difficulty": "beginner",
+  "related": [
+    {
+      "conceptId": "concept_pompeii_body_casts",
+      "type": "next",
+      "reason": {
+        "pt-BR": "As cinzas que soterraram Pompeia guardaram a forma das vítimas.",
+        "en": "The ash that buried Pompeii kept the shape of its victims."
+      }
+    },
+    {
+      "conceptId": "concept_herculaneum_fate",
+      "type": "related",
+      "reason": {
+        "pt-BR": "A mesma erupção atingiu Herculano de um jeito bem diferente.",
+        "en": "The same eruption struck Herculaneum in a very different way."
+      }
+    },
+    {
+      "conceptId": "concept_flat_earth_myth",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Outra história do passado que mudou quando se voltou às fontes.",
+        "en": "Another story about the past that changed once people went back to the sources."
+      }
+    }
+  ],
+  "variants": ["pt-BR", "en"],
+  "media": {
+    "discover": {
+      "width": 1024,
+      "height": 1821,
+      "alt": {
+        "pt-BR": "Uma estátua de bronze de Apolo (cópia da original) no Templo de Apolo, em Pompeia, com o Vesúvio atrás das ruínas",
+        "en": "A bronze statue of Apollo (a copy of the original) at the Temple of Apollo in Pompeii, with Mount Vesuvius behind the ruins"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Stephen Chappell (Chappsnet)",
+        "platform": "Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sanctuary_of_Apollo,_Pompeii.jpg"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-11-26",
+      "hash": "9b7928e6"
+    },
+    "deeper": {
+      "width": 1200,
+      "height": 700,
+      "alt": {
+        "pt-BR": "O Último Dia de Pompeia, pintura de Karl Briullov de 1833: pessoas apavoradas fogem enquanto prédios e estátuas desabam sob um céu vermelho",
+        "en": "The Last Day of Pompeii, a painting by Karl Bryullov from 1833: terrified people flee as buildings and statues fall under a red sky"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Karl Bryullov",
+        "platform": "Wikimedia Commons",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Karl_Brullov_-_The_Last_Day_of_Pompeii_-_Google_Art_Project.jpg"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-11-26",
+      "hash": "f725b939"
+    },
+    "review": {
+      "width": 1000,
+      "height": 562,
+      "alt": {
+        "pt-BR": "A silhueta do Vesúvio do outro lado da baía de Nápoles ao nascer do sol",
+        "en": "The silhouette of Mount Vesuvius across the Bay of Naples at sunrise"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Stiller Beobachter",
+        "platform": "Wikimedia Commons",
+        "license": "CC BY 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vesuvio_Sunrise_-_Flickr_-_Stiller_Beobachter.jpg"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-11-26",
+      "hash": "a81d81c6"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "A baía de Nápoles na erupção: do terraço em Miseno, um jovem romano vê o Vesúvio soltar uma coluna de cinzas em forma de pinheiro, cinzas e pedras caem sobre Pompeia, uma avalanche quente desce em direção a Herculano e galeras atravessam a baía.",
+        "en": "The Bay of Naples during the eruption: from a terrace at Misenum, a young Roman watches Vesuvius send up a pine-shaped column of ash, ash and stones fall on Pompeii, a hot avalanche races toward Herculaneum and galleys cross the bay."
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-11-24"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-11-24",
+      "hash": "760f285c"
+    }
+  }
+}

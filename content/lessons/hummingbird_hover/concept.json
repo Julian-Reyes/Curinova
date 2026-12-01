@@ -1,0 +1,100 @@
+{
+  "id": "concept_hummingbird_hover",
+  "topicId": "nature",
+  "clusterId": "cluster_animal_superpowers",
+  "clusterOrder": 3,
+  "tags": ["hummingbird", "birds", "flight", "brazil"],
+  "difficulty": "beginner",
+  "related": [
+    {
+      "conceptId": "concept_sloth_slow_life",
+      "type": "next",
+      "reason": {
+        "pt-BR": "Do bicho que gasta energia sem parar ao campeão da economia: a preguiça.",
+        "en": "From an animal that burns energy nonstop to the champion of saving it: the sloth."
+      }
+    },
+    {
+      "conceptId": "concept_bird_navigation",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Outras aves, outro superpoder: achar o caminho em viagens enormes.",
+        "en": "Other birds, another superpower: finding the way on huge journeys."
+      }
+    }
+  ],
+  "variants": ["pt-BR", "en"],
+  "media": {
+    "discover": {
+      "width": 1024,
+      "height": 1820,
+      "alt": {
+        "pt-BR": "Um beija-flor pairando no ar de frente para a câmera, com as asas abertas, ao lado de uma flor amarela",
+        "en": "A hummingbird hovering face-on with its wings spread, beside a yellow flower"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Guy Churchward",
+        "platform": "Wikimedia Commons",
+        "license": "CC BY 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hummingbird_In_Flight_(54423828737).jpg"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-01",
+      "hash": "a3b1a4bb"
+    },
+    "deeper": {
+      "width": 1200,
+      "height": 700,
+      "alt": {
+        "pt-BR": "Um beija-flor violeta pairando de perfil, com as asas erguidas bem acima das costas",
+        "en": "A violet sabrewing hovering side-on, its wings raised high above its back"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Charles J. Sharp",
+        "platform": "Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Violet_sabrewing_(Campylopterus_hemileucurus_mellitus)_male_in_flight.jpg"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-01",
+      "hash": "6c4aebdf"
+    },
+    "review": {
+      "width": 1000,
+      "height": 562,
+      "alt": {
+        "pt-BR": "Um beija-flor-de-fronte-violeta pousado num galho fino, com as penas verdes brilhando",
+        "en": "A violet-capped woodnymph perched on a thin branch, its green feathers shining"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "RafaelMenegucci",
+        "platform": "Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fronte_violeta.jpg"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-01",
+      "hash": "50705c90"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "Um beija-flor parado no ar diante de uma flor, com o caminho da ponta da asa em forma de oito, e dois zooms da asa: na batida para baixo uma seta grande de sustentação, na batida para cima, com a asa virada, uma seta menor.",
+        "en": "A hummingbird hovering at a flower, with its wingtip tracing a figure eight, and two zooms of the wing: a big lift arrow on the down-stroke, and a smaller one on the up-stroke, with the wing turned over."
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-11-24"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-11-24",
+      "hash": "2d9c47aa"
+    }
+  }
+}

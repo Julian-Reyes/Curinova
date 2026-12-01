@@ -1,0 +1,108 @@
+{
+  "id": "concept_mechanical_clocks",
+  "topicId": "history",
+  "clusterId": "cluster_medieval_inventions",
+  "clusterOrder": 3,
+  "tags": ["middle-ages", "inventions", "clocks", "time"],
+  "difficulty": "beginner",
+  "related": [
+    {
+      "conceptId": "concept_arabic_numerals",
+      "type": "next",
+      "reason": {
+        "pt-BR": "Outra mudança que veio para ficar: os algarismos que usamos para contar.",
+        "en": "Another change that stuck: the digits we count with."
+      }
+    },
+    {
+      "conceptId": "concept_day_lengthening",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Até os relógios atômicos, a rotação da Terra era o melhor relógio que havia, e ela está ficando mais lenta.",
+        "en": "Until atomic clocks, the Earth’s spin was the best clock around, and it is slowing down."
+      }
+    },
+    {
+      "conceptId": "concept_stopped_clock_illusion",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Os relógios dividem o tempo em partes iguais, mas o seu cérebro nem sempre sente assim.",
+        "en": "Clocks split time into equal parts, but your brain doesn’t always feel it that way."
+      }
+    }
+  ],
+  "variants": ["pt-BR", "en"],
+  "media": {
+    "discover": {
+      "width": 1024,
+      "height": 1820,
+      "alt": {
+        "pt-BR": "Engrenagens de ferro do relógio medieval da catedral de Salisbury, de cerca de 1386, um mecanismo sem mostrador",
+        "en": "Iron gears of the medieval clock in Salisbury Cathedral, from about 1386, a mechanism with no dial"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Rwendland",
+        "platform": "Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Salisbury_Cathedral,_medieval_clock.JPG"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-11-18",
+      "hash": "f12436bd"
+    },
+    "deeper": {
+      "width": 1200,
+      "height": 700,
+      "alt": {
+        "pt-BR": "Mostrador astronômico pintado do relógio medieval da catedral de Wells",
+        "en": "The painted astronomical dial of the medieval clock in Wells Cathedral"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "DeFacto",
+        "platform": "Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wells_clock.jpg"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-11-18",
+      "hash": "c7666cca"
+    },
+    "review": {
+      "width": 1000,
+      "height": 562,
+      "alt": {
+        "pt-BR": "Campanário de pedra acima dos telhados de uma cidade italiana, com montanhas ao fundo",
+        "en": "A stone bell tower above the rooftops of an Italian town, with mountains behind"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "jonathan emili",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/tower-of-church-in-palazzo-ducale-in-urbino-italy-12160108/"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-11-18",
+      "hash": "f7ae9c89"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "Corte de uma torre de igreja medieval: um peso desce preso a uma corda enrolada num tambor, que gira uma roda dentada controlada por uma barra que balança, e um martelo toca o sino; um zoom mostra o mecanismo, e na praça as pessoas olham para cima.",
+        "en": "Cutaway of a medieval church tower: a weight falls on a rope wound round a drum, which turns a toothed wheel held back by a swinging bar, and a hammer strikes the bell; a zoom shows the mechanism, and people in the square look up."
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-11-24"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-11-24",
+      "hash": "2111af7e"
+    }
+  }
+}

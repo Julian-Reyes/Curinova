@@ -1,7 +1,6 @@
 import {
   lessonImageUrl,
   MEDIA_SLOTS,
-  type Concept,
   type ImageOrigin,
   type Locale,
   type MediaSlot,
@@ -11,10 +10,12 @@ import { Link } from 'react-router';
 import { QuizRunner } from '../../components/QuizRunner';
 import { LessonCard } from '../../features/feed/LessonCard';
 import {
+  candidateUrl,
   fetchLesson,
   fetchQueue,
   postAction,
   type ActionResult,
+  type CandidateView,
   type ClaimLocation,
   type LessonEdit,
   type LessonLocaleView,
@@ -106,9 +107,13 @@ export function LessonScreen({
   const focus = focusList[Math.min(focusIndex, focusList.length - 1)];
   const readOnly = (view?.blockers.length ?? 0) > 0;
 
+  // Keyed on the focused item's id, not the object: every reload after an action rebuilds
+  // focusList, and scrolling on that would jump back to the focus (often the top) after
+  // each approval made with the mouse (founder, 2026-11-26).
+  const focusKey = focus ? focusId(focus) : null;
   useEffect(() => {
-    if (focus) document.getElementById(focusId(focus))?.scrollIntoView({ block: 'nearest' });
-  }, [focus]);
+    if (focusKey) document.getElementById(focusKey)?.scrollIntoView({ block: 'nearest' });
+  }, [focusKey]);
 
   const run = useCallback(
     async (action: ReviewActionInput) => {
@@ -309,12 +314,20 @@ export function LessonScreen({
               busy={busy}
               editing={editing === locale}
               onFocus={setFocus}
-              onApprove={approve}
+              onApprove={(f) => {
+                // A mouse approval moves the keyboard focus there too, so `a`/`j` carry on
+                // from the claim just approved instead of the top of the page.
+                setFocus(f);
+                approve(f);
+              }}
               onApproveAll={() => {
                 void run({ type: 'approve-claims', key: view.key, locale });
               }}
               onCheckImages={() => {
                 void run({ type: 'check-images', key: view.key });
+              }}
+              onUseCandidate={(file) => {
+                void run({ type: 'use-candidate', key: view.key, file });
               }}
               onEdit={() => {
                 setEditing(locale);
@@ -427,6 +440,7 @@ function LocaleColumn({
   onApprove,
   onApproveAll,
   onCheckImages,
+  onUseCandidate,
   onEdit,
   onCancelEdit,
   onSave,
@@ -443,6 +457,7 @@ function LocaleColumn({
   onApprove: (f: Focus) => void;
   onApproveAll: () => void;
   onCheckImages: () => void;
+  onUseCandidate: (file: string) => void;
   onEdit: () => void;
   onCancelEdit: () => void;
   onSave: (edit: LessonEdit) => Promise<void>;
@@ -552,7 +567,13 @@ function LocaleColumn({
           </LessonPreview>
 
           <h3 className={H3}>Images</h3>
-          <ImagesPanel concept={view.concept} locale={locale} busy={busy} onCheck={onCheckImages} />
+          <ImagesPanel
+            view={view}
+            locale={locale}
+            busy={busy}
+            onCheck={onCheckImages}
+            onUse={onUseCandidate}
+          />
 
           <h3 className={H3}>Text and claims</h3>
           <LessonText lv={lv} focus={focus} onFocus={onFocus} />
@@ -842,16 +863,19 @@ function originText(o: ImageOrigin): string {
 
 /** Every image slot of the lesson, with its alt text and credit, so each can be checked here. */
 function ImagesPanel({
-  concept,
+  view,
   locale,
   busy,
   onCheck,
+  onUse,
 }: {
-  concept: Concept;
+  view: LessonView;
   locale: Locale;
   busy: boolean;
   onCheck: () => void;
+  onUse: (file: string) => void;
 }) {
+  const concept = view.concept;
   const unchecked = MEDIA_SLOTS.filter((s) => concept.media?.[s]?.accuracyReviewedBy === null);
   return (
     <>
@@ -872,6 +896,11 @@ function ImagesPanel({
           Images checked{unchecked.length > 0 ? ` (${String(unchecked.length)})` : ''}
         </button>
       </div>
+      {view.candidatesError && (
+        <p className="mb-2 rounded-xl bg-danger-soft px-3 py-2 text-xs" role="alert">
+          Couldn&apos;t read the other picture options: {view.candidatesError}
+        </p>
+      )}
       <div className="mb-6 grid grid-cols-[2fr_3fr] gap-3">
         {MEDIA_SLOTS.map((slot) => {
           const image = concept.media?.[slot];
@@ -914,11 +943,107 @@ function ImagesPanel({
                   No image: the app shows the lesson&apos;s diagram or the topic icon here.
                 </p>
               )}
+              <CandidateStrip
+                lessonKey={view.key}
+                slot={slot}
+                candidates={view.candidates[slot] ?? []}
+                locale={locale}
+                busy={busy}
+                onUse={onUse}
+              />
             </figure>
           );
         })}
       </div>
     </>
+  );
+}
+
+const SLOT_ASPECT: Record<MediaSlot, string> = {
+  discover: 'aspect-[9/16]',
+  deeper: 'aspect-[12/7]',
+  review: 'aspect-[16/9]',
+  diagram: 'aspect-[2/1]',
+};
+
+/** The Discover card's bottom shade (.stage-shade), so a candidate reads as it will on the card. */
+const CARD_SHADE =
+  'linear-gradient(to bottom, rgb(0 0 0 / 0.5) 0%, rgb(0 0 0 / 0) 15%), linear-gradient(to top, rgb(0 0 0 / 0.94) 0%, rgb(0 0 0 / 0.82) 28%, rgb(0 0 0 / 0.4) 48%, rgb(0 0 0 / 0) 64%)';
+
+/**
+ * The curator's other pictures for a slot (D32), cropped as the app crops them. "Use this
+ * one" swaps the slot's picture, credit and alt text; the one in use is marked.
+ */
+function CandidateStrip({
+  lessonKey,
+  slot,
+  candidates,
+  locale,
+  busy,
+  onUse,
+}: {
+  lessonKey: string;
+  slot: MediaSlot;
+  candidates: CandidateView[];
+  locale: Locale;
+  busy: boolean;
+  onUse: (file: string) => void;
+}) {
+  if (candidates.length === 0) return null;
+  return (
+    <details className="mt-1" open>
+      <summary className="cursor-pointer text-xs font-semibold">
+        Picture options ({candidates.length})
+      </summary>
+      <ul
+        className={`mt-2 grid gap-2 ${slot === 'discover' ? 'grid-cols-[repeat(auto-fill,minmax(5rem,1fr))]' : 'grid-cols-[repeat(auto-fill,minmax(7.5rem,1fr))]'}`}
+        aria-label={`${SLOT_LABEL[slot]} options`}
+      >
+        {candidates.map((c) => (
+          <li
+            key={c.file}
+            className={`flex flex-col gap-1 rounded-xl border p-1.5 ${c.inUse ? 'border-primary ring-2 ring-primary' : 'border-line'}`}
+          >
+            <div className={`relative overflow-hidden rounded-lg bg-sunken ${SLOT_ASPECT[slot]}`}>
+              <img
+                src={candidateUrl(lessonKey, c.file)}
+                alt={c.alt[locale] ?? ''}
+                loading="lazy"
+                className="absolute inset-0 h-full w-full object-cover"
+              />
+              {slot === 'discover' && (
+                <div
+                  aria-hidden="true"
+                  className="absolute inset-0"
+                  style={{ background: CARD_SHADE }}
+                />
+              )}
+            </div>
+            <p className="line-clamp-3 text-[11px] leading-snug break-words text-muted">
+              {c.origin.kind === 'licensed' ? (
+                <a href={c.origin.sourceUrl} target="_blank" rel="noreferrer" className="underline">
+                  {originText(c.origin)}
+                </a>
+              ) : (
+                originText(c.origin)
+              )}
+              {c.note && <> · {c.note}</>}
+            </p>
+            <button
+              type="button"
+              className={`${c.inUse ? BTN : BTN_PRIMARY} w-full px-1! py-1! text-[11px]! leading-tight`}
+              disabled={busy || c.inUse}
+              title={c.alt[locale]}
+              onClick={() => {
+                onUse(c.file);
+              }}
+            >
+              {c.inUse ? 'In use' : 'Use this one'}
+            </button>
+          </li>
+        ))}
+      </ul>
+    </details>
   );
 }
 

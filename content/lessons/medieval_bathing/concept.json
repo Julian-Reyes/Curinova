@@ -1,0 +1,108 @@
+{
+  "id": "concept_medieval_bathing",
+  "topicId": "history",
+  "clusterId": "cluster_middle_ages_myths",
+  "clusterOrder": 4,
+  "tags": ["middle-ages", "myths", "hygiene", "daily-life"],
+  "difficulty": "beginner",
+  "related": [
+    {
+      "conceptId": "concept_armour_weight",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Outro mito que faz os medievais parecerem mais desajeitados do que eram.",
+        "en": "Another myth that makes medieval people seem clumsier than they were."
+      }
+    },
+    {
+      "conceptId": "concept_medieval_life_expectancy",
+      "type": "next",
+      "reason": {
+        "pt-BR": "Limpos, sim. Mas morriam todos aos 30?",
+        "en": "Clean, yes. But did they all die at 30?"
+      }
+    },
+    {
+      "conceptId": "concept_black_death_wages",
+      "type": "related",
+      "reason": {
+        "pt-BR": "A Peste Negra aparece entre as possíveis razões do fim dos banhos.",
+        "en": "The Black Death is among the possible reasons the baths closed."
+      }
+    }
+  ],
+  "variants": ["pt-BR", "en"],
+  "media": {
+    "discover": {
+      "width": 1024,
+      "height": 1820,
+      "alt": {
+        "pt-BR": "Xilogravura de Albrecht Dürer, de cerca de 1496, com homens conversando, bebendo e tocando música numa casa de banhos ao ar livre",
+        "en": "Woodcut by Albrecht Dürer, about 1496, of men talking, drinking and playing music in an open-air bathhouse"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Albrecht Dürer",
+        "platform": "Wikimedia Commons",
+        "license": "CC0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer,_Bath_House,_c._1496-1497,_NGA_49056.jpg"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-11-18",
+      "hash": "a7689d51"
+    },
+    "deeper": {
+      "width": 1200,
+      "height": 700,
+      "alt": {
+        "pt-BR": "Iluminura do Códice Manesse, de cerca de 1310: um cavaleiro numa banheira de madeira, servido por mulheres, com um caldeirão de água esquentando no fogo",
+        "en": "Illumination from the Codex Manesse, about 1310: a knight in a wooden tub, attended by women, with a cauldron of water heating over a fire"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Master of the Codex Manesse (Additional Painter I)",
+        "platform": "Wikimedia Commons",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Codex_Manesse_046v_Jakob_von_Warte.jpg"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-01",
+      "hash": "beb26ea2"
+    },
+    "review": {
+      "width": 1000,
+      "height": 562,
+      "alt": {
+        "pt-BR": "Rua de pedra com casas antigas de enxaimel em Goslar, na Alemanha",
+        "en": "Cobbled street of old half-timbered houses in Goslar, Germany"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Alyona Nagel",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/historic-timber-framed-architecture-in-goslar-germany-38529828/"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-11-18",
+      "hash": "c4cf423a"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "Corte de uma casa de banho medieval: pessoas em tinas de madeira, uma atendente despejando água quente, um caldeirão no fogo e, ao lado, uma padaria cujo forno aquece a água; na rua, um pregoeiro toca o sino.",
+        "en": "Cutaway of a medieval bathhouse: people in wooden tubs, an attendant pouring hot water, a cauldron over a fire and, next door, a bakery whose oven heats the water; in the street, a crier rings a bell."
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-11-24"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-11-24",
+      "hash": "9a457af6"
+    }
+  }
+}

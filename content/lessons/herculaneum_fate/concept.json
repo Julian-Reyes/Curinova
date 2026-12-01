@@ -1,0 +1,108 @@
+{
+  "id": "concept_herculaneum_fate",
+  "topicId": "history",
+  "clusterId": "cluster_pompeii",
+  "clusterOrder": 5,
+  "tags": ["herculaneum", "vesuvius", "ancient-rome", "archaeology"],
+  "difficulty": "beginner",
+  "related": [
+    {
+      "conceptId": "concept_pompeii_body_casts",
+      "type": "contrast",
+      "reason": {
+        "pt-BR": "Em Pompeia ficaram ocos nas cinzas; em Herculano, os ossos.",
+        "en": "Pompeii left hollows in the ash; Herculaneum left bones."
+      }
+    },
+    {
+      "conceptId": "concept_herculaneum_scrolls_ai",
+      "type": "next",
+      "reason": {
+        "pt-BR": "Os papiros carbonizados da cidade agora estão sendo lidos sem abrir.",
+        "en": "The town’s carbonised scrolls are now being read without being opened."
+      }
+    },
+    {
+      "conceptId": "concept_vesuvius_eruption_79",
+      "type": "background",
+      "reason": {
+        "pt-BR": "Como foi a erupção que soterrou as duas cidades.",
+        "en": "How the eruption that buried both towns unfolded."
+      }
+    }
+  ],
+  "variants": ["pt-BR", "en"],
+  "media": {
+    "discover": {
+      "width": 1024,
+      "height": 1821,
+      "alt": {
+        "pt-BR": "As casas escavadas de Herculano no fundo de um buraco profundo, com árvores no nível do chão atual, lá no alto",
+        "en": "The excavated houses of Herculaneum at the bottom of a deep pit, with trees at the modern ground level high above"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Norbert Nagel",
+        "platform": "Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Herculaneum_-_Ercolano_-_Campania_-_Italy_-_July_9th_2013_-_28.jpg"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-11-26",
+      "hash": "861da768"
+    },
+    "deeper": {
+      "width": 1200,
+      "height": 700,
+      "alt": {
+        "pt-BR": "Venezianas de madeira carbonizada de Herculano, ainda no lugar numa parede",
+        "en": "Carbonised wooden window shutters from Herculaneum, still in place in a wall"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Jebulon",
+        "platform": "Wikimedia Commons",
+        "license": "CC0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ancient_roman_burnt_window_shutters_Herculaneum.jpg"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-11-26",
+      "hash": "47cc87e4"
+    },
+    "review": {
+      "width": 1000,
+      "height": 562,
+      "alt": {
+        "pt-BR": "Uma rua ensolarada de Herculano ao lado da Casa do Grande Portal, com suas colunas de tijolo",
+        "en": "A sunny street in Herculaneum beside the House of the Great Portal, with its brick columns"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Bernard Gagnon",
+        "platform": "Wikimedia Commons",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Casa_del_Gran_Portale_(Herculaneum)_01.jpg"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-11-26",
+      "hash": "1f93efef"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "Corte do terreno com o Vesúvio ao fundo: Pompeia coberta por uma camada fina de pedra-pomes cinza, e Herculano, à beira-mar, enterrada sob uma camada de lama vulcânica marrom muito mais funda, com arcos na antiga praia e um zoom em móveis de madeira carbonizados que mantiveram a forma.",
+        "en": "Cross-section of the ground with Vesuvius behind: Pompeii under a thin layer of grey pumice, and seaside Herculaneum buried under a much deeper layer of brown volcanic mud, with arches on the old beach and a zoom on charred wooden furniture that kept its shape."
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-11-24"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-11-24",
+      "hash": "9e8018cf"
+    }
+  }
+}

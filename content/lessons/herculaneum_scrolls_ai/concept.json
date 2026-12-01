@@ -1,0 +1,108 @@
+{
+  "id": "concept_herculaneum_scrolls_ai",
+  "topicId": "history",
+  "clusterId": "cluster_pompeii",
+  "clusterOrder": 6,
+  "tags": ["herculaneum", "papyrus", "machine-learning", "archaeology"],
+  "difficulty": "beginner",
+  "related": [
+    {
+      "conceptId": "concept_herculaneum_fate",
+      "type": "background",
+      "reason": {
+        "pt-BR": "Como a erupção carbonizou a biblioteca da Vila dos Papiros.",
+        "en": "How the eruption carbonised the library of the Villa of the Papyri."
+      }
+    },
+    {
+      "conceptId": "concept_pompeii_in_brazil",
+      "type": "next",
+      "reason": {
+        "pt-BR": "Objetos das cidades do Vesúvio também atravessaram o Atlântico.",
+        "en": "Objects from the Vesuvius towns also crossed the Atlantic."
+      }
+    },
+    {
+      "conceptId": "concept_pompeii_body_casts",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Outro caso em que uma tecnologia nova mudou o que se sabia sobre a cidade.",
+        "en": "Another case where new technology changed what we knew about the town."
+      }
+    }
+  ],
+  "variants": ["pt-BR", "en"],
+  "media": {
+    "discover": {
+      "width": 1024,
+      "height": 1820,
+      "alt": {
+        "pt-BR": "Um rolo de papiro carbonizado de Herculano, preto e enrugado como um pedaço de carvão",
+        "en": "A carbonised papyrus scroll from Herculaneum, black and wrinkled like a lump of charcoal"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Sara Stabile, Francesca Palermo, Inna Bukreeva and others",
+        "platform": "Wikimedia Commons",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Herculaneum_papyri.jpg"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-11-26",
+      "hash": "dd79b641"
+    },
+    "deeper": {
+      "width": 1200,
+      "height": 700,
+      "alt": {
+        "pt-BR": "O jardim da Getty Villa, na Califórnia, uma cópia moderna da Vila dos Papiros, com seu longo espelho d’água e a colunata",
+        "en": "The garden of the Getty Villa in California, a modern copy of the Villa of the Papyri, with its long pool and colonnade"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Dale Cruse",
+        "platform": "Wikimedia Commons",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Getty_Villa_-_Outer_Peristyle_Garden_-_Pacific_Palisades.jpg"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-11-26",
+      "hash": "731e928c"
+    },
+    "review": {
+      "width": 1000,
+      "height": 562,
+      "alt": {
+        "pt-BR": "Detalhe de um capitel coríntio esculpido de Pompeia, com folhas de acanto e volutas",
+        "en": "Close-up of a carved Corinthian capital from Pompeii, with acanthus leaves and curling volutes"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Commonists",
+        "platform": "Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Corinthian_capital_in_Pompeii.jpg"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-11-26",
+      "hash": "a9f55b35"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "Quatro passos: um rolo de papiro carbonizado, o rolo sendo escaneado por um feixe de raios X, um modelo 3D em espiral das camadas na tela e uma camada desenrolada virtualmente, onde um programa destaca traços de tinta em laranja, ao lado de uma estudante no laptop.",
+        "en": "Four steps: a carbonised papyrus scroll, the scroll being scanned by an X-ray beam, a 3D spiral model of its layers on screen and one layer virtually unrolled, where a program highlights ink strokes in orange, beside a student at a laptop."
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-11-24"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-11-24",
+      "hash": "76d32c69"
+    }
+  }
+}

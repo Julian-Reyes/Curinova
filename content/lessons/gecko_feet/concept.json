@@ -1,0 +1,100 @@
+{
+  "id": "concept_gecko_feet",
+  "topicId": "nature",
+  "clusterId": "cluster_animal_superpowers",
+  "clusterOrder": 1,
+  "tags": ["gecko", "reptile", "adhesion", "biomimicry"],
+  "difficulty": "beginner",
+  "related": [
+    {
+      "conceptId": "concept_octopus_colour",
+      "type": "next",
+      "reason": {
+        "pt-BR": "Outro superpoder que parece mágica: trocar de cor num instante.",
+        "en": "Another superpower that looks like magic: changing colour in an instant."
+      }
+    },
+    {
+      "conceptId": "concept_giant_water_lily",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Outra estrutura da natureza que deu ideias a engenheiros.",
+        "en": "Another natural structure that gave engineers ideas."
+      }
+    }
+  ],
+  "variants": ["pt-BR", "en"],
+  "media": {
+    "discover": {
+      "width": 1024,
+      "height": 1820,
+      "alt": {
+        "pt-BR": "Uma lagartixa-diurna verde espiando pela borda de uma folha iluminada por trás, com a sombra dos dedos aparecendo através da folha",
+        "en": "A green day gecko peeking over the edge of a backlit leaf, the shadows of its toes showing through the leaf"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Brocken Inaglory",
+        "platform": "Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gold_dust_day_gecko.JPG"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-01",
+      "hash": "ee826a93"
+    },
+    "deeper": {
+      "width": 1200,
+      "height": 700,
+      "alt": {
+        "pt-BR": "Close da sola do pé de uma lagartixa, com cada dedo largo atravessado por fileiras de dobras finas",
+        "en": "Close-up of the underside of a gecko's foot, each wide toe crossed by rows of fine ridges"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "FurryScaly",
+        "platform": "Wikimedia Commons",
+        "license": "CC BY-SA 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lamellae.jpg"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-01",
+      "hash": "1b85e1fe"
+    },
+    "review": {
+      "width": 1000,
+      "height": 562,
+      "alt": {
+        "pt-BR": "Uma lagartixa-diurna-gigante, verde-viva, descansando num tronco ao sol em Madagascar",
+        "en": "A bright green giant day gecko resting on a log in the sun in Madagascar"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Diego Delso",
+        "platform": "Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gecko_diurno_grande_de_Madagascar_(Phelsuma_grandis),_Nosy_Komba,_Madagascar,_2025-09-12,_DD_30.jpg"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-01",
+      "hash": "c4fb18e1"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "Uma lagartixa vista de baixo, andando no teto; um zoom na ponta de um dedo mostra um tapete denso de cerdas minúsculas, e outro mostra uma cerda se abrindo em muitas espátulas achatadas encostadas na superfície, presas por uma atração fraca entre moléculas.",
+        "en": "A gecko seen from below as it walks across a ceiling; a zoom on one toe tip shows a dense carpet of tiny setae, and a second zoom shows one seta splitting into many flat spatulae pressed against the surface, held by a weak pull between molecules."
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-11-24"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-11-24",
+      "hash": "4dbf9b8f"
+    }
+  }
+}

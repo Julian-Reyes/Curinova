@@ -147,6 +147,35 @@ const lesson: LessonView = {
   notes: [],
   errors: [],
   blockers: [],
+  candidates: {
+    review: [
+      {
+        file: 'review-1.jpg',
+        alt: { 'pt-BR': 'A Lua cheia', en: 'The full Moon' },
+        origin: {
+          kind: 'licensed',
+          creator: 'Jane Doe',
+          platform: 'Wikimedia Commons',
+          license: 'CC BY 4.0',
+          sourceUrl: 'https://commons.wikimedia.org/wiki/File:Moon.jpg',
+        },
+        inUse: true,
+      },
+      {
+        file: 'review-2.jpg',
+        alt: { 'pt-BR': 'A Lua crescente', en: 'The crescent Moon' },
+        origin: {
+          kind: 'licensed',
+          creator: 'John Roe',
+          license: 'CC0',
+          sourceUrl: 'https://commons.wikimedia.org/wiki/File:Crescent.jpg',
+        },
+        note: 'cropped to the slot',
+        inUse: false,
+      },
+    ],
+  },
+  candidatesError: null,
 };
 
 const queue: Queue = {
@@ -159,14 +188,19 @@ const queue: Queue = {
 };
 
 let actions: ReviewAction[];
+let lessonFetches: number;
+let scroll: ReturnType<typeof vi.fn<(arg?: boolean | ScrollIntoViewOptions) => void>>;
 
 beforeEach(() => {
   actions = [];
+  lessonFetches = 0;
   // jsdom has no layout, so no scrollIntoView.
-  Element.prototype.scrollIntoView = vi.fn();
+  scroll = vi.fn<(arg?: boolean | ScrollIntoViewOptions) => void>();
+  Element.prototype.scrollIntoView = scroll;
   vi.stubGlobal(
     'fetch',
     vi.fn((url: string, init?: RequestInit) => {
+      if (url.includes('/lesson')) lessonFetches += 1;
       const body = url.includes('/lesson')
         ? lesson
         : url.includes('/queue')
@@ -207,13 +241,14 @@ describe('review lesson screen', () => {
   it('shows every image slot with its alt text and credit, or says the slot is empty', async () => {
     await setup();
     const en = screen.getByRole('region', { name: 'en variant' });
-    expect(within(en).getByRole('img', { name: 'The full Moon' })).toBeTruthy();
+    // The slot's image, then the same picture again as the option in use.
+    expect(within(en).getAllByRole('img', { name: 'The full Moon' })).toHaveLength(2);
     expect(
-      within(en).getByRole('link', { name: /Jane Doe, Wikimedia Commons · CC BY 4.0/ }),
-    ).toBeTruthy();
+      within(en).getAllByRole('link', { name: /Jane Doe, Wikimedia Commons · CC BY 4.0/ }),
+    ).toHaveLength(2);
     expect(within(en).getAllByText(/No image: the app shows/)).toHaveLength(3);
     const pt = screen.getByRole('region', { name: 'pt-BR variant' });
-    expect(within(pt).getByRole('img', { name: 'A Lua cheia' })).toBeTruthy();
+    expect(within(pt).getAllByRole('img', { name: 'A Lua cheia' }).length).toBeGreaterThan(0);
   });
 
   it('"Images checked" marks the lesson\'s unchecked images', async () => {
@@ -225,6 +260,29 @@ describe('review lesson screen', () => {
       expect(actions).toHaveLength(1);
     });
     expect(actions[0]).toMatchObject({ type: 'check-images', key: 'moon' });
+  });
+
+  it('lists the other picture options under a slot and swaps one in', async () => {
+    const { user } = await setup();
+    const en = screen.getByRole('region', { name: 'en variant' });
+    const options = within(en).getByRole('list', { name: 'Quiz and Review (16:9) options' });
+    const items = within(options).getAllByRole('listitem');
+    expect(items).toHaveLength(2);
+    expect(within(items[0] as HTMLElement).getByRole('button', { name: 'In use' })).toHaveProperty(
+      'disabled',
+      true,
+    );
+    const second = items[1] as HTMLElement;
+    expect(within(second).getByRole('img', { name: 'The crescent Moon' }).getAttribute('src')).toBe(
+      '/__review/api/candidate?key=moon&file=review-2.jpg',
+    );
+    expect(within(second).getByText(/John Roe · CC0/)).toBeTruthy();
+    expect(within(second).getByText(/cropped to the slot/)).toBeTruthy();
+    await user.click(within(second).getByRole('button', { name: 'Use this one' }));
+    await waitFor(() => {
+      expect(actions).toHaveLength(1);
+    });
+    expect(actions[0]).toMatchObject({ type: 'use-candidate', key: 'moon', file: 'review-2.jpg' });
   });
 
   it('is keyboard driven: j/k move, a approves the claim or the locale', async () => {
@@ -250,14 +308,40 @@ describe('review lesson screen', () => {
     expect(actions[1]).toMatchObject({ type: 'approve-locale', locale: 'en' });
   });
 
-  it('"Approve all claims" approves every open claim of that locale', async () => {
+  it('stays where it is after an approval made with the mouse', async () => {
     const { user } = await setup();
-    const pt = screen.getByRole('region', { name: 'pt-BR variant' });
-    await user.click(within(pt).getByRole('button', { name: /^Approve all claims/ }));
+    const en = screen.getByRole('region', { name: 'en variant' });
+    const claim = within(en).getByText('c1', { selector: 'button' }).closest('li');
+    if (!claim) throw new Error('no claim card');
+    scroll.mockClear();
+    await user.click(within(claim).getByRole('button', { name: 'Approve' }));
     await waitFor(() => {
       expect(actions).toHaveLength(1);
     });
-    expect(actions[0]).toMatchObject({ type: 'approve-claims', key: 'moon', locale: 'pt-BR' });
+    // The lesson reloads after the action; wait for that second fetch.
+    await waitFor(() => {
+      expect(lessonFetches).toBe(2);
+    });
+    const scrolledTo = scroll.mock.contexts.map((el) => (el as Element).id);
+    expect(scrolledTo).not.toContain('focus-pt-BR-locale');
+    expect(scrolledTo.every((id) => id === 'focus-en-c1')).toBe(true);
+    expect(actions[0]).toMatchObject({ type: 'approve-claim', locale: 'en', claimId: 'c1' });
+  });
+
+  it('"Approve all claims" approves every open claim of that locale', async () => {
+    const { user } = await setup();
+    const en = screen.getByRole('region', { name: 'en variant' });
+    scroll.mockClear();
+    await user.click(within(en).getByRole('button', { name: /^Approve all claims/ }));
+    await waitFor(() => {
+      expect(actions).toHaveLength(1);
+    });
+    expect(actions[0]).toMatchObject({ type: 'approve-claims', key: 'moon', locale: 'en' });
+    // The reload after it must not scroll back to the keyboard focus at the top.
+    await waitFor(() => {
+      expect(lessonFetches).toBe(2);
+    });
+    expect(scroll).not.toHaveBeenCalled();
   });
 
   it('r asks for a required note; n adds a note; ? lists the shortcuts', async () => {

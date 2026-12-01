@@ -250,6 +250,7 @@ Plan: `/Users/apple/.claude/plans/iterative-swinging-rabin.md` (approved). Found
 - **One shared content branch (founder, 2026-10-29).** All trails are drafted and verified on `content/c1-moon`, which branches from the M3 feature branch and stays open until founder review publishes each trail. Pipeline code and docs go to the feature branch, never only to the content branch. (Replaces a same-day plan of one branch per trail.)
 - **Dedupe: local text similarity** (TF-IDF), no embeddings service.
 - **Content loading (D16): split files, loaded by language.** Done in session 1: `pnpm content:build` writes `apps/web/public/content/` (manifest, hashed index, one file per topic and locale, a separate image list); the app loads only the learner's language and fetches the other on a language switch; the service worker checks the manifest online first and caches hashed files. The build runs before every app build and on content changes in dev, replacing the bundled `virtual:lumen-content` module (B2). First visit today: about 29 KB compressed (budget 350 KB; over budget → load topics on demand).
+- **Budget reached, step 1 (founder, 2026-12-01):** at 355 KB the build failed the 350 KB budget. Topic files no longer ship fact-check `claims` (review data, read by `/_review` from the source files; about 70% of each lesson's size): first visit 238 KB pt-BR, 232 KB en. Step 2, approved: load topics on demand (plan to follow).
 - **New dev dependencies (approved):** `@mozilla/readability`, `jsdom`, `robots-parser` in `tools/content-pipeline`.
 
 ### D19 · Trail batch 2 — Founder (2026-10-30)
@@ -355,6 +356,40 @@ Approved plan, built in seven steps (one commit each): (1) starter pack, (2) off
 - **Speed (§15):** size budgets (app code, public pages, starter pack) fail the build; the timing check (LCP, CLS, next card, on a throttled mid-range phone) only reports in CI, because shared CI machines' timings vary. Built (step 5): `apps/web/budgets.ts` checks gzip sizes at the end of every build (all JavaScript 320 KB, any one file 100 KB, stylesheets 25 KB, any public page 15 KB; today 277, 64, 14 and 6 KB). `pnpm perf` (after `pnpm build`) runs the timing check in Chromium with Lighthouse's mobile throttling; locally a miss fails, and the CI job `perf-report` writes the table to the run summary and never blocks a deploy. First run (2026-11-16): public page LCP 0.6 s, app returning visit LCP 0.4 s, next card under 16 ms and layout shift 0.00 all meet their targets; **app first visit LCP is 4.6 s against 2.5 s**. **Diagnosis (2026-11-16), left for later (founder):** the network causes it, not the CPU (4.35 s with only the network slowed, 0.47 s with only the CPU). The welcome screen appears only after about 625 KB arrive in a chain: 215 KB of app JavaScript, two more rounds of route code found only after it runs, then the content list, the index and all six topic files (the app layout waits for the whole library though the welcome screen shows one preview card). Only then, at about 3.6 s, are the fonts (93 KB) and the preview photo (70 KB) requested; the text counts as painted when the fonts arrive (4.46 s) and the photo, the largest element, at 4.6 s. At this connection's speed 625 KB is about 3 s even with no chain, so meeting 2.5 s means the welcome screen must need less, not just load sooner. Possible fixes, none tried: prerender the welcome screen as static HTML; show it before the full library loads; preload the two fonts; a smaller or earlier preview photo. Returning visits (0.4 s) already pass. Until then `pnpm perf` fails locally on this one measure.
 - **README and release checklist (step 6, §20 M5):** `README.md` now describes the app as it is (53 reviewed lessons, six topics, offline, public pages, size budgets, `pnpm perf`). `docs/RELEASE_CHECKLIST.md` checks each §16 P0 release gate against the repository: 5 done and 7 partly done, with what remains by owner (content volume, legal review, the founder's name, email, analytics and real-phone checks, and the accounts milestone's code). It also lists two gaps outside the gates: the first-visit speed miss, and the missing Content Security Policy that GitHub Pages can't send as a header.
 - **Not included:** a guard against old cached app code meeting new content. The recovery from D26 already reloads into the new version.
+
+### D29 · Trail batch 3 — Founder (2026-11-13)
+
+The founder approved six trails in chat, 36 lessons (37 if Pompeii's optional Brazil lesson holds up): Myths about the Middle Ages, Medieval inventions we still use, Rome: what lasted, Pompeii: a city frozen in time, Animal superpowers, Why your body does weird things. Outlines, lesson keys, order and source requirements: [`docs/content/TRAILS_BATCH_3.md`](content/TRAILS_BATCH_3.md). Writer sessions skip WRITER.md §1 for these trails.
+
+- **Why these:** History felt too Brazil-heavy (founder, 2026-11-04), and Nature & Animals and Human Body & Biology each had one trail.
+- **Founder edits to the outlines:** the vomitorium lesson is dropped (Rome has five lessons); the Black Death lesson is titled "Why did wages soar after the Black Death?"; Animal superpowers swaps the cat-righting lesson for hummingbird hovering and the "immortal" jellyfish (seven lessons). Agent choices inside the approval, open to change: "Did medieval people die at 30?" replaces the "Dark Ages" lesson, which would repeat the inventions trail's point, and Pompeii's Brazil lesson is kept only if the sources hold up.
+- **Discover card text is written with the lessons**, unlike batch 2 (D19). Pictures come later.
+- **Branch `content/batch-3`** from `main`, replacing the retired shared branch `content/c1-moon`. Writer and verifier are separate sessions per trail, as in D18.
+
+### D30 · Verified lessons are reviewable on any machine — Founder (2026-11-19)
+
+Once the writer and verifier sessions are done, a lesson is ready for founder review; what is left after that is mainly its pictures. Source snapshots (page text, never committed, D18) are working files for writing and verifying, so a missing snapshot no longer blocks review of a claim the verifier marked **supported**: check-drafts reports it as a warning. Claims that are pending, partial or unsupported still need the snapshot, and an excerpt that is present but doesn't match its snapshot is still an error.
+
+- **Why:** batch 3 was written and verified on another machine, so on the founder's laptop all 36 lessons showed "check-drafts errors" and could not be reviewed. 54 of the missing pages block automated fetching (403 or bot checks).
+- **Accepted gap:** an excerpt edited after verification is not re-matched on a machine without the snapshot. The review panel shows the quote and source link, without the surrounding passage.
+- Replaces D18's "re-verification needs the authoring machine" for review. A recorded "checked" mark per excerpt was considered and not built.
+
+### D31 · Batch 3 diagrams: a less realistic style, one ChatGPT chat — Founder (2026-11-24)
+
+Batch 3's "How it works" pictures use the D23 diagram slot and process, with two changes.
+
+- **Style between realistic and cartoon:** clean textbook illustration with outlines and soft shading, instead of batch 2's realistic museum-infographic look. The founder approved it on the hiccups sample. The style line is in `docs/content/HOW_IT_WORKS_PROMPTS.md` under "Batch 3".
+- **One ChatGPT chat** for all batch 3 diagrams and their fixes, instead of a fresh chat per prompt.
+- **Deviation (same day):** two chats in a row stopped answering after about 8 to 10 images (prompts sent, no reply, even after a reload or a nudge), so from `arabic_numerals` on each lesson got its own fresh chat, with its fixes sent there. The style line did not change. Recorded for the founder to confirm.
+
+### D32 · Picture options in `/_review` — Founder (2026-11-26)
+
+The founder asked for more picture options on a lesson's review page, in case they don't like the first pick. Each image slot in `/_review` can now list **Picture options**: the curator's candidates, cropped to the slot's shape (Discover with the card's shade), each with its credit and a **Use this one** button. Using one processes it exactly like `pnpm media:add`, writes its credit and alt text to the lesson, marks it unchecked, and logs the swap. The one in use is marked, so going back is one click.
+
+- **Where candidates live:** `.media-candidates/<lesson>/candidates.json` plus `<slot>-<n>.jpg|png|webp`, git-ignored. They are full-size third-party originals, already cropped to the slot, so they never enter the repository; only the processed WebP of the one in use does. Each entry has its own `origin` and alt text in both languages, so nothing is left to fill in. The format is checked (`tools/content-pipeline/src/media/candidates.ts`); a broken file shows its reason on the page instead of hiding the options.
+- **Shared processing:** the resize and WebP code moved from `media/add.ts` to `media/process.ts`, so `media:add` and **Use this one** make identical files.
+- **Exception to D20:** the review tool now also reads `.media-candidates/` and writes the chosen picture's WebP to `apps/web/public/media/`. Everything else it writes is still under `content/`.
+- **Same change, founder request:** approving with the mouse no longer scrolls the page back to the top. The scroll-to-focus effect now runs only when the focused item changes, not on every reload after an action, and a mouse approval moves the keyboard focus to that claim.
 
 ### P6 measurements (M2, 2026-10-25, before D11)
 

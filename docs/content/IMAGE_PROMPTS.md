@@ -9,6 +9,7 @@ ChatGPT prompts for every lesson picture slot, for the founder to generate, pick
 3. Name the file `<lesson>_<slot>.png` (e.g. `tides_discover.png`) and put it in one folder. If the subject would sit behind the Discover title, name it `tides_discover-up20.png` to shift it up 20%.
 4. Check the **accuracy notes** before keeping an image. AI pictures get no visible credit, but they still have to be correct.
 5. Run `pnpm media:add <folder>`, then fill in alt text (pt-BR and en) and the origin: `{ "kind": "generated", "tool": "ChatGPT (Plus)", "createdBy": "Founder", "createdAt": "<date>" }`.
+6. **Picture options (D32):** to leave the founder alternatives, put each one, already cropped to its slot, in `.media-candidates/<lesson>/` as `<slot>-<n>.jpg` (Git ignores the folder) and list it in `.media-candidates/<lesson>/candidates.json`: `{ "lesson": "<lesson>", "slots": { "<slot>": [{ "file": "<slot>-1.jpg", "alt": { "pt-BR": "…", "en": "…" }, "origin": { … }, "note": "optional" }] } }`. They appear under the slot in `/_review` with **Use this one**. Your first pick goes in as usual and also as option 1, so the founder can switch back to it.
 
 **Slots:** _Discover_ is the full-screen card (9:16, with white title text over the bottom). _Deeper_ is the Go Deeper hero (cropped to 12:7). _Review_ is the image above a quiz question (cropped to 16:9) and **must not give the answer away**. The image now also shows on the quiz after each lesson.
 
