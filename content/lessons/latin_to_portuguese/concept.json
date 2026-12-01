@@ -2,10 +2,18 @@
   "id": "concept_latin_to_portuguese",
   "topicId": "history",
   "clusterId": "cluster_rome_what_lasted",
-  "clusterOrder": 3,
+  "clusterOrder": 5,
   "tags": ["ancient-rome", "portuguese-language", "latin", "linguistics", "brazil"],
   "difficulty": "intermediate",
   "related": [
+    {
+      "conceptId": "concept_when_rome_fell",
+      "type": "background",
+      "reason": {
+        "pt-BR": "Com o fim do império no Ocidente, o latim falado se partiu de vez em línguas novas.",
+        "en": "With the end of the empire in the West, spoken Latin split for good into new languages."
+      }
+    },
     {
       "conceptId": "concept_tupi_words",
       "type": "related",

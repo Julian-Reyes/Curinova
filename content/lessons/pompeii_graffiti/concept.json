@@ -1,0 +1,100 @@
+{
+  "id": "concept_pompeii_graffiti",
+  "topicId": "history",
+  "clusterId": "cluster_pompeii",
+  "clusterOrder": 3,
+  "tags": ["pompeii", "graffiti", "ancient-rome", "writing"],
+  "difficulty": "beginner",
+  "related": [
+    {
+      "conceptId": "concept_pompeii_body_casts",
+      "type": "background",
+      "reason": {
+        "pt-BR": "Os moldes mostram como os moradores morreram; as paredes, como viviam.",
+        "en": "The casts show how Pompeii’s people died; the walls show how they lived."
+      }
+    },
+    {
+      "conceptId": "concept_pompeii_street_food",
+      "type": "next",
+      "reason": {
+        "pt-BR": "Do muro para o balcão: outro retrato do dia a dia na cidade.",
+        "en": "From the wall to the counter: another snapshot of daily life in the town."
+      }
+    }
+  ],
+  "variants": ["pt-BR", "en"],
+  "media": {
+    "discover": {
+      "width": 1024,
+      "height": 1821,
+      "alt": {
+        "pt-BR": "Grandes letras vermelhas pintadas de um aviso antigo numa parede rebocada em Pompeia",
+        "en": "Large red painted letters of an ancient notice on a plastered wall in Pompeii"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Diego Delso",
+        "platform": "Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Antigua_ciudad_de_Pompeya,_Italia,_2023-03-27,_DD_224.jpg"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-11-26",
+      "hash": "e6ff3d2d"
+    },
+    "deeper": {
+      "width": 1200,
+      "height": 700,
+      "alt": {
+        "pt-BR": "Um navio a vela riscado no reboco de uma parede em Pompeia",
+        "en": "A sailing ship scratched into the plaster of a wall in Pompeii"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Jebulon",
+        "platform": "Wikimedia Commons",
+        "license": "CC0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Engraved_boat_Pompeii.jpg"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-11-26",
+      "hash": "e5b9f869"
+    },
+    "review": {
+      "width": 1000,
+      "height": 562,
+      "alt": {
+        "pt-BR": "O pátio de uma casa de Pompeia, cercado de colunas vermelhas e brancas em volta de um tanque no jardim",
+        "en": "The courtyard of a Pompeii house, ringed by red and white columns around a garden pool"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Diego Delso",
+        "platform": "Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Antigua_ciudad_de_Pompeya,_Italia,_2023-03-27,_DD_182-184_HDR.jpg"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-11-26",
+      "hash": "f4b137f7"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "Um muro numa rua de Pompeia: um pintor de letreiros pinta um aviso vermelho numa escada, uma mulher risca desenhos no reboco, como um gladiador, um barco e uma caricatura, um menino desenha um gladiador a carvão e dois homens riem do muro.",
+        "en": "A wall on a Pompeii street: a signwriter on a ladder paints a red notice, a woman scratches drawings into the plaster, such as a gladiator, a ship and a caricature, a boy draws a gladiator in charcoal and two men laugh at the wall."
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-11-24"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-11-24",
+      "hash": "8501d3a8"
+    }
+  }
+}

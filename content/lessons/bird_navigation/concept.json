@@ -2,7 +2,7 @@
   "id": "concept_bird_navigation",
   "topicId": "nature",
   "clusterId": "cluster_animal_superpowers",
-  "clusterOrder": 2,
+  "clusterOrder": 4,
   "tags": ["birds", "migration", "navigation", "magnetism", "brazil"],
   "difficulty": "intermediate",
   "related": [
@@ -20,6 +20,14 @@
       "reason": {
         "pt-BR": "Outro sentido que nós não temos: o sonar do boto.",
         "en": "Another sense we lack: the boto’s sonar."
+      }
+    },
+    {
+      "conceptId": "concept_hummingbird_hover",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Outra ave com um superpoder: ficar parada no ar.",
+        "en": "Another bird with a superpower: holding still in mid-air."
       }
     }
   ],

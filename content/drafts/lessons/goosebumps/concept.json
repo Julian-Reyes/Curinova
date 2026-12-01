@@ -33,6 +33,24 @@
   ],
   "variants": ["pt-BR", "en"],
   "media": {
+    "discover": {
+      "width": 1024,
+      "height": 1820,
+      "alt": {
+        "pt-BR": "Close de um braço ao sol, com os pelinhos arrepiados",
+        "en": "Close-up of an arm in sunlight, its fine hairs standing on end"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Pilettes",
+        "platform": "Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Goose_bumps_on_arm_of_female_at_beach.jpg"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-01",
+      "hash": "6de70c47"
+    },
     "deeper": {
       "width": 1200,
       "height": 700,
@@ -49,23 +67,6 @@
       "accuracyReviewedBy": null,
       "addedAt": "2026-11-18",
       "hash": "7a0a1782"
-    },
-    "discover": {
-      "width": 1024,
-      "height": 1820,
-      "alt": {
-        "pt-BR": "Ilustração em close de um antebraço arrepiado, com pequenas elevações na pele e os pelos finos em pé, sob luz azulada",
-        "en": "Illustration of a close-up of a forearm with goosebumps, small bumps on the skin and fine hairs standing up, in bluish light"
-      },
-      "origin": {
-        "kind": "generated",
-        "tool": "ChatGPT (Plus)",
-        "createdBy": "Claude Code, on the founder’s ChatGPT account",
-        "createdAt": "2026-11-18"
-      },
-      "accuracyReviewedBy": null,
-      "addedAt": "2026-11-18",
-      "hash": "a44b1096"
     },
     "review": {
       "width": 1000,

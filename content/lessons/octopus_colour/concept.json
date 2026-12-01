@@ -7,6 +7,14 @@
   "difficulty": "beginner",
   "related": [
     {
+      "conceptId": "concept_hummingbird_hover",
+      "type": "next",
+      "reason": {
+        "pt-BR": "Do disfarce instantâneo ao voo parado: o beija-flor.",
+        "en": "From instant disguise to standing still in mid-air: the hummingbird."
+      }
+    },
+    {
       "conceptId": "concept_boto_echolocation",
       "type": "related",
       "reason": {
