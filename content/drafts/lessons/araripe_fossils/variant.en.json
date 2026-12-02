@@ -1,0 +1,76 @@
+{
+  "id": "lesson_araripe_fossils__en",
+  "conceptId": "concept_araripe_fossils",
+  "locale": "en",
+  "slug": "why-ceara-famous-for-fossils",
+  "title": "Why is Ceará famous for fossils?",
+  "hook": "Araripe rocks kept fine details of ancient life.",
+  "summary": "The Araripe Basin in Ceará preserves varied, detailed fossils, from fish and insects to pterosaurs.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "In southern Ceará, layers of the Araripe Basin preserve a picture of the Cretaceous. In some deposits, animal and plant remains were buried under conditions favorable to preservation. Researchers have found fish, insects, plants, and pterosaurs, sometimes with rare fine details. UNESCO highlights the abundance and quality of these fossils."
+    },
+    {
+      "type": "paragraph",
+      "text": "It is not one giant dinosaur graveyard. Different layers record different environments and times, including an ancient lake. Fish and insects help reconstruct ecosystems, while pterosaur fossils show flying reptiles that were not dinosaurs. The scientific value also explains why recovered specimens and collections need protection and public study."
+    },
+    {
+      "type": "takeaway",
+      "text": "Araripe stands out for the variety and preservation of its fossils."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Many windows into the past"
+    },
+    {
+      "type": "paragraph",
+      "text": "Different layers preserve different groups. Together they reveal more about ancient ecosystems than one animal alone could."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Temporary illustration.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "The Araripe Basin preserves a great diversity of fossils, including fish and insects.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_unesco_org_en_iggp_araripe_unesco_fc7c07",
+          "excerpt": "The site has yielded dozens of fish and plant species, as well as a remarkable diversity of well-preserved insect remains including crickets, wasps, ants, cockroaches, termites, beetles, butterflies, flies, mosquitoes and others."
+        },
+        {
+          "sourceId": "src_centroculturaldocariri_cultura_ce_gov_br_pedras_da0b9b",
+          "excerpt": "São apresentados mais de 400 fósseis de diversos grupos, como insetos, plantas, aracnídeos, crustáceos, moluscos, peixes, tartarugas, sapos, crocodilos, além de exemplares de pterossauros e dinossauros."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_centroculturaldocariri_cultura_ce_gov_br_pedras_da0b9b",
+    "src_unesco_org_en_iggp_araripe_unesco_fc7c07"
+  ],
+  "quizIds": ["q_araripe_fossils_1__en", "q_araripe_fossils_2__en"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_dinosaurs_brazil"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T21:05:24.285Z"
+}

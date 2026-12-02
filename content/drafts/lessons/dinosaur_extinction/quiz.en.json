@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_dinosaur_extinction_1__en",
+    "questionGroupId": "qg_dinosaur_extinction_1",
+    "conceptId": "concept_dinosaur_extinction",
+    "locale": "en",
+    "prompt": "Which event had a central role in this extinction?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Asteroid impact"
+      },
+      {
+        "id": "b",
+        "text": "One snowstorm"
+      },
+      {
+        "id": "c",
+        "text": "An eclipse"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "The evidence points to the impact.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_dinosaur_extinction_2__en",
+    "questionGroupId": "qg_dinosaur_extinction_2",
+    "conceptId": "concept_dinosaur_extinction",
+    "locale": "en",
+    "prompt": "Did every dinosaur disappear?",
+    "options": [
+      {
+        "id": "a",
+        "text": "No, birds survived"
+      },
+      {
+        "id": "b",
+        "text": "Yes, without exception"
+      },
+      {
+        "id": "c",
+        "text": "Only the small ones"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Birds are the surviving lineage.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  }
+]

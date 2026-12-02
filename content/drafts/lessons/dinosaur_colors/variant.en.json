@@ -1,0 +1,76 @@
+{
+  "id": "lesson_dinosaur_colors__en",
+  "conceptId": "concept_dinosaur_colors",
+  "locale": "en",
+  "slug": "dinosaur-colors",
+  "title": "How do we know what colour dinosaurs were?",
+  "hook": "Some fossils retain microscopic clues to pigment.",
+  "summary": "Preserved melanosomes in some feathers or skin reveal certain colors and patterns, but not every dinosaur’s appearance.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "Fossil bones show the shape of a skeleton, not an animal’s color. Rarely, feathers or skin also leave traces. Under a microscope, researchers find melanosomes, structures that held melanin. By comparing their shape and distribution with those in living animals, they can reconstruct some colors and patterns in a few dinosaurs."
+    },
+    {
+      "type": "paragraph",
+      "text": "A Psittacosaurus fossil, for example, helped reveal a darker back and lighter underside. Other research detected melanosomes in sauropod skin, although it could not name an exact color. Many fossils lack suitable soft tissue, and not every color comes from melanin. An illustration can therefore combine direct evidence with artistic choices."
+    },
+    {
+      "type": "takeaway",
+      "text": "Melanosomes offer color clues for some fossils, with important limits."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Clues, not a photograph"
+    },
+    {
+      "type": "paragraph",
+      "text": "Melanosome shapes can suggest pigments, but preservation is rare and not every color leaves the same clue."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Temporary illustration.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Melanosomes preserved in some fossils let researchers infer certain dinosaur colors and patterns.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_nhm_ac_uk_discover_how_to_6e15dd",
+          "excerpt": "Using powerful electron microscopes, scientists have been able to zoom in on impressions in the rock and observe small structures called melanosomes, which store the pigment melanin."
+        },
+        {
+          "sourceId": "src_mscpalaeo_blogs_bristol_ac_uk_2025_449244",
+          "excerpt": "rch by a Bristol MSc in Palaeobiology student shows that sauropod dinosaurs had colour-bearing melanosomes in their skin."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_mscpalaeo_blogs_bristol_ac_uk_2025_449244",
+    "src_nhm_ac_uk_discover_how_to_6e15dd"
+  ],
+  "quizIds": ["q_dinosaur_colors_1__en", "q_dinosaur_colors_2__en"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_dinosaurs_brazil"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T21:05:24.285Z"
+}

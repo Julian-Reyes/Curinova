@@ -1,0 +1,76 @@
+{
+  "id": "lesson_terror_bird__en",
+  "conceptId": "concept_terror_bird",
+  "locale": "en",
+  "slug": "giant-terror-bird",
+  "title": "What was the giant “terror bird”?",
+  "hook": "A group of running birds filled major predator roles.",
+  "summary": "Phorusrhacids were mostly South American flightless carnivorous birds; some neared three meters tall, but many were smaller.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "After non-avian dinosaurs disappeared, South America was home to phorusrhacids, nicknamed “terror birds.” They were ground-dwelling flightless birds with running legs and large beaks. Some species approached three meters tall and ate other animals. Fossils let scientists study their bones and estimate their size."
+    },
+    {
+      "type": "paragraph",
+      "text": "The nickname, however, does not name one giant species. The group also included much smaller birds, some under a meter high. Nor were they “dinosaurs that came back”: as birds, they already belonged to the surviving dinosaur branch. Size and diet varied among species, so a single monster image hides the diversity recorded by fossils."
+    },
+    {
+      "type": "takeaway",
+      "text": "Some terror birds were giants, but the group was diverse."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "A nickname for a family"
+    },
+    {
+      "type": "paragraph",
+      "text": "Phorusrhacids were flightless birds with many species. Heights near three meters describe some of the largest, not all."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Temporary illustration.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Some South American phorusrhacids approached three meters tall, but the group also included small species.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_floridamuseum_ufl_edu_fossilproject_blog_research_791701",
+          "excerpt": "Truth be told, phorusrhacids comprise one of the most characteristic and diverse groups of birds from the South American Cenozoic, including larger species (some almost 3 m tall!), but also much smaller ones."
+        },
+        {
+          "sourceId": "src_datarepository_nhm_at_10_57756_bdxjbr_77deba",
+          "excerpt": "Species of these apex predators could reach a height up to 3 meters! They lived mainly in South America from the early Tertiary (55 million years ago) until the late glacial period."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_datarepository_nhm_at_10_57756_bdxjbr_77deba",
+    "src_floridamuseum_ufl_edu_fossilproject_blog_research_791701"
+  ],
+  "quizIds": ["q_terror_bird_1__en", "q_terror_bird_2__en"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_dinosaurs_brazil"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T21:05:24.285Z"
+}

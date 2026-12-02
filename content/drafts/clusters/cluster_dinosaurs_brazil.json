@@ -1,0 +1,40 @@
+{
+  "id": "cluster_dinosaurs_brazil",
+  "topicId": "nature",
+  "slug": {
+    "pt-BR": "dinossauros-vida-antiga-brasil",
+    "en": "dinosaurs-ancient-life-brazil"
+  },
+  "title": {
+    "pt-BR": "Dinossauros e vida antiga no Brasil",
+    "en": "Dinosaurs and ancient life in Brazil"
+  },
+  "hook": {
+    "pt-BR": "Fósseis brasileiros revelam a origem, a aparência e o legado dos dinossauros.",
+    "en": "Brazilian fossils reveal dinosaur origins, appearance, and legacy."
+  },
+  "conceptIds": [
+    "concept_oldest_dinosaurs_brazil",
+    "concept_dinosaur_colors",
+    "concept_dinosaur_extinction",
+    "concept_birds_are_dinosaurs",
+    "concept_terror_bird",
+    "concept_araripe_fossils"
+  ],
+  "links": [
+    {
+      "clusterId": "cluster_smart_plants",
+      "reason": {
+        "pt-BR": "Compare outra história da vida.",
+        "en": "Compare another story of life."
+      }
+    },
+    {
+      "clusterId": "cluster_amazon_survival",
+      "reason": {
+        "pt-BR": "Continue a explorar a natureza.",
+        "en": "Keep exploring nature."
+      }
+    }
+  ]
+}

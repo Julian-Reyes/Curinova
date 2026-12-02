@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_oldest_dinosaurs_brazil_1__en",
+    "questionGroupId": "qg_oldest_dinosaurs_brazil_1",
+    "conceptId": "concept_oldest_dinosaurs_brazil",
+    "locale": "en",
+    "prompt": "Which Brazilian state has these very old fossils?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Rio Grande do Sul"
+      },
+      {
+        "id": "b",
+        "text": "Amapá"
+      },
+      {
+        "id": "c",
+        "text": "Bahia"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "The Santa Maria Formation is in Rio Grande do Sul.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_oldest_dinosaurs_brazil_2__en",
+    "questionGroupId": "qg_oldest_dinosaurs_brazil_2",
+    "conceptId": "concept_oldest_dinosaurs_brazil",
+    "locale": "en",
+    "prompt": "Does the oldest fossil prove where the first dinosaur evolved?",
+    "options": [
+      {
+        "id": "a",
+        "text": "No, the record is incomplete"
+      },
+      {
+        "id": "b",
+        "text": "Yes, certainly"
+      },
+      {
+        "id": "c",
+        "text": "Only if it is large"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Evolution may predate the fossils we have.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  }
+]

@@ -1,0 +1,76 @@
+{
+  "id": "lesson_oldest_dinosaurs_brazil__pt-BR",
+  "conceptId": "concept_oldest_dinosaurs_brazil",
+  "locale": "pt-BR",
+  "slug": "dinossauros-mais-antigos-brasil",
+  "title": "Alguns dos dinossauros mais antigos eram brasileiros?",
+  "hook": "O sul do Brasil guarda fósseis do começo da história dos dinossauros.",
+  "summary": "Fósseis do Rio Grande do Sul têm cerca de 230 milhões de anos e estão entre os dinossauros definitivos mais antigos.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "Sim. Rochas do Triássico no Rio Grande do Sul preservaram dinossauros de cerca de 230 milhões de anos. Fósseis da Argentina têm idade parecida. Eles estão entre os registros mais antigos que pesquisadores classificam com segurança como dinossauros. Isso coloca a região onde hoje ficam os dois países perto do começo conhecido dessa linhagem."
+    },
+    {
+      "type": "paragraph",
+      "text": "Mas “mais antigo encontrado” não significa “primeiro que existiu”. A evolução dos dinossauros começou antes dos fósseis disponíveis, e novas descobertas podem alterar a lista. Mesmo na Formação Santa Maria, muitos fósseis pertencem a outros répteis e parentes distantes. A identificação depende dos ossos, da idade das rochas e da comparação cuidadosa entre espécies."
+    },
+    {
+      "type": "takeaway",
+      "text": "O Rio Grande do Sul preservou alguns dos dinossauros conhecidos mais antigos."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Registro e origem"
+    },
+    {
+      "type": "paragraph",
+      "text": "Uma data para o fóssil mais antigo conhecido marca o limite do nosso registro, não necessariamente a origem real do grupo."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Ilustração temporária.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Fósseis de cerca de 230 milhões de anos do sul do Brasil estão entre os dinossauros definitivos mais antigos.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_nhm_ac_uk_discover_news_2025_de53f5",
+          "excerpt": "At the moment, the oldest known definitive dinosaurs are 230-million-year-old fossils from Argentina and Brazil, including species such as Eoraptor and Herrerasaurus."
+        },
+        {
+          "sourceId": "src_ufsm_br_midias_arco_o_maior_31afd8",
+          "excerpt": "Quando consideramos os registros inequívocos, ou seja, aqueles que temos “certeza” a partir da identificação dos esqueletos fósseis ou da datação das rochas, os mais antigos dinossauros são aqueles encontrados em rochas de cerca de 230 milhões de anos no Sul do Brasil e na Argentina."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_nhm_ac_uk_discover_news_2025_de53f5",
+    "src_ufsm_br_midias_arco_o_maior_31afd8"
+  ],
+  "quizIds": ["q_oldest_dinosaurs_brazil_1__pt-BR", "q_oldest_dinosaurs_brazil_2__pt-BR"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_dinosaurs_brazil"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T21:05:24.285Z"
+}

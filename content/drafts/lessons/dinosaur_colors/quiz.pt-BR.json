@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_dinosaur_colors_1__pt-BR",
+    "questionGroupId": "qg_dinosaur_colors_1",
+    "conceptId": "concept_dinosaur_colors",
+    "locale": "pt-BR",
+    "prompt": "Que estrutura microscópica pode indicar pigmento?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Melanossomo"
+      },
+      {
+        "id": "b",
+        "text": "Vértebra"
+      },
+      {
+        "id": "c",
+        "text": "Dente"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Melanossomos guardam melanina.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_dinosaur_colors_2__pt-BR",
+    "questionGroupId": "qg_dinosaur_colors_2",
+    "conceptId": "concept_dinosaur_colors",
+    "locale": "pt-BR",
+    "prompt": "Podemos saber a cor exata de todo dinossauro?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Não"
+      },
+      {
+        "id": "b",
+        "text": "Sim"
+      },
+      {
+        "id": "c",
+        "text": "Só dos gigantes"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "A preservação varia e algumas cores não deixam essa pista.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  }
+]

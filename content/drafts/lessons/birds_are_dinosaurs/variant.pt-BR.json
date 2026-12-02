@@ -1,0 +1,76 @@
+{
+  "id": "lesson_birds_are_dinosaurs__pt-BR",
+  "conceptId": "concept_birds_are_dinosaurs",
+  "locale": "pt-BR",
+  "slug": "aves-sao-dinossauros",
+  "title": "As aves são dinossauros?",
+  "hook": "O pombo na janela pertence à árvore dos dinossauros.",
+  "summary": "As aves evoluíram de pequenos terópodes com penas; por isso são o ramo vivo dos dinossauros.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "Sim. “Dinossauro” é um ramo da árvore evolutiva, e as aves surgiram dentro dele. Seus antepassados eram pequenos terópodes, parentes distantes de predadores como o Tyrannosaurus rex. Fósseis de animais com penas, dentes, cauda óssea e características do esqueleto de aves mostram etapas dessa história. As penas apareceram antes do voo moderno."
+    },
+    {
+      "type": "paragraph",
+      "text": "Uma ave atual não descende de um T. rex que viveu no fim do Cretáceo; ambos pertencem a ramos diferentes de um grupo maior. Quando o impacto de 66 milhões de anos eliminou os dinossauros não aviários, algumas linhagens de aves sobreviveram. Por isso cientistas usam “dinossauros não aviários” para falar dos parentes extintos sem excluir os pássaros que vemos hoje."
+    },
+    {
+      "type": "takeaway",
+      "text": "Aves são os dinossauros que ainda vivem."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Uma árvore de parentesco"
+    },
+    {
+      "type": "paragraph",
+      "text": "A classificação inclui descendentes dentro do grupo ancestral. Por isso as aves continuam sendo terópodes e dinossauros."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Ilustração temporária.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "As aves evoluíram de pequenos dinossauros terópodes e são dinossauros vivos.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_nhm_ac_uk_discover_why_are_e095c3",
+          "excerpt": "The beginning of birds Birds evolved from a group of meat-eating dinosaurs called theropods."
+        },
+        {
+          "sourceId": "src_qrius_si_edu_taxonomy_term_12038_afea65",
+          "excerpt": "The origin of birds was long debated but now there is general agreement that birds evolved from a group of small, ground-dwelling dinosaurs called theropods."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_nhm_ac_uk_discover_why_are_e095c3",
+    "src_qrius_si_edu_taxonomy_term_12038_afea65"
+  ],
+  "quizIds": ["q_birds_are_dinosaurs_1__pt-BR", "q_birds_are_dinosaurs_2__pt-BR"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_dinosaurs_brazil"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T21:05:24.285Z"
+}

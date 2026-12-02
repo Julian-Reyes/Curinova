@@ -1,0 +1,76 @@
+{
+  "id": "lesson_terror_bird__pt-BR",
+  "conceptId": "concept_terror_bird",
+  "locale": "pt-BR",
+  "slug": "ave-do-terror-gigante",
+  "title": "O que era a ave do terror gigante?",
+  "hook": "Um grupo de aves corredoras ocupou grandes papéis de predador.",
+  "summary": "Forusracídeos eram aves carnívoras que não voavam, principalmente sul-americanas; algumas chegavam perto de três metros, mas muitas eram menores.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "Depois da extinção dos dinossauros não aviários, a América do Sul abrigou forusracídeos, apelidados de “aves do terror”. Eram aves terrestres que não voavam, com pernas de corrida e bicos grandes. Algumas espécies chegavam perto de três metros de altura e se alimentavam de outros animais. Fósseis permitem estudar seus ossos e estimar seu tamanho."
+    },
+    {
+      "type": "paragraph",
+      "text": "O apelido, porém, não descreve uma única espécie gigante. O grupo incluía aves bem menores, algumas com menos de um metro. Também não eram “dinossauros que voltaram”: como toda ave, já pertenciam ao ramo sobrevivente dos dinossauros. O tamanho e a dieta variavam entre espécies, então uma imagem de monstro uniforme apaga a diversidade real que os fósseis mostram."
+    },
+    {
+      "type": "takeaway",
+      "text": "Algumas aves do terror eram gigantes; o grupo era diverso."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Um apelido para uma família"
+    },
+    {
+      "type": "paragraph",
+      "text": "Forusracídeos eram aves não voadoras com muitas espécies. Alturas próximas de três metros descrevem algumas das maiores, não todas."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Ilustração temporária.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Alguns forusracídeos sul-americanos chegavam perto de três metros de altura, mas o grupo também tinha espécies pequenas.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_floridamuseum_ufl_edu_fossilproject_blog_research_791701",
+          "excerpt": "Truth be told, phorusrhacids comprise one of the most characteristic and diverse groups of birds from the South American Cenozoic, including larger species (some almost 3 m tall!), but also much smaller ones."
+        },
+        {
+          "sourceId": "src_datarepository_nhm_at_10_57756_bdxjbr_77deba",
+          "excerpt": "Species of these apex predators could reach a height up to 3 meters! They lived mainly in South America from the early Tertiary (55 million years ago) until the late glacial period."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_datarepository_nhm_at_10_57756_bdxjbr_77deba",
+    "src_floridamuseum_ufl_edu_fossilproject_blog_research_791701"
+  ],
+  "quizIds": ["q_terror_bird_1__pt-BR", "q_terror_bird_2__pt-BR"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_dinosaurs_brazil"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T21:05:24.285Z"
+}

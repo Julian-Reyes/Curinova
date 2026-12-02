@@ -30,3 +30,12 @@ These notes record source limits, wording decisions, and dedupe results for the 
 - Leaf colors are described for deciduous trees, not every leaf or climate. Yellow/orange pigments can be revealed as chlorophyll falls, while red anthocyanins may form in autumn.
 - Sunflower tracking is limited to growing plants; mature heads face east. The Amazon “lungs” claim is treated as a net-oxygen myth while retaining the forest’s carbon, water, and biodiversity importance.
 - `content:dedupe` found no new near-duplicate. The pre-existing row 6 Marcos Pontes pair remains (0.66 pt-BR, 0.63 en in this run).
+
+## Row 11 — Dinosaurs and ancient life in Brazil
+
+- The oldest dinosaur wording says “among the oldest definitive fossils” from the southern Brazil and Argentina record, not that dinosaurs first evolved in Brazil. NHM and UFSM both place the fossils near 230 million years ago; older candidates and the fossil record remain uncertain.
+- Melanosomes can constrain some pigments and patterns but cannot recover every colour or exact appearance. The Bristol sauropod study explicitly cautions against exact colour identification.
+- The asteroid impact is presented as the central explanation for the 66-million-year extinction. Deccan volcanism was active, but its contribution remains debated; birds survived as dinosaurs.
+- “Terror bird” refers to a diverse family. Florida Museum and Vienna Natural History Museum support near-three-metre heights for some species, not all of them.
+- The Araripe lesson distinguishes the fossils of pterosaurs from dinosaurs and describes several deposits, rather than a single dinosaur graveyard. UNESCO and Ceará cultural sources document fish, insects, pterosaurs, and preservation.
+- `content:dedupe` found no new near-duplicate. The pre-existing row 6 Marcos Pontes pair remains (0.66 pt-BR, 0.62 en in this run).

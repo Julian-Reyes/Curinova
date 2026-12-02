@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_dinosaur_extinction_1__pt-BR",
+    "questionGroupId": "qg_dinosaur_extinction_1",
+    "conceptId": "concept_dinosaur_extinction",
+    "locale": "pt-BR",
+    "prompt": "Qual evento tem papel central nessa extinção?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Impacto de asteroide"
+      },
+      {
+        "id": "b",
+        "text": "Uma única nevasca"
+      },
+      {
+        "id": "c",
+        "text": "Um eclipse"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "As evidências apontam para o impacto.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_dinosaur_extinction_2__pt-BR",
+    "questionGroupId": "qg_dinosaur_extinction_2",
+    "conceptId": "concept_dinosaur_extinction",
+    "locale": "pt-BR",
+    "prompt": "Todos os dinossauros desapareceram?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Não, aves sobreviveram"
+      },
+      {
+        "id": "b",
+        "text": "Sim, sem exceção"
+      },
+      {
+        "id": "c",
+        "text": "Só os pequenos"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "As aves são a linhagem sobrevivente.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  }
+]

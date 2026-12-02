@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_dinosaur_colors_1__en",
+    "questionGroupId": "qg_dinosaur_colors_1",
+    "conceptId": "concept_dinosaur_colors",
+    "locale": "en",
+    "prompt": "Which microscopic structure can indicate pigment?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Melanosome"
+      },
+      {
+        "id": "b",
+        "text": "Vertebra"
+      },
+      {
+        "id": "c",
+        "text": "Tooth"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Melanosomes hold melanin.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_dinosaur_colors_2__en",
+    "questionGroupId": "qg_dinosaur_colors_2",
+    "conceptId": "concept_dinosaur_colors",
+    "locale": "en",
+    "prompt": "Can we know every dinosaur’s exact color?",
+    "options": [
+      {
+        "id": "a",
+        "text": "No"
+      },
+      {
+        "id": "b",
+        "text": "Yes"
+      },
+      {
+        "id": "c",
+        "text": "Only the giants"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Preservation varies, and some colors leave no such clue.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  }
+]

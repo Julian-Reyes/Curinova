@@ -1,0 +1,27 @@
+{
+  "id": "concept_oldest_dinosaurs_brazil",
+  "topicId": "nature",
+  "clusterId": "cluster_dinosaurs_brazil",
+  "clusterOrder": 1,
+  "tags": ["dinosaurs", "brazil", "triassic"],
+  "difficulty": "beginner",
+  "related": [
+    {
+      "conceptId": "concept_dinosaur_colors",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Explore outra pista do passado.",
+        "en": "Explore another clue to the past."
+      }
+    },
+    {
+      "conceptId": "concept_dinosaur_extinction",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Explore outra pista do passado.",
+        "en": "Explore another clue to the past."
+      }
+    }
+  ],
+  "variants": ["pt-BR", "en"]
+}

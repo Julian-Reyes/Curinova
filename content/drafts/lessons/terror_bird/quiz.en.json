@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_terror_bird_1__en",
+    "questionGroupId": "qg_terror_bird_1",
+    "conceptId": "concept_terror_bird",
+    "locale": "en",
+    "prompt": "Was every terror bird three meters tall?",
+    "options": [
+      {
+        "id": "a",
+        "text": "No, smaller species existed"
+      },
+      {
+        "id": "b",
+        "text": "Yes"
+      },
+      {
+        "id": "c",
+        "text": "They were all identical"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "The name covers a diverse group.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_terror_bird_2__en",
+    "questionGroupId": "qg_terror_bird_2",
+    "conceptId": "concept_terror_bird",
+    "locale": "en",
+    "prompt": "Could these birds fly?",
+    "options": [
+      {
+        "id": "a",
+        "text": "No"
+      },
+      {
+        "id": "b",
+        "text": "All could"
+      },
+      {
+        "id": "c",
+        "text": "Only at night"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Phorusrhacids were flightless ground birds.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  }
+]

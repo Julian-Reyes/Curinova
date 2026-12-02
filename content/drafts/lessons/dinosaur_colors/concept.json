@@ -1,0 +1,27 @@
+{
+  "id": "concept_dinosaur_colors",
+  "topicId": "nature",
+  "clusterId": "cluster_dinosaurs_brazil",
+  "clusterOrder": 2,
+  "tags": ["dinosaurs", "fossils", "pigment"],
+  "difficulty": "beginner",
+  "related": [
+    {
+      "conceptId": "concept_dinosaur_extinction",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Explore outra pista do passado.",
+        "en": "Explore another clue to the past."
+      }
+    },
+    {
+      "conceptId": "concept_birds_are_dinosaurs",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Explore outra pista do passado.",
+        "en": "Explore another clue to the past."
+      }
+    }
+  ],
+  "variants": ["pt-BR", "en"]
+}

@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_araripe_fossils_1__en",
+    "questionGroupId": "qg_araripe_fossils_1",
+    "conceptId": "concept_araripe_fossils",
+    "locale": "en",
+    "prompt": "Which Ceará region holds these fossils?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Araripe Basin"
+      },
+      {
+        "id": "b",
+        "text": "Marajó Island"
+      },
+      {
+        "id": "c",
+        "text": "Serra Gaúcha"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Araripe lies in southern Ceará.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_araripe_fossils_2__en",
+    "questionGroupId": "qg_araripe_fossils_2",
+    "conceptId": "concept_araripe_fossils",
+    "locale": "en",
+    "prompt": "Was a pterosaur a dinosaur?",
+    "options": [
+      {
+        "id": "a",
+        "text": "No, it was another flying reptile"
+      },
+      {
+        "id": "b",
+        "text": "Yes, a modern bird"
+      },
+      {
+        "id": "c",
+        "text": "It was a fish"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Pterosaurs were relatives, not dinosaurs.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  }
+]
