@@ -51,7 +51,7 @@
           "excerpt": "This huge ball of superhot gas is 1.4 million kilometres across, equal to 109 Earths set side by side."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     },
     {
@@ -68,7 +68,7 @@
           "excerpt": "the Sun contains 99.8 percent of all the mass of the Solar System."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     }
   ],

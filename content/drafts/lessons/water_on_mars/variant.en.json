@@ -47,7 +47,7 @@
           "excerpt": "Its findings suggest layers of water ice stretching several kilometres below ground – the most water ever found in this part of the planet."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     },
     {
@@ -60,7 +60,7 @@
           "excerpt": "NASA missions have found lots of evidence that Mars was much wetter and warmer, with a thicker atmosphere, billions of years ago."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     }
   ],

@@ -51,7 +51,7 @@
           "excerpt": "Previous research has shown that beneath its water-ice crust lies a salty ocean of liquid water with a rocky seafloor."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     },
     {
@@ -68,7 +68,7 @@
           "excerpt": "Jupiter’s moon Europa is one of a handful of worlds in our Solar System that could potentially harbour conditions suitable for life."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     }
   ],
