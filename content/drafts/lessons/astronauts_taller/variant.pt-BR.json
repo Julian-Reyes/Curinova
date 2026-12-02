@@ -51,7 +51,7 @@
           "excerpt": "Thomas Pesquet Skinsuit Astronauts have been known to grow by up to 7 cm as their spines lengthen in weightlessness."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     },
     {
@@ -68,7 +68,7 @@
           "excerpt": "As soon as astronauts return back to Earth, gravity pulls on them once again and astronauts will typically return to their pre-flight height in a short amount of time."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     }
   ],

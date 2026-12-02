@@ -51,7 +51,7 @@
           "excerpt": "Simulating body changes in space, on Earth In weightlessness, astronauts’ bodies go through a wide array of changes due to lack of gravity – they lose muscle and bone density, the shape of their eye globes can change, and fluids shift to the brain."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     },
     {
@@ -68,7 +68,7 @@
           "excerpt": "Simulating body changes in space, on Earth In weightlessness, astronauts’ bodies go through a wide array of changes due to lack of gravity – they lose muscle and bone density, the shape of their eye globes can change, and fluids shift to the brain."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     }
   ],

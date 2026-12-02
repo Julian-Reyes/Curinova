@@ -51,7 +51,7 @@
           "excerpt": "Astronauts can attach their sleeping bags to a wall or a ceiling, and sleep anywhere as long as they don’t float around and bump into something."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     },
     {
@@ -64,7 +64,7 @@
           "excerpt": "There are 16 sunsets and sunrises every 24 hours on the ISS, so it is not easy to know when it is time to sleep."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     }
   ],

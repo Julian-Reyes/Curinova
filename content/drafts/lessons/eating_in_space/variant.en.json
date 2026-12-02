@@ -51,7 +51,7 @@
           "excerpt": "Crumbling bread is to be avoided: crumbs could float around and clog equipment."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     },
     {
@@ -68,7 +68,7 @@
           "excerpt": "Astronauts can add salty liquid or pepper oil, available in the kitchen of the Station."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     }
   ],

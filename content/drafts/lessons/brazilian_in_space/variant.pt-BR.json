@@ -51,7 +51,7 @@
           "excerpt": "Um século depois, o Brasil enviou seu primeiro astronauta ao espaço. A missão foi batizada de Missão Centenário, que completa 16 anos nesta terça (29), para homenagear o grande trabalho do pai da aviação brasileira. A Agência Espacial Brasileira (AEB) junto com a Agência Espacial Federal Russa (Roscosmos) enviou um representante do Brasil à Estação Espacial Internacional (ISS), o Astronauta Marcos Pontes."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     },
     {
@@ -68,7 +68,7 @@
           "excerpt": "During his eight days aboard ISS, Pontes conducted eight science, technology and education experiments."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     }
   ],

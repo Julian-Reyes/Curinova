@@ -51,7 +51,7 @@
           "excerpt": "Gravity at the altitude of the ISS is 90% as strong as it is at Earth's surface, but the objects orbiting Earth are in a state of continuous freefall which results in the feeling of weightlessness."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     },
     {
@@ -68,7 +68,7 @@
           "excerpt": "Gravity at the altitude of the ISS is 90% as strong as it is at Earth's surface, but the objects orbiting Earth are in a state of continuous freefall which results in the feeling of weightlessness."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     }
   ],
