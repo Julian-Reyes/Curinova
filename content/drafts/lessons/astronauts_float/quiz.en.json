@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_astronauts_float_1__en",
+    "questionGroupId": "qg_astronauts_float_1",
+    "conceptId": "concept_astronauts_float",
+    "locale": "en",
+    "prompt": "How strong is Earth’s gravity at ISS altitude?",
+    "options": [
+      {
+        "id": "a",
+        "text": "About 90%"
+      },
+      {
+        "id": "b",
+        "text": "Zero"
+      },
+      {
+        "id": "c",
+        "text": "Less than 1%"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Gravity remains strong.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_astronauts_float_2__en",
+    "questionGroupId": "qg_astronauts_float_2",
+    "conceptId": "concept_astronauts_float",
+    "locale": "en",
+    "prompt": "Why do astronauts float?",
+    "options": [
+      {
+        "id": "a",
+        "text": "They fall with the station"
+      },
+      {
+        "id": "b",
+        "text": "Earth stops pulling"
+      },
+      {
+        "id": "c",
+        "text": "Air lifts them"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Crew and station share free fall.",
+    "claimIds": ["c2"],
+    "status": "draft"
+  }
+]

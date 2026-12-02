@@ -1,0 +1,27 @@
+{
+  "id": "concept_space_effects_on_body",
+  "topicId": "space",
+  "clusterId": "cluster_living_in_space",
+  "clusterOrder": 2,
+  "tags": ["body", "microgravity", "health"],
+  "difficulty": "beginner",
+  "related": [
+    {
+      "conceptId": "concept_astronauts_taller",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Veja outro aspecto da vida em órbita.",
+        "en": "Explore another part of life in orbit."
+      }
+    },
+    {
+      "conceptId": "concept_astronauts_sleep",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Veja outro aspecto da vida em órbita.",
+        "en": "Explore another part of life in orbit."
+      }
+    }
+  ],
+  "variants": ["pt-BR", "en"]
+}

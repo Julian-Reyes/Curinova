@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_space_effects_on_body_1__pt-BR",
+    "questionGroupId": "qg_space_effects_on_body_1",
+    "conceptId": "concept_space_effects_on_body",
+    "locale": "pt-BR",
+    "prompt": "O que pode enfraquecer em missões longas?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Músculos e ossos"
+      },
+      {
+        "id": "b",
+        "text": "Somente cabelos"
+      },
+      {
+        "id": "c",
+        "text": "Somente unhas"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "A carga cotidiana sobre músculos e ossos diminui.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_space_effects_on_body_2__pt-BR",
+    "questionGroupId": "qg_space_effects_on_body_2",
+    "conceptId": "concept_space_effects_on_body",
+    "locale": "pt-BR",
+    "prompt": "Para onde fluidos tendem a se deslocar?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Para a cabeça"
+      },
+      {
+        "id": "b",
+        "text": "Para fora da nave"
+      },
+      {
+        "id": "c",
+        "text": "Para as botas apenas"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Essa redistribuição pode afetar os olhos.",
+    "claimIds": ["c2"],
+    "status": "draft"
+  }
+]

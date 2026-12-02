@@ -1,0 +1,93 @@
+{
+  "id": "lesson_eating_in_space__en",
+  "conceptId": "concept_eating_in_space",
+  "locale": "en",
+  "slug": "how-to-eat-in-space",
+  "title": "How do you eat in space?",
+  "hook": "Even crumbs need a plan.",
+  "summary": "In microgravity, crumbly foods are avoided; tortillas and liquid seasonings help keep the cabin clean.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "On Earth, a crumb lands on the table. In the space station, it can drift through the cabin and into equipment. Crews therefore avoid foods that scatter crumbs. Ordinary bread is uncommon; tortillas are more practical for making meals without loose pieces floating away."
+    },
+    {
+      "type": "paragraph",
+      "text": "Food may arrive in special packages and be warmed or rehydrated before eating. Loose salt and pepper would float too, so the station provides salty liquid and pepper oil. Astronauts still eat recognizable meals, but small details of texture and packaging matter much more when neither food nor crumbs stay put."
+    },
+    {
+      "type": "takeaway",
+      "text": "Tortillas and liquid seasonings help control floating food particles."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "A microgravity kitchen"
+    },
+    {
+      "type": "paragraph",
+      "text": "NASA explains that crumbs can float into and clog equipment. An ESA account describes tortillas as a practical alternative to bread, plus salty liquid and pepper oil for seasoning."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Temporary illustration.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Floating crumbs can enter station equipment.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_robotics_nasa_gov_spaceflight_qa_ca79a9",
+          "excerpt": "We don’t want food that makes crumbs in space since crumbs would float all over the place and that could clog up equipment! Peanut butter, in fact, is the nearly perfect space food."
+        },
+        {
+          "sourceId": "src_blogs_esa_int_thomas_pesquet_2016_2c5735",
+          "excerpt": "Crumbling bread is to be avoided: crumbs could float around and clog equipment."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "Tortillas are practical on the station, and salty liquid and pepper oil are available for seasoning.",
+      "highStakes": false,
+      "support": [
+        {
+          "sourceId": "src_blogs_esa_int_thomas_pesquet_2016_2c5735",
+          "excerpt": "ESA astronaut Tim Peake’s bacon sandwich, prepared by star chef Heston Blumenthal, managed to pass the test after multiple attempts, but it was an exception – bread is scarce on the Space Station, tortillas are more practical in space."
+        },
+        {
+          "sourceId": "src_blogs_esa_int_thomas_pesquet_2016_2c5735",
+          "excerpt": "Astronauts can add salty liquid or pepper oil, available in the kitchen of the Station."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_blogs_esa_int_thomas_pesquet_2016_2c5735",
+    "src_robotics_nasa_gov_spaceflight_qa_ca79a9"
+  ],
+  "quizIds": ["q_eating_in_space_1__en", "q_eating_in_space_2__en"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_living_in_space"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T19:35:24.677Z"
+}

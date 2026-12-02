@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_space_effects_on_body_1__en",
+    "questionGroupId": "qg_space_effects_on_body_1",
+    "conceptId": "concept_space_effects_on_body",
+    "locale": "en",
+    "prompt": "What can weaken on long missions?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Muscles and bones"
+      },
+      {
+        "id": "b",
+        "text": "Only hair"
+      },
+      {
+        "id": "c",
+        "text": "Only nails"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Everyday loading of muscles and bones decreases.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_space_effects_on_body_2__en",
+    "questionGroupId": "qg_space_effects_on_body_2",
+    "conceptId": "concept_space_effects_on_body",
+    "locale": "en",
+    "prompt": "Where do fluids tend to shift?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Toward the head"
+      },
+      {
+        "id": "b",
+        "text": "Out of the spacecraft"
+      },
+      {
+        "id": "c",
+        "text": "Only into boots"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "That redistribution can affect vision.",
+    "claimIds": ["c2"],
+    "status": "draft"
+  }
+]

@@ -1,0 +1,93 @@
+{
+  "id": "lesson_space_effects_on_body__pt-BR",
+  "conceptId": "concept_space_effects_on_body",
+  "locale": "pt-BR",
+  "slug": "o-que-o-espaco-faz-com-o-corpo",
+  "title": "O que o espaço faz com o corpo?",
+  "hook": "A falta de apoio constante muda músculos, ossos e fluidos.",
+  "summary": "Na microgravidade, músculos e ossos podem enfraquecer, fluidos se deslocam para a cabeça e a visão pode mudar.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "Na Terra, ficar em pé, andar e carregar o próprio peso exercitam músculos e ossos. Em órbita, esse esforço cotidiano diminui. Durante missões, astronautas podem perder massa muscular e densidade óssea; por isso, exercícios fazem parte da rotina. O corpo também redistribui fluidos, que tendem a se deslocar em direção à cabeça."
+    },
+    {
+      "type": "paragraph",
+      "text": "Essas mudanças podem afetar a visão de algumas pessoas. Não é uma transformação igual para todos, nem significa que o corpo pare de funcionar. Agências espaciais estudam os efeitos para planejar missões e acompanhar a recuperação depois do retorno. A experiência mostra como a gravidade participa de processos que normalmente nem percebemos aqui no chão."
+    },
+    {
+      "type": "takeaway",
+      "text": "A microgravidade pode enfraquecer músculos e ossos e alterar fluidos e visão."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Mudanças observadas"
+    },
+    {
+      "type": "paragraph",
+      "text": "NASA e ESA descrevem perda de músculo e densidade óssea, deslocamento de fluidos e alterações na forma dos olhos. Exercício e acompanhamento médico fazem parte da pesquisa espacial."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Ilustração temporária.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Na microgravidade, astronautas podem perder massa muscular e densidade óssea.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_nasa_gov_humans_in_space_the_3eb792",
+          "excerpt": "NASA has learned that without Earth’s gravity affecting the human body, weight-bearing bones lose on average 1% to 1.5% of mineral density per month during spaceflight. After returning to Earth, bone loss might not be completely corrected by rehabilitation; however, their risk for fracture is not higher. Without the proper diet and exercise routine, astronauts also lose muscle mass in microgravity faster than they would on Earth."
+        },
+        {
+          "sourceId": "src_esa_int_science_exploration_human_and_18f97f",
+          "excerpt": "Simulating body changes in space, on Earth In weightlessness, astronauts’ bodies go through a wide array of changes due to lack of gravity – they lose muscle and bone density, the shape of their eye globes can change, and fluids shift to the brain."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "Fluidos se deslocam em direção à cabeça e a visão pode mudar durante o voo espacial.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_nasa_gov_humans_in_space_the_3eb792",
+          "excerpt": "Moreover, the fluids in the body shift upward to the head in microgravity, which may put pressure on the eyes and cause vision problems."
+        },
+        {
+          "sourceId": "src_esa_int_science_exploration_human_and_18f97f",
+          "excerpt": "Simulating body changes in space, on Earth In weightlessness, astronauts’ bodies go through a wide array of changes due to lack of gravity – they lose muscle and bone density, the shape of their eye globes can change, and fluids shift to the brain."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_esa_int_science_exploration_human_and_18f97f",
+    "src_nasa_gov_humans_in_space_the_3eb792"
+  ],
+  "quizIds": ["q_space_effects_on_body_1__pt-BR", "q_space_effects_on_body_2__pt-BR"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_living_in_space"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T19:35:24.677Z"
+}

@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_astronauts_sleep_1__pt-BR",
+    "questionGroupId": "qg_astronauts_sleep_1",
+    "conceptId": "concept_astronauts_sleep",
+    "locale": "pt-BR",
+    "prompt": "Por que prender o saco de dormir?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Para não sair flutuando"
+      },
+      {
+        "id": "b",
+        "text": "Para criar gravidade"
+      },
+      {
+        "id": "c",
+        "text": "Para esquentar o Sol"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "O saco preso mantém a pessoa no lugar.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_astronauts_sleep_2__pt-BR",
+    "questionGroupId": "qg_astronauts_sleep_2",
+    "conceptId": "concept_astronauts_sleep",
+    "locale": "pt-BR",
+    "prompt": "Quantos amanheceres a ISS vê em um dia?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cerca de 16"
+      },
+      {
+        "id": "b",
+        "text": "Um"
+      },
+      {
+        "id": "c",
+        "text": "Nenhum"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "A estação orbita a Terra muitas vezes por dia.",
+    "claimIds": ["c2"],
+    "status": "draft"
+  }
+]

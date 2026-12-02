@@ -1,0 +1,89 @@
+{
+  "id": "lesson_astronauts_sleep__en",
+  "conceptId": "concept_astronauts_sleep",
+  "locale": "en",
+  "slug": "how-astronauts-sleep",
+  "title": "How do astronauts sleep?",
+  "hook": "Secured sleeping bags keep them from drifting away.",
+  "summary": "On the station, astronauts sleep in secured bags and follow a schedule despite about 16 sunrises each day.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "Imagine trying to sleep while floating through a cabin. On the International Space Station, astronauts use sleeping bags secured to a wall or inside crew quarters. That keeps them from drifting into equipment during rest. A horizontal bed is unnecessary when the body has no familiar sense of “down.”"
+    },
+    {
+      "type": "paragraph",
+      "text": "Timing takes planning too. The station circles Earth quickly enough for about 16 sunrises and 16 sunsets in 24 hours. Crew members follow a daily schedule instead of using the view through a window as their only bedtime cue. Eye shades and window shutters can help block light."
+    },
+    {
+      "type": "takeaway",
+      "text": "Secured bags and a schedule help astronauts sleep in orbit."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Sleep without “down”"
+    },
+    {
+      "type": "paragraph",
+      "text": "NASA describes sleeping bags mounted to a wall. ESA reports 16 sunrises per day at the ISS and a daily plan for crew work and rest."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Temporary illustration.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Astronauts secure sleeping bags so they do not drift through the station while asleep.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_nasa_gov_podcasts_curious_universe_a_99b248",
+          "excerpt": "[sleeping bag zip] Shane Kimbrough: As I get ready to come out or get in this sleeping bag, it’s mounted to a wall, and it’s connected to the wall so that we don’t just bounce around in here as we’re trying to sleep at night."
+        },
+        {
+          "sourceId": "src_kids_esa_int_living_in_space_15eebe",
+          "excerpt": "Astronauts can attach their sleeping bags to a wall or a ceiling, and sleep anywhere as long as they don’t float around and bump into something."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "The ISS sees about 16 sunrises and sunsets in 24 hours.",
+      "highStakes": false,
+      "support": [
+        {
+          "sourceId": "src_kids_esa_int_living_in_space_15eebe",
+          "excerpt": "There are 16 sunsets and sunrises every 24 hours on the ISS, so it is not easy to know when it is time to sleep."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_kids_esa_int_living_in_space_15eebe",
+    "src_nasa_gov_podcasts_curious_universe_a_99b248"
+  ],
+  "quizIds": ["q_astronauts_sleep_1__en", "q_astronauts_sleep_2__en"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_living_in_space"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T19:35:24.677Z"
+}

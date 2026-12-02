@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_eating_in_space_1__pt-BR",
+    "questionGroupId": "qg_eating_in_space_1",
+    "conceptId": "concept_eating_in_space",
+    "locale": "pt-BR",
+    "prompt": "Por que evitar pão que solta migalhas?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Elas flutuam e podem entrar em equipamentos"
+      },
+      {
+        "id": "b",
+        "text": "Ele perde o gosto"
+      },
+      {
+        "id": "c",
+        "text": "Ele muda de cor"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Migalhas não caem na mesa em microgravidade.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_eating_in_space_2__pt-BR",
+    "questionGroupId": "qg_eating_in_space_2",
+    "conceptId": "concept_eating_in_space",
+    "locale": "pt-BR",
+    "prompt": "Que alternativa ao pão é prática?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Tortilhas"
+      },
+      {
+        "id": "b",
+        "text": "Farinha solta"
+      },
+      {
+        "id": "c",
+        "text": "Torradas esmigalhadas"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Tortilhas soltam menos pedaços.",
+    "claimIds": ["c2"],
+    "status": "draft"
+  }
+]

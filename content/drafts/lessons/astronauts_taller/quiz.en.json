@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_astronauts_taller_1__en",
+    "questionGroupId": "qg_astronauts_taller_1",
+    "conceptId": "concept_astronauts_taller",
+    "locale": "en",
+    "prompt": "What temporarily adds height?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Spinal lengthening"
+      },
+      {
+        "id": "b",
+        "text": "New bone growth"
+      },
+      {
+        "id": "c",
+        "text": "A larger helmet"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Without usual compression, the spine lengthens.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_astronauts_taller_2__en",
+    "questionGroupId": "qg_astronauts_taller_2",
+    "conceptId": "concept_astronauts_taller",
+    "locale": "en",
+    "prompt": "Is the extra height permanent?",
+    "options": [
+      {
+        "id": "a",
+        "text": "No"
+      },
+      {
+        "id": "b",
+        "text": "Yes, always"
+      },
+      {
+        "id": "c",
+        "text": "Only during a full Moon"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "It fades after return to gravity.",
+    "claimIds": ["c2"],
+    "status": "draft"
+  }
+]

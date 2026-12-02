@@ -1,0 +1,93 @@
+{
+  "id": "lesson_brazilian_in_space__pt-BR",
+  "conceptId": "concept_brazilian_in_space",
+  "locale": "pt-BR",
+  "slug": "brasileiro-ja-foi-ao-espaco",
+  "title": "Um brasileiro já foi ao espaço?",
+  "hook": "Marcos Pontes chegou à ISS em 2006.",
+  "summary": "Sim: Marcos Pontes se tornou o primeiro brasileiro no espaço em 2006 e passou cerca de oito dias na ISS.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "Sim. Em 30 de março de 2006, Marcos Pontes partiu a bordo de uma nave Soyuz rumo à Estação Espacial Internacional. A viagem, chamada Missão Centenário, fez dele o primeiro brasileiro no espaço. Na estação, ele passou cerca de oito dias e participou de atividades de pesquisa."
+    },
+    {
+      "type": "paragraph",
+      "text": "A Agência Espacial Brasileira registra oito experimentos científicos desenvolvidos por instituições do país durante a missão. A história envolve cooperação internacional: o voo resultou de um acordo entre a agência brasileira e a agência espacial russa. Para o Brasil, foi uma oportunidade de realizar pesquisas em microgravidade e de aproximar o público do trabalho de astronautas."
+    },
+    {
+      "type": "takeaway",
+      "text": "Marcos Pontes foi o primeiro brasileiro no espaço e trabalhou na ISS em 2006."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "A Missão Centenário"
+    },
+    {
+      "type": "paragraph",
+      "text": "A NASA registra a partida de Pontes em março de 2006 e sua chegada à estação. A AEB descreve sua permanência de oito dias e os oito experimentos brasileiros realizados na ISS."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Ilustração temporária.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Marcos Pontes se tornou o primeiro brasileiro no espaço em 2006.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_nasa_gov_history_space_station_20th_4e8c00",
+          "excerpt": "Pontes launched aboard Soyuz TMA-8 on March 30, 2006, becoming the first Brazilian in space, together with ISS Expedition 13 crewmembers Pavel V."
+        },
+        {
+          "sourceId": "src_gov_br_aeb_pt_br_assuntos_c716f3",
+          "excerpt": "Um século depois, o Brasil enviou seu primeiro astronauta ao espaço. A missão foi batizada de Missão Centenário, que completa 16 anos nesta terça (29), para homenagear o grande trabalho do pai da aviação brasileira. A Agência Espacial Brasileira (AEB) junto com a Agência Espacial Federal Russa (Roscosmos) enviou um representante do Brasil à Estação Espacial Internacional (ISS), o Astronauta Marcos Pontes."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "Pontes passou oito dias na ISS e participou de oito experimentos científicos brasileiros.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_gov_br_aeb_pt_br_assuntos_c716f3",
+          "excerpt": "Foram realizados oito experimentos científicos, desenvolvidos por instituições brasileiras, em ambiente de microgravidade, junto à ISS."
+        },
+        {
+          "sourceId": "src_nasa_gov_history_space_station_20th_4e8c00",
+          "excerpt": "During his eight days aboard ISS, Pontes conducted eight science, technology and education experiments."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_gov_br_aeb_pt_br_assuntos_c716f3",
+    "src_nasa_gov_history_space_station_20th_4e8c00"
+  ],
+  "quizIds": ["q_brazilian_in_space_1__pt-BR", "q_brazilian_in_space_2__pt-BR"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_living_in_space"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T19:35:24.677Z"
+}

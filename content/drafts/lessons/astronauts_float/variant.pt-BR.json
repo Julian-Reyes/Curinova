@@ -1,0 +1,93 @@
+{
+  "id": "lesson_astronauts_float__pt-BR",
+  "conceptId": "concept_astronauts_float",
+  "locale": "pt-BR",
+  "slug": "por-que-astronautas-flutuam",
+  "title": "Por que astronautas flutuam?",
+  "hook": "A estação e a tripulação caem juntas ao redor da Terra.",
+  "summary": "Astronautas flutuam porque eles e a estação estão em queda livre contínua, embora a gravidade ainda seja forte ali.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "Na estação espacial, astronautas parecem escapar da gravidade. Mas ela não sumiu. Na altitude da Estação Espacial Internacional, a atração da Terra ainda é cerca de 90% da que sentimos na superfície. Então por que tudo flutua? A estação, as pessoas e os objetos dentro dela caem juntos continuamente."
+    },
+    {
+      "type": "paragraph",
+      "text": "A velocidade lateral da estação faz com que ela contorne a Terra enquanto cai, em vez de atingir o chão. Como tudo ao redor acompanha a mesma queda, falta o apoio que normalmente sentimos sob os pés. Esse estado se chama microgravidade. É parecido com a sensação breve de leveza num elevador em queda, mas em órbita continua por muito mais tempo."
+    },
+    {
+      "type": "takeaway",
+      "text": "Flutuar em órbita é cair junto com a estação, não escapar da gravidade."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Órbita é uma queda contínua"
+    },
+    {
+      "type": "paragraph",
+      "text": "A NASA e a Agência Espacial Canadense explicam que a gravidade na altitude da estação ainda é forte. A sensação de ausência de peso surge porque nave e ocupantes caem juntos."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Ilustração temporária.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Na altitude da ISS, a gravidade terrestre é cerca de 90% da intensidade na superfície.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_nasa_gov_learning_resources_for_kids_fd3a5b",
+          "excerpt": "At that altitude, Earth’s gravity is about 90 percent of what it is on the planet’s surface."
+        },
+        {
+          "sourceId": "src_asc_csa_gc_ca_eng_youth_90bdda",
+          "excerpt": "Gravity at the altitude of the ISS is 90% as strong as it is at Earth's surface, but the objects orbiting Earth are in a state of continuous freefall which results in the feeling of weightlessness."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "Astronautas flutuam porque estão em queda livre contínua com a estação.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_nasa_gov_learning_resources_for_kids_fd3a5b",
+          "excerpt": "The spacecraft, its crew and any objects aboard are all falling toward but around Earth. Since they are all falling together, the crew and objects appear to float when compared with the spacecraft."
+        },
+        {
+          "sourceId": "src_asc_csa_gc_ca_eng_youth_90bdda",
+          "excerpt": "Gravity at the altitude of the ISS is 90% as strong as it is at Earth's surface, but the objects orbiting Earth are in a state of continuous freefall which results in the feeling of weightlessness."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_asc_csa_gc_ca_eng_youth_90bdda",
+    "src_nasa_gov_learning_resources_for_kids_fd3a5b"
+  ],
+  "quizIds": ["q_astronauts_float_1__pt-BR", "q_astronauts_float_2__pt-BR"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_living_in_space"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T19:35:24.677Z"
+}

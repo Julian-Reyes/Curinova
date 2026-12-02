@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_eating_in_space_1__en",
+    "questionGroupId": "qg_eating_in_space_1",
+    "conceptId": "concept_eating_in_space",
+    "locale": "en",
+    "prompt": "Why avoid crumbly bread?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Crumbs float into equipment"
+      },
+      {
+        "id": "b",
+        "text": "It loses flavor"
+      },
+      {
+        "id": "c",
+        "text": "It changes color"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Crumbs do not fall onto a table in microgravity.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_eating_in_space_2__en",
+    "questionGroupId": "qg_eating_in_space_2",
+    "conceptId": "concept_eating_in_space",
+    "locale": "en",
+    "prompt": "What bread alternative is practical?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Tortillas"
+      },
+      {
+        "id": "b",
+        "text": "Loose flour"
+      },
+      {
+        "id": "c",
+        "text": "Crumbled toast"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Tortillas scatter fewer pieces.",
+    "claimIds": ["c2"],
+    "status": "draft"
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_astronauts_taller_1__pt-BR",
+    "questionGroupId": "qg_astronauts_taller_1",
+    "conceptId": "concept_astronauts_taller",
+    "locale": "pt-BR",
+    "prompt": "O que aumenta temporariamente a altura?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O alongamento da coluna"
+      },
+      {
+        "id": "b",
+        "text": "O crescimento de novos ossos"
+      },
+      {
+        "id": "c",
+        "text": "O tamanho do capacete"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Sem a compressão habitual, a coluna se alonga.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_astronauts_taller_2__pt-BR",
+    "questionGroupId": "qg_astronauts_taller_2",
+    "conceptId": "concept_astronauts_taller",
+    "locale": "pt-BR",
+    "prompt": "A altura extra é permanente?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Não"
+      },
+      {
+        "id": "b",
+        "text": "Sim, sempre"
+      },
+      {
+        "id": "c",
+        "text": "Só se houver lua cheia"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Ela desaparece após o retorno à gravidade.",
+    "claimIds": ["c2"],
+    "status": "draft"
+  }
+]

@@ -1,0 +1,89 @@
+{
+  "id": "lesson_astronauts_sleep__pt-BR",
+  "conceptId": "concept_astronauts_sleep",
+  "locale": "pt-BR",
+  "slug": "como-astronautas-dormem",
+  "title": "Como os astronautas dormem?",
+  "hook": "Sacos de dormir presos impedem que saiam flutuando.",
+  "summary": "Na estação, astronautas dormem em sacos fixados, enquanto um cronograma organiza o sono apesar de cerca de 16 amanheceres por dia.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "Imagine tentar dormir enquanto seu corpo flutua pela cabine. Na Estação Espacial Internacional, astronautas usam sacos de dormir presos à parede ou em compartimentos próprios. Assim, não saem vagando e esbarrando nos equipamentos durante o descanso. Não é preciso uma cama horizontal: sem um “baixo” sentido pelo corpo, a orientação importa menos."
+    },
+    {
+      "type": "paragraph",
+      "text": "O relógio também exige planejamento. A estação completa voltas rápidas pela Terra, produzindo cerca de 16 amanheceres e 16 entardeceres a cada 24 horas. A tripulação segue um horário diário, em vez de usar a luz da janela como único sinal de noite. Máscaras e cortinas podem ajudar a bloquear a claridade."
+    },
+    {
+      "type": "takeaway",
+      "text": "Sacos fixos e horários regulares ajudam a dormir em órbita."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Sono sem “baixo”"
+    },
+    {
+      "type": "paragraph",
+      "text": "A NASA descreve sacos de dormir montados na parede. A ESA informa que a ISS vê 16 amanheceres por dia e que a tripulação usa um plano diário para trabalhar e dormir."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Ilustração temporária.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Astronautas prendem sacos de dormir para não flutuar pela estação durante o sono.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_nasa_gov_podcasts_curious_universe_a_99b248",
+          "excerpt": "[sleeping bag zip] Shane Kimbrough: As I get ready to come out or get in this sleeping bag, it’s mounted to a wall, and it’s connected to the wall so that we don’t just bounce around in here as we’re trying to sleep at night."
+        },
+        {
+          "sourceId": "src_kids_esa_int_living_in_space_15eebe",
+          "excerpt": "Astronauts can attach their sleeping bags to a wall or a ceiling, and sleep anywhere as long as they don’t float around and bump into something."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "A ISS tem cerca de 16 amanheceres e entardeceres em 24 horas.",
+      "highStakes": false,
+      "support": [
+        {
+          "sourceId": "src_kids_esa_int_living_in_space_15eebe",
+          "excerpt": "There are 16 sunsets and sunrises every 24 hours on the ISS, so it is not easy to know when it is time to sleep."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_kids_esa_int_living_in_space_15eebe",
+    "src_nasa_gov_podcasts_curious_universe_a_99b248"
+  ],
+  "quizIds": ["q_astronauts_sleep_1__pt-BR", "q_astronauts_sleep_2__pt-BR"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_living_in_space"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T19:35:24.677Z"
+}

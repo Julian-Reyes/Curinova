@@ -1,0 +1,94 @@
+{
+  "id": "lesson_astronauts_taller__en",
+  "conceptId": "concept_astronauts_taller",
+  "locale": "en",
+  "slug": "why-astronauts-return-taller",
+  "title": "Why do astronauts come back taller?",
+  "hook": "The spine lengthens without its usual compression.",
+  "summary": "The spine can lengthen by a few centimeters in microgravity; the height gain is temporary.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "A tape measure can surprise astronauts after a mission: some return a little taller. In orbit, the spine lacks its usual compression from body weight. It can lengthen, adding a few centimeters to a person’s height. This is not new bone growth or a permanent change."
+    },
+    {
+      "type": "paragraph",
+      "text": "Space agencies describe a change of a few centimeters, with the amount varying from person to person. Back on Earth, gravity compresses the spine again and the extra height fades. It is a simple visible example of gravity’s daily effect on the body, even when we do not notice it."
+    },
+    {
+      "type": "takeaway",
+      "text": "The spine lengthens in space, and the extra height fades on Earth."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "A temporary change"
+    },
+    {
+      "type": "paragraph",
+      "text": "ESA links the height increase to spinal lengthening. NASA describes the same mechanism and notes that height returns to normal after the crew comes back to Earth."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Temporary illustration.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Astronauts can become a few centimeters taller in orbit because the spine lengthens.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_nasa_gov_space_science_and_astrobiology_373a10",
+          "excerpt": "Without gravity, the spine is free to expand, making the space flyers taller, even when they first return to Earth."
+        },
+        {
+          "sourceId": "src_esa_int_articles_skin_muscle_and_97677e",
+          "excerpt": "Thomas Pesquet Skinsuit Astronauts have been known to grow by up to 7 cm as their spines lengthen in weightlessness."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "The height increase is temporary and reverses after return to Earth’s gravity.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_nasa_gov_space_science_and_astrobiology_373a10",
+          "excerpt": "Fortunately, however, the astronauts return to their preflight height after a few months of being back within the Earth’s gravity."
+        },
+        {
+          "sourceId": "src_missionx_esa_int_whats_your_space_3c1e41",
+          "excerpt": "As soon as astronauts return back to Earth, gravity pulls on them once again and astronauts will typically return to their pre-flight height in a short amount of time."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_esa_int_articles_skin_muscle_and_97677e",
+    "src_missionx_esa_int_whats_your_space_3c1e41",
+    "src_nasa_gov_space_science_and_astrobiology_373a10"
+  ],
+  "quizIds": ["q_astronauts_taller_1__en", "q_astronauts_taller_2__en"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_living_in_space"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T19:35:24.677Z"
+}

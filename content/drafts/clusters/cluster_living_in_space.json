@@ -1,0 +1,40 @@
+{
+  "id": "cluster_living_in_space",
+  "topicId": "space",
+  "slug": {
+    "pt-BR": "vivendo-no-espaco",
+    "en": "living-in-space"
+  },
+  "title": {
+    "pt-BR": "Vivendo no espaço",
+    "en": "Living in space"
+  },
+  "hook": {
+    "pt-BR": "O cotidiano humano em órbita, da gravidade ao jantar.",
+    "en": "Human life in orbit, from gravity to dinner."
+  },
+  "conceptIds": [
+    "concept_astronauts_float",
+    "concept_space_effects_on_body",
+    "concept_astronauts_taller",
+    "concept_astronauts_sleep",
+    "concept_eating_in_space",
+    "concept_brazilian_in_space"
+  ],
+  "links": [
+    {
+      "clusterId": "cluster_brazil_in_space",
+      "reason": {
+        "pt-BR": "Conheça outras histórias do Brasil no espaço.",
+        "en": "Discover more stories of Brazil in space."
+      }
+    },
+    {
+      "clusterId": "cluster_solar_system_strange",
+      "reason": {
+        "pt-BR": "Explore os mundos além da estação.",
+        "en": "Explore worlds beyond the station."
+      }
+    }
+  ]
+}

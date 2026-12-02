@@ -1,0 +1,93 @@
+{
+  "id": "lesson_astronauts_float__en",
+  "conceptId": "concept_astronauts_float",
+  "locale": "en",
+  "slug": "why-astronauts-float",
+  "title": "Why do astronauts float?",
+  "hook": "The station and its crew fall around Earth together.",
+  "summary": "Astronauts float because they and their station are in continuous free fall, even though gravity is still strong there.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "Astronauts in the space station seem to have escaped gravity. They have not. At the International Space Station’s altitude, Earth’s pull is still about 90% as strong as at the surface. So why does everything float? The station, its crew, and nearby objects are all falling together."
+    },
+    {
+      "type": "paragraph",
+      "text": "The station’s sideways motion lets it keep circling Earth as it falls instead of hitting the ground. Because the people and cabin share that fall, there is no familiar push of the floor under their feet. This condition is called microgravity. It lasts throughout the orbit, rather than only for a moment."
+    },
+    {
+      "type": "takeaway",
+      "text": "Floating in orbit means falling together, while gravity still pulls."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Orbit is continuous falling"
+    },
+    {
+      "type": "paragraph",
+      "text": "NASA and the Canadian Space Agency explain that gravity at the station’s altitude remains strong. Weightlessness occurs because the spacecraft and its occupants fall together."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Temporary illustration.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "At ISS altitude, Earth’s gravity is about 90% as strong as at the surface.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_nasa_gov_learning_resources_for_kids_fd3a5b",
+          "excerpt": "At that altitude, Earth’s gravity is about 90 percent of what it is on the planet’s surface."
+        },
+        {
+          "sourceId": "src_asc_csa_gc_ca_eng_youth_90bdda",
+          "excerpt": "Gravity at the altitude of the ISS is 90% as strong as it is at Earth's surface, but the objects orbiting Earth are in a state of continuous freefall which results in the feeling of weightlessness."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "Astronauts float because they are in continuous free fall with the station.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_nasa_gov_learning_resources_for_kids_fd3a5b",
+          "excerpt": "The spacecraft, its crew and any objects aboard are all falling toward but around Earth. Since they are all falling together, the crew and objects appear to float when compared with the spacecraft."
+        },
+        {
+          "sourceId": "src_asc_csa_gc_ca_eng_youth_90bdda",
+          "excerpt": "Gravity at the altitude of the ISS is 90% as strong as it is at Earth's surface, but the objects orbiting Earth are in a state of continuous freefall which results in the feeling of weightlessness."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_asc_csa_gc_ca_eng_youth_90bdda",
+    "src_nasa_gov_learning_resources_for_kids_fd3a5b"
+  ],
+  "quizIds": ["q_astronauts_float_1__en", "q_astronauts_float_2__en"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_living_in_space"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T19:35:24.677Z"
+}

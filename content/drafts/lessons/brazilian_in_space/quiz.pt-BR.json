@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_brazilian_in_space_1__pt-BR",
+    "questionGroupId": "qg_brazilian_in_space_1",
+    "conceptId": "concept_brazilian_in_space",
+    "locale": "pt-BR",
+    "prompt": "Quem foi o primeiro brasileiro no espaço?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Marcos Pontes"
+      },
+      {
+        "id": "b",
+        "text": "Santos Dumont"
+      },
+      {
+        "id": "c",
+        "text": "Pedro Álvares Cabral"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Pontes voou à ISS em 2006.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_brazilian_in_space_2__pt-BR",
+    "questionGroupId": "qg_brazilian_in_space_2",
+    "conceptId": "concept_brazilian_in_space",
+    "locale": "pt-BR",
+    "prompt": "Quantos experimentos brasileiros a AEB registra?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Oito"
+      },
+      {
+        "id": "b",
+        "text": "Nenhum"
+      },
+      {
+        "id": "c",
+        "text": "Cem"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "A missão incluiu oito experimentos.",
+    "claimIds": ["c2"],
+    "status": "draft"
+  }
+]

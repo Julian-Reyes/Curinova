@@ -1,0 +1,27 @@
+{
+  "id": "concept_brazilian_in_space",
+  "topicId": "space",
+  "clusterId": "cluster_living_in_space",
+  "clusterOrder": 6,
+  "tags": ["brazil", "iss", "history"],
+  "difficulty": "beginner",
+  "related": [
+    {
+      "conceptId": "concept_astronauts_float",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Veja outro aspecto da vida em órbita.",
+        "en": "Explore another part of life in orbit."
+      }
+    },
+    {
+      "conceptId": "concept_space_effects_on_body",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Veja outro aspecto da vida em órbita.",
+        "en": "Explore another part of life in orbit."
+      }
+    }
+  ],
+  "variants": ["pt-BR", "en"]
+}
