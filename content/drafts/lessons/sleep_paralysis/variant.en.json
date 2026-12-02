@@ -51,7 +51,7 @@
           "excerpt": "During a sleep paralysis episode, you’re aware of your surroundings but can’t move or speak."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     },
     {
@@ -68,7 +68,7 @@
           "excerpt": "Sleep paralysis happens when you cannot move your muscles as you are waking up or falling asleep."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     },
     {
@@ -89,7 +89,7 @@
           "excerpt": "It usually only lasts a couple of minutes."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     }
   ],

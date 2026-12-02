@@ -51,7 +51,7 @@
           "excerpt": "This is in contrast to other published findings in the field which have previously documented decreases in leptin and increases in hunger and appetite following sleep restriction [17], [19]."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     },
     {
@@ -68,7 +68,7 @@
           "excerpt": "The current study found a significant increase in leptin following sleep restriction in line with these and recent cohort [67] studies."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     }
   ],

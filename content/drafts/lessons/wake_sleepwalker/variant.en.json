@@ -51,7 +51,7 @@
           "excerpt": "Waking someone who’s sleepwalking isn’t inherently dangerous, but it may temporarily confuse or disorient a person, and they may not remember the incident."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     },
     {
@@ -68,7 +68,7 @@
           "excerpt": "Sleepwalking is a common parasomnia, or an abnormal behavior during sleep, that happens as a result of incomplete arousal from deep sleep."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     },
     {
@@ -85,7 +85,7 @@
           "excerpt": "Sleepwalkers are commonly injured when they trip and lose their balance."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     }
   ],
