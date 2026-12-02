@@ -1,0 +1,27 @@
+{
+  "id": "concept_brain_training_transfer",
+  "topicId": "brain",
+  "clusterId": "cluster_brain_myths",
+  "clusterOrder": 5,
+  "tags": ["brain-training", "learning-transfer", "neuromyth"],
+  "difficulty": "beginner",
+  "related": [
+    {
+      "conceptId": "concept_adult_human_neurogenesis",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Compare outra afirmação popular sobre o cérebro.",
+        "en": "Compare another popular claim about the brain."
+      }
+    },
+    {
+      "conceptId": "concept_sleep_memory",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Veja uma pesquisa sobre memória e atenção.",
+        "en": "Explore research on memory and attention."
+      }
+    }
+  ],
+  "variants": ["pt-BR", "en"]
+}

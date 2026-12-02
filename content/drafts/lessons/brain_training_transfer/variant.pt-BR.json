@@ -1,0 +1,110 @@
+{
+  "id": "lesson_brain_training_transfer__pt-BR",
+  "conceptId": "concept_brain_training_transfer",
+  "locale": "pt-BR",
+  "slug": "jogos-de-treino-cerebral-deixam-voce-mais-inteligente",
+  "title": "Jogos de treino cerebral deixam você mais inteligente?",
+  "hook": "Ficar bom no jogo não prova melhora na vida fora da tela.",
+  "summary": "O treino costuma melhorar a tarefa praticada, mas há pouca evidência convincente de ganhos amplos em inteligência ou no dia a dia.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "Você repete um jogo de memória por semanas e a pontuação sobe. Isso mostra que aprendeu a jogar melhor. Para dizer que ficou mais inteligente, seria preciso melhorar também em tarefas diferentes, nunca treinadas, ou na vida cotidiana. Pesquisadores chamam essa passagem de “transferência”."
+    },
+    {
+      "type": "paragraph",
+      "text": "Em um experimento com adultos, o grupo que treinou melhorou nos exercícios praticados, mas não mostrou ganhos amplos em testes de inteligência não treinados. Revisões e guias de saúde também alertam que o desempenho no jogo não equivale a uma melhora geral do cérebro. Alguns efeitos pequenos em tarefas parecidas são estudados; a promessa de inteligência amplamente maior continua sem apoio convincente."
+    },
+    {
+      "type": "takeaway",
+      "text": "O treino costuma melhorar a tarefa praticada, mas há pouca evidência convincente de ganhos amplos em inteligência ou no dia a dia."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "A diferença entre prática e transferência"
+    },
+    {
+      "type": "paragraph",
+      "text": "A transferência próxima ocorre quando uma habilidade aparece em uma tarefa muito parecida com a treinada. A distante seria uma melhora em tarefas bem diferentes. Em pesquisas com jogos cognitivos, ganhos na atividade praticada são mais fáceis de demonstrar que benefícios distantes. Por isso, comparar com grupos que fazem outra atividade ajuda a separar o treino específico de uma melhora geral."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Ilustração temporária.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "A prática em jogos cerebrais pode melhorar o desempenho nas tarefas treinadas.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_journals_plos_org_plosone_article_22ce0d",
+          "excerpt": "improved performance on the WM or PS training tasks did not demonstrate far-transfer to a broad range of cognitive domains measured by a traditional comprehensive test of intelligence."
+        },
+        {
+          "sourceId": "src_health_harvard_edu_blog_can_computer_f99b5a",
+          "excerpt": "people who play these games might get better at the tasks they practice while playing, but the games don’t seem to improve users’ overall brain skills, such as attention, memory, use of language, and ability to navigate."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "A evidência de que jogos cerebrais melhorem amplamente a inteligência não treinada ou habilidades cotidianas é fraca.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_journals_plos_org_plosone_article_22ce0d",
+          "excerpt": "did not demonstrate far-transfer to a broad range of cognitive domains measured by a traditional comprehensive test of intelligence."
+        },
+        {
+          "sourceId": "src_health_harvard_edu_blog_can_computer_f99b5a",
+          "excerpt": "the games don’t seem to improve users’ overall brain skills, such as attention, memory, use of language, and ability to navigate."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c3",
+      "text": "Transferência é a melhora em tarefas diferentes da treinada.",
+      "highStakes": false,
+      "support": [
+        {
+          "sourceId": "src_journals_plos_org_plosone_article_22ce0d",
+          "excerpt": "examples of far-transfer (i.e. facilitation of untrained abilities by WM training)"
+        },
+        {
+          "sourceId": "src_health_harvard_edu_blog_can_computer_f99b5a",
+          "excerpt": "the games don’t seem to improve users’ overall brain skills, such as attention, memory, use of language, and ability to navigate."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_health_harvard_edu_blog_can_computer_f99b5a",
+    "src_journals_plos_org_plosone_article_22ce0d"
+  ],
+  "quizIds": ["q_brain_training_transfer_1__pt-BR", "q_brain_training_transfer_2__pt-BR"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_brain_myths"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T18:43:59.080Z"
+}

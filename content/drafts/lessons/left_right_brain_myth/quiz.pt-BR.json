@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_left_right_brain_myth_1__pt-BR",
+    "questionGroupId": "qg_left_right_brain_myth_1",
+    "conceptId": "concept_left_right_brain_myth",
+    "locale": "pt-BR",
+    "prompt": "O que os exames mostram sobre pessoas “de cérebro esquerdo”?",
+    "options": [
+      {
+        "id": "a",
+        "text": "É um tipo de personalidade comprovado"
+      },
+      {
+        "id": "b",
+        "text": "Não aparece um domínio global de um lado"
+      },
+      {
+        "id": "c",
+        "text": "O lado direito fica desligado"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Há especialização local, mas não dois tipos de pessoa.",
+    "claimIds": ["c2"],
+    "status": "draft"
+  },
+  {
+    "id": "q_left_right_brain_myth_2__pt-BR",
+    "questionGroupId": "qg_left_right_brain_myth_2",
+    "conceptId": "concept_left_right_brain_myth",
+    "locale": "pt-BR",
+    "prompt": "Qual é um exemplo real de lateralização?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A linguagem costuma envolver mais o lado esquerdo"
+      },
+      {
+        "id": "b",
+        "text": "Toda criatividade fica apenas à direita"
+      },
+      {
+        "id": "c",
+        "text": "Todas as pessoas usam só um hemisfério"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Algumas funções favorecem um lado sem definir a personalidade.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_left_right_brain_myth_1__en",
+    "questionGroupId": "qg_left_right_brain_myth_1",
+    "conceptId": "concept_left_right_brain_myth",
+    "locale": "en",
+    "prompt": "What do brain scans show about “left-brained” people?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It is a proven personality type"
+      },
+      {
+        "id": "b",
+        "text": "There is no global dominance of one side"
+      },
+      {
+        "id": "c",
+        "text": "The right side switches off"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "There is local specialization, not two types of person.",
+    "claimIds": ["c2"],
+    "status": "draft"
+  },
+  {
+    "id": "q_left_right_brain_myth_2__en",
+    "questionGroupId": "qg_left_right_brain_myth_2",
+    "conceptId": "concept_left_right_brain_myth",
+    "locale": "en",
+    "prompt": "Which is a real example of lateralization?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Language often leans toward the left"
+      },
+      {
+        "id": "b",
+        "text": "All creativity lives only on the right"
+      },
+      {
+        "id": "c",
+        "text": "Everyone uses only one hemisphere"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Some functions favor one side without defining personality.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  }
+]

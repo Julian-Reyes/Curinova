@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_adult_human_neurogenesis_1__pt-BR",
+    "questionGroupId": "qg_adult_human_neurogenesis_1",
+    "conceptId": "concept_adult_human_neurogenesis",
+    "locale": "pt-BR",
+    "prompt": "Onde os estudos encontraram evidências de novos neurônios em adultos?",
+    "options": [
+      {
+        "id": "a",
+        "text": "No hipocampo"
+      },
+      {
+        "id": "b",
+        "text": "Em todo o cérebro na mesma quantidade"
+      },
+      {
+        "id": "c",
+        "text": "Apenas na medula espinhal"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "As evidências destacadas se concentram no hipocampo.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_adult_human_neurogenesis_2__pt-BR",
+    "questionGroupId": "qg_adult_human_neurogenesis_2",
+    "conceptId": "concept_adult_human_neurogenesis",
+    "locale": "pt-BR",
+    "prompt": "O que ainda não está bem estabelecido?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Se existe um cérebro adulto"
+      },
+      {
+        "id": "b",
+        "text": "Quantos neurônios surgem e o que fazem"
+      },
+      {
+        "id": "c",
+        "text": "Se crianças formam neurônios"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "A quantidade e a função continuam em estudo.",
+    "claimIds": ["c3"],
+    "status": "draft"
+  }
+]

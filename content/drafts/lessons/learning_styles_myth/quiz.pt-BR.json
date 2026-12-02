@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_learning_styles_myth_1__pt-BR",
+    "questionGroupId": "qg_learning_styles_myth_1",
+    "conceptId": "concept_learning_styles_myth",
+    "locale": "pt-BR",
+    "prompt": "Gostar de imagens prova que você aprende melhor só com imagens?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sim, preferência prova eficácia"
+      },
+      {
+        "id": "b",
+        "text": "Não, preferência e melhor resultado são coisas diferentes"
+      },
+      {
+        "id": "c",
+        "text": "Sim, todos têm um estilo fixo"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Preferências não demonstram, por si, vantagem no teste.",
+    "claimIds": ["c1", "c2"],
+    "status": "draft"
+  },
+  {
+    "id": "q_learning_styles_myth_2__pt-BR",
+    "questionGroupId": "qg_learning_styles_myth_2",
+    "conceptId": "concept_learning_styles_myth",
+    "locale": "pt-BR",
+    "prompt": "O que tornaria a hipótese do encaixe mais convincente?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cada grupo de “estilo” se sair melhor com seu formato em testes comparáveis"
+      },
+      {
+        "id": "b",
+        "text": "Todos declararem preferência por vídeos"
+      },
+      {
+        "id": "c",
+        "text": "Uma aula usar apenas texto"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Seria preciso observar vantagens distintas para grupos diferentes.",
+    "claimIds": ["c2", "c3"],
+    "status": "draft"
+  }
+]

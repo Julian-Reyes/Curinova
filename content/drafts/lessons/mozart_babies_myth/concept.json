@@ -1,0 +1,35 @@
+{
+  "id": "concept_mozart_babies_myth",
+  "topicId": "brain",
+  "clusterId": "cluster_brain_myths",
+  "clusterOrder": 2,
+  "tags": ["mozart-effect", "music", "neuromyth"],
+  "difficulty": "beginner",
+  "related": [
+    {
+      "conceptId": "concept_learning_styles_myth",
+      "type": "next",
+      "reason": {
+        "pt-BR": "Compare outra afirmação popular sobre o cérebro.",
+        "en": "Compare another popular claim about the brain."
+      }
+    },
+    {
+      "conceptId": "concept_left_right_brain_myth",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Compare outra afirmação popular sobre o cérebro.",
+        "en": "Compare another popular claim about the brain."
+      }
+    },
+    {
+      "conceptId": "concept_sleep_memory",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Veja uma pesquisa sobre memória e atenção.",
+        "en": "Explore research on memory and attention."
+      }
+    }
+  ],
+  "variants": ["pt-BR", "en"]
+}

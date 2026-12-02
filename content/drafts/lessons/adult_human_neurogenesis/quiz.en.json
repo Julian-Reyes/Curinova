@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_adult_human_neurogenesis_1__en",
+    "questionGroupId": "qg_adult_human_neurogenesis_1",
+    "conceptId": "concept_adult_human_neurogenesis",
+    "locale": "en",
+    "prompt": "Where have studies found evidence of new neurons in adults?",
+    "options": [
+      {
+        "id": "a",
+        "text": "In the hippocampus"
+      },
+      {
+        "id": "b",
+        "text": "Equally throughout the brain"
+      },
+      {
+        "id": "c",
+        "text": "Only in the spinal cord"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "The evidence discussed centers on the hippocampus.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_adult_human_neurogenesis_2__en",
+    "questionGroupId": "qg_adult_human_neurogenesis_2",
+    "conceptId": "concept_adult_human_neurogenesis",
+    "locale": "en",
+    "prompt": "What remains uncertain?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Whether adult brains exist"
+      },
+      {
+        "id": "b",
+        "text": "How many neurons form and what they do"
+      },
+      {
+        "id": "c",
+        "text": "Whether children form neurons"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "The amount and function remain under study.",
+    "claimIds": ["c3"],
+    "status": "draft"
+  }
+]

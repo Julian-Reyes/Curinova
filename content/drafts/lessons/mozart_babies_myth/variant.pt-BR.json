@@ -1,0 +1,110 @@
+{
+  "id": "lesson_mozart_babies_myth__pt-BR",
+  "conceptId": "concept_mozart_babies_myth",
+  "locale": "pt-BR",
+  "slug": "ouvir-mozart-deixa-bebes-mais-inteligentes",
+  "title": "Ouvir Mozart deixa bebês mais inteligentes?",
+  "hook": "O estudo que virou conselho para bebês nem testou bebês.",
+  "summary": "O estudo de 1993 testou universitários em tarefas espaciais e encontrou um efeito breve, não aumento geral de inteligência em bebês.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "Pôr Mozart para tocar no quarto do bebê parece uma maneira fácil de aumentar a inteligência. Só que a pesquisa que deu origem à fama do “efeito Mozart” estudou universitários, não bebês. Depois de ouvir música por dez minutos, eles fizeram tarefas de raciocínio espacial, como imaginar formas. O resultado relatado durou apenas alguns minutos."
+    },
+    {
+      "type": "paragraph",
+      "text": "Isso é bem diferente de dizer que a música aumenta o QI ou torna uma criança mais inteligente. Estudos posteriores discutiram até que ponto o pequeno ganho se repete e se seria exclusivo de Mozart. A música pode ser prazerosa por muitos motivos, mas essa promessa específica não veio do experimento original."
+    },
+    {
+      "type": "takeaway",
+      "text": "O estudo de 1993 testou universitários em tarefas espaciais e encontrou um efeito breve, não aumento geral de inteligência em bebês."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "O que o estudo realmente mediu"
+    },
+    {
+      "type": "paragraph",
+      "text": "A pesquisa de 1993 comparou o desempenho após Mozart, uma gravação de relaxamento e silêncio. Sua medida era uma tarefa espacial feita logo depois, não inteligência geral nem desenvolvimento infantil. Revisões posteriores encontraram resultados mistos; por isso, o suposto efeito precisa ser descrito como breve e restrito."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Ilustração temporária.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "O experimento do efeito Mozart de 1993 testou universitários, não bebês.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_mcgill_ca_oss_article_medical_critical_c5e242",
+          "excerpt": "put 36 college students through a little experiment."
+        },
+        {
+          "sourceId": "src_pmc_ncbi_nlm_nih_gov_articles_5eb327",
+          "excerpt": "The original experiments on adults exposed to Mozart's music were of short duration only."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "O ganho relatado se referia a raciocínio espacial e durava no máximo 10 a 15 minutos.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_pmc_ncbi_nlm_nih_gov_articles_5eb327",
+          "excerpt": "The enhancing effect did not extend beyond 10-15 minutes."
+        },
+        {
+          "sourceId": "src_mcgill_ca_oss_article_medical_critical_c5e242",
+          "excerpt": "this was one specific task, and the effect was much smaller than originally reported and not even statistically significant."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c3",
+      "text": "Não foi demonstrado que ouvir Mozart aumente a inteligência geral de bebês.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_mcgill_ca_oss_article_medical_critical_c5e242",
+          "excerpt": "Listening to ten minutes of Mozart’s music did not enhance general intelligence, although there was a small improvement in a person’s ability to transform visual images in their mind, the effect that had been claimed in the original study."
+        },
+        {
+          "sourceId": "src_pmc_ncbi_nlm_nih_gov_articles_5eb327",
+          "excerpt": "there is no enhancement of general intelligence; some of the negative results, she thinks, may have been due to inappropriate test procedures9."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_mcgill_ca_oss_article_medical_critical_c5e242",
+    "src_pmc_ncbi_nlm_nih_gov_articles_5eb327"
+  ],
+  "quizIds": ["q_mozart_babies_myth_1__pt-BR", "q_mozart_babies_myth_2__pt-BR"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_brain_myths"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T18:43:59.080Z"
+}

@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_brain_training_transfer_1__pt-BR",
+    "questionGroupId": "qg_brain_training_transfer_1",
+    "conceptId": "concept_brain_training_transfer",
+    "locale": "pt-BR",
+    "prompt": "O que uma pontuação maior no jogo comprova diretamente?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Melhora na tarefa praticada"
+      },
+      {
+        "id": "b",
+        "text": "Aumento permanente do QI"
+      },
+      {
+        "id": "c",
+        "text": "Proteção garantida contra doença"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "O treino pode ensinar a tarefa específica.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_brain_training_transfer_2__pt-BR",
+    "questionGroupId": "qg_brain_training_transfer_2",
+    "conceptId": "concept_brain_training_transfer",
+    "locale": "pt-BR",
+    "prompt": "O que seria evidência de transferência distante?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Jogar a mesma fase mais rápido"
+      },
+      {
+        "id": "b",
+        "text": "Melhorar em tarefas bem diferentes, não treinadas"
+      },
+      {
+        "id": "c",
+        "text": "Gostar mais da música do jogo"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Transferência exige melhora fora do exercício praticado.",
+    "claimIds": ["c2", "c3"],
+    "status": "draft"
+  }
+]

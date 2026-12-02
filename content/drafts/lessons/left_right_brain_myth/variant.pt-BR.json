@@ -1,0 +1,111 @@
+{
+  "id": "lesson_left_right_brain_myth__pt-BR",
+  "conceptId": "concept_left_right_brain_myth",
+  "locale": "pt-BR",
+  "slug": "existem-pessoas-de-cerebro-esquerdo-e-direito",
+  "title": "Existem pessoas de “cérebro esquerdo” e de “cérebro direito”?",
+  "hook": "Os lados do cérebro se especializam, mas não dividem pessoas em dois tipos.",
+  "summary": "Há diferenças entre os hemisférios, mas exames não sustentam personalidades de “cérebro esquerdo” ou “direito”.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "Você já ouviu que pessoas lógicas usam mais o lado esquerdo do cérebro e pessoas criativas, o direito? A história parece simples demais porque é. Certas funções realmente se concentram mais em um lado: a linguagem, por exemplo, costuma envolver mais o esquerdo. Isso não transforma alguém inteiro em um “tipo” de cérebro."
+    },
+    {
+      "type": "paragraph",
+      "text": "Em um estudo com exames de mais de mil pessoas, pesquisadores encontraram diferenças locais entre os lados, mas não um padrão geral de domínio esquerdo ou direito para cada indivíduo. As duas metades trabalham em conjunto. Um ponto forte em uma tarefa não permite deduzir qual metade “comanda” sua personalidade."
+    },
+    {
+      "type": "takeaway",
+      "text": "Há diferenças entre os hemisférios, mas exames não sustentam personalidades de “cérebro esquerdo” ou “direito”."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Especialização não é personalidade"
+    },
+    {
+      "type": "paragraph",
+      "text": "O nome técnico para a diferença entre os lados é lateralização. Ela pode variar conforme a função ou a conexão estudada. No estudo de 2013, a lateralização apareceu em regiões específicas, mas os dados não apoiaram a ideia de indivíduos globalmente “esquerdos” ou “direitos”."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Ilustração temporária.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Algumas funções, como a linguagem, envolvem mais um hemisfério.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_uofuhealth_utah_edu_newsroom_news_2013_09a27d",
+          "excerpt": "Language tends to be on the left, attention more on the right."
+        },
+        {
+          "sourceId": "src_mcgill_ca_oss_article_health_learning_37aac4",
+          "excerpt": "Some functions of the brain do involve one half more than the other: for example, language tends to involve more areas on the left side of the brain for people who are right-handed (and vice versa for the left-handed)."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "Exames cerebrais não sustentam a ideia de indivíduos globalmente de “cérebro esquerdo” ou “direito”.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_journals_plos_org_plosone_article_02b6bd",
+          "excerpt": "Lateralization of brain connections appears to be a local rather than global property of brain networks, and our data are not consistent with a whole-brain phenotype of greater “left-brained” or greater “right-brained” network strength across individuals."
+        },
+        {
+          "sourceId": "src_uofuhealth_utah_edu_newsroom_news_2013_09a27d",
+          "excerpt": "there is no evidence within brain imaging that indicates some people are right-brained or left-brained."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c3",
+      "text": "O estudo de 2013 analisou exames de 1.011 pessoas.",
+      "highStakes": false,
+      "support": [
+        {
+          "sourceId": "src_uofuhealth_utah_edu_newsroom_news_2013_09a27d",
+          "excerpt": "researchers analyzed resting brain scans of 1,011 people between the ages of seven and 29."
+        },
+        {
+          "sourceId": "src_journals_plos_org_plosone_article_02b6bd",
+          "excerpt": "Data were analyzed from publicly available resting state scans for 1011 individuals between the ages of 7 and 29."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_journals_plos_org_plosone_article_02b6bd",
+    "src_mcgill_ca_oss_article_health_learning_37aac4",
+    "src_uofuhealth_utah_edu_newsroom_news_2013_09a27d"
+  ],
+  "quizIds": ["q_left_right_brain_myth_1__pt-BR", "q_left_right_brain_myth_2__pt-BR"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_brain_myths"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T18:43:59.080Z"
+}

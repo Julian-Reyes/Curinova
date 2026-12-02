@@ -1,0 +1,39 @@
+{
+  "id": "cluster_brain_myths",
+  "topicId": "brain",
+  "slug": {
+    "pt-BR": "mitos-sobre-o-cerebro",
+    "en": "brain-myths"
+  },
+  "title": {
+    "pt-BR": "Mitos sobre o cérebro",
+    "en": "Brain myths"
+  },
+  "hook": {
+    "pt-BR": "Cinco ideias populares sobre o cérebro colocadas à prova.",
+    "en": "Five popular brain claims tested against evidence."
+  },
+  "conceptIds": [
+    "concept_left_right_brain_myth",
+    "concept_mozart_babies_myth",
+    "concept_learning_styles_myth",
+    "concept_adult_human_neurogenesis",
+    "concept_brain_training_transfer"
+  ],
+  "links": [
+    {
+      "clusterId": "cluster_thinking_traps",
+      "reason": {
+        "pt-BR": "Veja por que ideias sedutoras podem persistir.",
+        "en": "See why appealing ideas can persist."
+      }
+    },
+    {
+      "clusterId": "cluster_how_memory_works",
+      "reason": {
+        "pt-BR": "Compare mitos com pesquisas sobre a memória.",
+        "en": "Compare myths with research on memory."
+      }
+    }
+  ]
+}
