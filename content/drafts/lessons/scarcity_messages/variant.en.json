@@ -51,7 +51,7 @@
           "excerpt": "Scarcity messages are known as effective promotional tools that stimulate consumer purchases."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     },
     {
@@ -64,7 +64,7 @@
           "excerpt": "This study consisted of two experiments (Experiment 1: new product launch, Experiment 2: price discount). The results showed identical patterns across both experiments. When scarcity messages were presented for the distant future, the effects of scarcity message type and scarcity level were not significant; however, when presented for the near future, consumer purchase intention varied according to scarcity message type and scarcity level."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     },
     {
@@ -77,7 +77,7 @@
           "excerpt": "Specifically, for time-limited messages, higher scarcity levels led to higher purchase intention, whereas for quantity-limited messages, higher scarcity levels actually led to lower purchase intention, revealing differential results."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     }
   ],

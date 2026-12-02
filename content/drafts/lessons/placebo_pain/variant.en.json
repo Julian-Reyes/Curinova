@@ -51,7 +51,7 @@
           "excerpt": "For instance, people in one group get the tested drug, while the others receive a \"fake\" drug, or placebo, that they think is real."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     },
     {
@@ -68,7 +68,7 @@
           "excerpt": "The placebo effect is a beneficial health outcome resulting from a person’s anticipation that an intervention will help."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     },
     {
@@ -85,7 +85,7 @@
           "excerpt": "This is why placebos are commonly used in clinical trials to test the effectiveness of a specific therapy, especially when evaluating how well a drug works."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     },
     {
@@ -102,7 +102,7 @@
           "excerpt": "Placebos may make you feel better, but they will not cure you."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     }
   ],
