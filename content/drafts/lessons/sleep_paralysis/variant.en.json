@@ -1,0 +1,114 @@
+{
+  "id": "lesson_sleep_paralysis__en",
+  "conceptId": "concept_sleep_paralysis",
+  "locale": "en",
+  "slug": "what-is-sleep-paralysis",
+  "title": "What is sleep paralysis?",
+  "hook": "Awareness can return before the muscles leave sleep mode.",
+  "summary": "Sleep paralysis occurs when REM muscle stillness persists into awareness, sometimes with vivid perceptions.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "You sense your bedroom but, for a short time, cannot move or speak. That is sleep paralysis. During REM sleep, a phase associated with many dreams, muscles are temporarily kept still. Sometimes awareness returns while that stillness remains."
+    },
+    {
+      "type": "paragraph",
+      "text": "The episode can include a strong sense that someone is in the room or that something is pressing on you. These perceptions can be frightening, but they are part of the sleep event. The episode passes. Knowing that sleep and wakefulness can overlap gives this experience a name without turning it into a supernatural event."
+    },
+    {
+      "type": "takeaway",
+      "text": "In sleep paralysis, awareness and REM muscle stillness briefly overlap."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "When two states overlap"
+    },
+    {
+      "type": "paragraph",
+      "text": "REM sleep includes reduced muscle activity, called atonia. It helps keep the body from acting out dreams. In sleep paralysis, awareness of the surroundings returns before movement does. A sensed presence or pressure can accompany the episode, making a temporary event feel frightening."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Temporary illustration.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Sleep paralysis is inability to move or speak while falling asleep or waking.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_nhs_uk_conditions_sleep_paralysis_973cdd",
+          "excerpt": "Sleep paralysis is when you cannot move or speak as you are waking up or falling asleep."
+        },
+        {
+          "sourceId": "src_my_clevelandclinic_org_health_diseases_21974_007a61",
+          "excerpt": "During a sleep paralysis episode, you’re aware of your surroundings but can’t move or speak."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "REM muscle atonia can persist as awareness returns.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_my_clevelandclinic_org_health_diseases_21974_007a61",
+          "excerpt": "Sleep paralysis happens when you regain awareness going into or coming out of rapid eye movement (REM) sleep."
+        },
+        {
+          "sourceId": "src_nhs_uk_conditions_sleep_paralysis_973cdd",
+          "excerpt": "Sleep paralysis happens when you cannot move your muscles as you are waking up or falling asleep."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c3",
+      "text": "Sleep paralysis may include a sensed presence or pressure and is usually brief.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_nhs_uk_conditions_sleep_paralysis_973cdd",
+          "excerpt": "During sleep paralysis you may feel:awake but cannot move, speak or open your eyeslike someone is in your roomlike something is pushing you downfrightenedThese feelings can last up to several minutes."
+        },
+        {
+          "sourceId": "src_my_clevelandclinic_org_health_diseases_21974_007a61",
+          "excerpt": "Hallucinations (like there’s a dangerous person in your room)."
+        },
+        {
+          "sourceId": "src_my_clevelandclinic_org_health_diseases_21974_007a61",
+          "excerpt": "It usually only lasts a couple of minutes."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_my_clevelandclinic_org_health_diseases_21974_007a61",
+    "src_nhs_uk_conditions_sleep_paralysis_973cdd"
+  ],
+  "quizIds": ["q_sleep_paralysis_1__en", "q_sleep_paralysis_2__en"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_sleep_and_dreams"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T18:04:21.923Z"
+}

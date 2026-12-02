@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_sleep_loss_hunger_1__pt-BR",
+    "questionGroupId": "qg_sleep_loss_hunger_1",
+    "conceptId": "concept_sleep_loss_hunger",
+    "locale": "pt-BR",
+    "prompt": "O que os estudos mostram sobre apetite após pouco sono?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A fome sempre aumenta em todos"
+      },
+      {
+        "id": "b",
+        "text": "O apetite pode mudar, mas os resultados variam"
+      },
+      {
+        "id": "c",
+        "text": "A alimentação nunca muda"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Há achados de maior consumo, mas não são universais.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_sleep_loss_hunger_2__pt-BR",
+    "questionGroupId": "qg_sleep_loss_hunger_2",
+    "conceptId": "concept_sleep_loss_hunger",
+    "locale": "pt-BR",
+    "prompt": "A grelina sempre sobe e a leptina sempre cai após perder sono?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sim, em todos os experimentos"
+      },
+      {
+        "id": "b",
+        "text": "Não; os achados hormonais são inconsistentes"
+      },
+      {
+        "id": "c",
+        "text": "Não; esses hormônios não existem"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Estudos experimentais encontraram padrões hormonais diferentes.",
+    "claimIds": ["c2"],
+    "status": "draft"
+  }
+]

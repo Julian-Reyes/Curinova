@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_why_we_dream_1__en",
+    "questionGroupId": "qg_why_we_dream_1",
+    "conceptId": "concept_why_we_dream",
+    "locale": "en",
+    "prompt": "Has science settled on one reason we dream?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Yes, every dream stores a memory"
+      },
+      {
+        "id": "b",
+        "text": "No, several hypotheses are under study"
+      },
+      {
+        "id": "c",
+        "text": "Yes, every dream predicts future events"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "The theories do not yet give a definitive answer.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_why_we_dream_2__en",
+    "questionGroupId": "qg_why_we_dream_2",
+    "conceptId": "concept_why_we_dream",
+    "locale": "en",
+    "prompt": "Which is a proposed role for dreams?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Rehearsing possible situations"
+      },
+      {
+        "id": "b",
+        "text": "Stopping all brain activity"
+      },
+      {
+        "id": "c",
+        "text": "Preventing every emotion"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Rehearsal is a hypothesis, not a settled conclusion.",
+    "claimIds": ["c2"],
+    "status": "draft"
+  }
+]

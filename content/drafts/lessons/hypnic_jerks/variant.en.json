@@ -1,0 +1,111 @@
+{
+  "id": "lesson_hypnic_jerks__en",
+  "conceptId": "concept_hypnic_jerks",
+  "locale": "en",
+  "slug": "why-do-we-jerk-awake-when-falling-asleep",
+  "title": "Why do we jerk awake when falling asleep?",
+  "hook": "A sudden muscle movement can interrupt the move from waking to sleep.",
+  "summary": "Hypnic jerks are common, usually harmless movements at sleep onset; their exact cause is not settled.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "You begin to drift off and suddenly an arm, a leg or your whole body jolts. This involuntary movement is called a hypnic jerk, or sleep start. It happens during the transition from waking to sleep and can come with a feeling of falling."
+    },
+    {
+      "type": "paragraph",
+      "text": "These jerks are common and usually harmless. Fatigue, stress, missed sleep and stimulants have been linked to them, but that does not identify one cause for each event. The exact mechanism remains unsettled. The jolt may feel dramatic even when it is part of an ordinary transition into sleep."
+    },
+    {
+      "type": "takeaway",
+      "text": "Sleep starts are usually harmless; their exact cause remains uncertain."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "What we know"
+    },
+    {
+      "type": "paragraph",
+      "text": "Clinicians call these movements hypnic jerks or sleep myoclonus. They may affect one body part or several. Researchers have ideas about brain activity during the transition to sleep, but a link with fatigue or caffeine does not prove what caused one particular jolt."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Temporary illustration.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Hypnic jerks are sudden involuntary muscle movements at sleep onset.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_bpac_org_nz_bpj_2012_november_10516d",
+          "excerpt": "Hypnic jerks, commonly known as sleep starts, are non-periodic myoclonic movements, usually involving the lower limbs, which occur at sleep onset or waking."
+        },
+        {
+          "sourceId": "src_my_clevelandclinic_org_health_symptoms_15301_0dca26",
+          "excerpt": "Sleep myoclonus (hypnic jerks): These are sudden, sharp muscle movements that happen as you fall asleep or wake up."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "Hypnic jerks are common and usually harmless.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_bpac_org_nz_bpj_2012_november_10516d",
+          "excerpt": "Hypnic jerks are reported to affect 70% of adults, and are considered a normal part of sleep."
+        },
+        {
+          "sourceId": "src_health_clevelandclinic_org_why_do_i_b82f97",
+          "excerpt": "This is a common occurrence and it’s been estimated that 70% of the population may experience it in some form or another."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c3",
+      "text": "No single cause is established; fatigue, stress, sleep loss and stimulants have been linked to hypnic jerks.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_bpac_org_nz_bpj_2012_november_10516d",
+          "excerpt": "There is usually no particular cause, although they have been linked to fatigue, stress, sleep deprivation, vigorous exercise and some stimulants, such as caffeine."
+        },
+        {
+          "sourceId": "src_health_clevelandclinic_org_why_do_i_b82f97",
+          "excerpt": "One theory is that this stage of sleep is light enough that your brain may misinterpret it as wakefulness — but it also recognizes that your muscles aren’t moving."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_bpac_org_nz_bpj_2012_november_10516d",
+    "src_health_clevelandclinic_org_why_do_i_b82f97",
+    "src_my_clevelandclinic_org_health_symptoms_15301_0dca26"
+  ],
+  "quizIds": ["q_hypnic_jerks_1__en", "q_hypnic_jerks_2__en"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_sleep_and_dreams"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T18:04:21.923Z"
+}

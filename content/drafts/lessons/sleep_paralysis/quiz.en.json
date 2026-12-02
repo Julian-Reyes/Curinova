@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_sleep_paralysis_1__en",
+    "questionGroupId": "qg_sleep_paralysis_1",
+    "conceptId": "concept_sleep_paralysis",
+    "locale": "en",
+    "prompt": "What happens in sleep paralysis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Awareness is lost for days"
+      },
+      {
+        "id": "b",
+        "text": "Awareness returns while muscles are still immobile"
+      },
+      {
+        "id": "c",
+        "text": "The muscles remain immobile forever"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "REM muscle stillness can persist into waking.",
+    "claimIds": ["c1", "c2"],
+    "status": "draft"
+  },
+  {
+    "id": "q_sleep_paralysis_2__en",
+    "questionGroupId": "qg_sleep_paralysis_2",
+    "conceptId": "concept_sleep_paralysis",
+    "locale": "en",
+    "prompt": "Does a sensed presence during an episode prove someone is in the room?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Yes, always"
+      },
+      {
+        "id": "b",
+        "text": "No; it can be part of the episode"
+      },
+      {
+        "id": "c",
+        "text": "Only if there is also a dream"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Vivid perceptions can accompany sleep paralysis.",
+    "claimIds": ["c3"],
+    "status": "draft"
+  }
+]

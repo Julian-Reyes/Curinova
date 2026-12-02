@@ -1,0 +1,111 @@
+{
+  "id": "lesson_hypnic_jerks__pt-BR",
+  "conceptId": "concept_hypnic_jerks",
+  "locale": "pt-BR",
+  "slug": "por-que-damos-um-tranco-ao-pegar-no-sono",
+  "title": "Por que damos um tranco ao pegar no sono?",
+  "hook": "Um movimento brusco pode interromper a passagem da vigília para o sono.",
+  "summary": "Trancos hipnagógicos são movimentos comuns e geralmente benignos ao adormecer; a causa exata não é conhecida.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "Você começa a dormir e, de repente, um braço, uma perna ou o corpo inteiro dá um tranco. Esse movimento involuntário tem nome: tranco hipnagógico. Ele acontece na passagem entre estar acordado e adormecer. Às vezes vem acompanhado da sensação de queda."
+    },
+    {
+      "type": "paragraph",
+      "text": "Trancos assim são comuns e, na maioria das vezes, benignos. Cansaço, estresse, pouco sono e estimulantes foram associados a eles, mas isso não dá uma causa única para cada episódio. Uma explicação definitiva para o mecanismo ainda falta. O susto pode ser grande, mesmo quando o movimento faz parte da transição normal para o sono."
+    },
+    {
+      "type": "takeaway",
+      "text": "Trancos ao adormecer costumam ser benignos; sua causa exata ainda é incerta."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "O que se sabe"
+    },
+    {
+      "type": "paragraph",
+      "text": "Profissionais de saúde chamam esses movimentos de trancos hipnagógicos ou mioclonias do sono. Podem afetar uma parte do corpo ou várias. Há hipóteses sobre a atividade do cérebro na passagem para o sono, mas associação com cansaço ou cafeína não prova uma causa para um tranco específico."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Ilustração temporária.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Trancos hipnagógicos são movimentos musculares involuntários e súbitos ao adormecer.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_bpac_org_nz_bpj_2012_november_10516d",
+          "excerpt": "Hypnic jerks, commonly known as sleep starts, are non-periodic myoclonic movements, usually involving the lower limbs, which occur at sleep onset or waking."
+        },
+        {
+          "sourceId": "src_my_clevelandclinic_org_health_symptoms_15301_0dca26",
+          "excerpt": "Sleep myoclonus (hypnic jerks): These are sudden, sharp muscle movements that happen as you fall asleep or wake up."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "Trancos hipnagógicos são comuns e geralmente benignos.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_bpac_org_nz_bpj_2012_november_10516d",
+          "excerpt": "Hypnic jerks are reported to affect 70% of adults, and are considered a normal part of sleep."
+        },
+        {
+          "sourceId": "src_health_clevelandclinic_org_why_do_i_b82f97",
+          "excerpt": "This is a common occurrence and it’s been estimated that 70% of the population may experience it in some form or another."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c3",
+      "text": "Não há causa única estabelecida; cansaço, estresse, pouco sono e estimulantes foram associados aos trancos.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_bpac_org_nz_bpj_2012_november_10516d",
+          "excerpt": "There is usually no particular cause, although they have been linked to fatigue, stress, sleep deprivation, vigorous exercise and some stimulants, such as caffeine."
+        },
+        {
+          "sourceId": "src_health_clevelandclinic_org_why_do_i_b82f97",
+          "excerpt": "One theory is that this stage of sleep is light enough that your brain may misinterpret it as wakefulness — but it also recognizes that your muscles aren’t moving."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_bpac_org_nz_bpj_2012_november_10516d",
+    "src_health_clevelandclinic_org_why_do_i_b82f97",
+    "src_my_clevelandclinic_org_health_symptoms_15301_0dca26"
+  ],
+  "quizIds": ["q_hypnic_jerks_1__pt-BR", "q_hypnic_jerks_2__pt-BR"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_sleep_and_dreams"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T18:04:21.923Z"
+}

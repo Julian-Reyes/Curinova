@@ -1,0 +1,35 @@
+{
+  "id": "concept_hypnic_jerks",
+  "topicId": "brain",
+  "clusterId": "cluster_sleep_and_dreams",
+  "clusterOrder": 3,
+  "tags": ["hypnic-jerks", "sleep-onset", "muscle-movement"],
+  "difficulty": "beginner",
+  "related": [
+    {
+      "conceptId": "concept_wake_sleepwalker",
+      "type": "next",
+      "reason": {
+        "pt-BR": "Continue explorando o que acontece durante o sono.",
+        "en": "Keep exploring what happens during sleep."
+      }
+    },
+    {
+      "conceptId": "concept_sleep_paralysis",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Relembre outra experiência durante o sono.",
+        "en": "Revisit another sleep experience."
+      }
+    },
+    {
+      "conceptId": "concept_sleep_memory",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Compare com o efeito do sono nas lembranças.",
+        "en": "Compare with sleep’s effect on memory."
+      }
+    }
+  ],
+  "variants": ["pt-BR", "en"]
+}

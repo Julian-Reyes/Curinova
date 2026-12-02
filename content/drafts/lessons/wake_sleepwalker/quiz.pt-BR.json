@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_wake_sleepwalker_1__pt-BR",
+    "questionGroupId": "qg_wake_sleepwalker_1",
+    "conceptId": "concept_wake_sleepwalker",
+    "locale": "pt-BR",
+    "prompt": "É perigoso acordar um sonâmbulo?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sim, acordar causa dano físico"
+      },
+      {
+        "id": "b",
+        "text": "Não por si só, mas ele pode ficar confuso"
+      },
+      {
+        "id": "c",
+        "text": "Sim, ele nunca mais consegue dormir"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "O despertar pode causar confusão passageira, não um dano automático.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_wake_sleepwalker_2__pt-BR",
+    "questionGroupId": "qg_wake_sleepwalker_2",
+    "conceptId": "concept_wake_sleepwalker",
+    "locale": "pt-BR",
+    "prompt": "Qual é a melhor primeira reação se alguém estiver sonâmbulo?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Assustá-lo para que acorde"
+      },
+      {
+        "id": "b",
+        "text": "Guiá-lo com calma para longe dos riscos"
+      },
+      {
+        "id": "c",
+        "text": "Deixá-lo perto da escada"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "A orientação gentil ajuda a evitar quedas e outros acidentes.",
+    "claimIds": ["c3"],
+    "status": "draft"
+  }
+]

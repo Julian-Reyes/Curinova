@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_sleep_loss_hunger_1__en",
+    "questionGroupId": "qg_sleep_loss_hunger_1",
+    "conceptId": "concept_sleep_loss_hunger",
+    "locale": "en",
+    "prompt": "What do studies show about appetite after short sleep?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hunger always rises in everyone"
+      },
+      {
+        "id": "b",
+        "text": "Appetite may change, but results vary"
+      },
+      {
+        "id": "c",
+        "text": "Eating never changes"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Some studies find greater intake, but the result is not universal.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_sleep_loss_hunger_2__en",
+    "questionGroupId": "qg_sleep_loss_hunger_2",
+    "conceptId": "concept_sleep_loss_hunger",
+    "locale": "en",
+    "prompt": "Does ghrelin always rise and leptin always fall after sleep loss?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Yes, in every experiment"
+      },
+      {
+        "id": "b",
+        "text": "No; hormone findings are inconsistent"
+      },
+      {
+        "id": "c",
+        "text": "No; those hormones do not exist"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Experiments have found different hormone patterns.",
+    "claimIds": ["c2"],
+    "status": "draft"
+  }
+]

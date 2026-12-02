@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_hypnic_jerks_1__pt-BR",
+    "questionGroupId": "qg_hypnic_jerks_1",
+    "conceptId": "concept_hypnic_jerks",
+    "locale": "pt-BR",
+    "prompt": "Quando costuma acontecer um tranco hipnagógico?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Na transição para o sono"
+      },
+      {
+        "id": "b",
+        "text": "Apenas no sono REM profundo"
+      },
+      {
+        "id": "c",
+        "text": "Somente depois de acordar por completo"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "É um movimento que pode ocorrer ao adormecer.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_hypnic_jerks_2__pt-BR",
+    "questionGroupId": "qg_hypnic_jerks_2",
+    "conceptId": "concept_hypnic_jerks",
+    "locale": "pt-BR",
+    "prompt": "Qual afirmação sobre sua causa é mais precisa?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Há uma causa única comprovada"
+      },
+      {
+        "id": "b",
+        "text": "O mecanismo ainda não está totalmente esclarecido"
+      },
+      {
+        "id": "c",
+        "text": "Sempre indica uma doença grave"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Há fatores associados, mas não uma explicação única comprovada.",
+    "claimIds": ["c2", "c3"],
+    "status": "draft"
+  }
+]

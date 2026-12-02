@@ -1,0 +1,93 @@
+{
+  "id": "lesson_sleep_loss_hunger__en",
+  "conceptId": "concept_sleep_loss_hunger",
+  "locale": "en",
+  "slug": "why-does-a-sleepless-night-make-you-hungry",
+  "title": "Why does a sleepless night make you hungry?",
+  "hook": "Short sleep can change appetite, but the hormone story is not simple.",
+  "summary": "Short sleep can increase appetite or food desire, but studies do not show one consistent hormone change.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "After poor sleep, a snack may look more tempting. Sleep restriction studies have found greater food intake in some settings, but not all. One sleepless night does not give everyone the same appetite response."
+    },
+    {
+      "type": "paragraph",
+      "text": "You may have heard a neat explanation: ghrelin, linked to hunger, goes up while leptin, linked to fullness, goes down. Some studies found that pattern; others found different results or no clear change. Those hormones are therefore not a single settled explanation. Sleep can affect eating through several possible pathways, and researchers are still weighing their roles."
+    },
+    {
+      "type": "takeaway",
+      "text": "Short sleep can affect appetite; changes in ghrelin and leptin are not consistent."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Why do studies differ?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Results depend on how sleep and eating are measured. A review describes higher energy intake associated with short sleep but says changes in ghrelin and leptin have not appeared consistently in experiments. One study after five restricted nights found higher leptin, opposite to the often repeated pattern. That is a reason to treat the hormone explanation cautiously."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Temporary illustration.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Short sleep can be associated with increased food intake or appetite, but results differ between studies.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_pmc_ncbi_nlm_nih_gov_articles_90613c",
+          "excerpt": "The studies have observed consistent associations between short sleep duration and higher total energy intake and higher total fat intake, and limited evidence for lower fruit intake, and lower quality diets."
+        },
+        {
+          "sourceId": "src_journals_plos_org_plosone_article_b9efaa",
+          "excerpt": "This is in contrast to other published findings in the field which have previously documented decreases in leptin and increases in hunger and appetite following sleep restriction [17], [19]."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "The proposed fall in leptin and rise in ghrelin after sleep loss have not been found consistently.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_pmc_ncbi_nlm_nih_gov_articles_90613c",
+          "excerpt": "A study by Spiegel et al. (68) showed that 2 consecutive nights of 4 h sleep restriction induced an 18% decrease in leptin and 28% increase in ghrelin; however, these findings have not been consistently reported in sleep restriction experimental studies, and this may be due to inadequate adjustment for total caloric intake, which influences the concentrations of these hormones (28, 33)."
+        },
+        {
+          "sourceId": "src_journals_plos_org_plosone_article_b9efaa",
+          "excerpt": "The current study found a significant increase in leptin following sleep restriction in line with these and recent cohort [67] studies."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_journals_plos_org_plosone_article_b9efaa",
+    "src_pmc_ncbi_nlm_nih_gov_articles_90613c"
+  ],
+  "quizIds": ["q_sleep_loss_hunger_1__en", "q_sleep_loss_hunger_2__en"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_sleep_and_dreams"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T18:04:21.923Z"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "cluster_sleep_and_dreams",
+  "topicId": "brain",
+  "slug": {
+    "pt-BR": "sono-e-sonhos",
+    "en": "sleep-and-dreams"
+  },
+  "title": {
+    "pt-BR": "Sono e sonhos",
+    "en": "Sleep and dreams"
+  },
+  "hook": {
+    "pt-BR": "Cinco perguntas sobre o que acontece quando adormecemos.",
+    "en": "Five questions about what happens as we sleep."
+  },
+  "conceptIds": [
+    "concept_why_we_dream",
+    "concept_sleep_paralysis",
+    "concept_hypnic_jerks",
+    "concept_wake_sleepwalker",
+    "concept_sleep_loss_hunger"
+  ],
+  "links": [
+    {
+      "clusterId": "cluster_how_memory_works",
+      "reason": {
+        "pt-BR": "Veja o que o sono pode fazer pelas lembranças.",
+        "en": "See how sleep can affect memories."
+      }
+    },
+    {
+      "clusterId": "cluster_thinking_traps",
+      "reason": {
+        "pt-BR": "Compare explicações intuitivas com o que as evidências mostram.",
+        "en": "Compare intuitive explanations with the evidence."
+      }
+    }
+  ]
+}
