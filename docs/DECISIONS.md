@@ -391,6 +391,15 @@ The founder asked for more picture options on a lesson's review page, in case th
 - **Exception to D20:** the review tool now also reads `.media-candidates/` and writes the chosen picture's WebP to `apps/web/public/media/`. Everything else it writes is still under `content/`.
 - **Same change, founder request:** approving with the mouse no longer scrolls the page back to the top. The scroll-to-focus effect now runs only when the focused item changes, not on every reload after an action, and a mouse approval moves the keyboard focus to that claim.
 
+### D33 · Trail batches 4 and 5 — Founder (2026-12-02)
+
+The founder ticked 119 lessons in [`docs/content/TRAILS_BATCH_4.md`](content/TRAILS_BATCH_4.md): 98 from the main menu and 21 from four spare trails. The decisions are listed at the top of that file.
+
+- **Batch 4:** the 14 trails in existing topics, 73 lessons. **Batch 5:** three new topics (Technology, Art & Music, and Society & Culture), 9 trails, 46 lessons, after the app change that adds them.
+- **Codex runs the writer and verifier sessions** for batch 4, following the handoff section in that file. Writers skip WRITER.md §1 and leave `cardText` out. Claude writes the Discover headline and card text after verification and does a quick review before the founder's.
+- **Trails shorter than 5 lessons are accepted** (§5.3 recommends 5–8; the validator warns, A4).
+- **Publishing batch 4 waits for D16 step 2** (lesson text loaded on demand). The founder chose to keep every lesson's text available offline through a background download, controlled by the offline switch. The plan for step 2 is awaiting approval.
+
 ### P6 measurements (M2, 2026-10-25, before D11)
 
 Measured with Playwright on all 20 sample lessons (86–105-word bodies plus the takeaway), counting cards whose text fits with no inner scrolling. "Discover" has about 52px more room than trail mode, which shows a trail header.

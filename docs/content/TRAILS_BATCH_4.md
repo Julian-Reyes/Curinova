@@ -16,7 +16,7 @@
 - **Batteries cover phones, laptops and electric cars.** The lesson becomes "Why do batteries wear out?"
 - **The colour lesson is headed "Could someone's blue be someone else's yellow?"** That's the main heading on its Discover picture. See trail 9.
 - **Split into two batches** (see below). All four spare trails go in batch 4.
-- **Content size step 2 (D16) comes first.** Lesson text will load when a lesson opens, not on the first visit. I'll plan this separately for approval before any batch 4 writing starts.
+- **Content size step 2 (D16) comes before batch 4 is published.** Lesson text will load when a lesson opens, not on the first visit. Writing can start before it's done: the budget only counts published lessons.
 
 ### Batch 4 and batch 5
 
@@ -25,7 +25,54 @@
 | **4** | Every trail in an existing topic: Senses, Germs, Plants, Dinosaurs, Thinking traps, Sleep, Solar system, Stars, Landscapes, Weather, plus spare trails A–D (Food & caffeine, Life in the ocean, Brain myths, Living in space): 14 trails | 52 + 21 = 73 |
 | **5** | The 3 new topics (Technology, Art & Music, Society & Culture): 9 trails, after the app change that adds them                                                                                                                             | 46           |
 
-Batch 4 needs no app change, so it can start as soon as step 2 is done.
+Batch 4 needs no app change. Writing can start now; publishing waits for step 2.
+
+---
+
+## Writer and verifier handoff (batch 4)
+
+Codex runs batch 4's writer and verifier sessions (founder, 2026-12-02). The founder approved the lessons by ticking them, so a writer session **skips [WRITER.md](WRITER.md) §1** and starts each trail at §2 (sources). Follow `CLAUDE.md` and WRITER.md, with the changes below. Batch 5 is **not** part of this handoff.
+
+### Scope
+
+- **Ticked `[x]` lessons only**, in the 14 batch 4 trails listed under "Order". Ignore unticked lessons, lessons marked **NEW** and every batch 5 trail.
+- Write each lesson in full, in both locales, per WRITER.md §2–5: `concept.json`, `variant.<locale>.json`, `quiz.<locale>.json`, and the trail's `content/drafts/clusters/<cluster>.json`.
+- **Leave `cardText` out.** Claude writes the Discover headline and card text after verification. Use the lesson's menu question as a working `title` (and its slug); Claude may sharpen it.
+- **Exception:** trail 9's colour lesson keeps the title "Could someone's blue be someone else's yellow?" Its body follows the note on that line: the inverted-spectrum puzzle is an open question, never a fact.
+- **No pictures:** don't run `pnpm media:add` and don't add `media` entries. Set `heroMedia` to `fixture` as WRITER.md describes.
+- Everything stays a draft (`reviewStatus`/`publicationStatus: "draft"`, `contentLicense: "pending"`).
+
+### How to run it
+
+- Branch `content/batch-4`, from `main`. Commit each trail on its own, e.g. `content(batch-4): draft Thinking traps trail (write-v1)`. **Never push** without the founder's OK.
+- Cluster IDs and topics are in the table under "Order". Lesson keys are snake_case and named by the writer; concept IDs are `concept_<key>`, with `clusterOrder` in menu order.
+- The answer after each question is the expected finding, not a fact to copy: write only what the saved snapshots support. Items marked _(verify)_ are unconfirmed. **If a lesson can't be sourced well, or the sources say something different, stop and ask the founder**; don't quietly change or drop the lesson.
+- Watch for overlap with published lessons, for example lightning (Everyday science myths) and memory or attention (Brain). `pnpm content:dedupe` flags near-duplicates; ask the founder about any it finds.
+- "Two sources" means two different publishers (`highStakes: true`). `reviewAfter` marks lessons whose facts will date.
+- Some Cloudflare-protected sites can't be fetched from this machine; choose sources that fetch.
+- Run `pnpm content:check-drafts` and `pnpm content:dedupe` before each commit and fix every error.
+- Verification is a **separate, new session** per trail ([VERIFIER.md](VERIFIER.md)) that hasn't seen the writer's session.
+
+### Order
+
+| #   | Trail                         | Cluster ID                     | Topic              | Lessons |
+| --- | ----------------------------- | ------------------------------ | ------------------ | ------- |
+| 1   | 13. Thinking traps            | `cluster_thinking_traps`       | `brain`            | 6       |
+| 2   | 14. Sleep and dreams          | `cluster_sleep_and_dreams`     | `brain`            | 5       |
+| 3   | C. Brain myths                | `cluster_brain_myths`          | `brain`            | 5       |
+| 4   | 15. Solar system's strangest  | `cluster_solar_system_strange` | `space`            | 6       |
+| 5   | 16. Stars and black holes     | `cluster_stars_and_universe`   | `space`            | 5       |
+| 6   | D. Living in space            | `cluster_living_in_space`      | `space`            | 6       |
+| 7   | 9. Your senses, up close      | `cluster_senses_up_close`      | `body`             | 4       |
+| 8   | 10. Germs and immune system   | `cluster_germs_immune`         | `body`             | 3       |
+| 9   | A. Food, caffeine, sleepiness | `cluster_food_caffeine`        | `body`             | 5       |
+| 10  | 11. Plants are smarter        | `cluster_smart_plants`         | `nature`           | 5       |
+| 11  | 12. Dinosaurs in Brazil       | `cluster_dinosaurs_brazil`     | `nature`           | 6       |
+| 12  | B. Life in the ocean          | `cluster_ocean_life`           | `nature`           | 5       |
+| 13  | 17. Brazil's landscapes       | `cluster_brazil_landscapes`    | `everyday_science` | 6       |
+| 14  | 18. Weather and our planet    | `cluster_weather_planet`       | `everyday_science` | 6       |
+
+Total: 73 lessons. Trails under 5 lessons are accepted (the validator only warns).
 
 ---
 
