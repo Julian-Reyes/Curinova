@@ -1,0 +1,90 @@
+{
+  "id": "lesson_more_than_five_senses__en",
+  "conceptId": "concept_more_than_five_senses",
+  "locale": "en",
+  "slug": "more-than-five-senses",
+  "title": "Do we really have only five senses?",
+  "hook": "Your body also senses position, balance, temperature, and pain.",
+  "summary": "No: the classic five are only a simple way to group many sensory systems.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "Close your eyes and raise a hand. You still know where it is. That awareness of body position is called proprioception, and it does not usually appear on the classroom list of sight, hearing, smell, taste, and touch. It is one reason the familiar count of five is incomplete."
+    },
+    {
+      "type": "paragraph",
+      "text": "Balance draws on signals from the inner ear, eyes, and muscles. Skin receptors also distinguish temperature and painful stimuli; these are more than one undifferentiated sense of “touch.” Scientists can group sensory systems in different ways, so there is no single perfect count. The useful point is that the classic five leave out several important ways we perceive our bodies and surroundings."
+    },
+    {
+      "type": "takeaway",
+      "text": "The classic five do not cover all of our sensory systems."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Beyond the classroom list"
+    },
+    {
+      "type": "paragraph",
+      "text": "Proprioception informs body position and movement. The vestibular system of the inner ear helps with balance. Pain and temperature also have sensory pathways."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Temporary illustration.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Beyond the classic five senses, we perceive body position, temperature, and pain.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_brainfacts_org_thinking_sensing_and_behaving_04c9cd",
+          "excerpt": "Somatosensory System The \"fifth sense,\" touch, is actually one of several that operate through the peripheral, spinal, and cranial nerves of the somatosensory system: others are proprioception (body position and movement), temperature, and pain."
+        },
+        {
+          "sourceId": "src_openstax_org_books_biology_2e_pages_785e79",
+          "excerpt": "Additionally, we possess general senses, also called somatosensation, which respond to stimuli like temperature, pain, pressure, and vibration."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "Balance uses signals from the eyes, ears, muscles, and touch sensors.",
+      "highStakes": false,
+      "support": [
+        {
+          "sourceId": "src_nidcd_nih_gov_health_balance_disorders_5d6715",
+          "excerpt": "How does my body keep its balance? Your sense of balance relies on a series of signals to your brain from several organs and structures in your body, specifically your eyes, ears, and the muscles and touch sensors in your legs."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_brainfacts_org_thinking_sensing_and_behaving_04c9cd",
+    "src_nidcd_nih_gov_health_balance_disorders_5d6715",
+    "src_openstax_org_books_biology_2e_pages_785e79"
+  ],
+  "quizIds": ["q_more_than_five_senses_1__en", "q_more_than_five_senses_2__en"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_senses_up_close"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T20:05:45.341Z"
+}

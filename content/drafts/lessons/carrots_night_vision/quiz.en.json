@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_carrots_night_vision_1__en",
+    "questionGroupId": "qg_carrots_night_vision_1",
+    "conceptId": "concept_carrots_night_vision",
+    "locale": "en",
+    "prompt": "When can carrots help low-light vision?",
+    "options": [
+      {
+        "id": "a",
+        "text": "When they correct vitamin A deficiency"
+      },
+      {
+        "id": "b",
+        "text": "Always, without limit"
+      },
+      {
+        "id": "c",
+        "text": "Only during war"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Deficiency can cause night blindness.",
+    "claimIds": ["c2"],
+    "status": "draft"
+  },
+  {
+    "id": "q_carrots_night_vision_2__en",
+    "questionGroupId": "qg_carrots_night_vision_2",
+    "conceptId": "concept_carrots_night_vision",
+    "locale": "en",
+    "prompt": "Is the British campaign’s motive settled?",
+    "options": [
+      {
+        "id": "a",
+        "text": "No, the radar link is disputed"
+      },
+      {
+        "id": "b",
+        "text": "Yes, there is one conclusive proof"
+      },
+      {
+        "id": "c",
+        "text": "There was no campaign"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "The publicity was real, but its radar motive is contested.",
+    "claimIds": ["c3"],
+    "status": "draft"
+  }
+]

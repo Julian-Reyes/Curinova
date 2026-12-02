@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_inverted_color_experience_1__pt-BR",
+    "questionGroupId": "qg_inverted_color_experience_1",
+    "conceptId": "concept_inverted_color_experience",
+    "locale": "pt-BR",
+    "prompt": "O espectro invertido já foi observado como fato?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Não, é uma hipótese filosófica"
+      },
+      {
+        "id": "b",
+        "text": "Sim, em todas as pessoas"
+      },
+      {
+        "id": "c",
+        "text": "Sim, só em crianças"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "É uma pergunta sobre experiência subjetiva.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_inverted_color_experience_2__pt-BR",
+    "questionGroupId": "qg_inverted_color_experience_2",
+    "conceptId": "concept_inverted_color_experience",
+    "locale": "pt-BR",
+    "prompt": "O que pode ser medido?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Diferenças na visão de cores"
+      },
+      {
+        "id": "b",
+        "text": "A cor sentida dentro de outra mente"
+      },
+      {
+        "id": "c",
+        "text": "Uma troca universal entre azul e amarelo"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Testes medem discriminação e função visual.",
+    "claimIds": ["c2"],
+    "status": "draft"
+  }
+]

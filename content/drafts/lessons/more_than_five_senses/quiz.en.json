@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_more_than_five_senses_1__en",
+    "questionGroupId": "qg_more_than_five_senses_1",
+    "conceptId": "concept_more_than_five_senses",
+    "locale": "en",
+    "prompt": "What tells you where your hand is without looking?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Proprioception"
+      },
+      {
+        "id": "b",
+        "text": "Taste"
+      },
+      {
+        "id": "c",
+        "text": "Smell"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "It helps you sense body position.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_more_than_five_senses_2__en",
+    "questionGroupId": "qg_more_than_five_senses_2",
+    "conceptId": "concept_more_than_five_senses",
+    "locale": "en",
+    "prompt": "What contributes to balance?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The inner ear and other signals"
+      },
+      {
+        "id": "b",
+        "text": "Only the tongue"
+      },
+      {
+        "id": "c",
+        "text": "Only the skin"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "The brain combines several kinds of input.",
+    "claimIds": ["c2"],
+    "status": "draft"
+  }
+]

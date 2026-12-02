@@ -1,0 +1,113 @@
+{
+  "id": "lesson_inverted_color_experience__pt-BR",
+  "conceptId": "concept_inverted_color_experience",
+  "locale": "pt-BR",
+  "slug": "azul-de-um-amarelo-de-outro",
+  "title": "O azul de alguém poderia ser o amarelo de outra pessoa?",
+  "hook": "Uma pergunta filosófica aberta encontra diferenças visuais reais.",
+  "summary": "Não sabemos comparar diretamente como cores são sentidas por duas pessoas; diferenças na visão de cores, porém, podem ser medidas.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "Duas pessoas apontam para o céu e dizem “azul”. Mas será que a sensação íntima de cor é igual para as duas? A ideia de que experiências poderiam estar trocadas recebe o nome de espectro invertido. É um experimento de pensamento da filosofia, não uma descoberta de que isso aconteça."
+    },
+    {
+      "type": "paragraph",
+      "text": "A ciência consegue testar coisas mais concretas: quais cores alguém distingue, como seus olhos respondem e se há deficiência na visão de cores. Algumas formas dessa deficiência envolvem cones, células da retina que ajudam a perceber cores; a forma vermelho-verde é mais comum em homens. Esses testes revelam diferenças reais, mas não permitem colocar uma experiência subjetiva diretamente ao lado da de outra pessoa."
+    },
+    {
+      "type": "takeaway",
+      "text": "O espectro invertido é uma pergunta aberta, não uma diferença comprovada."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "O que o teste mede"
+    },
+    {
+      "type": "paragraph",
+      "text": "Um teste de visão de cores compara respostas a estímulos. Ele não mostra diretamente como uma cor “parece por dentro”. A hipótese do espectro invertido é debatida em filosofia; já alterações nos cones e diferenças de discriminação de cores podem ser estudadas."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Ilustração temporária.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "O espectro invertido é um experimento filosófico de possibilidade, não prova de que pessoas veem cores trocadas.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_plato_stanford_edu_entries_qualia_inverted_b0236d",
+          "excerpt": "Inverted qualia scenarios Let’s say that a scenario is a (more-or-less detailed) story, which may be possible or impossible."
+        },
+        {
+          "sourceId": "src_iep_utm_edu_consciousness_628729",
+          "excerpt": "Isn’t it possible that there are two individuals whose color experiences are inverted with respect to the objects of perception? (For more on the importance of color in philosophy, see Hardin 1986.) A somewhat different twist on the inverted spectrum is famously put forth in Block’s (1990) Inverted Earth case."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "Deficiências de visão de cores podem envolver cones ausentes ou alterados.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_aao_org_eye_health_diseases_what_9ccc11",
+          "excerpt": "Color blindness can happen when one or more of the color cone cells are absent, not working, or detect a different color than normal."
+        },
+        {
+          "sourceId": "src_medlineplus_gov_genetics_condition_color_vision_8aa7c1",
+          "excerpt": "Pathogenic variants in the OPN1LW or OPN1MW gene can cause cells to produce abnormal versions of the opsins for the L or M cones, or they can prevent these cells from producing opsins at all."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c3",
+      "text": "A deficiência vermelho-verde é mais comum em homens.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_nei_nih_gov_eye_health_information_307d0f",
+          "excerpt": "This means red-green color vision deficiency is more common in men because:Males have only 1 X chromosome from their mother."
+        },
+        {
+          "sourceId": "src_aao_org_eye_health_diseases_what_9ccc11",
+          "excerpt": "Who Is at Risk for Color Blindness? Men are at much higher risk for being born with color blindness than women, who seldom have the problem."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_aao_org_eye_health_diseases_what_9ccc11",
+    "src_iep_utm_edu_consciousness_628729",
+    "src_medlineplus_gov_genetics_condition_color_vision_8aa7c1",
+    "src_nei_nih_gov_eye_health_information_307d0f",
+    "src_plato_stanford_edu_entries_qualia_inverted_b0236d"
+  ],
+  "quizIds": ["q_inverted_color_experience_1__pt-BR", "q_inverted_color_experience_2__pt-BR"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_senses_up_close"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T20:05:45.341Z"
+}
