@@ -1,0 +1,89 @@
+{
+  "id": "lesson_made_of_stardust__en",
+  "conceptId": "concept_made_of_stardust",
+  "locale": "en",
+  "slug": "are-we-made-of-stardust",
+  "title": "Are we made of stardust?",
+  "hook": "Some atoms in our bodies were forged in ancient stars.",
+  "summary": "Elements such as carbon and oxygen were made in stars, while hydrogen has an older origin.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "“We are stardust” captures a real piece of our history. The carbon in our bodies and the oxygen we breathe include elements forged in stars that lived before the Solar System. As stars age and release material, those ingredients can become part of new gas clouds, planets, and living things."
+    },
+    {
+      "type": "paragraph",
+      "text": "The saying does not apply to every atom. Hydrogen already existed in the young universe, before the first stars. Different elements have different histories: some arose early, while others were made inside stars. The precise story is striking enough: some of the matter in our bodies passed through earlier generations of stars."
+    },
+    {
+      "type": "takeaway",
+      "text": "Carbon and oxygen have stellar origins; hydrogen predates stars."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Not every atom has the same origin"
+    },
+    {
+      "type": "paragraph",
+      "text": "NASA explains that hydrogen and helium existed before stars. ESA identifies body carbon and breathable oxygen as products of stars older than our Solar System."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Temporary illustration.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Body carbon and the oxygen we breathe were produced by stars predating the Solar System.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_science_nasa_gov_astrobiology_learning_resources_c99b0e",
+          "excerpt": "If you think about all of the elements on the periodic table, things like oxygen and carbon and iron, almost all of those elements that we see and that make up the stuff around us formed inside of stars long ago.When the universe was young, before there were any galaxies or stars or planets, the only elements that existed were hydrogen and helium and a little bit of lithium."
+        },
+        {
+          "sourceId": "src_kids_esa_int_the_death_of_308d29",
+          "excerpt": "The carbon in your body and the oxygen you breathe contain elements made by stars that lived long before our Solar System existed."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "Hydrogen existed before the first stars.",
+      "highStakes": false,
+      "support": [
+        {
+          "sourceId": "src_science_nasa_gov_astrobiology_learning_resources_c99b0e",
+          "excerpt": "If you think about all of the elements on the periodic table, things like oxygen and carbon and iron, almost all of those elements that we see and that make up the stuff around us formed inside of stars long ago.When the universe was young, before there were any galaxies or stars or planets, the only elements that existed were hydrogen and helium and a little bit of lithium."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_kids_esa_int_the_death_of_308d29",
+    "src_science_nasa_gov_astrobiology_learning_resources_c99b0e"
+  ],
+  "quizIds": ["q_made_of_stardust_1__en", "q_made_of_stardust_2__en"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_stars_and_universe"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T19:28:49.807Z"
+}

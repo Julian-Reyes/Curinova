@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_stars_twinkle_1__en",
+    "questionGroupId": "qg_stars_twinkle_1",
+    "conceptId": "concept_stars_twinkle",
+    "locale": "en",
+    "prompt": "What causes the apparent twinkle?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Moving air"
+      },
+      {
+        "id": "b",
+        "text": "The star switching off"
+      },
+      {
+        "id": "c",
+        "text": "The Moon covering it"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Atmospheric air bends the light.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_stars_twinkle_2__en",
+    "questionGroupId": "qg_stars_twinkle_2",
+    "conceptId": "concept_stars_twinkle",
+    "locale": "en",
+    "prompt": "What helps telescopes correct it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Deformable mirrors"
+      },
+      {
+        "id": "b",
+        "text": "Painting the lens"
+      },
+      {
+        "id": "c",
+        "text": "Switching off the star"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Adaptive optics corrects some distortion.",
+    "claimIds": ["c2"],
+    "status": "draft"
+  }
+]

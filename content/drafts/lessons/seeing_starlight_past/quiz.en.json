@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_seeing_starlight_past_1__en",
+    "questionGroupId": "qg_seeing_starlight_past_1",
+    "conceptId": "concept_seeing_starlight_past",
+    "locale": "en",
+    "prompt": "What do we see when looking at a distant star?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Earlier light"
+      },
+      {
+        "id": "b",
+        "text": "Its future position"
+      },
+      {
+        "id": "c",
+        "text": "An instant image"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Light needs travel time.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_seeing_starlight_past_2__en",
+    "questionGroupId": "qg_seeing_starlight_past_2",
+    "conceptId": "concept_seeing_starlight_past",
+    "locale": "en",
+    "prompt": "More distant objects show…",
+    "options": [
+      {
+        "id": "a",
+        "text": "Older times"
+      },
+      {
+        "id": "b",
+        "text": "Future times"
+      },
+      {
+        "id": "c",
+        "text": "Always the present"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Their light has traveled longer.",
+    "claimIds": ["c2"],
+    "status": "draft"
+  }
+]

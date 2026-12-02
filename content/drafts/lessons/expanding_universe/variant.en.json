@@ -1,0 +1,89 @@
+{
+  "id": "lesson_expanding_universe__en",
+  "conceptId": "concept_expanding_universe",
+  "locale": "en",
+  "slug": "is-the-universe-expanding",
+  "title": "Is the universe getting bigger?",
+  "hook": "Distances between faraway galaxies increase.",
+  "summary": "Yes: observations show the universe expanding, and that expansion is accelerating.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "Picture dots on a stretchy sheet. Pull the sheet and the dots separate without walking across it. In a rough analogy, cosmic expansion increases distances between widely separated galaxies. Light from those galaxies arrives stretched toward redder wavelengths, a pattern called cosmological redshift."
+    },
+    {
+      "type": "paragraph",
+      "text": "The sheet is only a model: the universe does not need to expand into an outside room. Modern observations reveal another twist: the expansion is accelerating. Scientists continue to investigate what drives that acceleration. “Getting bigger” refers to growing cosmic distances. It does not mean every person, planet, or individual galaxy is swelling along with them."
+    },
+    {
+      "type": "takeaway",
+      "text": "Cosmic distances grow, and the observed expansion is accelerating."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Clues in light"
+    },
+    {
+      "type": "paragraph",
+      "text": "NASA describes cosmological redshift as the stretching of light from receding galaxies. ESA reports that observations show the universe’s expansion is accelerating."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Temporary illustration.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Cosmological redshift is the stretching of light from galaxies receding with expansion.",
+      "highStakes": false,
+      "support": [
+        {
+          "sourceId": "src_science_nasa_gov_mission_hubble_science_0cf9a4",
+          "excerpt": "As space expands, galaxies move farther away from each other, and their light elongates while becoming a redder color."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "Observations indicate that the universe’s expansion is accelerating.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_esa_int_media_the_universe_across_f5bc26",
+          "excerpt": "Recent cosmological observations showed that the Universe does not expand at a constant rate; rather, the Universe's expansion is accelerating."
+        },
+        {
+          "sourceId": "src_science_nasa_gov_mission_hubble_science_0cf9a4",
+          "excerpt": "However, our universe’s expansion rate began accelerating roughly five billion years ago due to a force called dark energy."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_esa_int_media_the_universe_across_f5bc26",
+    "src_science_nasa_gov_mission_hubble_science_0cf9a4"
+  ],
+  "quizIds": ["q_expanding_universe_1__en", "q_expanding_universe_2__en"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_stars_and_universe"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T19:28:49.807Z"
+}

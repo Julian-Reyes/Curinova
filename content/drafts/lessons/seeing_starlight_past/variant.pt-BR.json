@@ -1,0 +1,89 @@
+{
+  "id": "lesson_seeing_starlight_past__pt-BR",
+  "conceptId": "concept_seeing_starlight_past",
+  "locale": "pt-BR",
+  "slug": "olhar-estrela-ver-passado",
+  "title": "Ao olhar uma estrela, você vê o passado?",
+  "hook": "A luz leva tempo para chegar até nós.",
+  "summary": "Sim: vemos a luz que partiu da estrela antes de chegar à Terra.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "Olhe para uma estrela e pense no caminho da luz. Ela não chega instantaneamente: atravessa o espaço durante anos, às vezes muito mais. A estrela mais próxima além do Sol está a mais de quatro anos-luz. Quando a observamos, vemos a luz que saiu dela há mais de quatro anos."
+    },
+    {
+      "type": "paragraph",
+      "text": "Quanto maior a distância, mais antigo é o retrato que recebemos. Telescópios que observam objetos extremamente distantes captam luz emitida bilhões de anos atrás. Isso não significa viajar fisicamente ao passado; significa receber agora uma mensagem luminosa enviada antes. Até a luz do Sol leva tempo para nos alcançar, embora a espera seja muito menor."
+    },
+    {
+      "type": "takeaway",
+      "text": "Ver uma estrela distante é receber luz emitida no passado."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "A viagem da luz"
+    },
+    {
+      "type": "paragraph",
+      "text": "A NASA usa a estrela mais próxima como exemplo: sua luz leva mais de quatro anos para chegar. A ESA relata observações de objetos cuja luz viajou por bilhões de anos."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Ilustração temporária.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "A luz da estrela mais próxima além do Sol leva mais de quatro anos para chegar até nós.",
+      "highStakes": false,
+      "support": [
+        {
+          "sourceId": "src_science_nasa_gov_mission_webb_science_6b9870",
+          "excerpt": "The nearest star is over four light-years away."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "Telescópios podem captar luz emitida por objetos distantes há bilhões de anos.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_science_nasa_gov_mission_webb_science_6b9870",
+          "excerpt": "Galaxies are yet farther away in both space and time."
+        },
+        {
+          "sourceId": "src_esa_int_science_exploration_space_science_99398c",
+          "excerpt": "The light from these three quasars had travelled for 12.8 thousand million years before reaching Hubble's spectrograph."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_esa_int_science_exploration_space_science_99398c",
+    "src_science_nasa_gov_mission_webb_science_6b9870"
+  ],
+  "quizIds": ["q_seeing_starlight_past_1__pt-BR", "q_seeing_starlight_past_2__pt-BR"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_stars_and_universe"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T19:28:49.807Z"
+}

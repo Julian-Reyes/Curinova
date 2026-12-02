@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_expanding_universe_1__pt-BR",
+    "questionGroupId": "qg_expanding_universe_1",
+    "conceptId": "concept_expanding_universe",
+    "locale": "pt-BR",
+    "prompt": "O que indica o desvio cosmológico para o vermelho?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Luz alongada de galáxias distantes"
+      },
+      {
+        "id": "b",
+        "text": "Luz sem movimento"
+      },
+      {
+        "id": "c",
+        "text": "Estrelas menores"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "A luz se alonga com a expansão.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_expanding_universe_2__pt-BR",
+    "questionGroupId": "qg_expanding_universe_2",
+    "conceptId": "concept_expanding_universe",
+    "locale": "pt-BR",
+    "prompt": "Como está a expansão observada?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Acelerando"
+      },
+      {
+        "id": "b",
+        "text": "Com velocidade zero"
+      },
+      {
+        "id": "c",
+        "text": "Invertida em contração"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Observações mostram aceleração.",
+    "claimIds": ["c2"],
+    "status": "draft"
+  }
+]

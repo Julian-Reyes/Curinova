@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_stars_twinkle_1__pt-BR",
+    "questionGroupId": "qg_stars_twinkle_1",
+    "conceptId": "concept_stars_twinkle",
+    "locale": "pt-BR",
+    "prompt": "O que provoca o piscar aparente?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ar em movimento"
+      },
+      {
+        "id": "b",
+        "text": "A estrela desligando"
+      },
+      {
+        "id": "c",
+        "text": "A Lua tapando a estrela"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "A atmosfera desvia a luz.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_stars_twinkle_2__pt-BR",
+    "questionGroupId": "qg_stars_twinkle_2",
+    "conceptId": "concept_stars_twinkle",
+    "locale": "pt-BR",
+    "prompt": "O que ajuda telescópios a compensar isso?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Espelhos deformáveis"
+      },
+      {
+        "id": "b",
+        "text": "Pintar a lente"
+      },
+      {
+        "id": "c",
+        "text": "Apagar a estrela"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "A óptica adaptativa corrige parte da distorção.",
+    "claimIds": ["c2"],
+    "status": "draft"
+  }
+]

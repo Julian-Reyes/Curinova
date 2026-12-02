@@ -1,0 +1,89 @@
+{
+  "id": "lesson_black_hole__pt-BR",
+  "conceptId": "concept_black_hole",
+  "locale": "pt-BR",
+  "slug": "o-que-e-um-buraco-negro",
+  "title": "O que é um buraco negro?",
+  "hook": "Há uma fronteira de onde nem a luz volta.",
+  "summary": "Um buraco negro é uma região cuja gravidade impede até a luz de escapar depois de cruzar o horizonte de eventos.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "Imagine uma fronteira no espaço: depois de atravessá-la, nenhum sinal consegue voltar. Essa fronteira se chama horizonte de eventos. Num buraco negro, a gravidade é tão intensa que, dentro dela, nem a luz pode escapar. Por isso, o próprio buraco negro não brilha como uma estrela."
+    },
+    {
+      "type": "paragraph",
+      "text": "Isso não significa que seja impossível estudar esses objetos. Astrônomos observam o material ao redor deles e os efeitos de sua gravidade. O horizonte de eventos marca o limite da região sem retorno; fora dele, objetos ainda podem orbitar. Chamar o buraco negro de “aspirador cósmico” dá uma ideia errada: a atração gravitacional distante depende de sua massa, como em outros corpos."
+    },
+    {
+      "type": "takeaway",
+      "text": "O horizonte de eventos é o limite além do qual nem a luz escapa."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "A fronteira do não retorno"
+    },
+    {
+      "type": "paragraph",
+      "text": "A NASA descreve o horizonte de eventos como o limite a partir do qual a velocidade necessária para escapar supera a da luz. O ESO ressalta que objetos fora da região crítica podem continuar em órbita."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Ilustração temporária.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Dentro do horizonte de eventos de um buraco negro, nem a luz consegue escapar.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_science_nasa_gov_universe_black_holes_f82294",
+          "excerpt": "Inside this boundary, the velocity needed to escape the black hole exceeds the speed of light, which is as fast as anything can go."
+        },
+        {
+          "sourceId": "src_eso_org_public_blog_diy_guide_1fa8f5",
+          "excerpt": "In this region of space, the gravitational strength is so great that even light cannot escape it."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "Objetos fora da região crítica podem orbitar um buraco negro como orbitariam outro corpo de mesma massa.",
+      "highStakes": false,
+      "support": [
+        {
+          "sourceId": "src_eso_org_public_blog_diy_guide_1fa8f5",
+          "excerpt": "Objects at this distance orbit the black hole the same way they would a star of the same mass — but with a lack of heat or light."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_eso_org_public_blog_diy_guide_1fa8f5",
+    "src_science_nasa_gov_universe_black_holes_f82294"
+  ],
+  "quizIds": ["q_black_hole_1__pt-BR", "q_black_hole_2__pt-BR"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_stars_and_universe"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T19:28:49.807Z"
+}

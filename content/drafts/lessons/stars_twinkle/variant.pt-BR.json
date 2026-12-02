@@ -1,0 +1,89 @@
+{
+  "id": "lesson_stars_twinkle__pt-BR",
+  "conceptId": "concept_stars_twinkle",
+  "locale": "pt-BR",
+  "slug": "por-que-as-estrelas-piscam",
+  "title": "Por que as estrelas piscam?",
+  "hook": "O ar entre nós e elas muda o caminho da luz.",
+  "summary": "As estrelas parecem piscar porque o ar turbulento da atmosfera terrestre desvia sua luz.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "Uma estrela não precisa apagar e acender para parecer que pisca. Sua luz viaja pelo espaço e, pouco antes de chegar aos nossos olhos, atravessa a atmosfera da Terra. Bolsões de ar em movimento funcionam como lentes irregulares: desviam um pouco o caminho dos raios luminosos."
+    },
+    {
+      "type": "paragraph",
+      "text": "Essas mudanças rápidas fazem o ponto brilhante parecer variar de posição e intensidade. A turbulência do ar, não uma mudança repentina na estrela, cria o efeito. Astrônomos até usam espelhos que mudam de forma para compensar parte dessa distorção em telescópios. Fora da atmosfera, a luz da estrela não sofre esse mesmo tremor provocado pelo ar terrestre."
+    },
+    {
+      "type": "takeaway",
+      "text": "As estrelas parecem piscar porque sua luz atravessa ar em movimento."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Turbulência e telescópios"
+    },
+    {
+      "type": "paragraph",
+      "text": "A NASA explica que bolsões de ar desviam a luz estelar. O ESO descreve a óptica adaptativa: espelhos deformáveis compensam parte da turbulência em observações astronômicas."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Ilustração temporária.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "A turbulência na atmosfera terrestre faz a luz das estrelas parecer piscar.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_science_nasa_gov_mission_hubble_multimedia_a4996a",
+          "excerpt": "As starlight travels through the atmosphere, pockets of air act like little lenses and bend the light in unpredictable ways."
+        },
+        {
+          "sourceId": "src_supernova_eso_org_exhibition_0818_b241b5",
+          "excerpt": "How do astronomers \"untwinkle\" the stars? Turbulence in the air causes starlight to twinkle."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "Astrônomos usam espelhos deformáveis para compensar parte desse efeito.",
+      "highStakes": false,
+      "support": [
+        {
+          "sourceId": "src_supernova_eso_org_exhibition_0818_b241b5",
+          "excerpt": "To get rid of the effect, astronomers measure air turbulence and correct for it with deformable mirrors – a technique known as adaptive optics."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_science_nasa_gov_mission_hubble_multimedia_a4996a",
+    "src_supernova_eso_org_exhibition_0818_b241b5"
+  ],
+  "quizIds": ["q_stars_twinkle_1__pt-BR", "q_stars_twinkle_2__pt-BR"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_stars_and_universe"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T19:28:49.807Z"
+}

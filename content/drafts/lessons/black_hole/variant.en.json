@@ -1,0 +1,89 @@
+{
+  "id": "lesson_black_hole__en",
+  "conceptId": "concept_black_hole",
+  "locale": "en",
+  "slug": "what-is-a-black-hole",
+  "title": "What is a black hole?",
+  "hook": "There is a boundary beyond which even light cannot return.",
+  "summary": "A black hole is a region where gravity prevents even light from escaping beyond the event horizon.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "Imagine a boundary in space. Once something crosses it, no signal can travel back out. That boundary is the event horizon. Inside it, a black hole’s gravity prevents even light from escaping. The black hole itself therefore does not shine like a star."
+    },
+    {
+      "type": "paragraph",
+      "text": "Astronomers can still study black holes by observing nearby matter and gravitational effects. The event horizon marks the point of no return; objects beyond it can still orbit. The “cosmic vacuum cleaner” image is misleading. Far away, a black hole pulls according to its mass, just as another object of the same mass would. The unusual feature is what happens close to and inside the horizon."
+    },
+    {
+      "type": "takeaway",
+      "text": "Beyond the event horizon, even light cannot escape."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "The point of no return"
+    },
+    {
+      "type": "paragraph",
+      "text": "NASA describes the event horizon as the boundary where escape would require a speed greater than light. ESO notes that objects farther out can continue in orbit."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Temporary illustration.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Inside a black hole’s event horizon, even light cannot escape.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_science_nasa_gov_universe_black_holes_f82294",
+          "excerpt": "Inside this boundary, the velocity needed to escape the black hole exceeds the speed of light, which is as fast as anything can go."
+        },
+        {
+          "sourceId": "src_eso_org_public_blog_diy_guide_1fa8f5",
+          "excerpt": "In this region of space, the gravitational strength is so great that even light cannot escape it."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "Objects outside the critical region can orbit a black hole as they would another body of the same mass.",
+      "highStakes": false,
+      "support": [
+        {
+          "sourceId": "src_eso_org_public_blog_diy_guide_1fa8f5",
+          "excerpt": "Objects at this distance orbit the black hole the same way they would a star of the same mass — but with a lack of heat or light."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_eso_org_public_blog_diy_guide_1fa8f5",
+    "src_science_nasa_gov_universe_black_holes_f82294"
+  ],
+  "quizIds": ["q_black_hole_1__en", "q_black_hole_2__en"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_stars_and_universe"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T19:28:49.807Z"
+}

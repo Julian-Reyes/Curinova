@@ -1,0 +1,39 @@
+{
+  "id": "cluster_stars_and_universe",
+  "topicId": "space",
+  "slug": {
+    "pt-BR": "estrelas-e-universo",
+    "en": "stars-and-universe"
+  },
+  "title": {
+    "pt-BR": "Estrelas e buracos negros",
+    "en": "Stars and black holes"
+  },
+  "hook": {
+    "pt-BR": "Da luz que pisca à expansão do Universo.",
+    "en": "From twinkling light to an expanding universe."
+  },
+  "conceptIds": [
+    "concept_black_hole",
+    "concept_stars_twinkle",
+    "concept_made_of_stardust",
+    "concept_seeing_starlight_past",
+    "concept_expanding_universe"
+  ],
+  "links": [
+    {
+      "clusterId": "cluster_solar_system_strange",
+      "reason": {
+        "pt-BR": "Comece pela escala do Sol e dos planetas.",
+        "en": "Start with the scale of the Sun and planets."
+      }
+    },
+    {
+      "clusterId": "cluster_moon_shapes_earth",
+      "reason": {
+        "pt-BR": "Compare a luz das estrelas com fenômenos mais próximos.",
+        "en": "Compare starlight with closer phenomena."
+      }
+    }
+  ]
+}

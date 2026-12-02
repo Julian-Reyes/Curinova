@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_seeing_starlight_past_1__pt-BR",
+    "questionGroupId": "qg_seeing_starlight_past_1",
+    "conceptId": "concept_seeing_starlight_past",
+    "locale": "pt-BR",
+    "prompt": "O que vemos ao olhar uma estrela distante?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Luz emitida antes"
+      },
+      {
+        "id": "b",
+        "text": "Sua posição futura"
+      },
+      {
+        "id": "c",
+        "text": "Uma imagem instantânea"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "A luz leva tempo para chegar.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_seeing_starlight_past_2__pt-BR",
+    "questionGroupId": "qg_seeing_starlight_past_2",
+    "conceptId": "concept_seeing_starlight_past",
+    "locale": "pt-BR",
+    "prompt": "Objetos mais distantes mostram épocas…",
+    "options": [
+      {
+        "id": "a",
+        "text": "Mais antigas"
+      },
+      {
+        "id": "b",
+        "text": "Mais futuras"
+      },
+      {
+        "id": "c",
+        "text": "Sempre iguais"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Sua luz viajou por mais tempo.",
+    "claimIds": ["c2"],
+    "status": "draft"
+  }
+]
