@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_water_up_tree_1__pt-BR",
+    "questionGroupId": "qg_water_up_tree_1",
+    "conceptId": "concept_water_up_tree",
+    "locale": "pt-BR",
+    "prompt": "O que cria o puxão no alto da árvore?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Evaporação nas folhas"
+      },
+      {
+        "id": "b",
+        "text": "Uma bomba no tronco"
+      },
+      {
+        "id": "c",
+        "text": "O peso da copa"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "A transpiração gera a tensão.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_water_up_tree_2__pt-BR",
+    "questionGroupId": "qg_water_up_tree_2",
+    "conceptId": "concept_water_up_tree",
+    "locale": "pt-BR",
+    "prompt": "Qual tecido conduz a água?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Xilema"
+      },
+      {
+        "id": "b",
+        "text": "Pétala"
+      },
+      {
+        "id": "c",
+        "text": "Casca externa apenas"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "A coluna de água percorre o xilema.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  }
+]

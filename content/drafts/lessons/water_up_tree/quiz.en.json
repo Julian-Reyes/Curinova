@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_water_up_tree_1__en",
+    "questionGroupId": "qg_water_up_tree_1",
+    "conceptId": "concept_water_up_tree",
+    "locale": "en",
+    "prompt": "What creates the pull near the top?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Evaporation from leaves"
+      },
+      {
+        "id": "b",
+        "text": "A pump in the trunk"
+      },
+      {
+        "id": "c",
+        "text": "The crown’s weight"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Transpiration generates tension.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_water_up_tree_2__en",
+    "questionGroupId": "qg_water_up_tree_2",
+    "conceptId": "concept_water_up_tree",
+    "locale": "en",
+    "prompt": "Which tissue carries water?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Xylem"
+      },
+      {
+        "id": "b",
+        "text": "Petal"
+      },
+      {
+        "id": "c",
+        "text": "Only outer bark"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "The water column runs through xylem.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_autumn_leaf_colors_1__pt-BR",
+    "questionGroupId": "qg_autumn_leaf_colors_1",
+    "conceptId": "concept_autumn_leaf_colors",
+    "locale": "pt-BR",
+    "prompt": "O que ocorre com a clorofila no outono?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Diminui"
+      },
+      {
+        "id": "b",
+        "text": "Vira pedra"
+      },
+      {
+        "id": "c",
+        "text": "Multiplica sem parar"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "O verde se reduz e outras cores ficam visíveis.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_autumn_leaf_colors_2__pt-BR",
+    "questionGroupId": "qg_autumn_leaf_colors_2",
+    "conceptId": "concept_autumn_leaf_colors",
+    "locale": "pt-BR",
+    "prompt": "Qual pigmento pode formar vermelhos novos?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Antocianina"
+      },
+      {
+        "id": "b",
+        "text": "Clorofila"
+      },
+      {
+        "id": "c",
+        "text": "Sal"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Algumas folhas produzem antocianinas.",
+    "claimIds": ["c2"],
+    "status": "draft"
+  }
+]

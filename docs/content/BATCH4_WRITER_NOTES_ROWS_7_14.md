@@ -22,3 +22,11 @@ These notes record source limits, wording decisions, and dedupe results for the 
 - The sugar lesson addresses immediate hyperactivity in controlled trials. It does not claim that all questions about longer-term diet and behavior are settled. The expectancy example is supported by the Indiana University School of Medicine and Scientific American accounts of the experiment.
 - The post-lunch lesson puts the natural afternoon alertness dip first; meals can add to it. Research on meal size and composition varies, so it does not promise a single dietary cause.
 - `content:dedupe` found no new near-duplicate; it still reports the row 6 Marcos Pontes pair (0.66 pt-BR, 0.62 en).
+
+## Row 10 — Plants are smarter than you think
+
+- “Warn” describes a measurable chemical signal and neighbor response, not conscious intent. UC Davis and Cornell document different field examples.
+- The tall-tree lesson distinguishes transpiration pull and cohesion from capillary action or root pressure alone. OpenStax and Georgia Tech support the mechanism.
+- Leaf colors are described for deciduous trees, not every leaf or climate. Yellow/orange pigments can be revealed as chlorophyll falls, while red anthocyanins may form in autumn.
+- Sunflower tracking is limited to growing plants; mature heads face east. The Amazon “lungs” claim is treated as a net-oxygen myth while retaining the forest’s carbon, water, and biodiversity importance.
+- `content:dedupe` found no new near-duplicate. The pre-existing row 6 Marcos Pontes pair remains (0.66 pt-BR, 0.63 en in this run).

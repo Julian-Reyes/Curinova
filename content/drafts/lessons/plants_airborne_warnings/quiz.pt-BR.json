@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_plants_airborne_warnings_1__pt-BR",
+    "questionGroupId": "qg_plants_airborne_warnings_1",
+    "conceptId": "concept_plants_airborne_warnings",
+    "locale": "pt-BR",
+    "prompt": "Como o sinal pode chegar à planta vizinha?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Pelo ar, em compostos químicos"
+      },
+      {
+        "id": "b",
+        "text": "Por palavras"
+      },
+      {
+        "id": "c",
+        "text": "Por fios elétricos"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Algumas plantas liberam compostos voláteis.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_plants_airborne_warnings_2__pt-BR",
+    "questionGroupId": "qg_plants_airborne_warnings_2",
+    "conceptId": "concept_plants_airborne_warnings",
+    "locale": "pt-BR",
+    "prompt": "O que a vizinha pode fazer?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Reforçar defesas"
+      },
+      {
+        "id": "b",
+        "text": "Virar um animal"
+      },
+      {
+        "id": "c",
+        "text": "Parar toda fotossíntese"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "A resposta observada envolve defesas químicas.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  }
+]

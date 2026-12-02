@@ -1,0 +1,76 @@
+{
+  "id": "lesson_water_up_tree__en",
+  "conceptId": "concept_water_up_tree",
+  "locale": "en",
+  "slug": "water-up-a-tall-tree",
+  "title": "How does a tall tree get water to the top?",
+  "hook": "Water leaves the leaves and pulls the next molecule along.",
+  "summary": "Evaporation from leaves creates tension that pulls water through xylem; cohesion keeps the column together.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "Picture a chain of water molecules in narrow tubes running from roots to leaves. At the leaves, some water evaporates into the air. That loss creates tension, pulling up water below; cohesion between water molecules helps transmit the pull through the xylem."
+    },
+    {
+      "type": "paragraph",
+      "text": "This process, transpiration, is the main driver of water movement in a tree. Adhesion to vessel walls helps too. Root pressure and capillary action exist, but neither alone explains the climb to the crown of a tall tree. There is no heartlike pump inside the trunk. The movement follows a gradient between water in soil and the drier surrounding air."
+    },
+    {
+      "type": "takeaway",
+      "text": "Evaporation from leaves pulls a water column upward."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "A column under tension"
+    },
+    {
+      "type": "paragraph",
+      "text": "Transpiration creates negative pressure at the top of the xylem. Cohesion carries that tension down the water column to the roots."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Temporary illustration.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Transpiration at leaves creates tension that draws water up the xylem of tall trees.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_openstax_org_books_biology_pages_30_651a53",
+          "excerpt": "It is the main driver of water movement in the xylem."
+        },
+        {
+          "sourceId": "src_organismalbio_biosci_gatech_edu_nutrition_transport_d0bc7f",
+          "excerpt": "These hypotheses are not mutually exclusive, and each contribute to movement of water in a plant, but only one can explain the height of tall trees: Root pressure pushes water up Capillary action draws water up within the xylem Cohesion-tension pulls water up the xylem We’ll consider each of these in turn."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_openstax_org_books_biology_pages_30_651a53",
+    "src_organismalbio_biosci_gatech_edu_nutrition_transport_d0bc7f"
+  ],
+  "quizIds": ["q_water_up_tree_1__en", "q_water_up_tree_2__en"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_smart_plants"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T20:48:39.090Z"
+}

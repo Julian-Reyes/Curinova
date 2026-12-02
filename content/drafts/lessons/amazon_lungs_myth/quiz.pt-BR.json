@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_amazon_lungs_myth_1__pt-BR",
+    "questionGroupId": "qg_amazon_lungs_myth_1",
+    "conceptId": "concept_amazon_lungs_myth",
+    "locale": "pt-BR",
+    "prompt": "Por que o saldo de oxigênio da floresta é pequeno?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Respiração e decomposição consomem quase tudo"
+      },
+      {
+        "id": "b",
+        "text": "Árvores não fazem fotossíntese"
+      },
+      {
+        "id": "c",
+        "text": "Não há animais na floresta"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "É preciso contar produção e consumo.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_amazon_lungs_myth_2__pt-BR",
+    "questionGroupId": "qg_amazon_lungs_myth_2",
+    "conceptId": "concept_amazon_lungs_myth",
+    "locale": "pt-BR",
+    "prompt": "A metáfora errada torna a floresta sem importância?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Não"
+      },
+      {
+        "id": "b",
+        "text": "Sim"
+      },
+      {
+        "id": "c",
+        "text": "Só no verão"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Carbono, água e biodiversidade continuam centrais.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_autumn_leaf_colors_1__en",
+    "questionGroupId": "qg_autumn_leaf_colors_1",
+    "conceptId": "concept_autumn_leaf_colors",
+    "locale": "en",
+    "prompt": "What happens to chlorophyll in autumn?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It declines"
+      },
+      {
+        "id": "b",
+        "text": "It turns to stone"
+      },
+      {
+        "id": "c",
+        "text": "It grows without limit"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Green fades, exposing other colors.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_autumn_leaf_colors_2__en",
+    "questionGroupId": "qg_autumn_leaf_colors_2",
+    "conceptId": "concept_autumn_leaf_colors",
+    "locale": "en",
+    "prompt": "Which pigment can form new reds?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Anthocyanin"
+      },
+      {
+        "id": "b",
+        "text": "Chlorophyll"
+      },
+      {
+        "id": "c",
+        "text": "Salt"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Some leaves make anthocyanins.",
+    "claimIds": ["c2"],
+    "status": "draft"
+  }
+]

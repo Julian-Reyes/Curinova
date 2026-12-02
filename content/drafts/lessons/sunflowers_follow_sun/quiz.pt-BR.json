@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_sunflowers_follow_sun_1__pt-BR",
+    "questionGroupId": "qg_sunflowers_follow_sun_1",
+    "conceptId": "concept_sunflowers_follow_sun",
+    "locale": "pt-BR",
+    "prompt": "Qual fase acompanha o Sol?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A jovem"
+      },
+      {
+        "id": "b",
+        "text": "A flor madura sempre"
+      },
+      {
+        "id": "c",
+        "text": "A semente seca"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "O movimento diminui quando o girassol amadurece.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_sunflowers_follow_sun_2__pt-BR",
+    "questionGroupId": "qg_sunflowers_follow_sun_2",
+    "conceptId": "concept_sunflowers_follow_sun",
+    "locale": "pt-BR",
+    "prompt": "Para onde aponta a cabeça madura?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Leste"
+      },
+      {
+        "id": "b",
+        "text": "Sempre oeste"
+      },
+      {
+        "id": "c",
+        "text": "Para baixo ao meio-dia"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Ela fica voltada para o Sol da manhã.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  }
+]

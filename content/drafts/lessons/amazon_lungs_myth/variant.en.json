@@ -1,0 +1,76 @@
+{
+  "id": "lesson_amazon_lungs_myth__en",
+  "conceptId": "concept_amazon_lungs_myth",
+  "locale": "en",
+  "slug": "is-amazon-lungs-of-world",
+  "title": "Is the Amazon “the lungs of the world”?",
+  "hook": "It is vital, but the oxygen metaphor misleads.",
+  "summary": "The forest makes oxygen, but respiration and decay use nearly all of it; its importance includes biodiversity, carbon, and climate.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "Amazon trees release oxygen during photosynthesis. Why, then, is calling the forest “the lungs of the world” misleading? Production is only half the account. Plants also respire, while microbes and other organisms use oxygen when dead material decomposes. Across the whole forest, the net addition to the atmosphere is close to zero."
+    },
+    {
+      "type": "paragraph",
+      "text": "That does not make the Amazon expendable. It stores carbon, shelters extraordinary biodiversity, and influences rainfall and climate. The mistake is imagining that a fixed share of the air we breathe arrives directly from it each day. Protecting the forest matters for strong reasons without repeating that popular oxygen figure."
+    },
+    {
+      "type": "takeaway",
+      "text": "The Amazon matters greatly, but adds little net oxygen to the air."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Production and use"
+    },
+    {
+      "type": "paragraph",
+      "text": "To calculate net oxygen, subtract respiration and decomposition from photosynthesis. The forest remains crucial for carbon, water, and biodiversity."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Temporary illustration.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Through respiration and decomposition, the Amazon uses nearly all the oxygen it produces.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_nature_ox_ac_uk_research_stories_612af2",
+          "excerpt": "But the cycle doesn’t stop there: almost all of the oxygen produced by plants is consumed by the plant itself (about half), or microbial organisms and insects as they decompose plant material (the other half)."
+        },
+        {
+          "sourceId": "src_factcheck_org_2019_09_amazon_doesnt_a58b65",
+          "excerpt": "Scientists estimate the percentage is closer to 6 to 9%, and the Amazon ultimately consumes nearly all of that oxygen itself."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_factcheck_org_2019_09_amazon_doesnt_a58b65",
+    "src_nature_ox_ac_uk_research_stories_612af2"
+  ],
+  "quizIds": ["q_amazon_lungs_myth_1__en", "q_amazon_lungs_myth_2__en"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_smart_plants"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T20:48:39.090Z"
+}

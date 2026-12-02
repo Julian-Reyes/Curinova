@@ -1,0 +1,39 @@
+{
+  "id": "cluster_smart_plants",
+  "topicId": "nature",
+  "slug": {
+    "pt-BR": "plantas-sao-mais-espertas",
+    "en": "plants-are-smarter"
+  },
+  "title": {
+    "pt-BR": "Plantas são mais espertas do que parecem",
+    "en": "Plants are smarter than you think"
+  },
+  "hook": {
+    "pt-BR": "Sinais, água, luz e pigmentos mudam a vida das plantas.",
+    "en": "Signals, water, light, and pigments shape plant life."
+  },
+  "conceptIds": [
+    "concept_plants_airborne_warnings",
+    "concept_water_up_tree",
+    "concept_autumn_leaf_colors",
+    "concept_sunflowers_follow_sun",
+    "concept_amazon_lungs_myth"
+  ],
+  "links": [
+    {
+      "clusterId": "cluster_animal_superpowers",
+      "reason": {
+        "pt-BR": "Compare adaptações de animais.",
+        "en": "Compare animal adaptations."
+      }
+    },
+    {
+      "clusterId": "cluster_amazon_survival",
+      "reason": {
+        "pt-BR": "Explore a vida na Amazônia.",
+        "en": "Explore life in the Amazon."
+      }
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "id": "lesson_sunflowers_follow_sun__pt-BR",
+  "conceptId": "concept_sunflowers_follow_sun",
+  "locale": "pt-BR",
+  "slug": "girassois-acompanham-sol",
+  "title": "Girassóis acompanham o Sol?",
+  "hook": "Os jovens se movem; as flores maduras ficam voltadas para leste.",
+  "summary": "Girassóis jovens acompanham o Sol durante o dia e voltam para leste à noite; quando florescem, as cabeças param voltadas para leste.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "Um campo de girassóis maduros não gira a cabeça de leste a oeste o dia inteiro. Antes de florescer, porém, plantas jovens podem acompanhar o Sol: a haste cresce de modo desigual, mudando a direção da ponta ao longo do dia. À noite, ela volta a apontar para leste."
+    },
+    {
+      "type": "paragraph",
+      "text": "Quando a planta amadurece e a flor se abre, esse movimento diminui até parar. A cabeça fica voltada principalmente para leste. Estudos encontraram uma vantagem: a luz da manhã aquece flores orientadas assim e atrai mais polinizadores. Portanto, a frase “girassóis seguem o Sol” descreve bem a fase jovem, mas erra se for aplicada a toda flor aberta que vemos no campo."
+    },
+    {
+      "type": "takeaway",
+      "text": "Girassóis jovens acompanham o Sol; cabeças maduras ficam voltadas para leste."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Mudança com a idade"
+    },
+    {
+      "type": "paragraph",
+      "text": "Um relógio interno ajuda a coordenar o crescimento alternado dos lados da haste. Quando o crescimento desacelera, a cabeça deixa de acompanhar o Sol."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Ilustração temporária.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Girassóis jovens acompanham o Sol; os maduros param de se mover e ficam voltados para leste.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_ucdavis_edu_news_sunflowers_move_clock_a8dc0a",
+          "excerpt": "East to west, and back Growing sunflowers begin the day with their heads facing east, swing west through the day, and turn back to the east at night."
+        },
+        {
+          "sourceId": "src_sciencenews_org_article_internal_clock_helps_6a63be",
+          "excerpt": "Contrary to popular belief, mature sunflowers don’t track the sun — they perpetually face east."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_sciencenews_org_article_internal_clock_helps_6a63be",
+    "src_ucdavis_edu_news_sunflowers_move_clock_a8dc0a"
+  ],
+  "quizIds": ["q_sunflowers_follow_sun_1__pt-BR", "q_sunflowers_follow_sun_2__pt-BR"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_smart_plants"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T20:48:39.090Z"
+}

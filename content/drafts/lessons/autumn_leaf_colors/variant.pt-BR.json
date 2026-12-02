@@ -1,0 +1,93 @@
+{
+  "id": "lesson_autumn_leaf_colors__pt-BR",
+  "conceptId": "concept_autumn_leaf_colors",
+  "locale": "pt-BR",
+  "slug": "folhas-mudam-cor-outono",
+  "title": "Por que as folhas mudam de cor no outono?",
+  "hook": "O verde sai de cena e outras cores aparecem.",
+  "summary": "Em muitas árvores, a clorofila diminui; amarelos antes escondidos aparecem e alguns vermelhos são produzidos no outono.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "Durante a estação de crescimento, a clorofila dá a muitas folhas sua cor verde e ajuda a captar luz. Em árvores que perdem as folhas, dias mais curtos e temperaturas em mudança reduzem sua produção. À medida que ela se desfaz, pigmentos amarelos e alaranjados que já estavam ali ficam visíveis."
+    },
+    {
+      "type": "paragraph",
+      "text": "O vermelho tem outra história. Em certas espécies, açúcares retidos na folha participam da produção de antocianinas, pigmentos que surgem ou aumentam no outono. Por isso, nem todas as folhas seguem a mesma sequência de cores. Espécie, luz e tempo influenciam o resultado. O outono não “pinta” uma folha de fora para dentro; ele altera o conjunto de pigmentos que a própria folha contém."
+    },
+    {
+      "type": "takeaway",
+      "text": "Amarelos podem ser revelados; alguns vermelhos são feitos no outono."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Pigmentos diferentes"
+    },
+    {
+      "type": "paragraph",
+      "text": "Carotenoides amarelos já estavam presentes em muitas folhas; antocianinas vermelhas podem ser produzidas quando açúcares se acumulam no outono."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Ilustração temporária.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "A perda de clorofila revela pigmentos amarelos e alaranjados antes escondidos.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_home_nps_gov_articles_the_rise_f77fc6",
+          "excerpt": "Green gives way to the underlying pigments previously present, but drowned out by chlorophyll."
+        },
+        {
+          "sourceId": "src_extension_illinois_edu_blogs_good_growing_78a003",
+          "excerpt": "In the fall, chlorophyll breaks down more quickly, revealing the yellow and orange of the carotenoids as these pigments continue to process energy for the resorption process."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "Algumas folhas produzem antocianinas vermelhas no outono.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_home_nps_gov_articles_the_rise_f77fc6",
+          "excerpt": "This compound needs sunlight and sugars to be produced, and weather plays a key role in how much is made in a leaf."
+        },
+        {
+          "sourceId": "src_extension_illinois_edu_blogs_good_growing_78a003",
+          "excerpt": "Anthocyanin forms as plant sugars accumulate in the leaves because of the ever-constricting abscission layer, which slowly narrows the tubes that allow the tree to resorb nutrients."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_extension_illinois_edu_blogs_good_growing_78a003",
+    "src_home_nps_gov_articles_the_rise_f77fc6"
+  ],
+  "quizIds": ["q_autumn_leaf_colors_1__pt-BR", "q_autumn_leaf_colors_2__pt-BR"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_smart_plants"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T20:48:39.090Z"
+}
