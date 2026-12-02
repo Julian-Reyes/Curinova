@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_life_on_europa_1__en",
+    "questionGroupId": "qg_life_on_europa_1",
+    "conceptId": "concept_life_on_europa",
+    "locale": "en",
+    "prompt": "What may lie beneath Europa’s ice?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A salty ocean"
+      },
+      {
+        "id": "b",
+        "text": "A sand desert"
+      },
+      {
+        "id": "c",
+        "text": "An exposed iron core"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Evidence points to an ocean.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_life_on_europa_2__en",
+    "questionGroupId": "qg_life_on_europa_2",
+    "conceptId": "concept_life_on_europa",
+    "locale": "en",
+    "prompt": "Has life been found on Europa?",
+    "options": [
+      {
+        "id": "a",
+        "text": "No"
+      },
+      {
+        "id": "b",
+        "text": "Yes, fish"
+      },
+      {
+        "id": "c",
+        "text": "Yes, trees"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Possible habitability is not proof of life.",
+    "claimIds": ["c2"],
+    "status": "draft"
+  }
+]

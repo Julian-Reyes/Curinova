@@ -1,0 +1,82 @@
+{
+  "id": "lesson_pluto_dwarf_planet__pt-BR",
+  "conceptId": "concept_pluto_dwarf_planet",
+  "locale": "pt-BR",
+  "slug": "por-que-plutao-nao-e-planeta",
+  "title": "Por que Plutão não é mais planeta?",
+  "hook": "O critério mudou em 2006.",
+  "summary": "A União Astronômica Internacional passou a exigir que um planeta tenha limpado sua vizinhança orbital; Plutão não cumpre esse critério.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "Plutão não desapareceu nem encolheu em 2006. Mudou a definição oficial de planeta. A União Astronômica Internacional passou a exigir três coisas: orbitar o Sol, ser quase redondo e ter dominado a região ao redor da própria órbita. Plutão cumpre as duas primeiras, mas compartilha sua região com outros corpos gelados."
+    },
+    {
+      "type": "paragraph",
+      "text": "Por isso, recebeu a classificação de planeta anão. O nome pode soar como um rebaixamento, mas continua a descrever um mundo fascinante que orbita o Sol. A regra ajuda astrônomos a separar os oito planetas de outros objetos quase redondos. É uma escolha de classificação científica, baseada nas características orbitais, não uma mudança física em Plutão."
+    },
+    {
+      "type": "takeaway",
+      "text": "Plutão é planeta anão porque não limpou sua vizinhança orbital."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "O terceiro critério"
+    },
+    {
+      "type": "paragraph",
+      "text": "“Limpar a vizinhança” não quer dizer uma órbita perfeitamente vazia. A definição da IAU se refere ao domínio gravitacional do corpo sobre sua região orbital. Plutão faz parte de uma população de objetos além de Netuno."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Ilustração temporária.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Em 2006, a IAU definiu que um planeta deve orbitar o Sol, ser quase redondo e ter limpado sua vizinhança orbital.",
+      "highStakes": false,
+      "support": [
+        {
+          "sourceId": "src_iau_org_iau_iau_news_pr2006_9a25b7",
+          "excerpt": "so that it assumes a hydrostatic equilibrium (nearly round) shape, and (c) has cleared the neighbourhood around its orbit."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "Plutão passou a ser classificado como planeta anão pela definição de 2006.",
+      "highStakes": false,
+      "support": [
+        {
+          "sourceId": "src_iau_org_iau_iau_news_pr2006_9a25b7",
+          "excerpt": "IAU Resolution: Pluto RESOLUTION 6A The IAU further resolves: Pluto is a \"dwarf planet\" by the above definition and is recognized as the prototype of a new category of trans-Neptunian objects."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": ["src_iau_org_iau_iau_news_pr2006_9a25b7"],
+  "quizIds": ["q_pluto_dwarf_planet_1__pt-BR", "q_pluto_dwarf_planet_2__pt-BR"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_solar_system_strange"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T19:22:36.253Z"
+}

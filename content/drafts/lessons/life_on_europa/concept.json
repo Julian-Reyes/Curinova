@@ -1,0 +1,27 @@
+{
+  "id": "concept_life_on_europa",
+  "topicId": "space",
+  "clusterId": "cluster_solar_system_strange",
+  "clusterOrder": 4,
+  "tags": ["europa", "ocean", "habitability"],
+  "difficulty": "beginner",
+  "related": [
+    {
+      "conceptId": "concept_pluto_dwarf_planet",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Continue explorando o Sistema Solar.",
+        "en": "Keep exploring the Solar System."
+      }
+    },
+    {
+      "conceptId": "concept_sun_size",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Continue explorando o Sistema Solar.",
+        "en": "Keep exploring the Solar System."
+      }
+    }
+  ],
+  "variants": ["pt-BR", "en"]
+}

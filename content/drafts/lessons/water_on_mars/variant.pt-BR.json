@@ -1,0 +1,85 @@
+{
+  "id": "lesson_water_on_mars__pt-BR",
+  "conceptId": "concept_water_on_mars",
+  "locale": "pt-BR",
+  "slug": "existe-agua-em-marte",
+  "title": "Existe água em Marte?",
+  "hook": "Sim — mas procure primeiro pelo gelo.",
+  "summary": "Marte tem gelo de água hoje e sinais de que água líquida correu na superfície no passado.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "Marte parece um deserto vermelho e seco, mas isso não significa ausência de água. Há gelo nas calotas polares e depósitos de gelo enterrados em outras regiões. Uma missão europeia encontrou indícios de camadas de gelo com quilômetros de espessura sob uma formação perto do equador."
+    },
+    {
+      "type": "paragraph",
+      "text": "A paisagem também conta uma história mais antiga: missões da NASA encontraram evidências de que Marte foi mais quente e úmido bilhões de anos atrás. A pergunta “existe água?” tem, portanto, duas respostas em tempos diferentes: gelo agora e sinais de água líquida no passado. Isso não equivale a rios correndo livremente pela superfície atual."
+    },
+    {
+      "type": "takeaway",
+      "text": "Em Marte, a água aparece sobretudo como gelo; o passado guarda sinais de água líquida."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Gelo escondido"
+    },
+    {
+      "type": "paragraph",
+      "text": "A Mars Express, da ESA, investigou depósitos sob a formação Medusae Fossae. O resultado aponta para gelo de água enterrado sob camadas de poeira. A NASA também relata evidências de um passado mais úmido."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Ilustração temporária.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Há gelo de água enterrado em Marte, inclusive próximo ao equador.",
+      "highStakes": false,
+      "support": [
+        {
+          "sourceId": "src_esa_int_science_exploration_space_science_6aef88",
+          "excerpt": "Its findings suggest layers of water ice stretching several kilometres below ground – the most water ever found in this part of the planet."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "Marte era mais quente e úmido bilhões de anos atrás.",
+      "highStakes": false,
+      "support": [
+        {
+          "sourceId": "src_science_nasa_gov_mars_facts_800804",
+          "excerpt": "NASA missions have found lots of evidence that Mars was much wetter and warmer, with a thicker atmosphere, billions of years ago."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_esa_int_science_exploration_space_science_6aef88",
+    "src_science_nasa_gov_mars_facts_800804"
+  ],
+  "quizIds": ["q_water_on_mars_1__pt-BR", "q_water_on_mars_2__pt-BR"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_solar_system_strange"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T19:22:36.253Z"
+}

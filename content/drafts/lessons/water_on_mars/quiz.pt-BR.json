@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_water_on_mars_1__pt-BR",
+    "questionGroupId": "qg_water_on_mars_1",
+    "conceptId": "concept_water_on_mars",
+    "locale": "pt-BR",
+    "prompt": "Em que forma há água em Marte hoje?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Gelo"
+      },
+      {
+        "id": "b",
+        "text": "Oceanos abertos"
+      },
+      {
+        "id": "c",
+        "text": "Chuva tropical"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Há gelo nas calotas e no subsolo.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_water_on_mars_2__pt-BR",
+    "questionGroupId": "qg_water_on_mars_2",
+    "conceptId": "concept_water_on_mars",
+    "locale": "pt-BR",
+    "prompt": "O que a paisagem indica sobre o passado?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Marte já foi mais úmido"
+      },
+      {
+        "id": "b",
+        "text": "Nunca houve água"
+      },
+      {
+        "id": "c",
+        "text": "Marte era uma estrela"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Há evidências de um passado mais quente e úmido.",
+    "claimIds": ["c2"],
+    "status": "draft"
+  }
+]

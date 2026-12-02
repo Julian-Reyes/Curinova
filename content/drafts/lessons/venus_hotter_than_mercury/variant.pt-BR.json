@@ -1,0 +1,89 @@
+{
+  "id": "lesson_venus_hotter_than_mercury__pt-BR",
+  "conceptId": "concept_venus_hotter_than_mercury",
+  "locale": "pt-BR",
+  "slug": "venus-mais-quente-que-mercurio",
+  "title": "Por que Vênus é mais quente que Mercúrio?",
+  "hook": "A distância do Sol conta só parte da história.",
+  "summary": "A atmosfera espessa de Vênus retém calor e o torna mais quente que Mercúrio.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "Mercúrio fica mais perto do Sol. Ainda assim, Vênus vence na temperatura da superfície. O motivo não é um Sol diferente: é o cobertor de gases que envolve Vênus. Sua atmosfera muito espessa retém a energia recebida e produz um efeito estufa extremo. A superfície chega a cerca de 470 °C, quente o bastante para derreter chumbo."
+    },
+    {
+      "type": "paragraph",
+      "text": "Em Mercúrio, quase não há atmosfera para segurar o calor. Em Vênus, a energia entra, mas tem dificuldade para sair. Comparar os dois planetas mostra por que distância, sozinha, não determina a temperatura de um mundo. A composição e a espessura da atmosfera também mudam o resultado."
+    },
+    {
+      "type": "takeaway",
+      "text": "A atmosfera de Vênus faz dele o planeta mais quente do Sistema Solar."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "O cobertor de gases"
+    },
+    {
+      "type": "paragraph",
+      "text": "O efeito estufa acontece quando gases na atmosfera dificultam a saída de calor. Em Vênus, esse efeito é extremo. A ESA compara sua temperatura com a de Mercúrio, que está mais perto do Sol."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Ilustração temporária.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Vênus é mais quente que Mercúrio por causa de sua atmosfera densa e de um efeito estufa extremo.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_science_nasa_gov_venus_venus_facts_46f616",
+          "excerpt": "Its thick atmosphere traps heat in a runaway greenhouse effect, making it the hottest planet in our solar system with surface temperatures hot enough to melt lead — about 872 degrees Fahrenheit (467 Celsius)."
+        },
+        {
+          "sourceId": "src_esa_int_articles_about_us_directorates_e797cb",
+          "excerpt": "Thanks to its dense atmosphere, it is even hotter than planet Mercury, which orbits closer to the Sun."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "A superfície de Vênus chega a cerca de 470 °C.",
+      "highStakes": false,
+      "support": [
+        {
+          "sourceId": "src_esa_int_articles_about_us_directorates_e797cb",
+          "excerpt": "Without the planetary recycling and regulation between the mantle, oceans and atmosphere, Earth may have ended up more like Venus.Extreme greenhouse effectVenus is sometimes referred to as Earth’s evil twin on account of it being almost the same size but plagued with a thick noxious atmosphere and a sweltering 470oC surface."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_esa_int_articles_about_us_directorates_e797cb",
+    "src_science_nasa_gov_venus_venus_facts_46f616"
+  ],
+  "quizIds": ["q_venus_hotter_than_mercury_1__pt-BR", "q_venus_hotter_than_mercury_2__pt-BR"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_solar_system_strange"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T19:22:36.253Z"
+}

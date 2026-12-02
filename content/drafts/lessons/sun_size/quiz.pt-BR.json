@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_sun_size_1__pt-BR",
+    "questionGroupId": "qg_sun_size_1",
+    "conceptId": "concept_sun_size",
+    "locale": "pt-BR",
+    "prompt": "Quantas Terras cabem lado a lado na largura do Sol?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cerca de 109"
+      },
+      {
+        "id": "b",
+        "text": "Cerca de 2"
+      },
+      {
+        "id": "c",
+        "text": "Cerca de 10.000"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "É uma comparação de diâmetros.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_sun_size_2__pt-BR",
+    "questionGroupId": "qg_sun_size_2",
+    "conceptId": "concept_sun_size",
+    "locale": "pt-BR",
+    "prompt": "Onde está quase toda a massa do Sistema Solar?",
+    "options": [
+      {
+        "id": "a",
+        "text": "No Sol"
+      },
+      {
+        "id": "b",
+        "text": "Em Saturno"
+      },
+      {
+        "id": "c",
+        "text": "Na Lua"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "O Sol concentra cerca de 99,8%.",
+    "claimIds": ["c2"],
+    "status": "draft"
+  }
+]

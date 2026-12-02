@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_venus_hotter_than_mercury_1__pt-BR",
+    "questionGroupId": "qg_venus_hotter_than_mercury_1",
+    "conceptId": "concept_venus_hotter_than_mercury",
+    "locale": "pt-BR",
+    "prompt": "Qual planeta tem a superfície mais quente?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Mercúrio"
+      },
+      {
+        "id": "b",
+        "text": "Vênus"
+      },
+      {
+        "id": "c",
+        "text": "Marte"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "A atmosfera de Vênus retém calor. ",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_venus_hotter_than_mercury_2__pt-BR",
+    "questionGroupId": "qg_venus_hotter_than_mercury_2",
+    "conceptId": "concept_venus_hotter_than_mercury",
+    "locale": "pt-BR",
+    "prompt": "O que explica essa temperatura?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Uma atmosfera espessa"
+      },
+      {
+        "id": "b",
+        "text": "A ausência de gravidade"
+      },
+      {
+        "id": "c",
+        "text": "Um Sol mais próximo"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "O efeito estufa extremo retém calor.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  }
+]

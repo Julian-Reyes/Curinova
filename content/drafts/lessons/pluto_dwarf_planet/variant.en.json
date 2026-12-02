@@ -1,0 +1,82 @@
+{
+  "id": "lesson_pluto_dwarf_planet__en",
+  "conceptId": "concept_pluto_dwarf_planet",
+  "locale": "en",
+  "slug": "why-pluto-is-a-dwarf-planet",
+  "title": "Why isn’t Pluto a planet anymore?",
+  "hook": "The rule changed in 2006.",
+  "summary": "The IAU now requires a planet to have cleared its orbital neighborhood; Pluto does not meet that criterion.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "Pluto did not vanish or shrink in 2006. The official definition of a planet changed. The International Astronomical Union required three traits: orbiting the Sun, being nearly round, and clearing the neighborhood around its orbit. Pluto meets the first two but shares its region with other icy bodies."
+    },
+    {
+      "type": "paragraph",
+      "text": "That is why it is classified as a dwarf planet. The label still describes a fascinating world orbiting the Sun. It helps astronomers distinguish the eight planets from other nearly round objects. The change was in how people classify orbital neighborhoods, not in Pluto itself."
+    },
+    {
+      "type": "takeaway",
+      "text": "Pluto is a dwarf planet because it has not cleared its orbital neighborhood."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "The third criterion"
+    },
+    {
+      "type": "paragraph",
+      "text": "“Clearing the neighborhood” does not mean a perfectly empty orbit. The IAU criterion concerns a body’s gravitational dominance of its orbital region. Pluto belongs to a population of objects beyond Neptune."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Temporary illustration.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "In 2006, the IAU defined a planet as orbiting the Sun, being nearly round, and clearing its orbital neighborhood.",
+      "highStakes": false,
+      "support": [
+        {
+          "sourceId": "src_iau_org_iau_iau_news_pr2006_9a25b7",
+          "excerpt": "so that it assumes a hydrostatic equilibrium (nearly round) shape, and (c) has cleared the neighbourhood around its orbit."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "Pluto was classified as a dwarf planet under the 2006 definition.",
+      "highStakes": false,
+      "support": [
+        {
+          "sourceId": "src_iau_org_iau_iau_news_pr2006_9a25b7",
+          "excerpt": "IAU Resolution: Pluto RESOLUTION 6A The IAU further resolves: Pluto is a \"dwarf planet\" by the above definition and is recognized as the prototype of a new category of trans-Neptunian objects."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": ["src_iau_org_iau_iau_news_pr2006_9a25b7"],
+  "quizIds": ["q_pluto_dwarf_planet_1__en", "q_pluto_dwarf_planet_2__en"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_solar_system_strange"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T19:22:36.253Z"
+}

@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_pluto_dwarf_planet_1__en",
+    "questionGroupId": "qg_pluto_dwarf_planet_1",
+    "conceptId": "concept_pluto_dwarf_planet",
+    "locale": "en",
+    "prompt": "What changed in 2006?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The planet definition"
+      },
+      {
+        "id": "b",
+        "text": "Pluto’s size"
+      },
+      {
+        "id": "c",
+        "text": "Earth’s orbit"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "The IAU adopted classification criteria.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_pluto_dwarf_planet_2__en",
+    "questionGroupId": "qg_pluto_dwarf_planet_2",
+    "conceptId": "concept_pluto_dwarf_planet",
+    "locale": "en",
+    "prompt": "Which criterion does Pluto not meet?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Clearing its orbital neighborhood"
+      },
+      {
+        "id": "b",
+        "text": "Orbiting the Sun"
+      },
+      {
+        "id": "c",
+        "text": "Being nearly round"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Pluto shares its orbital region.",
+    "claimIds": ["c2"],
+    "status": "draft"
+  }
+]
