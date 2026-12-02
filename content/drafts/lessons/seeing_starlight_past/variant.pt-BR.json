@@ -47,7 +47,7 @@
           "excerpt": "The nearest star is over four light-years away."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     },
     {
@@ -64,7 +64,7 @@
           "excerpt": "The light from these three quasars had travelled for 12.8 thousand million years before reaching Hubble's spectrograph."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     }
   ],

@@ -51,7 +51,7 @@
           "excerpt": "How do astronomers \"untwinkle\" the stars? Turbulence in the air causes starlight to twinkle."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     },
     {
@@ -64,7 +64,7 @@
           "excerpt": "To get rid of the effect, astronomers measure air turbulence and correct for it with deformable mirrors – a technique known as adaptive optics."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     }
   ],

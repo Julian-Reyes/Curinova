@@ -47,7 +47,7 @@
           "excerpt": "As space expands, galaxies move farther away from each other, and their light elongates while becoming a redder color."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     },
     {
@@ -64,7 +64,7 @@
           "excerpt": "However, our universe’s expansion rate began accelerating roughly five billion years ago due to a force called dark energy."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     }
   ],

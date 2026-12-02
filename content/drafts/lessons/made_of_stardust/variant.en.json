@@ -51,7 +51,7 @@
           "excerpt": "The carbon in your body and the oxygen you breathe contain elements made by stars that lived long before our Solar System existed."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     },
     {
@@ -64,7 +64,7 @@
           "excerpt": "If you think about all of the elements on the periodic table, things like oxygen and carbon and iron, almost all of those elements that we see and that make up the stuff around us formed inside of stars long ago.When the universe was young, before there were any galaxies or stars or planets, the only elements that existed were hydrogen and helium and a little bit of lithium."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     }
   ],

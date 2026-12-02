@@ -51,7 +51,7 @@
           "excerpt": "In this region of space, the gravitational strength is so great that even light cannot escape it."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     },
     {
@@ -64,7 +64,7 @@
           "excerpt": "Objects at this distance orbit the black hole the same way they would a star of the same mass — but with a lack of heat or light."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     }
   ],
