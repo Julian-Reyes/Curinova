@@ -1,0 +1,27 @@
+{
+  "id": "concept_why_sea_salty",
+  "topicId": "nature",
+  "clusterId": "cluster_ocean_life",
+  "clusterOrder": 1,
+  "tags": ["ocean", "salinity", "water"],
+  "difficulty": "beginner",
+  "related": [
+    {
+      "conceptId": "concept_sea_turtle_natal_beach",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Explore outra pergunta sobre o oceano.",
+        "en": "Explore another ocean question."
+      }
+    },
+    {
+      "conceptId": "concept_deep_sea_glow",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Explore outra pergunta sobre o oceano.",
+        "en": "Explore another ocean question."
+      }
+    }
+  ],
+  "variants": ["pt-BR", "en"]
+}

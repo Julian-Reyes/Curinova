@@ -1,0 +1,90 @@
+{
+  "id": "lesson_seafloor_moon_mapping__pt-BR",
+  "conceptId": "concept_seafloor_moon_mapping",
+  "locale": "pt-BR",
+  "slug": "fundo-mar-mapeado-lua",
+  "title": "Conhecemos menos o fundo do mar do que a superfície da Lua?",
+  "hook": "A resposta depende do detalhe que chamamos de “mapa”.",
+  "summary": "Há um mapa geral do fundo do mar, mas só 28,7% tinha levantamentos modernos detalhados em abril de 2026; o relevo lunar é mapeado de forma mais completa.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "Há mapas do fundo do oceano inteiro, feitos ao combinar medidas de navios e estimativas indiretas de satélites. Mas um mapa geral pode esconder montanhas e vales pequenos. Em abril de 2026, o projeto Seabed 2030 informou que 28,7% do assoalho oceânico tinha mapeamento por métodos modernos de maior detalhe."
+    },
+    {
+      "type": "paragraph",
+      "text": "A superfície da Lua é observada diretamente por sondas em órbita, e seu relevo tem mapas mais completos. Na Terra, a água impede que câmeras e lasers enxerguem o fundo profundo; sonar de navios precisa percorrer grandes áreas. Por isso a comparação só faz sentido quando falamos da resolução e da cobertura dos dados. Não quer dizer que o resto do oceano seja totalmente desconhecido ou que ninguém tenha um mapa dele."
+    },
+    {
+      "type": "takeaway",
+      "text": "O fundo do mar tem mapa global; falta cobertura detalhada de grande parte dele."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "O que significa “mapeado”?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Um mapa global pode conter profundidades estimadas. Um levantamento moderno usa medidas diretas, em geral sonar, para revelar detalhes menores."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Ilustração temporária.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Mapas do relevo lunar são mais completos ou detalhados do que os mapas de grande parte do fundo oceânico.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_gebco_net_news_atlantis_found_55b9ec",
+          "excerpt": "Since its launch, there has been intense interest in the ridges, seamounts and trenches shown and even suggestions that the legendary lost city of Atlantis has been found! It is true that we have better topographic maps of Mars, Venus and Earth's Moon than we do of Earth's ocean floor."
+        },
+        {
+          "sourceId": "src_science_nasa_gov_solar_system_moon_bb76b2",
+          "excerpt": "The reason we have better topographic maps of the Moon than of Earth is because our planet is mostly covered by oceans, and laser light cannot penetrate them all the way to their rocky surface."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "Em abril de 2026, o Seabed 2030 informou que 28,7% do assoalho oceânico tinha mapeamento moderno.",
+      "highStakes": false,
+      "support": [
+        {
+          "sourceId": "src_seabed2030_org_2026_04_20_global_66f960",
+          "excerpt": "ril 2026 – The Nippon Foundation-GEBCO Seabed 2030 Project today announces that 28.7% of the world’s ocean floor has now been mapped, with almost five million square kilometres of data added over the past year."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_gebco_net_news_atlantis_found_55b9ec",
+    "src_science_nasa_gov_solar_system_moon_bb76b2",
+    "src_seabed2030_org_2026_04_20_global_66f960"
+  ],
+  "quizIds": ["q_seafloor_moon_mapping_1__pt-BR", "q_seafloor_moon_mapping_2__pt-BR"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_ocean_life"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T22:52:50.029Z"
+}

@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_deep_sea_glow_1__en",
+    "questionGroupId": "qg_deep_sea_glow_1",
+    "conceptId": "concept_deep_sea_glow",
+    "locale": "en",
+    "prompt": "Where does bioluminescent light come from?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A chemical reaction"
+      },
+      {
+        "id": "b",
+        "text": "Headlight reflection"
+      },
+      {
+        "id": "c",
+        "text": "Electricity from sand"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Organisms produce the light.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_deep_sea_glow_2__en",
+    "questionGroupId": "qg_deep_sea_glow_2",
+    "conceptId": "concept_deep_sea_glow",
+    "locale": "en",
+    "prompt": "What can the light do?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Attract prey"
+      },
+      {
+        "id": "b",
+        "text": "Make all Earth’s oxygen"
+      },
+      {
+        "id": "c",
+        "text": "Climb mountains"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Some animals use a glow as a lure.",
+    "claimIds": ["c2"],
+    "status": "draft"
+  }
+]

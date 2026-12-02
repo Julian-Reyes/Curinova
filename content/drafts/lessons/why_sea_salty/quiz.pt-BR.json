@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_why_sea_salty_1__pt-BR",
+    "questionGroupId": "qg_why_sea_salty_1",
+    "conceptId": "concept_why_sea_salty",
+    "locale": "pt-BR",
+    "prompt": "Como sais de rochas chegam ao mar?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Pelos rios"
+      },
+      {
+        "id": "b",
+        "text": "Pela luz da Lua"
+      },
+      {
+        "id": "c",
+        "text": "Por asas de peixes"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "A água transporta minerais dissolvidos.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_why_sea_salty_2__pt-BR",
+    "questionGroupId": "qg_why_sea_salty_2",
+    "conceptId": "concept_why_sea_salty",
+    "locale": "pt-BR",
+    "prompt": "O que evapora do mar?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Água, enquanto sais ficam"
+      },
+      {
+        "id": "b",
+        "text": "Todos os sais"
+      },
+      {
+        "id": "c",
+        "text": "Somente peixes"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "A evaporação concentra os sais que permanecem.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  }
+]

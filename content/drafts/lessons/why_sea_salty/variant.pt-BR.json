@@ -1,0 +1,76 @@
+{
+  "id": "lesson_why_sea_salty__pt-BR",
+  "conceptId": "concept_why_sea_salty",
+  "locale": "pt-BR",
+  "slug": "por-que-mar-salgado",
+  "title": "Por que o mar é salgado?",
+  "hook": "Rochas, rios e evaporação ajudam a explicar o sabor do mar.",
+  "summary": "A chuva desgasta rochas; rios levam íons ao oceano e a evaporação retira água, deixando sais dissolvidos.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "A água da chuva desgasta rochas em terra. Nesse processo, minerais se dissolvem, e rios levam parte desses íons até o oceano. A água também circula por fendas no fundo do mar e pode ganhar minerais ali. Ao evaporar, só as moléculas de água saem para a atmosfera; os sais dissolvidos ficam. Essa combinação ajuda a explicar por que o mar tem sabor salgado."
+    },
+    {
+      "type": "paragraph",
+      "text": "Isso não quer dizer que a salinidade aumente para sempre. Parte dos íons é usada por organismos ou incorporada a sedimentos, e entradas e saídas podem se equilibrar ao longo do tempo. Além disso, chuvas, rios e evaporação variam de lugar para lugar, então nem toda água do mar tem exatamente a mesma salinidade."
+    },
+    {
+      "type": "takeaway",
+      "text": "Rios e fontes no fundo trazem sais; a evaporação deixa os sais para trás."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Um ciclo, não um depósito sem saída"
+    },
+    {
+      "type": "paragraph",
+      "text": "Rochas liberam íons, a água os transporta e processos marinhos também os removem. A salinidade resulta desse balanço."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Ilustração temporária.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "A erosão das rochas libera sais que os rios transportam para o oceano.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_oceanservice_noaa_gov_facts_whysalty_html_4aadcf",
+          "excerpt": "Rocks on land are the major source of salts dissolved in seawater."
+        },
+        {
+          "sourceId": "src_usgs_gov_special_topics_water_science_77bad6",
+          "excerpt": "ool HOME • Water Basics topics •Why is the Ocean Salty? Why is the ocean salty? Rivers discharge mineral-rich water to the oceans."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_oceanservice_noaa_gov_facts_whysalty_html_4aadcf",
+    "src_usgs_gov_special_topics_water_science_77bad6"
+  ],
+  "quizIds": ["q_why_sea_salty_1__pt-BR", "q_why_sea_salty_2__pt-BR"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_ocean_life"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T22:52:50.029Z"
+}

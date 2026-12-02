@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_sea_turtle_natal_beach_1__pt-BR",
+    "questionGroupId": "qg_sea_turtle_natal_beach_1",
+    "conceptId": "concept_sea_turtle_natal_beach",
+    "locale": "pt-BR",
+    "prompt": "Que pista pode orientar a viagem longa?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Campo magnético da Terra"
+      },
+      {
+        "id": "b",
+        "text": "Luzes de carros"
+      },
+      {
+        "id": "c",
+        "text": "Som de uma praia específica"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Estudos indicam uso de pistas magnéticas.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_sea_turtle_natal_beach_2__pt-BR",
+    "questionGroupId": "qg_sea_turtle_natal_beach_2",
+    "conceptId": "concept_sea_turtle_natal_beach",
+    "locale": "pt-BR",
+    "prompt": "O que o Projeto TAMAR monitora?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ninhos"
+      },
+      {
+        "id": "b",
+        "text": "Vulcões"
+      },
+      {
+        "id": "c",
+        "text": "Crateras lunares"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "O projeto acompanha ninhos e áreas de reprodução.",
+    "claimIds": ["c2"],
+    "status": "draft"
+  }
+]

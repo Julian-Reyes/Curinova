@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_why_sea_salty_1__en",
+    "questionGroupId": "qg_why_sea_salty_1",
+    "conceptId": "concept_why_sea_salty",
+    "locale": "en",
+    "prompt": "How do salts from rocks reach the sea?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Through rivers"
+      },
+      {
+        "id": "b",
+        "text": "Through moonlight"
+      },
+      {
+        "id": "c",
+        "text": "On fish wings"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Water carries dissolved minerals.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_why_sea_salty_2__en",
+    "questionGroupId": "qg_why_sea_salty_2",
+    "conceptId": "concept_why_sea_salty",
+    "locale": "en",
+    "prompt": "What evaporates from the sea?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Water, while salts stay"
+      },
+      {
+        "id": "b",
+        "text": "All the salts"
+      },
+      {
+        "id": "c",
+        "text": "Only fish"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Evaporation leaves dissolved salts behind.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  }
+]

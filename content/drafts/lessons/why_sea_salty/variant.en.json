@@ -1,0 +1,76 @@
+{
+  "id": "lesson_why_sea_salty__en",
+  "conceptId": "concept_why_sea_salty",
+  "locale": "en",
+  "slug": "why-is-sea-salty",
+  "title": "Why is the sea salty?",
+  "hook": "Rocks, rivers, and evaporation help explain the taste of seawater.",
+  "summary": "Rain weathers rock; rivers carry ions to the ocean, while evaporation removes water and leaves salts behind.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "Rainwater weathers rocks on land. Minerals dissolve, and rivers carry some of these ions to the ocean. Seawater also circulates through cracks in the seafloor and can acquire minerals there. When seawater evaporates, only water molecules leave for the atmosphere; dissolved salts remain. Together, these processes help explain the sea’s salty taste."
+    },
+    {
+      "type": "paragraph",
+      "text": "That does not mean salinity rises forever. Organisms use some ions, others enter sediments, and inputs and losses can balance over long periods. Rainfall, rivers, and evaporation also differ from place to place, so seawater does not have exactly the same salinity everywhere."
+    },
+    {
+      "type": "takeaway",
+      "text": "Rivers and seafloor sources add salts; evaporation leaves them behind."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "A cycle, not a one-way deposit"
+    },
+    {
+      "type": "paragraph",
+      "text": "Rocks release ions, water moves them, and marine processes remove them. Salinity reflects this balance."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Temporary illustration.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Rock weathering releases salts that rivers carry to the ocean.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_oceanservice_noaa_gov_facts_whysalty_html_4aadcf",
+          "excerpt": "Rocks on land are the major source of salts dissolved in seawater."
+        },
+        {
+          "sourceId": "src_usgs_gov_special_topics_water_science_77bad6",
+          "excerpt": "ool HOME • Water Basics topics •Why is the Ocean Salty? Why is the ocean salty? Rivers discharge mineral-rich water to the oceans."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_oceanservice_noaa_gov_facts_whysalty_html_4aadcf",
+    "src_usgs_gov_special_topics_water_science_77bad6"
+  ],
+  "quizIds": ["q_why_sea_salty_1__en", "q_why_sea_salty_2__en"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_ocean_life"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T22:52:50.029Z"
+}

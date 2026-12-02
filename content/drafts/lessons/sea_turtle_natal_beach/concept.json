@@ -1,0 +1,27 @@
+{
+  "id": "concept_sea_turtle_natal_beach",
+  "topicId": "nature",
+  "clusterId": "cluster_ocean_life",
+  "clusterOrder": 2,
+  "tags": ["sea-turtles", "navigation", "brazil"],
+  "difficulty": "beginner",
+  "related": [
+    {
+      "conceptId": "concept_deep_sea_glow",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Explore outra pergunta sobre o oceano.",
+        "en": "Explore another ocean question."
+      }
+    },
+    {
+      "conceptId": "concept_challenger_deep",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Explore outra pergunta sobre o oceano.",
+        "en": "Explore another ocean question."
+      }
+    }
+  ],
+  "variants": ["pt-BR", "en"]
+}

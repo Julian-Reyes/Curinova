@@ -39,3 +39,11 @@ These notes record source limits, wording decisions, and dedupe results for the 
 - “Terror bird” refers to a diverse family. Florida Museum and Vienna Natural History Museum support near-three-metre heights for some species, not all of them.
 - The Araripe lesson distinguishes the fossils of pterosaurs from dinosaurs and describes several deposits, rather than a single dinosaur graveyard. UNESCO and Ceará cultural sources document fish, insects, pterosaurs, and preservation.
 - `content:dedupe` found no new near-duplicate. The pre-existing row 6 Marcos Pontes pair remains (0.66 pt-BR, 0.62 en in this run).
+
+## Row 12 — Life in the ocean
+
+- The sea-salt lesson includes both rock weathering via rivers and seafloor inputs, and says long-term inputs and removals can balance. Evaporation leaves dissolved salts behind; it does not create them.
+- Magnetic navigation is supported by sea-turtle studies, but the exact return mechanism and final beach-scale cues remain uncertain. The draft says turtles return near a natal region rather than promising the identical patch of sand. Projeto TAMAR's nest monitoring is separately sourced to the Brazilian museum registry.
+- Challenger Deep is rounded to about 11 km; NOAA's modern estimate is 10,935 m, while JAMSTEC's older figure is 10,911 m. The difference does not change the lesson's rounded scale.
+- The Moon comparison explicitly distinguishes global coarse seafloor maps from direct, more detailed sonar surveys. Seabed 2030's **28.7%** figure is dated April 2026; it is not a claim that 71.3% of the seafloor is wholly unmapped. GEBCO and NASA directly support the comparative topography claim.
+- `content:dedupe` found no new near-duplicate. The pre-existing row 6 Marcos Pontes pair remains (0.66 pt-BR, 0.62 en in this run).

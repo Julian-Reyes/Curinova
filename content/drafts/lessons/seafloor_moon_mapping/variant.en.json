@@ -1,0 +1,90 @@
+{
+  "id": "lesson_seafloor_moon_mapping__en",
+  "conceptId": "concept_seafloor_moon_mapping",
+  "locale": "en",
+  "slug": "is-seafloor-less-mapped-than-moon",
+  "title": "Is less of the ocean floor mapped than the Moon’s surface?",
+  "hook": "The answer depends on what detail counts as a “map.”",
+  "summary": "There is a global seafloor map, but only 28.7% had modern detailed surveys in April 2026; lunar topography is mapped more completely.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "Maps of the whole seafloor exist, combining ship measurements with indirect satellite estimates. But a broad map can miss smaller mountains and valleys. In April 2026, Seabed 2030 reported that 28.7% of the ocean floor had modern, higher-detail survey coverage."
+    },
+    {
+      "type": "paragraph",
+      "text": "Orbiting spacecraft can observe the Moon’s surface directly, and its terrain has more complete maps. On Earth, water stops cameras and lasers from seeing the deep bottom; ship sonar must cross huge areas. The comparison therefore makes sense when we specify data resolution and coverage. It does not mean the rest of the ocean is wholly unknown or that no map of it exists."
+    },
+    {
+      "type": "takeaway",
+      "text": "A global seafloor map exists; much of the bottom still lacks detailed surveys."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "What does “mapped” mean?"
+    },
+    {
+      "type": "paragraph",
+      "text": "A global map can include estimated depths. A modern survey uses direct measurements, often sonar, to reveal finer detail."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Temporary illustration.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Lunar terrain maps are more complete or detailed than maps of much of the ocean floor.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_gebco_net_news_atlantis_found_55b9ec",
+          "excerpt": "Since its launch, there has been intense interest in the ridges, seamounts and trenches shown and even suggestions that the legendary lost city of Atlantis has been found! It is true that we have better topographic maps of Mars, Venus and Earth's Moon than we do of Earth's ocean floor."
+        },
+        {
+          "sourceId": "src_science_nasa_gov_solar_system_moon_bb76b2",
+          "excerpt": "The reason we have better topographic maps of the Moon than of Earth is because our planet is mostly covered by oceans, and laser light cannot penetrate them all the way to their rocky surface."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "In April 2026, Seabed 2030 reported modern mapping of 28.7% of the ocean floor.",
+      "highStakes": false,
+      "support": [
+        {
+          "sourceId": "src_seabed2030_org_2026_04_20_global_66f960",
+          "excerpt": "ril 2026 – The Nippon Foundation-GEBCO Seabed 2030 Project today announces that 28.7% of the world’s ocean floor has now been mapped, with almost five million square kilometres of data added over the past year."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_gebco_net_news_atlantis_found_55b9ec",
+    "src_science_nasa_gov_solar_system_moon_bb76b2",
+    "src_seabed2030_org_2026_04_20_global_66f960"
+  ],
+  "quizIds": ["q_seafloor_moon_mapping_1__en", "q_seafloor_moon_mapping_2__en"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_ocean_life"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T22:52:50.029Z"
+}

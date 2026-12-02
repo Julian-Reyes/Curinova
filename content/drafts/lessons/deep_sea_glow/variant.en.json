@@ -1,0 +1,93 @@
+{
+  "id": "lesson_deep_sea_glow__en",
+  "conceptId": "concept_deep_sea_glow",
+  "locale": "en",
+  "slug": "why-deep-sea-animals-glow",
+  "title": "Why do deep-sea animals glow?",
+  "hook": "Chemical light can serve as a lure, disguise, or signal.",
+  "summary": "Bioluminescence is light from a chemical reaction; marine species use it to lure prey, hide, or communicate.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "Sunlight barely reaches the deep sea. Yet many organisms produce light through chemical reactions, a process called bioluminescence. Some species make light in their own tissues; others rely on luminous bacteria. This is different from simply reflecting a flashlight beam."
+    },
+    {
+      "type": "paragraph",
+      "text": "A glow can draw prey toward a fish’s mouth. In other animals, light on the belly helps conceal a silhouette against the faint glow from above. Flashes may also deter predators or signal to other individuals. There is no single purpose for every glow: its function depends on the species and the situation."
+    },
+    {
+      "type": "takeaway",
+      "text": "Bioluminescence is chemical light with many uses in the ocean."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Light made by life"
+    },
+    {
+      "type": "paragraph",
+      "text": "Chemical reactions release energy as light. Some animals use their own organs; others host glowing microbes."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Temporary illustration.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Bioluminescence is light produced by a chemical reaction in living things.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_oceantoday_noaa_gov_bioluminescence_02026f",
+          "excerpt": "Transcript NARRATOR: What is bioluminescence? Bioluminescence is a chemical process that allows living things to produce light."
+        },
+        {
+          "sourceId": "src_nhm_ac_uk_discover_what_is_b15c7e",
+          "excerpt": "This light is created by a chemical reaction, and it is one example of a phenomenon called bioluminescence."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "At sea, biological light can attract prey or help avoid predators.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_oceantoday_noaa_gov_bioluminescence_02026f",
+          "excerpt": "We don’t know all the uses of bioluminescence, but some animals use it to warn or evade predators ..."
+        },
+        {
+          "sourceId": "src_nhm_ac_uk_discover_what_is_b15c7e",
+          "excerpt": "In the deep sea, light is used to attract prey or a mate, to frighten away predators, to observe surroundings, or - like the bobtail squid and the lanternfish - for camouflage and protection."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_nhm_ac_uk_discover_what_is_b15c7e",
+    "src_oceantoday_noaa_gov_bioluminescence_02026f"
+  ],
+  "quizIds": ["q_deep_sea_glow_1__en", "q_deep_sea_glow_2__en"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_ocean_life"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T22:52:50.029Z"
+}

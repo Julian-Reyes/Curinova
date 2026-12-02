@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_seafloor_moon_mapping_1__en",
+    "questionGroupId": "qg_seafloor_moon_mapping_1",
+    "conceptId": "concept_seafloor_moon_mapping",
+    "locale": "en",
+    "prompt": "Why does the Moon comparison need care?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Broad and detailed maps differ"
+      },
+      {
+        "id": "b",
+        "text": "The ocean has no bottom"
+      },
+      {
+        "id": "c",
+        "text": "The Moon has liquid oceans"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "“Mapped” can mean different resolutions.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_seafloor_moon_mapping_2__en",
+    "questionGroupId": "qg_seafloor_moon_mapping_2",
+    "conceptId": "concept_seafloor_moon_mapping",
+    "locale": "en",
+    "prompt": "What share had modern coverage in April 2026?",
+    "options": [
+      {
+        "id": "a",
+        "text": "28.7%"
+      },
+      {
+        "id": "b",
+        "text": "100%"
+      },
+      {
+        "id": "c",
+        "text": "1%"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Seabed 2030 reported that figure.",
+    "claimIds": ["c2"],
+    "status": "draft"
+  }
+]

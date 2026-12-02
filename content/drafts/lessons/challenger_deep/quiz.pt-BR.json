@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_challenger_deep_1__pt-BR",
+    "questionGroupId": "qg_challenger_deep_1",
+    "conceptId": "concept_challenger_deep",
+    "locale": "pt-BR",
+    "prompt": "Onde fica a Depressão Challenger?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Fossa das Marianas"
+      },
+      {
+        "id": "b",
+        "text": "Rio Amazonas"
+      },
+      {
+        "id": "c",
+        "text": "Mar Cáspio"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Ela fica no oeste do Pacífico.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_challenger_deep_2__pt-BR",
+    "questionGroupId": "qg_challenger_deep_2",
+    "conceptId": "concept_challenger_deep",
+    "locale": "pt-BR",
+    "prompt": "Qual escala de profundidade é adequada?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cerca de 11 km"
+      },
+      {
+        "id": "b",
+        "text": "Cerca de 11 m"
+      },
+      {
+        "id": "c",
+        "text": "Cerca de 110 km"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "As medições ficam próximas de onze quilômetros.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  }
+]

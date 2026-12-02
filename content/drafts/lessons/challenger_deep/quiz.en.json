@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_challenger_deep_1__en",
+    "questionGroupId": "qg_challenger_deep_1",
+    "conceptId": "concept_challenger_deep",
+    "locale": "en",
+    "prompt": "Where is Challenger Deep?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Mariana Trench"
+      },
+      {
+        "id": "b",
+        "text": "Amazon River"
+      },
+      {
+        "id": "c",
+        "text": "Caspian Sea"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "It is in the western Pacific.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_challenger_deep_2__en",
+    "questionGroupId": "qg_challenger_deep_2",
+    "conceptId": "concept_challenger_deep",
+    "locale": "en",
+    "prompt": "What depth scale is right?",
+    "options": [
+      {
+        "id": "a",
+        "text": "About 11 km"
+      },
+      {
+        "id": "b",
+        "text": "About 11 m"
+      },
+      {
+        "id": "c",
+        "text": "About 110 km"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Measurements are close to eleven kilometers.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  }
+]
