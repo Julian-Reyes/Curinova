@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_sugar_kids_hyper_1__pt-BR",
+    "questionGroupId": "qg_sugar_kids_hyper_1",
+    "conceptId": "concept_sugar_kids_hyper",
+    "locale": "pt-BR",
+    "prompt": "O que os estudos controlados encontraram sobre o “pico” de açúcar?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Nenhum efeito consistente"
+      },
+      {
+        "id": "b",
+        "text": "Efeito garantido em todos"
+      },
+      {
+        "id": "c",
+        "text": "Efeito só em adultos"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "A ideia não se confirmou de forma consistente.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_sugar_kids_hyper_2__pt-BR",
+    "questionGroupId": "qg_sugar_kids_hyper_2",
+    "conceptId": "concept_sugar_kids_hyper",
+    "locale": "pt-BR",
+    "prompt": "O que pode influenciar a avaliação dos adultos?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Expectativa"
+      },
+      {
+        "id": "b",
+        "text": "A cor do prato apenas"
+      },
+      {
+        "id": "c",
+        "text": "A altura da mesa"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "A crença sobre o açúcar alterou avaliações em um experimento.",
+    "claimIds": ["c2"],
+    "status": "draft"
+  }
+]

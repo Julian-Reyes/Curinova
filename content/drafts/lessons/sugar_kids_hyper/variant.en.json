@@ -1,0 +1,94 @@
+{
+  "id": "lesson_sugar_kids_hyper__en",
+  "conceptId": "concept_sugar_kids_hyper",
+  "locale": "en",
+  "slug": "does-sugar-make-kids-hyper",
+  "title": "Does sugar make kids hyper?",
+  "hook": "The party may be more exciting than the sweet.",
+  "summary": "Controlled trials have not found a consistent immediate hyperactivity effect; adults’ expectations can shape what they notice.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "A child runs around after eating cake at a party. That looks like proof of a sugar rush, but parties also bring games, friends, and excitement. In controlled studies, researchers compared children given sugar with those given a substitute while families did not know which was which. The predicted burst of hyperactivity did not appear consistently."
+    },
+    {
+      "type": "paragraph",
+      "text": "In another experiment, mothers who believed their sons had been given sugar rated them as more hyperactive even though the children had received a sugar-free drink. Expectation can change what adults notice. This conclusion concerns the immediate “sugar high” claim. It does not settle every long-term question about diet and health."
+    },
+    {
+      "type": "takeaway",
+      "text": "Controlled studies have not found a consistent immediate sugar rush."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Expectation and observation"
+    },
+    {
+      "type": "paragraph",
+      "text": "Blinded comparisons help separate sugar from setting and expectation. In one experiment, mothers’ beliefs changed their behavior ratings."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Temporary illustration.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Controlled studies did not find a consistent immediate hyperactivity effect from sugar in children.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_healthychildren_org_english_health_issues_conditions_0e7653",
+          "excerpt": "In a carefully controlled study of preschool and school-aged children, researchers found no effect on behavior or ability to concentrate when sugar intake was far above normal, even among those whom parents identified as \"sugar sensitive.\" Another study found that sugar had the opposite effect to what was expected—when boys whose parents believed them to be sugar reactive were each given a large dose of sugar, they were actually less active than before."
+        },
+        {
+          "sourceId": "src_scientificamerican_com_podcast_episode_holiday_sugar_5d66db",
+          "excerpt": "An article published last week in BMJ says that our skewed perception of hyper behavior post-sugar might be mostly in our heads.Most reviews, including this one, have concluded that if you slip kids some sugar without them knowing it, it doesn’t have a hyperactivity effect in most children, even ones with ADHD.One study shows that parents can fall prey to the placebo effect, seeing their kids as more hyperactive when under the false impression that"
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "In one experiment, mothers who thought their sons had consumed sugar rated them as more hyperactive, even though they had not.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_scientificamerican_com_podcast_episode_holiday_sugar_5d66db",
+          "excerpt": "rey to the placebo effect, seeing their kids as more hyperactive when under the false impression that the kids have eaten sugar.Researchers gave 30 boys a drink of sugar-free Kool-Aid, but they told some mothers that they had been given a very sugary beverage, instead.Those moms who thought their kids had ingested sugar rated their sons as more hyperactive than those who were told the truth.So if your cousin is being a pain in the rear, maybe you should be the one to chill out.—Susannah F."
+        },
+        {
+          "sourceId": "src_medicine_iu_edu_news_2008_12_edbf10",
+          "excerpt": "Carroll, is that in studies in which parents think their children have consumed sugar, parents rate their children’s behavior as more hyperactive, even if in fact no sugar was consumed."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_healthychildren_org_english_health_issues_conditions_0e7653",
+    "src_medicine_iu_edu_news_2008_12_edbf10",
+    "src_scientificamerican_com_podcast_episode_holiday_sugar_5d66db"
+  ],
+  "quizIds": ["q_sugar_kids_hyper_1__en", "q_sugar_kids_hyper_2__en"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_food_caffeine"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T20:33:22.335Z"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "concept_eight_glasses_water",
+  "topicId": "body",
+  "clusterId": "cluster_food_caffeine",
+  "clusterOrder": 3,
+  "tags": ["water", "hydration", "myth"],
+  "difficulty": "beginner",
+  "related": [
+    {
+      "conceptId": "concept_sugar_kids_hyper",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Veja outro efeito da alimentação ou do sono.",
+        "en": "Explore another food or sleep effect."
+      }
+    },
+    {
+      "conceptId": "concept_sleepy_after_lunch",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Veja outro efeito da alimentação ou do sono.",
+        "en": "Explore another food or sleep effect."
+      }
+    }
+  ],
+  "variants": ["pt-BR", "en"]
+}

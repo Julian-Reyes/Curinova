@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_eight_glasses_water_1__pt-BR",
+    "questionGroupId": "qg_eight_glasses_water_1",
+    "conceptId": "concept_eight_glasses_water",
+    "locale": "pt-BR",
+    "prompt": "Além da água pura, o que fornece líquidos?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Comida e outras bebidas"
+      },
+      {
+        "id": "b",
+        "text": "Só gelo"
+      },
+      {
+        "id": "c",
+        "text": "Apenas café sem água"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "A ingestão total inclui mais de uma fonte.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_eight_glasses_water_2__pt-BR",
+    "questionGroupId": "qg_eight_glasses_water_2",
+    "conceptId": "concept_eight_glasses_water",
+    "locale": "pt-BR",
+    "prompt": "Oito copos são uma exigência igual para todos?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Não"
+      },
+      {
+        "id": "b",
+        "text": "Sim"
+      },
+      {
+        "id": "c",
+        "text": "Só no inverno"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "A necessidade varia conforme circunstâncias.",
+    "claimIds": ["c2"],
+    "status": "draft"
+  }
+]

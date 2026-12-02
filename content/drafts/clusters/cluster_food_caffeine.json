@@ -1,0 +1,39 @@
+{
+  "id": "cluster_food_caffeine",
+  "topicId": "body",
+  "slug": {
+    "pt-BR": "comida-cafeina-e-sono",
+    "en": "food-caffeine-and-sleepiness"
+  },
+  "title": {
+    "pt-BR": "Comida, cafeína e sono",
+    "en": "Food, caffeine, and sleepiness"
+  },
+  "hook": {
+    "pt-BR": "O que realmente acontece depois de comer ou beber.",
+    "en": "What really happens after eating or drinking."
+  },
+  "conceptIds": [
+    "concept_caffeine_adenosine",
+    "concept_coffee_tolerance",
+    "concept_eight_glasses_water",
+    "concept_sugar_kids_hyper",
+    "concept_sleepy_after_lunch"
+  ],
+  "links": [
+    {
+      "clusterId": "cluster_germs_immune",
+      "reason": {
+        "pt-BR": "Explore outros processos do corpo.",
+        "en": "Explore more body processes."
+      }
+    },
+    {
+      "clusterId": "cluster_sleep_and_dreams",
+      "reason": {
+        "pt-BR": "Entenda como o sono funciona.",
+        "en": "Learn how sleep works."
+      }
+    }
+  ]
+}

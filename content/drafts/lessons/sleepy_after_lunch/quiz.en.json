@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_sleepy_after_lunch_1__en",
+    "questionGroupId": "qg_sleepy_after_lunch_1",
+    "conceptId": "concept_sleepy_after_lunch",
+    "locale": "en",
+    "prompt": "Does the alertness dip require lunch?",
+    "options": [
+      {
+        "id": "a",
+        "text": "No"
+      },
+      {
+        "id": "b",
+        "text": "Yes"
+      },
+      {
+        "id": "c",
+        "text": "Only rice"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "It also follows the body clock.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_sleepy_after_lunch_2__en",
+    "questionGroupId": "qg_sleepy_after_lunch_2",
+    "conceptId": "concept_sleepy_after_lunch",
+    "locale": "en",
+    "prompt": "What can add drowsiness?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Some meals"
+      },
+      {
+        "id": "b",
+        "text": "Gravity stopping"
+      },
+      {
+        "id": "c",
+        "text": "Light becoming sound"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Food and timing can combine.",
+    "claimIds": ["c2"],
+    "status": "draft"
+  }
+]

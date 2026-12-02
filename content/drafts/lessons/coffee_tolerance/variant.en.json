@@ -1,0 +1,76 @@
+{
+  "id": "lesson_coffee_tolerance__en",
+  "conceptId": "concept_coffee_tolerance",
+  "locale": "en",
+  "slug": "why-daily-coffee-works-less",
+  "title": "Why does daily coffee stop working as well?",
+  "hook": "The brain can adapt to repeated caffeine.",
+  "summary": "Habitual use can produce partial tolerance, so the same dose may feel weaker to some people.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "A first cup of coffee after a break may feel strong. With frequent use, the same amount can sometimes feel weaker. This is tolerance: the body adapts to repeated exposure. Adenosine remains part of the story, because caffeine interferes with its signaling."
+    },
+    {
+      "type": "paragraph",
+      "text": "The adaptation is neither identical for everyone nor complete for every effect. Some people still notice caffeine despite daily consumption. Stopping after habitual use can also bring temporary sleepiness or headaches. “Coffee stopped working” is therefore too absolute. A response may fade, and how much it fades depends on the person, dose, and pattern of use. Feeling less of a boost does not prove caffeine has no remaining effect on sleep or the body."
+    },
+    {
+      "type": "takeaway",
+      "text": "Caffeine tolerance is often partial and varies among people."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "The response adapts"
+    },
+    {
+      "type": "paragraph",
+      "text": "Repeated caffeine exposure can weaken some felt effects. Clinical sources describe tolerance as variable, not a complete shutoff."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Temporary illustration.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Regular caffeine use can produce tolerance, reducing some felt effects.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_sleepfoundation_org_how_sleep_works_adenosine_263de4",
+          "excerpt": "Caffeine’s ability to block adenosine receptors may also contribute to its effects on the cardiovascular system, causing blood vessels to constrict and blood pressure to rise.However, if you regularly consume caffeine, you may build up a tolerance to it, and you may not feel its effects as strongly."
+        },
+        {
+          "sourceId": "src_nutritionsource_hsph_harvard_edu_caffeine_ae06d8",
+          "excerpt": "Although developing a caffeine tolerance by taking caffeine regularly over time may lower its disruptive effects, [1] those who have trouble sleeping may consider minimizing caffeine intake later in the day and before going to bed."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_nutritionsource_hsph_harvard_edu_caffeine_ae06d8",
+    "src_sleepfoundation_org_how_sleep_works_adenosine_263de4"
+  ],
+  "quizIds": ["q_coffee_tolerance_1__en", "q_coffee_tolerance_2__en"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_food_caffeine"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T20:33:22.335Z"
+}

@@ -1,0 +1,76 @@
+{
+  "id": "lesson_caffeine_adenosine__pt-BR",
+  "conceptId": "concept_caffeine_adenosine",
+  "locale": "pt-BR",
+  "slug": "como-cafeina-mantem-acordados",
+  "title": "Como a cafeína nos mantém acordados?",
+  "hook": "Ela atrapalha um sinal de sonolência.",
+  "summary": "A cafeína bloqueia a ação da adenosina no cérebro, reduzindo temporariamente a sensação de sono.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "Ao longo do dia, a adenosina participa do aumento da pressão para dormir. A cafeína pode se encaixar em receptores usados por essa substância no cérebro, impedindo temporariamente parte do seu sinal. Por isso, uma xícara de café pode fazer alguém se sentir mais desperto mesmo depois de muitas horas acordado."
+    },
+    {
+      "type": "paragraph",
+      "text": "O efeito não apaga a necessidade de sono: ele atrasa a percepção de cansaço e varia de pessoa para pessoa. Quando a cafeína deixa de agir, a pressão para dormir ainda existe. Café, chá e outras bebidas podem conter cafeína, mas a quantidade muda bastante. O mecanismo principal é bloquear a adenosina, não produzir uma reserva nova de energia no corpo."
+    },
+    {
+      "type": "takeaway",
+      "text": "A cafeína bloqueia temporariamente o sinal de sonolência da adenosina."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Um bloqueio temporário"
+    },
+    {
+      "type": "paragraph",
+      "text": "A adenosina contribui para a sonolência. A cafeína ocupa seus receptores por um tempo, reduzindo o sinal recebido pelas células cerebrais."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Ilustração temporária.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "A adenosina contribui para a sonolência, e a cafeína bloqueia sua ação no cérebro.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_health_clevelandclinic_org_what_caffeine_does_7ba24a",
+          "excerpt": "Let’s take a look.Wakefulness and alertness“Caffeine blocks the effects of adenosine, a brain chemical that contributes to tiredness,” Czerwony explains."
+        },
+        {
+          "sourceId": "src_sleepfoundation_org_how_sleep_works_adenosine_263de4",
+          "excerpt": "Caffeine’s alerting effect primarily stems from blocking adenosine’s action in the brain.” Adenosine is not an ingredient in any medications or supplements intended to help people sleep."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_health_clevelandclinic_org_what_caffeine_does_7ba24a",
+    "src_sleepfoundation_org_how_sleep_works_adenosine_263de4"
+  ],
+  "quizIds": ["q_caffeine_adenosine_1__pt-BR", "q_caffeine_adenosine_2__pt-BR"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_food_caffeine"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T20:33:22.335Z"
+}

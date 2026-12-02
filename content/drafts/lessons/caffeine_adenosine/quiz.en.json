@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_caffeine_adenosine_1__en",
+    "questionGroupId": "qg_caffeine_adenosine_1",
+    "conceptId": "concept_caffeine_adenosine",
+    "locale": "en",
+    "prompt": "Which signal does caffeine block?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Adenosine’s action"
+      },
+      {
+        "id": "b",
+        "text": "Color vision"
+      },
+      {
+        "id": "c",
+        "text": "Balance"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Adenosine helps build sleep pressure.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_caffeine_adenosine_2__en",
+    "questionGroupId": "qg_caffeine_adenosine_2",
+    "conceptId": "concept_caffeine_adenosine",
+    "locale": "en",
+    "prompt": "Can caffeine replace sleep?",
+    "options": [
+      {
+        "id": "a",
+        "text": "No"
+      },
+      {
+        "id": "b",
+        "text": "Always"
+      },
+      {
+        "id": "c",
+        "text": "Only strong coffee can"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Blocking the signal is temporary.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_coffee_tolerance_1__pt-BR",
+    "questionGroupId": "qg_coffee_tolerance_1",
+    "conceptId": "concept_coffee_tolerance",
+    "locale": "pt-BR",
+    "prompt": "Como se chama o efeito menor da mesma dose após uso frequente?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Tolerância"
+      },
+      {
+        "id": "b",
+        "text": "Fotossíntese"
+      },
+      {
+        "id": "c",
+        "text": "Digestão"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "O organismo pode se adaptar à exposição repetida.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_coffee_tolerance_2__pt-BR",
+    "questionGroupId": "qg_coffee_tolerance_2",
+    "conceptId": "concept_coffee_tolerance",
+    "locale": "pt-BR",
+    "prompt": "A tolerância elimina todos os efeitos?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Não, pode ser parcial"
+      },
+      {
+        "id": "b",
+        "text": "Sim, sempre"
+      },
+      {
+        "id": "c",
+        "text": "Só à noite"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "A resposta varia entre pessoas e efeitos.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  }
+]

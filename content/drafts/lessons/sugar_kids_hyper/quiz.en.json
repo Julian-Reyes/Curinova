@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_sugar_kids_hyper_1__en",
+    "questionGroupId": "qg_sugar_kids_hyper_1",
+    "conceptId": "concept_sugar_kids_hyper",
+    "locale": "en",
+    "prompt": "What did controlled studies find about a sugar rush?",
+    "options": [
+      {
+        "id": "a",
+        "text": "No consistent effect"
+      },
+      {
+        "id": "b",
+        "text": "A guaranteed effect in all children"
+      },
+      {
+        "id": "c",
+        "text": "An effect only in adults"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "The claim did not hold up consistently.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_sugar_kids_hyper_2__en",
+    "questionGroupId": "qg_sugar_kids_hyper_2",
+    "conceptId": "concept_sugar_kids_hyper",
+    "locale": "en",
+    "prompt": "What can influence adults’ ratings?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Expectation"
+      },
+      {
+        "id": "b",
+        "text": "Only plate color"
+      },
+      {
+        "id": "c",
+        "text": "Table height"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Beliefs about sugar changed ratings in an experiment.",
+    "claimIds": ["c2"],
+    "status": "draft"
+  }
+]

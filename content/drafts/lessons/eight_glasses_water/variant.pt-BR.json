@@ -1,0 +1,93 @@
+{
+  "id": "lesson_eight_glasses_water__pt-BR",
+  "conceptId": "concept_eight_glasses_water",
+  "locale": "pt-BR",
+  "slug": "oito-copos-de-agua",
+  "title": "Precisamos mesmo de oito copos de água por dia?",
+  "hook": "O número é fácil de lembrar, mas não serve para todos.",
+  "summary": "Não existe uma obrigação universal de oito copos de água pura; bebidas e alimentos também fornecem água, e a necessidade varia.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "Oito copos de água por dia é uma regra simples, mas o corpo não usa o mesmo número em todas as situações. Parte da água vem da comida, especialmente de frutas e outros alimentos úmidos. Outras bebidas também contam para a ingestão de líquidos."
+    },
+    {
+      "type": "paragraph",
+      "text": "A necessidade varia com calor, atividade física, doença e outras condições. Para muitos adultos saudáveis, sentir pouca sede e ter urina clara ou amarelo-clara são pistas úteis, não uma medida perfeita. Orientações de saúde podem sugerir seis a oito copos de líquidos como guia prático, mas isso não significa oito copos extras de água pura obrigatórios para cada pessoa. O melhor número depende do contexto."
+    },
+    {
+      "type": "takeaway",
+      "text": "Oito copos são um guia, não uma regra universal de água pura."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Fontes de água"
+    },
+    {
+      "type": "paragraph",
+      "text": "Comida e outras bebidas contribuem para a ingestão total. Oito copos podem ser um alvo prático, mas as necessidades individuais variam."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Ilustração temporária.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Alimentos e outras bebidas também fornecem água ao corpo.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_nhs_uk_live_well_eat_well_8f492b",
+          "excerpt": "to stay hydrated.Water is a healthy and cheap choice to keep you hydrated, but other drinks can also count towards your fluid intake."
+        },
+        {
+          "sourceId": "src_mayoclinic_org_healthy_lifestyle_nutrition_and_138f66",
+          "excerpt": "To live and be healthy, you need to replace water in the body through what you drink and eat."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "Oito copos de água não são uma exigência fixa para todas as pessoas.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_mayoclinic_org_healthy_lifestyle_nutrition_and_138f66",
+          "excerpt": "But some people may need less fluid, while others may need more."
+        },
+        {
+          "sourceId": "src_nhs_uk_live_well_eat_well_8f492b",
+          "excerpt": "This is just a guide and you may need to drink more fluids if you're:pregnant or breastfeedingin a hot environmentphysically active for long periodsill or recovering from illnessWater, lower-fat milk and lower-sugar drinks, including tea and coffee, all count as part of your daily intake."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_mayoclinic_org_healthy_lifestyle_nutrition_and_138f66",
+    "src_nhs_uk_live_well_eat_well_8f492b"
+  ],
+  "quizIds": ["q_eight_glasses_water_1__pt-BR", "q_eight_glasses_water_2__pt-BR"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_food_caffeine"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T20:33:22.335Z"
+}

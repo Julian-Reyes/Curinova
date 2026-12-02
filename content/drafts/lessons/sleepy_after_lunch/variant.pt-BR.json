@@ -1,0 +1,94 @@
+{
+  "id": "lesson_sleepy_after_lunch__pt-BR",
+  "conceptId": "concept_sleepy_after_lunch",
+  "locale": "pt-BR",
+  "slug": "sono-depois-do-almoco",
+  "title": "Por que sentimos sono depois do almoço?",
+  "hook": "O relógio biológico já prevê uma queda de alerta.",
+  "summary": "O início da tarde traz uma queda natural de alerta, mesmo sem almoço; certos tipos ou tamanhos de refeição podem acrescentar sonolência.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "O sono que chega depois do almoço nem sempre foi causado pela comida. O relógio biológico costuma reduzir o impulso de ficar acordado no começo da tarde, enquanto a vontade de dormir acumulada desde a manhã aumenta. Essa queda pode acontecer até quando alguém pula o almoço."
+    },
+    {
+      "type": "paragraph",
+      "text": "A refeição pode se somar ao horário: alguns estudos observam mais sonolência após certos alimentos ou refeições maiores. O efeito depende do que foi comido, da pessoa e do sono da noite anterior, e a pesquisa sobre a combinação exata ainda não é simples. Assim, a explicação mais segura começa pelo horário do corpo e admite que o almoço também pode contribuir, sem dizer que digestão “rouba” sangue do cérebro."
+    },
+    {
+      "type": "takeaway",
+      "text": "A queda da tarde pode ocorrer sem almoço; a comida pode intensificá-la."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Duas influências"
+    },
+    {
+      "type": "paragraph",
+      "text": "O alerta circadiano cai no começo da tarde. Refeições podem aumentar a sonolência em certas condições, mas não são necessárias para produzir a queda."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Ilustração temporária.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "No início da tarde, o alerta circadiano diminui e a pressão para dormir aumenta.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_cdc_gov_niosh_work_hour_training_ad160b",
+          "excerpt": "At this time, circadian rhythms that promote wakefulness dip, and sleep drive builds up enough so that pressure to sleep dominates."
+        },
+        {
+          "sourceId": "src_sleepfoundation_org_nutrition_why_do_i_99b928",
+          "excerpt": "The timing of meals and your body’s natural circadian rhythms can also play a role in post-meal sleepiness, especially during the “afternoon slump.” Underlying health issues, such as sleep apnea, insulin resistance, anemia, or thyroid disorders, may contribute to excessive tiredness after eating and warrant medical evaluation."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "A queda da tarde pode ocorrer mesmo sem almoço, embora refeições possam acrescentar sonolência.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_sleepfoundation_org_nutrition_why_do_i_99b928",
+          "excerpt": "In fact, you may still experience the post-lunch dip even if you skip lunch."
+        },
+        {
+          "sourceId": "src_mdpi_com_2304_8158_8_9_3b4052",
+          "excerpt": "According to Monk (2005), this ‘post-lunch dip’ can occur even without having lunch, or one being unaware of the time of day [57]."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_cdc_gov_niosh_work_hour_training_ad160b",
+    "src_mdpi_com_2304_8158_8_9_3b4052",
+    "src_sleepfoundation_org_nutrition_why_do_i_99b928"
+  ],
+  "quizIds": ["q_sleepy_after_lunch_1__pt-BR", "q_sleepy_after_lunch_2__pt-BR"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_food_caffeine"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T20:33:22.335Z"
+}
