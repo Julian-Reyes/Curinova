@@ -1,0 +1,95 @@
+{
+  "id": "lesson_soap_virus_envelope__pt-BR",
+  "conceptId": "concept_soap_virus_envelope",
+  "locale": "pt-BR",
+  "slug": "sabao-elimina-alguns-virus",
+  "title": "Por que o sabão elimina alguns vírus?",
+  "hook": "Um revestimento gorduroso é um ponto fraco de certos vírus.",
+  "summary": "O sabão pode desorganizar o envelope de gordura de certos vírus; a lavagem também os remove das mãos.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "Alguns vírus, como os coronavírus, têm uma camada externa feita de lipídios, substâncias semelhantes a gorduras. Moléculas do sabão interagem com essa camada. Se ela se desorganiza, o vírus perde uma estrutura necessária para infectar células. Isso ajuda a explicar por que sabão funciona bem contra vírus envelopados."
+    },
+    {
+      "type": "paragraph",
+      "text": "A lavagem tem outra ação importante: a espuma forma pequenas estruturas que prendem sujeira e microrganismos. Esfregar as mãos e enxaguá-las leva esses materiais embora. Nem todo vírus tem um envelope de gordura, e tipos diferentes reagem de modo diferente aos detergentes. Por isso, “o sabão quebra a capa” explica parte do efeito, mas não toda a importância de lavar as mãos."
+    },
+    {
+      "type": "takeaway",
+      "text": "O sabão desorganiza envelopes gordurosos e ajuda a remover vírus das mãos."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Duas maneiras de agir"
+    },
+    {
+      "type": "paragraph",
+      "text": "Tensoativos no sabão interagem com o envelope lipídico de vírus envelopados. A espuma e o enxágue também removem microrganismos. Vírus sem envelope podem responder de outra forma."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Ilustração temporária.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Tensoativos podem desorganizar o envelope lipídico de alguns vírus, inativando-os.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_pmc_ncbi_nlm_nih_gov_articles_f11e52",
+          "excerpt": "As anionic surfactants are primarily active against enveloped viruses but not against nonenveloped viruses, it can be concluded that they primarily interact with the lipid bilayer [106], despite the fact that the lipid bilayer itself also has an anionic character."
+        },
+        {
+          "sourceId": "src_medicine_yale_edu_news_article_why_7a2b6b",
+          "excerpt": "The hydrophobic tails of the free-floating soap molecules attempt to evade water; in the process, they wedge themselves into the lipid envelopes of certain microbes and viruses, prying them apart."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "A espuma, a fricção e o enxágue ajudam a remover germes das mãos.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_cdc_gov_clean_hands_faq_index_c2c204",
+          "excerpt": "A good lather forms pockets called micelles that trap and remove germs, harmful chemicals, and dirt from your hands."
+        },
+        {
+          "sourceId": "src_nhs_uk_live_well_best_way_bc6626",
+          "excerpt": "fter touching animals, including pets, their food and after cleaning their cagesWashing your hands properly removes dirt, viruses and bacteria to stop them spreading to other people and objects, which can spread illnesses such as food poisoning, flu or diarrhoea.It can help stop people picking up infections and spreading them to others.It can also help stop spreading infections when you're visiting someone in hospital or another healthcare setting."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_cdc_gov_clean_hands_faq_index_c2c204",
+    "src_medicine_yale_edu_news_article_why_7a2b6b",
+    "src_nhs_uk_live_well_best_way_bc6626",
+    "src_pmc_ncbi_nlm_nih_gov_articles_f11e52"
+  ],
+  "quizIds": ["q_soap_virus_envelope_1__pt-BR", "q_soap_virus_envelope_2__pt-BR"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_germs_immune"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T20:21:25.273Z"
+}

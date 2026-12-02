@@ -1,0 +1,94 @@
+{
+  "id": "lesson_why_fever__pt-BR",
+  "conceptId": "concept_why_fever",
+  "locale": "pt-BR",
+  "slug": "por-que-temos-febre",
+  "title": "Por que temos febre?",
+  "hook": "A febre envolve uma mudança regulada no termostato do corpo.",
+  "summary": "Na febre, sinais da resposta imune elevam o ajuste de temperatura do cérebro; isso pode dificultar a vida de micróbios.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "A febre costuma aparecer quando o corpo responde a uma infecção. Sinais da defesa imune fazem uma região do cérebro, o hipotálamo, ajustar a temperatura para cima. O corpo então conserva calor e pode provocar tremores, como se o termostato tivesse sido regulado para um valor maior."
+    },
+    {
+      "type": "paragraph",
+      "text": "Uma temperatura mais alta pode dificultar a sobrevivência de alguns micróbios e acompanha outras ações da defesa imune. Mas a febre também pode ocorrer por causas que não são infecções, e uma temperatura alta não é automaticamente melhor. A explicação do “termostato” descreve uma resposta corporal controlada; não significa que toda febre deva ser ignorada ou que seu valor indique sozinho o que a causou."
+    },
+    {
+      "type": "takeaway",
+      "text": "A febre é uma resposta regulada, geralmente ligada à defesa contra infecções."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "O termostato do cérebro"
+    },
+    {
+      "type": "paragraph",
+      "text": "O hipotálamo regula a temperatura. Na febre, seu ponto de ajuste sobe; conservar calor e tremer ajudam o corpo a chegar ao novo valor."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Ilustração temporária.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Na febre, o hipotálamo eleva o ponto de ajuste da temperatura corporal.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_msdmanuals_com_professional_infectious_diseases_biology_0830e9",
+          "excerpt": "Fever is an elevated body temperature that occurs when the body's thermostat (located in the hypothalamus) resets at a higher temperature, primarily in response to an infection."
+        },
+        {
+          "sourceId": "src_my_clevelandclinic_org_health_diseases_hyperpyrexia_9cb0a6",
+          "excerpt": "Your hypothalamus increases your body temperature during a fever to fight off an illness or an infection.Hyperthermia is a body temperature higher than expected (99 or 100 F / 37.2 or 37.7 C)."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "A febre geralmente acompanha uma infecção e pode dificultar a sobrevivência de alguns micróbios.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_medlineplus_gov_fever_html_9e8d2b",
+          "excerpt": "But if you have a fever, it is harder for them to survive."
+        },
+        {
+          "sourceId": "src_msdmanuals_com_professional_infectious_diseases_biology_0830e9",
+          "excerpt": "The body's innate febrile response to an infection mitigates and resolves the infection, improves survival by stimulating various immunologic mechanisms, and inhibits the growth of some microorganisms.However, extreme temperature elevation (typically > 41° C) may be damaging."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_medlineplus_gov_fever_html_9e8d2b",
+    "src_msdmanuals_com_professional_infectious_diseases_biology_0830e9",
+    "src_my_clevelandclinic_org_health_diseases_hyperpyrexia_9cb0a6"
+  ],
+  "quizIds": ["q_why_fever_1__pt-BR", "q_why_fever_2__pt-BR"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_germs_immune"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T20:21:25.273Z"
+}

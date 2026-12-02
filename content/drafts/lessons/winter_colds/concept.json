@@ -1,0 +1,27 @@
+{
+  "id": "concept_winter_colds",
+  "topicId": "body",
+  "clusterId": "cluster_germs_immune",
+  "clusterOrder": 3,
+  "tags": ["colds", "viruses", "seasonality"],
+  "difficulty": "beginner",
+  "related": [
+    {
+      "conceptId": "concept_soap_virus_envelope",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Compare outro mecanismo de defesa ou transmissão.",
+        "en": "Compare another defense or transmission mechanism."
+      }
+    },
+    {
+      "conceptId": "concept_why_fever",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Compare outro mecanismo de defesa ou transmissão.",
+        "en": "Compare another defense or transmission mechanism."
+      }
+    }
+  ],
+  "variants": ["pt-BR", "en"]
+}

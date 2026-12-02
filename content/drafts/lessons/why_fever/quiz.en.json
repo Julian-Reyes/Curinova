@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_why_fever_1__en",
+    "questionGroupId": "qg_why_fever_1",
+    "conceptId": "concept_why_fever",
+    "locale": "en",
+    "prompt": "What changes in the brain during fever?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The hypothalamic temperature setting"
+      },
+      {
+        "id": "b",
+        "text": "Eye color"
+      },
+      {
+        "id": "c",
+        "text": "The number of bones"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "The hypothalamus raises its set point.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_why_fever_2__en",
+    "questionGroupId": "qg_why_fever_2",
+    "conceptId": "concept_why_fever",
+    "locale": "en",
+    "prompt": "Does every fever have the same cause?",
+    "options": [
+      {
+        "id": "a",
+        "text": "No"
+      },
+      {
+        "id": "b",
+        "text": "Yes, always a virus"
+      },
+      {
+        "id": "c",
+        "text": "Yes, always cold weather"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Infection is common, but other causes exist.",
+    "claimIds": ["c2"],
+    "status": "draft"
+  }
+]

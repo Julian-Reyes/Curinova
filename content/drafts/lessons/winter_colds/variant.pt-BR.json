@@ -1,0 +1,113 @@
+{
+  "id": "lesson_winter_colds__pt-BR",
+  "conceptId": "concept_winter_colds",
+  "locale": "pt-BR",
+  "slug": "mais-resfriados-no-frio",
+  "title": "Por que pegamos mais resfriados no frio?",
+  "hook": "O frio não é o micróbio: a transmissão precisa de um vírus.",
+  "summary": "Contato em lugares fechados facilita a transmissão; temperatura e umidade também podem influenciar alguns vírus, mas o efeito varia.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "Um resfriado é uma infecção causada por vírus, não pelo frio em si. Nos meses frios de muitas regiões, as pessoas podem se reunir mais em ambientes fechados. Perto de outras pessoas, especialmente em espaços com pouca circulação de ar, fica mais fácil respirar partículas que carregam vírus."
+    },
+    {
+      "type": "paragraph",
+      "text": "O ambiente também pode influenciar a transmissão. Pesquisas sugerem que alguns vírus respiratórios se comportam de modo diferente conforme a temperatura e a umidade, e o ar seco pode afetar defesas das vias aéreas. Mas não há uma explicação única que valha para todos os vírus ou lugares: o papel exato da umidade fora do laboratório ainda é debatido. E resfriados também acontecem em outras estações."
+    },
+    {
+      "type": "takeaway",
+      "text": "Resfriados vêm de vírus; ambientes internos e condições do ar influenciam a transmissão."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Mais de um fator"
+    },
+    {
+      "type": "paragraph",
+      "text": "Contato próximo em locais fechados aumenta oportunidades de transmissão. Estudos sobre umidade e vírus mostram efeitos possíveis, mas seu peso no mundo real ainda é incerto."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Ilustração temporária.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Resfriados são infecções virais, não causadas pelo frio por si só.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_cdc_gov_common_cold_about_index_e0ffb1",
+          "excerpt": "Overview A cold is a viral infection of the upper respiratory tract (also called an upper respiratory infection or URI)."
+        },
+        {
+          "sourceId": "src_newsnetwork_mayoclinic_org_discussion_1_16mayo_80d288",
+          "excerpt": "But, he says, the cold weather itself doesn't cause the common cold."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "Contato em ambientes internos pode favorecer a transmissão de vírus respiratórios.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_cdc_gov_respiratory_viruses_prevention_air_5b1d72",
+          "excerpt": "Respiratory viruses can spread in the air you breathe, especially in indoor and crowded spaces."
+        },
+        {
+          "sourceId": "src_newsnetwork_mayoclinic_org_discussion_1_16mayo_80d288",
+          "excerpt": "However, as winter temps dip down, the chances of spreading a respiratory virus go up because more time is spent indoors with others."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c3",
+      "text": "Temperatura e umidade podem afetar a transmissão de alguns vírus respiratórios, mas o efeito da umidade fora do laboratório ainda é debatido.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_cdc_gov_niosh_ventilation_faq_index_f8a562",
+          "excerpt": "Thus, there is still debate within the scientific community over how much humidity affects virus survival outside of the laboratory."
+        },
+        {
+          "sourceId": "src_science_nasa_gov_earth_earth_observatory_c2e677",
+          "excerpt": "Some research indicates that these lipid envelopes become disorganized in warm, humid conditions, making it more difficult for viruses to spread."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_cdc_gov_common_cold_about_index_e0ffb1",
+    "src_cdc_gov_niosh_ventilation_faq_index_f8a562",
+    "src_cdc_gov_respiratory_viruses_prevention_air_5b1d72",
+    "src_newsnetwork_mayoclinic_org_discussion_1_16mayo_80d288",
+    "src_science_nasa_gov_earth_earth_observatory_c2e677"
+  ],
+  "quizIds": ["q_winter_colds_1__pt-BR", "q_winter_colds_2__pt-BR"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_germs_immune"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T20:21:25.273Z"
+}

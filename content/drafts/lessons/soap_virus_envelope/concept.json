@@ -1,0 +1,27 @@
+{
+  "id": "concept_soap_virus_envelope",
+  "topicId": "body",
+  "clusterId": "cluster_germs_immune",
+  "clusterOrder": 1,
+  "tags": ["soap", "viruses", "hygiene"],
+  "difficulty": "beginner",
+  "related": [
+    {
+      "conceptId": "concept_why_fever",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Compare outro mecanismo de defesa ou transmissão.",
+        "en": "Compare another defense or transmission mechanism."
+      }
+    },
+    {
+      "conceptId": "concept_winter_colds",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Compare outro mecanismo de defesa ou transmissão.",
+        "en": "Compare another defense or transmission mechanism."
+      }
+    }
+  ],
+  "variants": ["pt-BR", "en"]
+}

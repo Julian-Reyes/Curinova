@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_soap_virus_envelope_1__en",
+    "questionGroupId": "qg_soap_virus_envelope_1",
+    "conceptId": "concept_soap_virus_envelope",
+    "locale": "en",
+    "prompt": "Which part of some viruses can soap disrupt?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The lipid envelope"
+      },
+      {
+        "id": "b",
+        "text": "A human cell nucleus"
+      },
+      {
+        "id": "c",
+        "text": "A stone wall"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Some viruses have a fatty outer layer.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_soap_virus_envelope_2__en",
+    "questionGroupId": "qg_soap_virus_envelope_2",
+    "conceptId": "concept_soap_virus_envelope",
+    "locale": "en",
+    "prompt": "What else does washing do?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Rinses germs away"
+      },
+      {
+        "id": "b",
+        "text": "Turns viruses into bacteria"
+      },
+      {
+        "id": "c",
+        "text": "Prevents all future contact"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Lather and scrubbing help carry germs away.",
+    "claimIds": ["c2"],
+    "status": "draft"
+  }
+]

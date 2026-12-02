@@ -1,0 +1,95 @@
+{
+  "id": "lesson_soap_virus_envelope__en",
+  "conceptId": "concept_soap_virus_envelope",
+  "locale": "en",
+  "slug": "why-soap-kills-some-viruses",
+  "title": "Why does soap kill some viruses?",
+  "hook": "A fatty coat is a weak point of some viruses.",
+  "summary": "Soap can disrupt the fatty envelope of some viruses, while washing also removes them from hands.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "Some viruses, including coronaviruses, have an outer layer made of lipids, or fat-like molecules. Soap molecules interact with that layer. When it comes apart, the virus loses a structure needed to infect cells. This helps explain why soap can inactivate enveloped viruses."
+    },
+    {
+      "type": "paragraph",
+      "text": "Washing also works by removal. Lather forms tiny pockets that trap dirt and microbes; scrubbing and rinsing carry them away. Not every virus has a lipid envelope, and different viruses respond differently to detergents. So breaking a fatty coat is one part of the story, while washing germs off the skin matters too. The word “kill” is a shortcut: viruses are inactivated or removed."
+    },
+    {
+      "type": "takeaway",
+      "text": "Soap can disrupt lipid envelopes and wash viruses off hands."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Two ways soap works"
+    },
+    {
+      "type": "paragraph",
+      "text": "Surfactants in soap interact with lipid envelopes. Lather and rinsing also remove microbes. Viruses without an envelope may respond differently."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Temporary illustration.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Surfactants can disrupt the lipid envelope of some viruses and inactivate them.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_pmc_ncbi_nlm_nih_gov_articles_f11e52",
+          "excerpt": "As anionic surfactants are primarily active against enveloped viruses but not against nonenveloped viruses, it can be concluded that they primarily interact with the lipid bilayer [106], despite the fact that the lipid bilayer itself also has an anionic character."
+        },
+        {
+          "sourceId": "src_medicine_yale_edu_news_article_why_7a2b6b",
+          "excerpt": "The hydrophobic tails of the free-floating soap molecules attempt to evade water; in the process, they wedge themselves into the lipid envelopes of certain microbes and viruses, prying them apart."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "Lather, rubbing, and rinsing help remove germs from hands.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_cdc_gov_clean_hands_faq_index_c2c204",
+          "excerpt": "A good lather forms pockets called micelles that trap and remove germs, harmful chemicals, and dirt from your hands."
+        },
+        {
+          "sourceId": "src_nhs_uk_live_well_best_way_bc6626",
+          "excerpt": "fter touching animals, including pets, their food and after cleaning their cagesWashing your hands properly removes dirt, viruses and bacteria to stop them spreading to other people and objects, which can spread illnesses such as food poisoning, flu or diarrhoea.It can help stop people picking up infections and spreading them to others.It can also help stop spreading infections when you're visiting someone in hospital or another healthcare setting."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_cdc_gov_clean_hands_faq_index_c2c204",
+    "src_medicine_yale_edu_news_article_why_7a2b6b",
+    "src_nhs_uk_live_well_best_way_bc6626",
+    "src_pmc_ncbi_nlm_nih_gov_articles_f11e52"
+  ],
+  "quizIds": ["q_soap_virus_envelope_1__en", "q_soap_virus_envelope_2__en"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_germs_immune"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T20:21:25.273Z"
+}

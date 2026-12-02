@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_winter_colds_1__pt-BR",
+    "questionGroupId": "qg_winter_colds_1",
+    "conceptId": "concept_winter_colds",
+    "locale": "pt-BR",
+    "prompt": "O que causa um resfriado?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Um vírus"
+      },
+      {
+        "id": "b",
+        "text": "O ar frio sozinho"
+      },
+      {
+        "id": "c",
+        "text": "A falta de casaco"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "O agente infeccioso é viral.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_winter_colds_2__pt-BR",
+    "questionGroupId": "qg_winter_colds_2",
+    "conceptId": "concept_winter_colds",
+    "locale": "pt-BR",
+    "prompt": "O frio afeta todos os vírus da mesma forma?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Não; o efeito varia"
+      },
+      {
+        "id": "b",
+        "text": "Sim; todos morrem"
+      },
+      {
+        "id": "c",
+        "text": "Sim; todos dobram"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "A influência do ambiente depende do vírus e das condições.",
+    "claimIds": ["c3"],
+    "status": "draft"
+  }
+]

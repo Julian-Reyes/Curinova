@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_soap_virus_envelope_1__pt-BR",
+    "questionGroupId": "qg_soap_virus_envelope_1",
+    "conceptId": "concept_soap_virus_envelope",
+    "locale": "pt-BR",
+    "prompt": "Qual parte de alguns vírus o sabão pode desorganizar?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O envelope lipídico"
+      },
+      {
+        "id": "b",
+        "text": "O núcleo de uma célula humana"
+      },
+      {
+        "id": "c",
+        "text": "Uma parede de pedra"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Certos vírus têm uma camada externa gordurosa.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_soap_virus_envelope_2__pt-BR",
+    "questionGroupId": "qg_soap_virus_envelope_2",
+    "conceptId": "concept_soap_virus_envelope",
+    "locale": "pt-BR",
+    "prompt": "O que a lavagem também faz?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Remove germes no enxágue"
+      },
+      {
+        "id": "b",
+        "text": "Transforma vírus em bactérias"
+      },
+      {
+        "id": "c",
+        "text": "Impede todo contato futuro"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Espuma e fricção ajudam a carregar germes embora.",
+    "claimIds": ["c2"],
+    "status": "draft"
+  }
+]

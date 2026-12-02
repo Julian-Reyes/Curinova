@@ -1,0 +1,94 @@
+{
+  "id": "lesson_why_fever__en",
+  "conceptId": "concept_why_fever",
+  "locale": "en",
+  "slug": "why-do-you-get-a-fever",
+  "title": "Why do you get a fever?",
+  "hook": "Fever involves a regulated change in the body’s thermostat.",
+  "summary": "During fever, immune signals raise the brain’s temperature setting; this can make conditions harder for microbes.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "Fever often appears when the body responds to an infection. Immune signals cause the hypothalamus, a part of the brain, to raise its temperature setting. The body then conserves heat and may shiver, as though its thermostat had been turned up."
+    },
+    {
+      "type": "paragraph",
+      "text": "A higher temperature can make conditions less favorable for some microbes and goes along with other immune responses. But fever can have causes other than infection, and a higher temperature is not automatically better. The thermostat idea describes a regulated body response. It does not mean that every fever is harmless or that a temperature reading alone tells you what caused it."
+    },
+    {
+      "type": "takeaway",
+      "text": "Fever is a regulated response, often linked to fighting infection."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "The brain’s thermostat"
+    },
+    {
+      "type": "paragraph",
+      "text": "The hypothalamus regulates temperature. In fever, its set point rises; heat conservation and shivering help the body reach it."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Temporary illustration.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "In fever, the hypothalamus raises the body’s temperature set point.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_msdmanuals_com_professional_infectious_diseases_biology_0830e9",
+          "excerpt": "Fever is an elevated body temperature that occurs when the body's thermostat (located in the hypothalamus) resets at a higher temperature, primarily in response to an infection."
+        },
+        {
+          "sourceId": "src_my_clevelandclinic_org_health_diseases_hyperpyrexia_9cb0a6",
+          "excerpt": "Your hypothalamus increases your body temperature during a fever to fight off an illness or an infection.Hyperthermia is a body temperature higher than expected (99 or 100 F / 37.2 or 37.7 C)."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "Fever often accompanies infection and can make survival harder for some microbes.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_medlineplus_gov_fever_html_9e8d2b",
+          "excerpt": "But if you have a fever, it is harder for them to survive."
+        },
+        {
+          "sourceId": "src_msdmanuals_com_professional_infectious_diseases_biology_0830e9",
+          "excerpt": "The body's innate febrile response to an infection mitigates and resolves the infection, improves survival by stimulating various immunologic mechanisms, and inhibits the growth of some microorganisms.However, extreme temperature elevation (typically > 41° C) may be damaging."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_medlineplus_gov_fever_html_9e8d2b",
+    "src_msdmanuals_com_professional_infectious_diseases_biology_0830e9",
+    "src_my_clevelandclinic_org_health_diseases_hyperpyrexia_9cb0a6"
+  ],
+  "quizIds": ["q_why_fever_1__en", "q_why_fever_2__en"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_germs_immune"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T20:21:25.273Z"
+}
