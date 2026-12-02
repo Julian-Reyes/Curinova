@@ -13,7 +13,7 @@
     },
     {
       "type": "paragraph",
-      "text": "O conteúdo de um sonho pode misturar imagens, pensamentos e sentimentos. Isso dá pistas sobre o que acontece durante o sono, mas não revela uma finalidade universal. Talvez várias explicações participem; a resposta ainda não está fechada. A resposta honesta continua aberta."
+      "text": "O conteúdo de um sonho pode misturar imagens, pensamentos e sentimentos. Isso dá pistas sobre o que acontece durante o sono, mas não revela uma finalidade universal. Talvez várias explicações participem; a resposta ainda não está fechada."
     },
     {
       "type": "takeaway",
@@ -60,15 +60,19 @@
       "highStakes": true,
       "support": [
         {
-          "sourceId": "src_pmc_ncbi_nlm_nih_gov_articles_797448",
-          "excerpt": "Modern theories such as the continuity hypothesis [15], the threat-simulation theory [16], the activation hypothesis [17,18], and neuropsychoanalysis [5] further our understanding of dreaming, but they cannot explain all oneiric features."
+          "sourceId": "src_sleepfoundation_org_dreams_44a6af",
+          "excerpt": "Dreaming has been associated with consolidation of memory, which suggests that dreaming may serve an important cognitive function of strengthening memory and informational recall."
+        },
+        {
+          "sourceId": "src_sleepfoundation_org_dreams_44a6af",
+          "excerpt": "The ability to engage with and rehearse feelings in different imagined contexts may be part of the brain’s method for managing emotions."
         },
         {
           "sourceId": "src_health_clevelandclinic_org_why_do_we_569f91",
           "excerpt": "However, the prevailing theory is that dreaming helps you consolidate and analyze memories (like skills and habits) and likely serves as a “rehearsal” for various situations and challenges that one faces during the daytime."
         }
       ],
-      "autoVerdict": "partial",
+      "autoVerdict": "pending",
       "humanVerdict": "pending"
     },
     {

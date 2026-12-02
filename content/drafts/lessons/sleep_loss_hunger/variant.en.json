@@ -2,14 +2,14 @@
   "id": "lesson_sleep_loss_hunger__en",
   "conceptId": "concept_sleep_loss_hunger",
   "locale": "en",
-  "slug": "why-does-a-sleepless-night-make-you-hungry",
-  "title": "Why does a sleepless night make you hungry?",
+  "slug": "can-sleeping-less-make-you-hungrier",
+  "title": "Can sleeping less make you hungrier?",
   "hook": "Short sleep can change appetite, but the hormone story is not simple.",
   "summary": "Short sleep can increase appetite or food desire, but studies do not show one consistent hormone change.",
   "cardBlocks": [
     {
       "type": "paragraph",
-      "text": "After poor sleep, a snack may look more tempting. Sleep restriction studies have found greater food intake in some settings, but not all. One sleepless night does not give everyone the same appetite response."
+      "text": "After shorter sleep, a snack may look more tempting. Sleep restriction studies have found greater food intake in some settings, but not all. Sleeping less does not give everyone the same appetite response."
     },
     {
       "type": "paragraph",

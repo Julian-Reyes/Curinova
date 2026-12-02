@@ -2,14 +2,14 @@
   "id": "lesson_sleep_loss_hunger__pt-BR",
   "conceptId": "concept_sleep_loss_hunger",
   "locale": "pt-BR",
-  "slug": "por-que-uma-noite-sem-dormir-pode-dar-mais-fome",
-  "title": "Por que uma noite sem dormir pode dar mais fome?",
+  "slug": "dormir-pouco-pode-dar-mais-fome",
+  "title": "Dormir pouco pode dar mais fome?",
   "hook": "Dormir pouco pode mudar o apetite, mas a explicação hormonal não é tão simples.",
   "summary": "Dormir pouco pode aumentar a vontade de comer; estudos não mostram uma mudança hormonal igual em todos os casos.",
   "cardBlocks": [
     {
       "type": "paragraph",
-      "text": "Depois de dormir mal, um lanche pode parecer mais atraente. Estudos sobre restrição de sono encontraram maior consumo de alimentos em algumas condições, mas não em todas. A experiência de uma noite sem dormir não produz a mesma fome em todo mundo."
+      "text": "Depois de dormir pouco, um lanche pode parecer mais atraente. Estudos sobre restrição de sono encontraram maior consumo de alimentos em algumas condições, mas não em todas. Dormir menos não produz a mesma resposta de apetite em todo mundo."
     },
     {
       "type": "paragraph",

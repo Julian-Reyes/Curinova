@@ -13,7 +13,7 @@
     },
     {
       "type": "paragraph",
-      "text": "A dream can mix images, thoughts and feelings. That gives researchers material to study, yet it does not reveal one universal purpose. Several explanations may contribute; the answer is still open. The honest answer remains open."
+      "text": "A dream can mix images, thoughts and feelings. That gives researchers material to study, yet it does not reveal one universal purpose. Several explanations may contribute; the answer is still open."
     },
     {
       "type": "takeaway",
@@ -60,15 +60,19 @@
       "highStakes": true,
       "support": [
         {
-          "sourceId": "src_pmc_ncbi_nlm_nih_gov_articles_797448",
-          "excerpt": "Modern theories such as the continuity hypothesis [15], the threat-simulation theory [16], the activation hypothesis [17,18], and neuropsychoanalysis [5] further our understanding of dreaming, but they cannot explain all oneiric features."
+          "sourceId": "src_sleepfoundation_org_dreams_44a6af",
+          "excerpt": "Dreaming has been associated with consolidation of memory, which suggests that dreaming may serve an important cognitive function of strengthening memory and informational recall."
+        },
+        {
+          "sourceId": "src_sleepfoundation_org_dreams_44a6af",
+          "excerpt": "The ability to engage with and rehearse feelings in different imagined contexts may be part of the brain’s method for managing emotions."
         },
         {
           "sourceId": "src_health_clevelandclinic_org_why_do_we_569f91",
           "excerpt": "However, the prevailing theory is that dreaming helps you consolidate and analyze memories (like skills and habits) and likely serves as a “rehearsal” for various situations and challenges that one faces during the daytime."
         }
       ],
-      "autoVerdict": "partial",
+      "autoVerdict": "pending",
       "humanVerdict": "pending"
     },
     {
