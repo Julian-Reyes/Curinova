@@ -51,7 +51,7 @@
           "excerpt": "Some functions of the brain do involve one half more than the other: for example, language tends to involve more areas on the left side of the brain for people who are right-handed (and vice versa for the left-handed)."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     },
     {
@@ -68,7 +68,7 @@
           "excerpt": "there is no evidence within brain imaging that indicates some people are right-brained or left-brained."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     },
     {
@@ -85,7 +85,7 @@
           "excerpt": "Data were analyzed from publicly available resting state scans for 1011 individuals between the ages of 7 and 29."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     }
   ],

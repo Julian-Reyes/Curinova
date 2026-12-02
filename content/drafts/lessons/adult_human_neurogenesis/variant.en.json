@@ -51,7 +51,7 @@
           "excerpt": "the adult human hippocampus is not entirely quiescent but maintains a subdued trickle of neuron production, which modern methods can discern if we look closely enough."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     },
     {
@@ -68,7 +68,7 @@
           "excerpt": "molecular fingerprints of putative adult human neural progenitors and neuroblasts, which opens new possibilities for understanding how these cells are regulated."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     },
     {
@@ -85,7 +85,7 @@
           "excerpt": "large variations between individuals – some adult humans had many neural progenitor cells, others hardly any at all."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     }
   ],

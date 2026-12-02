@@ -51,7 +51,7 @@
           "excerpt": "Individual learning preferences do change in different situations and over time, and there is some evidence that cognitive preference and task type may be connected (for example, visualisation is particularly valuable for some areas of mathematics)."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     },
     {
@@ -68,7 +68,7 @@
           "excerpt": "The number of high-quality studies of learning styles is extremely low."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     },
     {
@@ -81,7 +81,7 @@
           "excerpt": "A key aspect of the matching hypothesis is that there is a crossover interaction (Kirschner, 2017), also known as a qualitative interaction, in which a particular treatment (in the case of learning styles, a particular modality of instruction) is effective for at least one subgroup but a different treatment is effective for another subgroup (Qiu and Wang, 2019)."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     }
   ],
