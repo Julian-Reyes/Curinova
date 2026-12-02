@@ -1,0 +1,27 @@
+{
+  "id": "concept_sunk_cost_trap",
+  "topicId": "brain",
+  "clusterId": "cluster_thinking_traps",
+  "clusterOrder": 4,
+  "tags": ["sunk-cost", "decisions", "investment"],
+  "difficulty": "beginner",
+  "related": [
+    {
+      "conceptId": "concept_scarcity_messages",
+      "type": "next",
+      "reason": {
+        "pt-BR": "A próxima armadilha mostra outra forma de decidir.",
+        "en": "The next trap shows another way a decision can be shaped."
+      }
+    },
+    {
+      "conceptId": "concept_confirmation_bias_evidence",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Compare esta armadilha com a anterior.",
+        "en": "Compare this trap with the previous one."
+      }
+    }
+  ],
+  "variants": ["pt-BR", "en"]
+}

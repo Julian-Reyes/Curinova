@@ -1,0 +1,129 @@
+{
+  "id": "lesson_placebo_pain__pt-BR",
+  "conceptId": "concept_placebo_pain",
+  "locale": "pt-BR",
+  "slug": "um-comprimido-sem-remedio-pode-ajudar",
+  "title": "Um comprimido sem remédio pode fazer você se sentir melhor?",
+  "hook": "O contexto do tratamento pode mudar sintomas como a dor.",
+  "summary": "Um placebo pode aliviar sintomas como a dor por efeitos de expectativa e contexto, mesmo sem princípio ativo.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "Imagine receber um comprimido sem princípio ativo, mas com a aparência de um remédio. Ele é um placebo. Ainda assim, algumas pessoas relatam menos dor depois de tomá-lo. A melhora pode vir da expectativa de ajuda e de sinais associados ao cuidado, mesmo que o comprimido não tenha ação analgésica própria. A experiência de alívio é real para quem a sente."
+    },
+    {
+      "type": "paragraph",
+      "text": "Isso não significa que todo sintoma melhorado foi causado pelo placebo. Em pesquisas, é preciso comparar grupos para separar o efeito do contexto de outras mudanças que aconteceriam de qualquer jeito. E o alívio de dor não prova que a causa da dor desapareceu. O efeito placebo mostra como o contexto pode influenciar sintomas, sem substituir a investigação ou o tratamento de uma doença."
+    },
+    {
+      "type": "takeaway",
+      "text": "Um placebo pode aliviar dor, mas melhora após um comprimido não prova que ele causou tudo."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Para ir além"
+    },
+    {
+      "type": "paragraph",
+      "text": "O NCCIH define placebo como uma substância inativa que se parece com o tratamento testado. A expectativa e a interação com o profissional de saúde podem produzir respostas positivas. Em ensaios, um grupo que recebe placebo é comparado a outro grupo para avaliar melhor o efeito específico de um tratamento."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Ilustração provisória.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Um placebo pode ser uma substância inativa que se parece com o tratamento testado.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_nccih_nih_gov_health_placebo_effect_5c08cb",
+          "excerpt": "a placebo (an inactive substance that looks like the drug or treatment being tested)."
+        },
+        {
+          "sourceId": "src_health_harvard_edu_healthy_aging_and_6b07c7",
+          "excerpt": "For instance, people in one group get the tested drug, while the others receive a \"fake\" drug, or placebo, that they think is real."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "O contexto e as expectativas de tratamento podem reduzir sintomas como a dor sem ação analgésica própria do placebo.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_openstax_org_books_introduction_behavioral_neuroscience_6fb42b",
+          "excerpt": "One of the most perplexing aspects of pain treatment is the placebo effect—this is when pain is relieved just because someone thinks they are receiving treatment, even when the “treatment” does not actually have any biological action on its own."
+        },
+        {
+          "sourceId": "src_nccih_nih_gov_health_placebo_effect_5c08cb",
+          "excerpt": "The placebo effect is a beneficial health outcome resulting from a person’s anticipation that an intervention will help."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c3",
+      "text": "A comparação entre grupos ajuda a distinguir efeito de tratamento de outras mudanças.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_nccih_nih_gov_health_placebo_effect_5c08cb",
+          "excerpt": "Comparing results from the two groups suggests whether changes in the test group result from the treatment or occur by chance."
+        },
+        {
+          "sourceId": "src_health_harvard_edu_healthy_aging_and_6b07c7",
+          "excerpt": "This is why placebos are commonly used in clinical trials to test the effectiveness of a specific therapy, especially when evaluating how well a drug works."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c4",
+      "text": "Alívio por placebo não substitui cuidado para a causa subjacente da dor.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_openstax_org_books_introduction_behavioral_neuroscience_6fb42b",
+          "excerpt": "And just because the placebo effect can provide genuine relief of pain temporarily, it should not be relied on as a clinical tool by itself."
+        },
+        {
+          "sourceId": "src_health_harvard_edu_newsletter_article_the_f22034",
+          "excerpt": "Placebos may make you feel better, but they will not cure you."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_nccih_nih_gov_health_placebo_effect_5c08cb",
+    "src_health_harvard_edu_healthy_aging_and_6b07c7",
+    "src_openstax_org_books_introduction_behavioral_neuroscience_6fb42b",
+    "src_health_harvard_edu_newsletter_article_the_f22034"
+  ],
+  "quizIds": ["q_placebo_pain_1__pt-BR", "q_placebo_pain_2__pt-BR"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_thinking_traps"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T17:08:31.161Z"
+}

@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_scarcity_messages_1__pt-BR",
+    "questionGroupId": "qg_scarcity_messages_1",
+    "conceptId": "concept_scarcity_messages",
+    "locale": "pt-BR",
+    "prompt": "Qual é o efeito possível de um aviso de escassez?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Aumentar o valor percebido e a urgência"
+      },
+      {
+        "id": "b",
+        "text": "Garantir que o produto é bom"
+      },
+      {
+        "id": "c",
+        "text": "Eliminar qualquer dúvida sobre a compra"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "A raridade percebida pode elevar desejo e urgência.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_scarcity_messages_2__pt-BR",
+    "questionGroupId": "qg_scarcity_messages_2",
+    "conceptId": "concept_scarcity_messages",
+    "locale": "pt-BR",
+    "prompt": "A mensagem “só restam 3” funciona sempre?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sim, em toda pessoa e situação"
+      },
+      {
+        "id": "b",
+        "text": "Não; os estudos encontraram efeitos diferentes conforme o contexto"
+      },
+      {
+        "id": "c",
+        "text": "Sim, quanto menor a quantidade, maior a compra em qualquer caso"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "O efeito variou com o prazo e o tipo de limite.",
+    "claimIds": ["c2", "c3"],
+    "status": "draft"
+  }
+]

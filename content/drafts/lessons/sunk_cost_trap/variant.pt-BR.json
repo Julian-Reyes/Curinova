@@ -1,0 +1,120 @@
+{
+  "id": "lesson_sunk_cost_trap__pt-BR",
+  "conceptId": "concept_sunk_cost_trap",
+  "locale": "pt-BR",
+  "slug": "por-que-e-dificil-largar-algo-pago",
+  "title": "Por que é difícil largar algo pelo qual você já pagou?",
+  "hook": "Dinheiro e tempo já gastos podem prender uma decisão ao passado.",
+  "summary": "Na armadilha do custo irrecuperável, um gasto passado pesa indevidamente na escolha de continuar.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "Você pagou por um ingresso, mas no dia do evento já não quer ir. O dinheiro gasto não volta, quer você vá ou fique em casa. Mesmo assim, pode parecer que ir é a única maneira de “não desperdiçar” a compra. Esse é o custo irrecuperável: um gasto passado que não pode ser desfeito."
+    },
+    {
+      "type": "paragraph",
+      "text": "A armadilha aparece quando esse gasto faz você insistir numa opção menos interessante do que a alternativa disponível agora. Uma pesquisa sobre o efeito mostrou pessoas mantendo a opção em que tinham investido, mesmo sabendo que ela oferecia menor chance de ganhar. Olhar apenas para o que cada opção oferece daqui para frente ajuda a separar a escolha presente do dinheiro já perdido."
+    },
+    {
+      "type": "takeaway",
+      "text": "Um gasto que não pode ser recuperado não melhora as opções que você tem agora."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Para ir além"
+    },
+    {
+      "type": "paragraph",
+      "text": "O efeito do custo irrecuperável não se limita a dinheiro: tempo e esforço também podem contar. Em modelos econômicos de escolha, custos passados irrecuperáveis não deveriam mudar a decisão atual, pois nenhuma alternativa os devolve. Isso não torna fácil abandonar um projeto; apenas esclarece qual informação pertence à decisão de hoje."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Ilustração provisória.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Custo irrecuperável é tempo, esforço ou dinheiro já gasto que não pode ser recuperado.",
+      "highStakes": false,
+      "support": [
+        {
+          "sourceId": "src_openstax_org_books_introduction_philosophy_pages_5d3f27",
+          "excerpt": "Sunk Cost Fallacy Sunk costs refer to the time, energy, money, or other costs that have been paid in the past. These costs are “sunk” because they cannot be recovered."
+        },
+        {
+          "sourceId": "src_openstax_org_books_principles_microeconomics_3e_507104",
+          "excerpt": "Thus, the budget constraint framework assumes that sunk costs, which are costs that were incurred in the past and cannot be recovered, should not affect the current decision."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "O efeito do custo irrecuperável pode levar alguém a persistir numa opção em que investiu apesar de alternativa melhor.",
+      "highStakes": false,
+      "support": [
+        {
+          "sourceId": "src_pmc_ncbi_nlm_nih_gov_articles_714299",
+          "excerpt": "This means that when individuals exhibit sunk-cost effect behavior, they persist with the option which they have already invested in and resist changing to another option that might be more suitable regarding the future requirements of the situation (Arkes and Ayton, 1999; Hastie and Dawes, 2001)."
+        },
+        {
+          "sourceId": "src_openstax_org_books_introduction_philosophy_pages_5d3f27",
+          "excerpt": "The sunk cost fallacy is thinking that attaches a value to things in which you have already invested resources that is greater than the value those things have today."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c3",
+      "text": "Em um estudo, insistir na opção investida foi observado mesmo quando ela tinha chance menor de prêmio.",
+      "highStakes": false,
+      "support": [
+        {
+          "sourceId": "src_pmc_ncbi_nlm_nih_gov_articles_714299",
+          "excerpt": "If the participants persisted with their own option, on which they had invested time, money, and effort, despite being informed that this would generate, on an average, a lower chance of winning, it was rated a “sunk-cost effect.”"
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c4",
+      "text": "Custos passados irrecuperáveis não deveriam determinar uma escolha atual entre alternativas.",
+      "highStakes": false,
+      "support": [
+        {
+          "sourceId": "src_openstax_org_books_principles_microeconomics_3e_507104",
+          "excerpt": "Thus, the budget constraint framework assumes that sunk costs, which are costs that were incurred in the past and cannot be recovered, should not affect the current decision."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_openstax_org_books_introduction_philosophy_pages_5d3f27",
+    "src_openstax_org_books_principles_microeconomics_3e_507104",
+    "src_pmc_ncbi_nlm_nih_gov_articles_714299"
+  ],
+  "quizIds": ["q_sunk_cost_trap_1__pt-BR", "q_sunk_cost_trap_2__pt-BR"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_thinking_traps"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T17:08:31.161Z"
+}

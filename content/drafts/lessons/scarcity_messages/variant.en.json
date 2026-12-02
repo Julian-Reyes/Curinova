@@ -1,0 +1,99 @@
+{
+  "id": "lesson_scarcity_messages__en",
+  "conceptId": "concept_scarcity_messages",
+  "locale": "en",
+  "slug": "why-do-only-three-left-messages-work",
+  "title": "Why do “only 3 left!” messages work?",
+  "hook": "The thought of missing an opportunity can change how valuable it feels.",
+  "summary": "Perceived scarcity can increase desire and urgency, though the effect depends on context.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "You see “only 3 left” beside a product. The message suggests your chance to buy it may soon disappear. When an opportunity seems limited, people can value it more and feel greater urgency. That is the scarcity principle, a familiar tool in marketing."
+    },
+    {
+      "type": "paragraph",
+      "text": "The word “can” matters. In experiments with promotional messages, the effect changed with the timing and the way the limit was presented. In one condition, stronger quantity scarcity even reduced the intention to buy. The warning is not a button that works on everyone. Before deciding, separate two questions: do you want the item, and does the stated limit matter to that choice?"
+    },
+    {
+      "type": "takeaway",
+      "text": "A limit can heighten desire, but it does not prove the product is worth buying."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Go deeper"
+    },
+    {
+      "type": "paragraph",
+      "text": "The American Psychological Association describes scarcity as a tendency to value resources perceived as rare. A two-experiment study separated time limits from quantity limits. When a promotion lay far in the future, message type had no significant effect; closer to the start, the results varied."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Temporary illustration.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Resources or opportunities perceived as limited can seem more valuable and urgent.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_dictionary_apa_org_scarcity_758aca",
+          "excerpt": "in psychology, the principle that people assign greater value to resources, opportunities, or information that are perceived as limited or rare, therefore increasing desire and urgency."
+        },
+        {
+          "sourceId": "src_kmr_kasba_or_kr_en_viewer_7a59fa",
+          "excerpt": "Scarcity messages are known as effective promotional tools that stimulate consumer purchases."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "The effect of scarcity messages on purchase intention varied with timing and limit type in two experiments.",
+      "highStakes": false,
+      "support": [
+        {
+          "sourceId": "src_kmr_kasba_or_kr_en_viewer_7a59fa",
+          "excerpt": "This study consisted of two experiments (Experiment 1: new product launch, Experiment 2: price discount). The results showed identical patterns across both experiments. When scarcity messages were presented for the distant future, the effects of scarcity message type and scarcity level were not significant; however, when presented for the near future, consumer purchase intention varied according to scarcity message type and scarcity level."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c3",
+      "text": "In one condition, stronger quantity limits reduced purchase intention.",
+      "highStakes": false,
+      "support": [
+        {
+          "sourceId": "src_kmr_kasba_or_kr_en_viewer_7a59fa",
+          "excerpt": "Specifically, for time-limited messages, higher scarcity levels led to higher purchase intention, whereas for quantity-limited messages, higher scarcity levels actually led to lower purchase intention, revealing differential results."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": ["src_dictionary_apa_org_scarcity_758aca", "src_kmr_kasba_or_kr_en_viewer_7a59fa"],
+  "quizIds": ["q_scarcity_messages_1__en", "q_scarcity_messages_2__en"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_thinking_traps"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T17:08:31.161Z"
+}

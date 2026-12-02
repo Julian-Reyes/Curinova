@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_confirmation_bias_evidence_1__en",
+    "questionGroupId": "qg_confirmation_bias_evidence_1",
+    "conceptId": "concept_confirmation_bias_evidence",
+    "locale": "en",
+    "prompt": "What marks confirmation bias?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Favoring evidence that fits an existing belief"
+      },
+      {
+        "id": "b",
+        "text": "Forgetting every prior belief"
+      },
+      {
+        "id": "c",
+        "text": "Always testing the opposite hypothesis"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Search and interpretation can favor what we already think.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_confirmation_bias_evidence_2__en",
+    "questionGroupId": "qg_confirmation_bias_evidence_2",
+    "conceptId": "concept_confirmation_bias_evidence",
+    "locale": "en",
+    "prompt": "Which test is more useful for checking a hypothesis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "One that can only confirm it"
+      },
+      {
+        "id": "b",
+        "text": "One that could contradict it"
+      },
+      {
+        "id": "c",
+        "text": "Repeating the same confirmation"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "A possible disconfirmation is a stronger test.",
+    "claimIds": ["c3"],
+    "status": "draft"
+  }
+]

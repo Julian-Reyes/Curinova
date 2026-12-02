@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_sunk_cost_trap_1__pt-BR",
+    "questionGroupId": "qg_sunk_cost_trap_1",
+    "conceptId": "concept_sunk_cost_trap",
+    "locale": "pt-BR",
+    "prompt": "O que é um custo irrecuperável?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Um gasto passado que não volta"
+      },
+      {
+        "id": "b",
+        "text": "Uma despesa futura opcional"
+      },
+      {
+        "id": "c",
+        "text": "Um desconto recebido hoje"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "O pagamento já feito não muda com a decisão atual.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_sunk_cost_trap_2__pt-BR",
+    "questionGroupId": "qg_sunk_cost_trap_2",
+    "conceptId": "concept_sunk_cost_trap",
+    "locale": "pt-BR",
+    "prompt": "Qual pergunta evita melhor a armadilha?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Quanto já gastei?"
+      },
+      {
+        "id": "b",
+        "text": "Qual opção oferece mais daqui para frente?"
+      },
+      {
+        "id": "c",
+        "text": "Como justifico meu gasto antigo?"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "A escolha presente deve considerar o que ainda pode mudar.",
+    "claimIds": ["c4"],
+    "status": "draft"
+  }
+]

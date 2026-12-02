@@ -1,0 +1,108 @@
+{
+  "id": "lesson_confirmation_bias_evidence__en",
+  "conceptId": "concept_confirmation_bias_evidence",
+  "locale": "en",
+  "slug": "why-do-we-only-notice-evidence-we-agree-with",
+  "title": "Why do we only notice evidence we agree with?",
+  "hook": "When testing an idea, it is easy to look for what fits it.",
+  "summary": "Confirmation bias favors information that supports existing beliefs.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "You think you have found a rule and search for examples that fit it. Each match feels reassuring, but it says little about what would happen if your rule were wrong. This pull toward evidence that supports an existing belief is called confirmation bias. It can shape both what we look for and how we read it."
+    },
+    {
+      "type": "paragraph",
+      "text": "In a classic experiment described by OpenStax, participants tried to discover a rule for number sequences. Once they had a hypothesis, many tested examples that fitted it and missed the real rule. A better test also asks what would count against the idea. If the idea survives that challenge, you have learned more than you would by collecting friendly examples alone."
+    },
+    {
+      "type": "takeaway",
+      "text": "To test an idea, look for evidence that could show it is wrong."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Go deeper"
+    },
+    {
+      "type": "paragraph",
+      "text": "OpenStax describes confirmation bias as searching for, interpreting, favoring, and remembering information aligned with a prior belief. In Wason’s task, the true rule covered any ascending sequence, but many participants tested only sequences compatible with the narrower rule they already had in mind."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Temporary illustration.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Confirmation bias favors seeking and interpreting information that supports prior beliefs.",
+      "highStakes": false,
+      "support": [
+        {
+          "sourceId": "src_openstax_org_books_introduction_philosophy_pages_5d3f27",
+          "excerpt": "Confirmation Bias One of the most common cognitive biases is confirmation bias, which is the tendency to search for, interpret, favor, and recall information that confirms or supports your prior beliefs."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "In a number-sequence task, participants favored tests confirming their hypotheses and missed the actual rule.",
+      "highStakes": false,
+      "support": [
+        {
+          "sourceId": "src_openstax_org_books_introduction_philosophy_pages_5d3f27",
+          "excerpt": "What he found is that once a subject settled on a particular hypothesis, they were much more likely to select examples that confirmed their hypothesis rather than negated it."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c3",
+      "text": "Looking for tests that could refute a hypothesis helps counter confirmation bias.",
+      "highStakes": false,
+      "support": [
+        {
+          "sourceId": "src_openstax_org_books_introduction_philosophy_pages_5d3f27",
+          "excerpt": "Falsification is an important tool in the scientist’s toolkit when they are testing hypotheses and is an effective way to avoid confirmation bias."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c4",
+      "text": "In Wason’s task, the actual rule was any ascending sequence of numbers.",
+      "highStakes": false,
+      "support": [
+        {
+          "sourceId": "src_openstax_org_books_introduction_philosophy_pages_5d3f27",
+          "excerpt": "As a result, they were unable to identify the real rule (any ascending sequence of numbers) and failed to “falsify” their initial assumptions."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": ["src_openstax_org_books_introduction_philosophy_pages_5d3f27"],
+  "quizIds": ["q_confirmation_bias_evidence_1__en", "q_confirmation_bias_evidence_2__en"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_thinking_traps"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T17:08:31.161Z"
+}

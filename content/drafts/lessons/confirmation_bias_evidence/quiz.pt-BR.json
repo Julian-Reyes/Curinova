@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_confirmation_bias_evidence_1__pt-BR",
+    "questionGroupId": "qg_confirmation_bias_evidence_1",
+    "conceptId": "concept_confirmation_bias_evidence",
+    "locale": "pt-BR",
+    "prompt": "O que caracteriza o viés de confirmação?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Dar mais atenção a provas que combinam com uma crença"
+      },
+      {
+        "id": "b",
+        "text": "Esquecer todas as crenças antigas"
+      },
+      {
+        "id": "c",
+        "text": "Testar sempre a hipótese contrária"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "A busca e a interpretação podem favorecer o que já pensamos.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_confirmation_bias_evidence_2__pt-BR",
+    "questionGroupId": "qg_confirmation_bias_evidence_2",
+    "conceptId": "concept_confirmation_bias_evidence",
+    "locale": "pt-BR",
+    "prompt": "Qual teste ajuda mais a avaliar sua hipótese?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Um exemplo que só pode confirmá-la"
+      },
+      {
+        "id": "b",
+        "text": "Um exemplo que poderia contrariá-la"
+      },
+      {
+        "id": "c",
+        "text": "Repetir a mesma confirmação"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Um teste que possa refutar a ideia fornece informação mais forte.",
+    "claimIds": ["c3"],
+    "status": "draft"
+  }
+]

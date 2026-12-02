@@ -1,0 +1,35 @@
+{
+  "id": "concept_placebo_pain",
+  "topicId": "brain",
+  "clusterId": "cluster_thinking_traps",
+  "clusterOrder": 6,
+  "tags": ["placebo", "pain", "expectation"],
+  "difficulty": "beginner",
+  "related": [
+    {
+      "conceptId": "concept_first_price_anchor",
+      "type": "related",
+      "reason": {
+        "pt-BR": "A próxima armadilha mostra outra forma de decidir.",
+        "en": "The next trap shows another way a decision can be shaped."
+      }
+    },
+    {
+      "conceptId": "concept_scarcity_messages",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Compare esta armadilha com a anterior.",
+        "en": "Compare this trap with the previous one."
+      }
+    },
+    {
+      "conceptId": "concept_forgetting_curve",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Veja como outro efeito psicológico é medido.",
+        "en": "See how another psychological effect is measured."
+      }
+    }
+  ],
+  "variants": ["pt-BR", "en"]
+}

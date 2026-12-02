@@ -1,0 +1,107 @@
+{
+  "id": "lesson_first_price_anchor__en",
+  "conceptId": "concept_first_price_anchor",
+  "locale": "en",
+  "slug": "why-does-the-first-price-you-see-stick",
+  "title": "Why does the first price you see stick?",
+  "hook": "An initial number can pull your estimate, even when it is irrelevant.",
+  "summary": "Anchoring makes an initial number influence later estimates.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "You see a price tag before deciding what an object is worth to you. That first figure becomes a reference point, even if it says little about the object’s value. Anchoring is the tendency to start from an initial number and adjust too little. The starting point can carry more weight than it deserves."
+    },
+    {
+      "type": "paragraph",
+      "text": "In a classic experiment described by OpenStax, people saw a seemingly random number from a wheel before estimating how many African countries belonged to the UN. Groups shown different numbers gave different estimates. The wheel knew nothing about geography, yet its number pulled the answers. When comparing prices, notice which figure first occupied your mind."
+    },
+    {
+      "type": "takeaway",
+      "text": "An initial number can sway an estimate even when it carries no useful information."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Go deeper"
+    },
+    {
+      "type": "paragraph",
+      "text": "In the study described by OpenStax, the group shown 10 gave a median estimate of 25; the group shown 65 gave a median of 45. That gap shows anchoring in this experiment, not a rule for every price."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Temporary illustration.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Anchoring gives excessive weight to an initial value when making estimates.",
+      "highStakes": false,
+      "support": [
+        {
+          "sourceId": "src_dictionary_apa_org_anchoring_bias_661903",
+          "excerpt": "the tendency, in forming perceptions or making quantitative judgments under conditions of uncertainty, to give excessive weight to the starting value (or anchor), based on the first received information or one’s initial judgment, and not to modify this anchor sufficiently in light of later information."
+        },
+        {
+          "sourceId": "src_openstax_org_books_introduction_philosophy_pages_5d3f27",
+          "excerpt": "Anchoring bias refers to our tendency to rely on initial values, prices, or quantities when estimating the actual value, price, or quantity of something."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "In the experiment described by OpenStax, a seemingly random wheel number influenced estimates of African countries in the UN.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_openstax_org_books_introduction_philosophy_pages_5d3f27",
+          "excerpt": "Even though the initial anchoring value was random, people in the study found it difficult to deviate far from that number."
+        },
+        {
+          "sourceId": "src_pon_harvard_edu_daily_negotiation_skills_3a76cd",
+          "excerpt": "Participants watched a roulette wheel that, unknown to them, was rigged to stop at either 10 or 65, then estimated the number of African countries belonging to the United Nations."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c3",
+      "text": "The median was 25 with an anchor of 10 and 45 with an anchor of 65 in that experiment.",
+      "highStakes": false,
+      "support": [
+        {
+          "sourceId": "src_openstax_org_books_introduction_philosophy_pages_5d3f27",
+          "excerpt": "For subjects receiving an initial value of 10, the median estimate of nations was 25, while for subjects receiving an initial value of 65, the median estimate was 45."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_dictionary_apa_org_anchoring_bias_661903",
+    "src_openstax_org_books_introduction_philosophy_pages_5d3f27",
+    "src_pon_harvard_edu_daily_negotiation_skills_3a76cd"
+  ],
+  "quizIds": ["q_first_price_anchor_1__en", "q_first_price_anchor_2__en"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_thinking_traps"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T17:08:31.161Z"
+}
