@@ -222,6 +222,23 @@ Same style as batch 3: use the batch 3 style line after each prompt. Each lesson
 - **Fix sent:** Resent the same prompt in a fresh chat; the first chat had picked up an old draft and gave a picture for another lesson.
 - **Check:** Carrots restore normal vision; the carrot pile gives no extra night vision.
 
+### Germs and immune system
+
+#### soap_virus_envelope
+
+- **Prompt:** `How soap breaks some viruses. A wide magnified close-up in four steps from left to right, joined by gentle arrows. Step 1: a round virus particle with a fatty outer coat drawn as a smooth yellow double-layer bubble with little spikes on it, sitting on skin. Step 2: many small soap molecules, each drawn as a round head with a short wiggly tail, approach the virus. Step 3: the soap molecules push their tails into the fatty coat, which starts to crack and split open. Step 4: the coat has broken into small pieces, each wrapped in soap molecules, and the virus contents are spilled and harmless; water drops wash all the pieces away down a soft stream. Calm blue and soft yellow colours, light background.`
+- **Check:** The fatty coat breaks apart and is rinsed away.
+
+#### why_fever
+
+- **Prompt:** `Why you get a fever: immune signals turn up the brain's thermostat. Left: a person lying in bed with a see-through head; deep in the brain a small region glows, and beside it a large wall thermostat dial is shown being turned up from a cool blue zone to a warm orange zone. Small glowing messenger particles travel from a cluster of white immune cells (in the person's chest area, fighting a few green germs) up a dashed path to the brain. Right: a magnified round view of a few green germs drawn smaller and slower in the warm orange heat, struggling, while white immune cells move in around them. The person shivers under a blanket as the body heats up to the new setting. Light neutral background.`
+- **Check:** The thermostat is turned up by immune signals; germs struggle in the heat.
+
+#### winter_colds
+
+- **Prompt:** `Why colds spread more in winter: viruses, not cold air, cause colds. A wide cut-away scene. On the left, outside in the snow, a single person walks alone in a scarf, breathing out a little puff of clean white breath, with no germs around them. On the right, inside a warm cosy room with closed windows, several people sit close together around a table drinking hot drinks; one person sneezes into their elbow, and tiny green virus particles drift through the still indoor air between the people. A small dial on the wall shows a dry-air droplet icon. A gentle arrow from the snowy outside to the warm inside shows people moving indoors in winter. Calm winter colours.`
+- **Check:** Viruses spread indoors, not from cold air itself.
+
 ## Batch 3 (36 lessons, started 2026-11-24)
 
 The founder asked for a style between realistic and cartoon this time, not the realistic house style below. Use the batch 3 style line instead. The founder asked for **one** ChatGPT chat for all of batch 3 (2026-11-24), but a chat stops answering after about 8 to 10 images (the prompt is sent and no reply ever comes, even after a reload), so after `when_rome_fell` each lesson got its own fresh chat, with its fixes sent there.

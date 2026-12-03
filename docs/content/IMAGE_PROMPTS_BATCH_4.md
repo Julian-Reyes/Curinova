@@ -6,11 +6,26 @@ Pictures for the 14 batch 4 trails, done one trail at a time. Same slots and rul
 
 **How it works:** option 1 for each slot goes into the draft through `pnpm media:add`, with its credit and alt text filled in. All options, option 1 included, are saved in `.media-candidates/<lesson>/` (git-ignored) with `candidates.json`. To switch to another option, pick it in `/_review`, then press **Images checked**.
 
-## Still to do (7 trails)
+## Still to do (6 trails)
 
-Germs and immune system · Food, caffeine, sleepiness · Plants are smarter · Dinosaurs in Brazil · Life in the ocean · Brazil's landscapes · Weather and our planet.
+Food, caffeine, sleepiness · Plants are smarter · Dinosaurs in Brazil · Life in the ocean · Brazil's landscapes · Weather and our planet.
 
 ## Done
+
+### Germs and immune system (2026-12-03, waiting for review)
+
+All 9 photo slots have 3 options, all from Pexels (Pexels License). The three diagrams are ChatGPT pictures.
+
+| Lesson                | Discover (option 1)                | Deeper (option 1)                        | Review (option 1)              | Why the Review picture gives nothing away |
+| --------------------- | ---------------------------------- | ---------------------------------------- | ------------------------------ | ----------------------------------------- |
+| `soap_virus_envelope` | Hands covered in lather            | Soap foam bubbles close up               | Stack of handmade soap bars    | No virus, coat or rinsing                 |
+| `why_fever`           | Woman on a sofa with a thermometer | Boy with a thermometer (black and white) | Coffee cup beside red knitting | No brain, thermostat or germs             |
+| `winter_colds`        | Boy in a red hood with a tissue    | Friends close together at a café window  | Quiet snowy street             | Snow only, no virus or indoor crowd       |
+
+**Points to check:**
+
+- `winter_colds` Deeper option 3 and Review option 2 show readable shop or street signs.
+- `why_fever` Deeper options 1 to 3 all show sick children; option 3 is a mother at the bedside.
 
 ### Your senses, up close (2026-12-03, waiting for review)
 

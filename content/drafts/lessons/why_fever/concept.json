@@ -23,5 +23,78 @@
       }
     }
   ],
-  "variants": ["pt-BR", "en"]
+  "variants": ["pt-BR", "en"],
+  "media": {
+    "deeper": {
+      "width": 1200,
+      "height": 700,
+      "alt": {
+        "pt-BR": "Um menino na cama com um termômetro na boca e uma mão na testa",
+        "en": "A boy in bed with a thermometer in his mouth and a hand on his forehead"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Vika Glitter",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/little-boy-keeping-thermometer-in-mouth-4345667/"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-03",
+      "hash": "049dba69"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "Um rapaz treme na cama. Sinais brilhantes de células de defesa brancas, que combatem germes verdes no peito, sobem até um pequeno ponto no fundo do cérebro, onde uma mão gira um botão do azul para o laranja. Um detalhe ampliado mostra os germes com dificuldade no calor enquanto as células de defesa os cercam",
+        "en": "A young man shivers in bed. Glowing signals from white immune cells fighting green germs in his chest travel up to a small spot deep in his brain, where a hand turns a dial from blue to orange. A close-up shows the germs struggling in the heat as immune cells close in"
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-12-03"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-03",
+      "hash": "26700bde"
+    },
+    "discover": {
+      "width": 1024,
+      "height": 1820,
+      "alt": {
+        "pt-BR": "Uma mulher no sofá segurando um termômetro, com a mão na cabeça",
+        "en": "A woman on a sofa holding a thermometer, hand on her head"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Diva Plavalaguna",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/woman-touching-head-while-holding-thermometer-5711457/"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-03",
+      "hash": "b7562729"
+    },
+    "review": {
+      "width": 1000,
+      "height": 562,
+      "alt": {
+        "pt-BR": "Uma xícara de café ao lado de um tricô vermelho",
+        "en": "A cup of coffee beside red knitting"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Zeynep Sena Açar",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/red-wool-and-cup-of-coffee-20178183/"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-03",
+      "hash": "aacf2cc7"
+    }
+  }
 }

@@ -23,5 +23,78 @@
       }
     }
   ],
-  "variants": ["pt-BR", "en"]
+  "variants": ["pt-BR", "en"],
+  "media": {
+    "deeper": {
+      "width": 1200,
+      "height": 700,
+      "alt": {
+        "pt-BR": "Amigos de casaco sentados lado a lado na janela de um café",
+        "en": "Friends in winter coats sitting close together at a café window"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Nasr Al",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/back-view-of-friends-sitting-at-cafe-20140970/"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-03",
+      "hash": "d03510e5"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "Um homem caminha sozinho na neve, soltando uma nuvem de ar limpo. Lá dentro, amigos sentam juntinhos em volta de uma mesa com bebidas quentes; um espirra no cotovelo e partículas verdes de vírus flutuam entre eles, enquanto um medidor na parede mostra uma gota d’água indicando ar seco",
+        "en": "A man walks alone through the snow, breathing a clean puff of air. Indoors, friends sit close around a table with hot drinks; one sneezes into his elbow and green virus particles drift between them, while a gauge on the wall shows a water drop for dry air"
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-12-03"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-03",
+      "hash": "58a98198"
+    },
+    "discover": {
+      "width": 1024,
+      "height": 1820,
+      "alt": {
+        "pt-BR": "Um menino de capuz vermelho segurando um lenço junto ao rosto",
+        "en": "A boy in a red hood holding a tissue to his face"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Mikhail Nilov",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/close-up-shot-of-a-boy-covering-his-mouth-9146883/"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-03",
+      "hash": "09d69f78"
+    },
+    "review": {
+      "width": 1000,
+      "height": 562,
+      "alt": {
+        "pt-BR": "Uma rua tranquila coberta de neve",
+        "en": "A quiet street covered in snow"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Helena Jankovičová Kováčová",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/snow-covered-suburban-street-in-winter-41341311/"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-03",
+      "hash": "48e246c9"
+    }
+  }
 }
