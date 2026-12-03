@@ -66,6 +66,19 @@
       ],
       "autoVerdict": "supported",
       "humanVerdict": "pending"
+    },
+    {
+      "id": "c3",
+      "text": "ISS crew follow a daily time plan for work and sleep.",
+      "highStakes": false,
+      "support": [
+        {
+          "sourceId": "src_kids_esa_int_living_in_space_15eebe",
+          "excerpt": "Astronauts work and sleep according to a daily time plan."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
     }
   ],
   "sourceIds": [
@@ -85,5 +98,5 @@
   "reviewedAt": null,
   "reviewAfter": null,
   "publishedAt": null,
-  "updatedAt": "2026-12-02T19:35:24.677Z"
+  "updatedAt": "2026-12-03T13:41:05.000Z"
 }
