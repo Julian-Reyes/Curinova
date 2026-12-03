@@ -31,5 +31,78 @@
       }
     }
   ],
-  "variants": ["pt-BR", "en"]
+  "variants": ["pt-BR", "en"],
+  "media": {
+    "deeper": {
+      "width": 1200,
+      "height": 700,
+      "alt": {
+        "pt-BR": "Um quarto em preto e branco com a luz do sol entrando pelas cortinas",
+        "en": "A black-and-white bedroom with sunlight through the curtains"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Tiago Ventura",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/bed-by-the-window-in-black-and-white-19528129/"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-03",
+      "hash": "5f0435d7"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "Três cenas da mesma mulher na cama: sonhando, com o cérebro roxo e o corpo tingido de azul para mostrar que está imóvel; totalmente acordada, com o cérebro amarelo e o braço se espreguiçando; e em paralisia do sono, com o cérebro amarelo e acordado, mas o corpo ainda azul e parado, enquanto uma figura tracejada e fraca aparece na porta",
+        "en": "Three views of the same woman in bed: dreaming, with a purple brain and her body tinted blue to show it is held still; fully awake, with a yellow brain and her arm stretching up; and in sleep paralysis, with a yellow, awake brain but a body still tinted blue and still, as a faint dashed figure appears in the doorway"
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-12-03"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-03",
+      "hash": "6b412d7e"
+    },
+    "discover": {
+      "width": 1024,
+      "height": 1820,
+      "alt": {
+        "pt-BR": "Uma mulher deitada imóvel na cama, de pijama branco",
+        "en": "A woman lying still in bed in white pyjamas"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "cottonbro studio",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/woman-in-white-pajama-lying-on-bed-6941123/"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-03",
+      "hash": "b4ac5316"
+    },
+    "review": {
+      "width": 1000,
+      "height": 562,
+      "alt": {
+        "pt-BR": "Um quarto aconchegante com um abajur aceso e um quadro",
+        "en": "A warm bedroom with a glowing bedside lamp and a painting"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Yusuf P",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/colorful-interior-wallpaper-blender-10969601/"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-03",
+      "hash": "9fa8ca7e"
+    }
+  }
 }

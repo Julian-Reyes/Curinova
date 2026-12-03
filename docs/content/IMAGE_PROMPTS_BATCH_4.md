@@ -6,11 +6,29 @@ Pictures for the 14 batch 4 trails, done one trail at a time. Same slots and rul
 
 **How it works:** option 1 for each slot goes into the draft through `pnpm media:add`, with its credit and alt text filled in. All options, option 1 included, are saved in `.media-candidates/<lesson>/` (git-ignored) with `candidates.json`. To switch to another option, pick it in `/_review`, then press **Images checked**.
 
-## Still to do (10 trails)
+## Still to do (9 trails)
 
-Sleep and dreams · Brain myths · Your senses, up close · Germs and immune system · Food, caffeine, sleepiness · Plants are smarter · Dinosaurs in Brazil · Life in the ocean · Brazil's landscapes · Weather and our planet.
+Brain myths · Your senses, up close · Germs and immune system · Food, caffeine, sleepiness · Plants are smarter · Dinosaurs in Brazil · Life in the ocean · Brazil's landscapes · Weather and our planet.
 
 ## Done
+
+### Sleep and dreams (2026-12-03, waiting for review)
+
+All 15 photo slots have 3 options, all from Pexels (Pexels License). The five diagrams are ChatGPT pictures.
+
+| Lesson              | Discover (option 1)                       | Deeper (option 1)                               | Review (option 1)                   | Why the Review picture gives nothing away       |
+| ------------------- | ----------------------------------------- | ----------------------------------------------- | ----------------------------------- | ----------------------------------------------- |
+| `why_we_dream`      | Woman with curly hair asleep              | Young woman asleep in white sheets              | Billowing clouds in warm light      | Dreamy mood only, no theory                     |
+| `sleep_paralysis`   | Woman lying still in bed                  | Black-and-white bedroom, light through curtains | Bedroom with a glowing bedside lamp | No person or "presence"                         |
+| `hypnic_jerks`      | Woman drowsy on a sofa                    | Older man dozing by a train window              | White pillows and bedding           | No person or movement                           |
+| `wake_sleepwalker`  | Long dark corridor, red lights at the end | Stone stairs fading into darkness               | Unmade bed by a window              | No stairs or hazards (the quiz asks about them) |
+| `sleep_loss_hunger` | Woman searching the fridge at night       | Person eating pizza in bed                      | Bedside alarm clock and lamp        | No food or hunger                               |
+
+**Points to check:**
+
+- `wake_sleepwalker` Discover option 1 is credited to the photographer's Pexels display name, ". what". Option 3 has a figure-like shadow and feels eerie, so it is last.
+- `sleep_paralysis` Discover options 1 and 2 are from the same photographer (cottonbro studio).
+- `sleep_loss_hunger` Discover option 3 (feet in a decorated fridge) is playful and less clear.
 
 ### Thinking traps (2026-12-03, waiting for review)
 

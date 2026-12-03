@@ -145,6 +145,33 @@ Same style as batch 3: use the batch 3 style line after each prompt. Each lesson
 - **Prompt:** `How a placebo trial works, as three groups of people side by side, each group of three seated adults on a simple bench, separated by soft gaps. Every person has a sore knee, shown as a soft red glow on one knee. Group one, on the left: each person holds a small white pill and a glass of water; their red knee glows have shrunk to small faint spots. Group two, in the middle: each holds an identical-looking small white pill, and a small round magnified bubble beside them shows the pill cut open, plain white inside with nothing active (a sugar pill); their red glows have also shrunk, a little less than group one but clearly. Group three, on the right: no pills at all; their red glows have shrunk only slightly. A researcher in a white coat with a clipboard stands at the far right edge, looking across all three groups. Light neutral background.`
 - **Check:** Glows go from faintest (real pill) to medium (sugar pill) to strongest (no pill). The differences are gentle, as in real trials.
 
+### Sleep and dreams
+
+#### why_we_dream
+
+- **Prompt:** `Why we dream: scientists have several ideas and no single settled answer. At the bottom centre, a person asleep in bed at night, eyes closed, in a calm bedroom lit by soft moonlight. From their head rises a large soft dream cloud that splits into three separate rounded bubbles side by side, each showing a different idea. Left bubble (memory): floating photographs and a small open book, with gentle glowing threads linking them, like the day's memories being sorted. Middle bubble (emotion): a soft glowing heart surrounded by gentle swirls of warm and cool colours. Right bubble (rehearsal): the same person practising a situation, such as jumping safely over a puddle on a path or giving a speech to a small audience. Between the three bubbles, faint dashed lines connect them, showing the ideas may overlap. Night-blue background with a few stars.`
+- **Check:** Three ideas side by side, none shown as the winner.
+
+#### sleep_paralysis
+
+- **Prompt:** `Sleep paralysis: the mind wakes up while the body is still in sleep mode. Three matching side-view panels of the same person lying in the same bed at night, each with a see-through view of the brain and the body. Panel 1, dreaming (REM sleep): eyes closed, the brain glows soft purple with a tiny dream cloud above the head, and the whole body is tinted calm blue to show the muscles are switched to stillness. Panel 2, fully awake: eyes open, the brain glows warm yellow, the body is its normal warm colour, and the person is stretching an arm up. Panel 3, sleep paralysis: eyes open and aware, the brain glows warm yellow like panel 2, but the body is still tinted calm blue like panel 1 and lies completely still; in the dark doorway of the room a very faint, soft dashed outline of a figure hints at the feeling that someone is there, drawn gently, not scary. Thin arrows join panel 1 to panel 2 and panel 1 to panel 3. Night-blue background.`
+- **Check:** Awake (yellow) brain with a still (blue) body in panel 3. The doorway figure is a faint dashed outline, not frightening.
+
+#### hypnic_jerks
+
+- **Prompt:** `A hypnic jerk: a sudden jolt just as you drift off to sleep. One wide scene showing the journey from awake to asleep from left to right, like a timeline. Across the whole bottom of the picture runs a long soft band of colour that fades smoothly from warm evening yellow on the left to deep night blue on the right. Above it, the same person appears three times lying on the same long bed: on the left, awake, eyes open, reading a book under a lamp; in the middle, exactly where the yellow turns into blue, the person is drifting off with eyes half closed, but their leg and arm suddenly kick up with small motion lines around them, and a small thought bubble shows a foot slipping off a step, the feeling of falling; on the right, peacefully asleep with eyes closed under the night-blue part. Gentle arrows join the three.`
+- **Check:** The jolt happens at the edge of sleep, between yellow and blue.
+
+#### wake_sleepwalker
+
+- **Prompt:** `How to help a sleepwalker safely: gently guide them back to bed rather than shaking them awake. A calm night-time home seen in a wide cut-away side view. On the left, a person in pyjamas is sleepwalking down a dim hallway, eyes half open and blank, arms relaxed, walking slowly. Beside them, a family member in a dressing gown walks calmly, one hand lightly on the sleepwalker's elbow, guiding them with a soft gesture. A gentle dashed path with arrows curves from the sleepwalker back to the right, into a cosy bedroom where a bed with turned-down covers waits under a soft lamp. Along the hallway, safety touches are visible: a small safety gate closed at the top of a staircase in the background, and a few things moved out of the way onto a shelf. Soft moonlight through a window.`
+- **Check:** Gentle guiding, no shaking; a closed stair gate.
+
+#### sleep_loss_hunger
+
+- **Prompt:** `Short sleep can shift the body's hunger signals. Two matching scenes side by side of the same person standing in the same kitchen in the morning, separated by a soft vertical divider. Left scene, after a good night's sleep: the person looks fresh and rested, a small full moon and bed icon in a soft bubble above their head; inside their see-through tummy, a small green 'full' signal glows calmly; they reach for a simple balanced breakfast of fruit and a bowl of oats, and an open fridge or snack cupboard behind them does not tempt them. Right scene, after a short night: the person looks tired with heavy eyelids and messy hair, a small thin crescent moon with a short bed icon in their bubble; inside their see-through tummy, a large orange 'hungry' signal glows strongly while the small green 'full' signal is dim; they reach eagerly towards a snack cupboard full of doughnuts, crisps and sweets, which glow invitingly.`
+- **Check:** Strong orange hunger signal and dim green fullness signal after the short night. The snack packets carry no brands or text.
+
 ## Batch 3 (36 lessons, started 2026-11-24)
 
 The founder asked for a style between realistic and cartoon this time, not the realistic house style below. Use the batch 3 style line instead. The founder asked for **one** ChatGPT chat for all of batch 3 (2026-11-24), but a chat stops answering after about 8 to 10 images (the prompt is sent and no reply ever comes, even after a reload), so after `when_rome_fell` each lesson got its own fresh chat, with its fixes sent there.
