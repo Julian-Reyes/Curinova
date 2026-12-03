@@ -51,7 +51,7 @@
           "excerpt": "While all colors are scattered by air molecules, violet and blue are scattered most."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     },
     {
@@ -68,7 +68,7 @@
           "excerpt": "So why are sunrises and sunsets red? At sunrise and sunset, the sunlight passes through more atmosphere than during the day when the sun is higher in the sky."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     }
   ],

@@ -51,7 +51,7 @@
           "excerpt": "The South Atlantic off the east coast of Brazil isn’t favorable for hurricanes for a variety of reasons, including prevalent wind shear (variation of wind speed or direction at different altitudes.) In 2004, a rare—perhaps unique—tropical cyclone formed in this region, eventually making landfall in Brazil; the track of this storm, Hurricane Catarina, stands alone in the South Atlantic."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     },
     {
@@ -68,7 +68,7 @@
           "excerpt": "in this region, eventually making landfall in Brazil; the track of this storm, Hurricane Catarina, stands alone in the South Atlantic."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     },
     {
@@ -81,7 +81,7 @@
           "excerpt": "The lack of tropical cyclones in the region is generally attributed to cool sea surface temperatures and strong vertical wind shear, according to Dr."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     }
   ],

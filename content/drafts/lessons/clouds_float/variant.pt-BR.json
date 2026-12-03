@@ -51,7 +51,7 @@
           "excerpt": "These droplets of water are only about a hundredth of a millimetre in diameter, but the cloud is made up of a large collection of these."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     },
     {
@@ -68,7 +68,7 @@
           "excerpt": "When these drops become too heavy to stay in the cloud, we get rain."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     }
   ],

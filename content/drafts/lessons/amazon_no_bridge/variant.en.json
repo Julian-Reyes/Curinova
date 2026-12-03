@@ -51,7 +51,7 @@
           "excerpt": "But across the main Amazon itself? None at all.This makes the Amazon unique among the world’s great rivers."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "partial",
       "humanVerdict": "pending"
     },
     {
@@ -68,7 +68,7 @@
           "excerpt": "Despite most cities in the Brazilian Amazon being connected by rivers, waterway services suffer from low frequency, inconsistent water levels, and reliance on expensive, polluting fuel."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     },
     {
@@ -81,7 +81,7 @@
           "excerpt": "O nível da água sobe, avança sobre a floresta, ocupa lagos e áreas alagáveis e, meses depois, recua, deixando praias, bancos de areia e canais mais estreitos."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     }
   ],

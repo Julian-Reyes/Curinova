@@ -51,7 +51,7 @@
           "excerpt": "This light is created by a chemical reaction, and it is one example of a phenomenon called bioluminescence."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     },
     {
@@ -68,7 +68,7 @@
           "excerpt": "In the deep sea, light is used to attract prey or a mate, to frighten away predators, to observe surroundings, or - like the bobtail squid and the lanternfish - for camouflage and protection."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     }
   ],

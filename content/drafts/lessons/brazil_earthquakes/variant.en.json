@@ -51,7 +51,7 @@
           "excerpt": "Most earthquakes occur near tectonic plate boundaries, where the Earth's crust is composed of large fragments that interact with one another."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     }
   ],

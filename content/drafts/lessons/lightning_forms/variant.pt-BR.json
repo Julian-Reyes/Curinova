@@ -51,7 +51,7 @@
           "excerpt": "The upward-moving water droplets bump into downward-moving ice crystals, stripping off electrons and creating a static charge in the cloud."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     },
     {
@@ -68,7 +68,7 @@
           "excerpt": "Eventually the opposite charges build enough to overcome the insulating properties of the surrounding air – and zap! You get lightning."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     }
   ],

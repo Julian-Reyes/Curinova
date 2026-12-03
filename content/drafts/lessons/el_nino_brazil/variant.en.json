@@ -51,7 +51,7 @@
           "excerpt": "El Niño During El Niño, trade winds weaken."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     },
     {
@@ -68,7 +68,7 @@
           "excerpt": "Elsewhere, wetter than normal conditions tend to be observed 1) during December-February (DJF) along coastal Ecuador, northwestern Peru, southern Brazil, central Argentina, and equatorial eastern Africa, and 2) during June-August (JJA) in the intermountain regions of the United States and over central Chile."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     }
   ],
