@@ -1,0 +1,93 @@
+{
+  "id": "lesson_eating_in_space__pt-BR",
+  "conceptId": "concept_eating_in_space",
+  "locale": "pt-BR",
+  "slug": "como-se-come-no-espaco",
+  "title": "Como se come no espaço?",
+  "hook": "Até as migalhas precisam ser planejadas.",
+  "summary": "Na microgravidade, alimentos que soltam migalhas são evitados; tortilhas e temperos líquidos ajudam a manter a cabine limpa.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "Na Terra, uma migalha cai na mesa. Na estação espacial, ela pode flutuar pela cabine e entrar em equipamentos. Por isso, tripulações evitam alimentos que se esfarelam facilmente. O pão comum aparece pouco; tortilhas são mais práticas para montar refeições sem espalhar tantos pedaços."
+    },
+    {
+      "type": "paragraph",
+      "text": "Temperos soltos também criariam partículas flutuantes, então a estação oferece sal em solução líquida e pimenta em óleo. Astronautas continuam fazendo refeições reconhecíveis, mas detalhes banais, como a textura do pão e o formato do sal, ganham importância quando tudo flutua."
+    },
+    {
+      "type": "takeaway",
+      "text": "Tortilhas e temperos líquidos ajudam a evitar partículas flutuantes."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Uma cozinha em microgravidade"
+    },
+    {
+      "type": "paragraph",
+      "text": "A NASA explica que migalhas podem flutuar e obstruir equipamentos. Um relato da ESA descreve tortilhas como substitutas práticas do pão e sal líquido e óleo de pimenta como temperos."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Ilustração temporária.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Migalhas flutuantes podem entrar em equipamentos da estação.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_robotics_nasa_gov_spaceflight_qa_ca79a9",
+          "excerpt": "We don’t want food that makes crumbs in space since crumbs would float all over the place and that could clog up equipment! Peanut butter, in fact, is the nearly perfect space food."
+        },
+        {
+          "sourceId": "src_blogs_esa_int_thomas_pesquet_2016_2c5735",
+          "excerpt": "Crumbling bread is to be avoided: crumbs could float around and clog equipment."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "Tortilhas são práticas na estação, e há sal líquido e óleo de pimenta para temperar.",
+      "highStakes": false,
+      "support": [
+        {
+          "sourceId": "src_blogs_esa_int_thomas_pesquet_2016_2c5735",
+          "excerpt": "ESA astronaut Tim Peake’s bacon sandwich, prepared by star chef Heston Blumenthal, managed to pass the test after multiple attempts, but it was an exception – bread is scarce on the Space Station, tortillas are more practical in space."
+        },
+        {
+          "sourceId": "src_blogs_esa_int_thomas_pesquet_2016_2c5735",
+          "excerpt": "Astronauts can add salty liquid or pepper oil, available in the kitchen of the Station."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_blogs_esa_int_thomas_pesquet_2016_2c5735",
+    "src_robotics_nasa_gov_spaceflight_qa_ca79a9"
+  ],
+  "quizIds": ["q_eating_in_space_1__pt-BR", "q_eating_in_space_2__pt-BR"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_living_in_space"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-03T13:23:06.000Z"
+}

@@ -1,0 +1,76 @@
+{
+  "id": "lesson_challenger_deep__pt-BR",
+  "conceptId": "concept_challenger_deep",
+  "locale": "pt-BR",
+  "slug": "ponto-mais-fundo-oceano",
+  "title": "Qual é a profundidade do ponto mais fundo do oceano?",
+  "hook": "A Depressão Challenger chega perto de onze quilômetros.",
+  "summary": "A Depressão Challenger, na Fossa das Marianas, é o ponto oceânico mais profundo conhecido, a cerca de 11 km.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "A Fossa das Marianas fica no oeste do Pacífico. Nela está a Depressão Challenger, a área mais profunda conhecida dos oceanos. Uma medição moderna estima seu fundo em cerca de 10.935 metros abaixo do nível médio do mar: arredondando, quase onze quilômetros. É cerca de três vezes a profundidade média do oceano."
+    },
+    {
+      "type": "paragraph",
+      "text": "Medir uma distância dessas não é simples. Navios usam som para desenhar o relevo, enquanto submersíveis podem medir a pressão perto do fundo. Resultados variam um pouco conforme local exato, instrumentos e correções. Por isso “11 km” é uma boa escala para entender o lugar, mas não uma régua perfeita que encerra todas as medições."
+    },
+    {
+      "type": "takeaway",
+      "text": "A Depressão Challenger fica a aproximadamente 11 km de profundidade."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Medir o fundo"
+    },
+    {
+      "type": "paragraph",
+      "text": "Sonar estima distâncias com ondas sonoras; sensores de pressão em mergulhos dão outra medida que precisa de correções."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Ilustração temporária.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "A Depressão Challenger, na Fossa das Marianas, é a área oceânica mais profunda conhecida, a cerca de 11 km.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_oceanservice_noaa_gov_facts_oceandepth_html_146e90",
+          "excerpt": "Challenger Deep is approximately 10,935 meters (35,876 feet) deep."
+        },
+        {
+          "sourceId": "src_jamstec_go_jp_quelle2013_e_quests_edb5a9",
+          "excerpt": "t JAMSTEC, we have investigated the Challenger Deep in the Marianas Trench, the deepest known point in the world’s oceans (10,911 m)."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_jamstec_go_jp_quelle2013_e_quests_edb5a9",
+    "src_oceanservice_noaa_gov_facts_oceandepth_html_146e90"
+  ],
+  "quizIds": ["q_challenger_deep_1__pt-BR", "q_challenger_deep_2__pt-BR"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_ocean_life"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T22:52:50.029Z"
+}

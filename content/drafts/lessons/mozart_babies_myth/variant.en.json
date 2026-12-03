@@ -1,0 +1,110 @@
+{
+  "id": "lesson_mozart_babies_myth__en",
+  "conceptId": "concept_mozart_babies_myth",
+  "locale": "en",
+  "slug": "does-listening-to-mozart-make-babies-smarter",
+  "title": "Does listening to Mozart make babies smarter?",
+  "hook": "The study behind the baby claim did not test babies.",
+  "summary": "The 1993 study tested college students on spatial tasks and reported a brief effect, not greater general intelligence in babies.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "Playing Mozart to a baby sounds like an easy intelligence boost. But the experiment that launched the “Mozart effect” tested college students, not babies. After ten minutes of music, the students did spatial reasoning tasks, such as mentally working with shapes. The reported benefit lasted only a short time."
+    },
+    {
+      "type": "paragraph",
+      "text": "A brief change on one kind of test is not proof of a lasting rise in IQ, let alone a benefit for infants. Later studies disputed how reliably the effect appears and whether Mozart is special. Music can still be enjoyable; the sweeping claim about making babies smarter does not follow from this research."
+    },
+    {
+      "type": "takeaway",
+      "text": "The 1993 study tested college students on spatial tasks and reported a brief effect, not greater general intelligence in babies."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "What was actually measured"
+    },
+    {
+      "type": "paragraph",
+      "text": "The 1993 experiment compared performance after Mozart, a relaxation recording and silence. It measured an immediate spatial task, not general intelligence or child development. Later reviews found mixed results, so any effect must be described as brief and narrow."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Temporary illustration.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "The 1993 Mozart effect experiment tested college students, not babies.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_mcgill_ca_oss_article_medical_critical_c5e242",
+          "excerpt": "put 36 college students through a little experiment."
+        },
+        {
+          "sourceId": "src_pmc_ncbi_nlm_nih_gov_articles_5eb327",
+          "excerpt": "The original experiments on adults exposed to Mozart's music were of short duration only."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "The original reported gain concerned spatial reasoning and lasted no more than 10 to 15 minutes.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_pmc_ncbi_nlm_nih_gov_articles_5eb327",
+          "excerpt": "The enhancing effect did not extend beyond 10-15 minutes."
+        },
+        {
+          "sourceId": "src_mcgill_ca_oss_article_medical_critical_c5e242",
+          "excerpt": "this was one specific task, and the effect was much smaller than originally reported and not even statistically significant."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c3",
+      "text": "Listening to Mozart has not been shown to increase general intelligence in babies.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_mcgill_ca_oss_article_medical_critical_c5e242",
+          "excerpt": "Listening to ten minutes of Mozart’s music did not enhance general intelligence, although there was a small improvement in a person’s ability to transform visual images in their mind, the effect that had been claimed in the original study."
+        },
+        {
+          "sourceId": "src_pmc_ncbi_nlm_nih_gov_articles_5eb327",
+          "excerpt": "there is no enhancement of general intelligence; some of the negative results, she thinks, may have been due to inappropriate test procedures9."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_mcgill_ca_oss_article_medical_critical_c5e242",
+    "src_pmc_ncbi_nlm_nih_gov_articles_5eb327"
+  ],
+  "quizIds": ["q_mozart_babies_myth_1__en", "q_mozart_babies_myth_2__en"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_brain_myths"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T18:43:59.080Z"
+}

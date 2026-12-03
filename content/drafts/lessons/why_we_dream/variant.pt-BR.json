@@ -1,0 +1,133 @@
+{
+  "id": "lesson_why_we_dream__pt-BR",
+  "conceptId": "concept_why_we_dream",
+  "locale": "pt-BR",
+  "slug": "por-que-sonhamos",
+  "title": "Por que sonhamos?",
+  "hook": "O cérebro cria histórias à noite, mas ainda não sabemos para quê.",
+  "summary": "Há hipóteses sobre memória, emoções e simulação, mas nenhuma explica todos os sonhos.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "Você acorda com uma cena improvável na cabeça e pergunta: por quê? A ciência ainda não tem uma resposta única. Algumas hipóteses ligam os sonhos às lembranças e às emoções; outra sugere que eles ensaiam situações possíveis. São ideias em estudo, não uma função comprovada para cada sonho."
+    },
+    {
+      "type": "paragraph",
+      "text": "O conteúdo de um sonho pode misturar imagens, pensamentos e sentimentos. Isso dá pistas sobre o que acontece durante o sono, mas não revela uma finalidade universal. Talvez várias explicações participem; a resposta ainda não está fechada."
+    },
+    {
+      "type": "takeaway",
+      "text": "O motivo de sonharmos segue em debate; memória, emoção e ensaio são hipóteses."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Hipóteses, não respostas finais"
+    },
+    {
+      "type": "paragraph",
+      "text": "Pesquisadores estudam os relatos de sonhos e a atividade cerebral durante o sono. Uma teoria pode explicar parte do fenômeno sem explicar tudo. Por isso, relacionar sonhos com lembranças ou emoções não prova que cada sonho tenha sido criado para guardar uma memória ou resolver um sentimento."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Ilustração temporária.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Por que sonhamos ainda não tem explicação conclusiva.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_pmc_ncbi_nlm_nih_gov_articles_797448",
+          "excerpt": "Despite all the significant scientific advances in dream research in the last century, we still do not know why we dream, and why some people remember dreams every day, while others only rarely."
+        },
+        {
+          "sourceId": "src_health_clevelandclinic_org_why_do_we_569f91",
+          "excerpt": "There’s a lot that experts don’t know about why people dream and where dreams come from."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "Memória e ensaio de situações são hipóteses para o papel dos sonhos.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_sleepfoundation_org_dreams_44a6af",
+          "excerpt": "Dreaming has been associated with consolidation of memory, which suggests that dreaming may serve an important cognitive function of strengthening memory and informational recall."
+        },
+        {
+          "sourceId": "src_sleepfoundation_org_dreams_44a6af",
+          "excerpt": "The ability to engage with and rehearse feelings in different imagined contexts may be part of the brain’s method for managing emotions."
+        },
+        {
+          "sourceId": "src_health_clevelandclinic_org_why_do_we_569f91",
+          "excerpt": "However, the prevailing theory is that dreaming helps you consolidate and analyze memories (like skills and habits) and likely serves as a “rehearsal” for various situations and challenges that one faces during the daytime."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c3",
+      "text": "Sonhos podem incluir imagens, pensamentos e emoções.",
+      "highStakes": false,
+      "support": [
+        {
+          "sourceId": "src_pmc_ncbi_nlm_nih_gov_articles_b205aa",
+          "excerpt": "Dreaming is a composite experience occurring during sleep that includes images, sensations, thoughts, emotions, apparent speech, and motor activity."
+        },
+        {
+          "sourceId": "src_sleepfoundation_org_dreams_44a6af",
+          "excerpt": "Dreams are images, thoughts, or feelings that occur during sleep."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c4",
+      "text": "O processamento de emoções é uma hipótese sobre o papel dos sonhos.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_sleepfoundation_org_dreams_44a6af",
+          "excerpt": "Processing emotion: The ability to engage with and rehearse feelings in different imagined contexts may be part of the brain’s method for managing emotions."
+        },
+        {
+          "sourceId": "src_pmc_ncbi_nlm_nih_gov_articles_b205aa",
+          "excerpt": "and has a pivotal role in emotional regulation, as suggested by some neurobiological findings (Nielsen & Lara‐Carrasco, 2007)."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_health_clevelandclinic_org_why_do_we_569f91",
+    "src_pmc_ncbi_nlm_nih_gov_articles_797448",
+    "src_pmc_ncbi_nlm_nih_gov_articles_b205aa",
+    "src_sleepfoundation_org_dreams_44a6af"
+  ],
+  "quizIds": ["q_why_we_dream_1__pt-BR", "q_why_we_dream_2__pt-BR"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_sleep_and_dreams"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T18:04:21.923Z"
+}

@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_saturn_rings_1__pt-BR",
+    "questionGroupId": "qg_saturn_rings_1",
+    "conceptId": "concept_saturn_rings",
+    "locale": "pt-BR",
+    "prompt": "Os anéis são um disco sólido?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Não, são partículas em órbita"
+      },
+      {
+        "id": "b",
+        "text": "Sim, uma placa de metal"
+      },
+      {
+        "id": "c",
+        "text": "Sim, uma nuvem imóvel"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "São partículas, principalmente gelo.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_saturn_rings_2__pt-BR",
+    "questionGroupId": "qg_saturn_rings_2",
+    "conceptId": "concept_saturn_rings",
+    "locale": "pt-BR",
+    "prompt": "A origem dos anéis já está resolvida?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Não, ainda é debatida"
+      },
+      {
+        "id": "b",
+        "text": "Sim, foi filmada"
+      },
+      {
+        "id": "c",
+        "text": "Sim, veio da Terra"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "A idade e a origem dos anéis ainda são debatidas.",
+    "claimIds": ["c2"],
+    "status": "draft"
+  }
+]

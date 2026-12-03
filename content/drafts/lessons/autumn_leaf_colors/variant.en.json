@@ -1,0 +1,93 @@
+{
+  "id": "lesson_autumn_leaf_colors__en",
+  "conceptId": "concept_autumn_leaf_colors",
+  "locale": "en",
+  "slug": "why-leaves-change-color-in-autumn",
+  "title": "Why do leaves change colour in autumn?",
+  "hook": "Green fades and other colors become visible.",
+  "summary": "In many trees, chlorophyll fades, exposing hidden yellows while some reds form anew in autumn.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "During the growing season, chlorophyll gives many leaves their green color and helps capture light. In deciduous trees, shorter days and changing temperatures reduce its production. As it breaks down, yellow and orange pigments that were already present become visible."
+    },
+    {
+      "type": "paragraph",
+      "text": "Red has a different story. In some species, sugars held in the leaf help produce anthocyanins, pigments that form or increase in autumn. That is why leaves do not all pass through the same color sequence. Species, sunlight, and weather influence the result. Autumn does not paint a leaf from outside. It changes the mix of pigments the leaf itself contains."
+    },
+    {
+      "type": "takeaway",
+      "text": "Yellows may be revealed; some reds are made in autumn."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Different pigments"
+    },
+    {
+      "type": "paragraph",
+      "text": "Yellow carotenoids were already present in many leaves; red anthocyanins can be produced as sugars accumulate in autumn."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Temporary illustration.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Loss of chlorophyll reveals previously hidden yellow and orange pigments.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_home_nps_gov_articles_the_rise_f77fc6",
+          "excerpt": "Green gives way to the underlying pigments previously present, but drowned out by chlorophyll."
+        },
+        {
+          "sourceId": "src_extension_illinois_edu_blogs_good_growing_78a003",
+          "excerpt": "In the fall, chlorophyll breaks down more quickly, revealing the yellow and orange of the carotenoids as these pigments continue to process energy for the resorption process."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "Some leaves produce red anthocyanins in autumn.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_home_nps_gov_articles_the_rise_f77fc6",
+          "excerpt": "This compound needs sunlight and sugars to be produced, and weather plays a key role in how much is made in a leaf."
+        },
+        {
+          "sourceId": "src_extension_illinois_edu_blogs_good_growing_78a003",
+          "excerpt": "Anthocyanin forms as plant sugars accumulate in the leaves because of the ever-constricting abscission layer, which slowly narrows the tubes that allow the tree to resorb nutrients."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_extension_illinois_edu_blogs_good_growing_78a003",
+    "src_home_nps_gov_articles_the_rise_f77fc6"
+  ],
+  "quizIds": ["q_autumn_leaf_colors_1__en", "q_autumn_leaf_colors_2__en"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_smart_plants"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T20:48:39.090Z"
+}

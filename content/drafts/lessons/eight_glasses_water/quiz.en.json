@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_eight_glasses_water_1__en",
+    "questionGroupId": "qg_eight_glasses_water_1",
+    "conceptId": "concept_eight_glasses_water",
+    "locale": "en",
+    "prompt": "Besides plain water, what supplies fluid?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Food and other drinks"
+      },
+      {
+        "id": "b",
+        "text": "Only ice"
+      },
+      {
+        "id": "c",
+        "text": "Only coffee without water"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Total intake includes several sources.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_eight_glasses_water_2__en",
+    "questionGroupId": "qg_eight_glasses_water_2",
+    "conceptId": "concept_eight_glasses_water",
+    "locale": "en",
+    "prompt": "Is eight glasses a fixed requirement for everyone?",
+    "options": [
+      {
+        "id": "a",
+        "text": "No"
+      },
+      {
+        "id": "b",
+        "text": "Yes"
+      },
+      {
+        "id": "c",
+        "text": "Only in winter"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Needs vary with circumstances.",
+    "claimIds": ["c2"],
+    "status": "draft"
+  }
+]

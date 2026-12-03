@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_black_hole_1__en",
+    "questionGroupId": "qg_black_hole_1",
+    "conceptId": "concept_black_hole",
+    "locale": "en",
+    "prompt": "What is the point-of-no-return boundary?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Event horizon"
+      },
+      {
+        "id": "b",
+        "text": "Earth’s orbit"
+      },
+      {
+        "id": "c",
+        "text": "The Sun’s surface"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Light cannot escape beyond it.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_black_hole_2__en",
+    "questionGroupId": "qg_black_hole_2",
+    "conceptId": "concept_black_hole",
+    "locale": "en",
+    "prompt": "What can happen farther away?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Objects can orbit"
+      },
+      {
+        "id": "b",
+        "text": "Gravity vanishes"
+      },
+      {
+        "id": "c",
+        "text": "All light stops"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Orbits remain possible outside the critical region.",
+    "claimIds": ["c2"],
+    "status": "draft"
+  }
+]

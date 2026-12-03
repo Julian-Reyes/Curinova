@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_scarcity_messages_1__en",
+    "questionGroupId": "qg_scarcity_messages_1",
+    "conceptId": "concept_scarcity_messages",
+    "locale": "en",
+    "prompt": "What can a scarcity warning do?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Increase perceived value and urgency"
+      },
+      {
+        "id": "b",
+        "text": "Guarantee that a product is good"
+      },
+      {
+        "id": "c",
+        "text": "Remove every doubt about a purchase"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Perceived rarity can raise desire and urgency.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_scarcity_messages_2__en",
+    "questionGroupId": "qg_scarcity_messages_2",
+    "conceptId": "concept_scarcity_messages",
+    "locale": "en",
+    "prompt": "Does “only 3 left” always work?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Yes, for everyone in every setting"
+      },
+      {
+        "id": "b",
+        "text": "No; studies found different effects in different settings"
+      },
+      {
+        "id": "c",
+        "text": "Yes, a smaller quantity always means more purchases"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "The effect varied with timing and type of limit.",
+    "claimIds": ["c2", "c3"],
+    "status": "draft"
+  }
+]

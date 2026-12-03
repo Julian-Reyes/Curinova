@@ -1,0 +1,112 @@
+{
+  "id": "lesson_loss_aversion_context__pt-BR",
+  "conceptId": "concept_loss_aversion_context",
+  "locale": "pt-BR",
+  "slug": "por-que-perder-doi-mais-do-que-ganhar-agrada",
+  "title": "Por que perder dói mais do que ganhar agrada?",
+  "hook": "Perdas podem pesar mais nas escolhas, mas não existe uma proporção fixa para o sentimento.",
+  "summary": "A aversão à perda aparece em muitas decisões, mas sua intensidade depende do contexto e não mede uma dor universal.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "Imagine uma aposta em que você pode ganhar ou perder a mesma quantia. Recusar a aposta pode ser um sinal de aversão à perda: na escolha, a possível perda pesa mais do que o ganho equivalente. Isso ajuda a explicar por que a palavra “perder” chama tanta atenção."
+    },
+    {
+      "type": "paragraph",
+      "text": "Mas a ideia não significa que perder sempre dói exatamente duas vezes mais. Em experimentos, a sensibilidade às perdas mudou quando os pesquisadores alteraram a faixa dos ganhos e das perdas possíveis; em certas condições, ocorreu até o inverso. Estudos sobre sentimentos relatados também encontraram resultados mistos. A pergunta é útil para notar um padrão possível nas escolhas, não para prever a emoção de cada pessoa."
+    },
+    {
+      "type": "takeaway",
+      "text": "Perdas podem pesar mais nas decisões; o tamanho do efeito e os sentimentos variam com o contexto."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Para ir além"
+    },
+    {
+      "type": "paragraph",
+      "text": "Um estudo manipulou as faixas de ganhos e perdas em apostas. Quando a faixa de ganhos era maior, a aversão à perda era comum; quando a faixa de perdas era maior, muitos participantes deram mais peso aos ganhos. Outra pesquisa ressalta que avaliações de prazer e dor não mostram um resultado único. Outros pesquisadores atenuaram a aversão à perda, mas não reproduziram a inversão; o resultado não é universal."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Ilustração provisória.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Aversão à perda é dar mais peso a perdas potenciais do que a ganhos equivalentes em decisões.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_pmc_ncbi_nlm_nih_gov_articles_6c5547",
+          "excerpt": "Introduction Loss aversion refers to weighting losses more than equivalent-sized gains."
+        },
+        {
+          "sourceId": "src_pmc_ncbi_nlm_nih_gov_articles_c1b6c0",
+          "excerpt": "Loss aversion (greater impact of negative change than positive change) and pessimism (belief the worst outcome is likelier) predict risk aversion."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "Em um estudo, o peso relativo das perdas mudou conforme as faixas de ganhos e perdas disponíveis.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_pmc_ncbi_nlm_nih_gov_articles_6c5547",
+          "excerpt": "When possible gains had greater range than possible losses, most participants were loss averse; however, when possible losses had the greater range, reverse loss aversion was the norm (i.e., more weight on gains than losses)."
+        },
+        {
+          "sourceId": "src_pmc_ncbi_nlm_nih_gov_articles_1e093b",
+          "excerpt": "We were able to attenuate loss aversion, but we were not able to replicate Walasek and Stewart’s reversal of loss aversion."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c3",
+      "text": "Estudos que mediram prazer e dor relatados encontraram resultados mistos para aversão à perda.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_pmc_ncbi_nlm_nih_gov_articles_c1b6c0",
+          "excerpt": "It is therefore unusual that when loss aversion was tested using ratings of pleasure and pain, the results were decidedly mixed."
+        },
+        {
+          "sourceId": "src_frontiersin_org_articles_10_3389_fpsyg_1ca044",
+          "excerpt": "One of the early studies that examined the predicted affect for gains and losses did not find evidence for loss aversion (Mellers et al., 1997)."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_pmc_ncbi_nlm_nih_gov_articles_6c5547",
+    "src_pmc_ncbi_nlm_nih_gov_articles_c1b6c0",
+    "src_pmc_ncbi_nlm_nih_gov_articles_1e093b",
+    "src_frontiersin_org_articles_10_3389_fpsyg_1ca044"
+  ],
+  "quizIds": ["q_loss_aversion_context_1__pt-BR", "q_loss_aversion_context_2__pt-BR"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_thinking_traps"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T17:08:31.161Z"
+}

@@ -1,0 +1,93 @@
+{
+  "id": "lesson_sky_blue__pt-BR",
+  "conceptId": "concept_sky_blue",
+  "locale": "pt-BR",
+  "slug": "por-que-ceu-azul",
+  "title": "Por que o céu é azul?",
+  "hook": "Moléculas do ar espalham mais a luz azul do Sol.",
+  "summary": "A luz solar reúne cores diferentes; moléculas do ar espalham os comprimentos de onda curtos mais que os longos, fazendo a luz azul chegar aos olhos de muitos lados.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "A luz do Sol parece branca, mas contém muitas cores. Quando atravessa a atmosfera, ela encontra moléculas de gás. Essas moléculas espalham mais os comprimentos de onda curtos, como azul e violeta, do que os longos, como vermelho. Assim, a luz azul vem até nossos olhos de muitas partes do céu, mesmo quando não olhamos diretamente para o Sol."
+    },
+    {
+      "type": "paragraph",
+      "text": "O céu não funciona como uma parede pintada. Sua cor depende do caminho da luz pelo ar e de como a enxergamos. Ao nascer e ao pôr do sol, a luz cruza mais atmosfera. Boa parte do azul se espalha para fora do caminho direto; os tons vermelhos e alaranjados chegam com mais força quando olhamos perto do horizonte."
+    },
+    {
+      "type": "takeaway",
+      "text": "O ar espalha mais azul; no horizonte, a luz percorre um caminho maior."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Espalhamento da luz"
+    },
+    {
+      "type": "paragraph",
+      "text": "Moléculas pequenas desviam mais a luz de comprimento de onda curto. Um trajeto longo pelo ar tira mais azul do feixe direto."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Ilustração temporária.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Moléculas do ar espalham luz azul mais que vermelha, contribuindo para o céu azul.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_science_nasa_gov_earth_earth_observatory_b0a022",
+          "excerpt": "As a result of this longer path, the atmosphere scatters more of the shorter blue wavelengths of sunlight compared to longer orange and red wavelengths."
+        },
+        {
+          "sourceId": "src_weather_gov_fgz_skyblue_ffed9d",
+          "excerpt": "While all colors are scattered by air molecules, violet and blue are scattered most."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "O caminho mais longo da luz ao pôr do sol espalha mais azul para fora do feixe direto.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_science_nasa_gov_earth_earth_observatory_b0a022",
+          "excerpt": "As a result of this longer path, the atmosphere scatters more of the shorter blue wavelengths of sunlight compared to longer orange and red wavelengths."
+        },
+        {
+          "sourceId": "src_weather_gov_fgz_skyblue_ffed9d",
+          "excerpt": "So why are sunrises and sunsets red? At sunrise and sunset, the sunlight passes through more atmosphere than during the day when the sun is higher in the sky."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_science_nasa_gov_earth_earth_observatory_b0a022",
+    "src_weather_gov_fgz_skyblue_ffed9d"
+  ],
+  "quizIds": ["q_sky_blue_1__pt-BR", "q_sky_blue_2__pt-BR"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_weather_planet"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-03T01:09:22.429Z"
+}

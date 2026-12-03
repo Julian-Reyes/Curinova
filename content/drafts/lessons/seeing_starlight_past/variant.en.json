@@ -1,0 +1,89 @@
+{
+  "id": "lesson_seeing_starlight_past__en",
+  "conceptId": "concept_seeing_starlight_past",
+  "locale": "en",
+  "slug": "looking-at-star-seeing-past",
+  "title": "When you look at a star, are you seeing the past?",
+  "hook": "Light takes time to reach us.",
+  "summary": "Yes: we see light that left the star before reaching Earth.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "Look at a star and think about the light’s journey. It does not arrive instantly: it crosses space for years, sometimes far longer. The nearest star beyond the Sun is more than four light-years away. When we see it, the light reaching us left that star over four years earlier."
+    },
+    {
+      "type": "paragraph",
+      "text": "The farther away the source, the older the picture we receive. Telescopes observing very distant objects collect light emitted billions of years ago. We are not physically traveling into the past; we are receiving an old light signal now. Even sunlight takes time to reach Earth, though its trip is much shorter."
+    },
+    {
+      "type": "takeaway",
+      "text": "Seeing a distant star means receiving light it emitted in the past."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Light’s journey"
+    },
+    {
+      "type": "paragraph",
+      "text": "NASA uses the nearest star as an example: its light takes more than four years to arrive. ESA describes observations of objects whose light traveled for billions of years."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Temporary illustration.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Light from the nearest star beyond the Sun takes more than four years to reach us.",
+      "highStakes": false,
+      "support": [
+        {
+          "sourceId": "src_science_nasa_gov_mission_webb_science_6b9870",
+          "excerpt": "The nearest star is over four light-years away."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "Telescopes can receive light emitted by distant objects billions of years ago.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_science_nasa_gov_mission_webb_science_6b9870",
+          "excerpt": "Galaxies are yet farther away in both space and time."
+        },
+        {
+          "sourceId": "src_esa_int_science_exploration_space_science_99398c",
+          "excerpt": "The light from these three quasars had travelled for 12.8 thousand million years before reaching Hubble's spectrograph."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_esa_int_science_exploration_space_science_99398c",
+    "src_science_nasa_gov_mission_webb_science_6b9870"
+  ],
+  "quizIds": ["q_seeing_starlight_past_1__en", "q_seeing_starlight_past_2__en"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_stars_and_universe"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T19:28:49.807Z"
+}

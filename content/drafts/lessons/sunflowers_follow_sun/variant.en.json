@@ -1,0 +1,76 @@
+{
+  "id": "lesson_sunflowers_follow_sun__en",
+  "conceptId": "concept_sunflowers_follow_sun",
+  "locale": "en",
+  "slug": "do-sunflowers-follow-the-sun",
+  "title": "Do sunflowers follow the sun?",
+  "hook": "Young plants move; mature flower heads face east.",
+  "summary": "Young sunflowers track the Sun by day and reset at night; mature heads stop facing east.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "A field of mature sunflowers does not swivel its heads from east to west all day. Before flowering, however, young plants can track the Sun. Uneven growth along the stem changes the direction of the tip during the day, and at night it turns east again."
+    },
+    {
+      "type": "paragraph",
+      "text": "As the plant matures and its flower opens, this movement slows and stops. The head remains mostly east facing. Research found a benefit: morning sunlight warms flowers facing that way and attracts more pollinators. So “sunflowers follow the Sun” describes the young growth stage, but misleads when applied to every open flower in a field."
+    },
+    {
+      "type": "takeaway",
+      "text": "Young sunflowers track the Sun; mature heads face east."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "A change with age"
+    },
+    {
+      "type": "paragraph",
+      "text": "An internal clock helps coordinate growth on alternating sides of the stem. As growth slows, the head stops tracking the Sun."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Temporary illustration.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Young sunflowers track the Sun; mature heads stop moving and face east.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_ucdavis_edu_news_sunflowers_move_clock_a8dc0a",
+          "excerpt": "East to west, and back Growing sunflowers begin the day with their heads facing east, swing west through the day, and turn back to the east at night."
+        },
+        {
+          "sourceId": "src_sciencenews_org_article_internal_clock_helps_6a63be",
+          "excerpt": "Contrary to popular belief, mature sunflowers don’t track the sun — they perpetually face east."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_sciencenews_org_article_internal_clock_helps_6a63be",
+    "src_ucdavis_edu_news_sunflowers_move_clock_a8dc0a"
+  ],
+  "quizIds": ["q_sunflowers_follow_sun_1__en", "q_sunflowers_follow_sun_2__en"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_smart_plants"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T20:48:39.090Z"
+}

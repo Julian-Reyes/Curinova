@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_expanding_universe_1__en",
+    "questionGroupId": "qg_expanding_universe_1",
+    "conceptId": "concept_expanding_universe",
+    "locale": "en",
+    "prompt": "What does cosmological redshift show?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Stretched light from distant galaxies"
+      },
+      {
+        "id": "b",
+        "text": "Motionless light"
+      },
+      {
+        "id": "c",
+        "text": "Smaller stars"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "The light is stretched as space expands.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_expanding_universe_2__en",
+    "questionGroupId": "qg_expanding_universe_2",
+    "conceptId": "concept_expanding_universe",
+    "locale": "en",
+    "prompt": "What is happening to the observed expansion?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It is accelerating"
+      },
+      {
+        "id": "b",
+        "text": "It has stopped"
+      },
+      {
+        "id": "c",
+        "text": "It is reversing everywhere"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Observations show acceleration.",
+    "claimIds": ["c2"],
+    "status": "draft"
+  }
+]

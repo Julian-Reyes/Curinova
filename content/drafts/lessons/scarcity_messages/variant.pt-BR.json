@@ -1,0 +1,99 @@
+{
+  "id": "lesson_scarcity_messages__pt-BR",
+  "conceptId": "concept_scarcity_messages",
+  "locale": "pt-BR",
+  "slug": "por-que-avisos-so-restam-tres-funcionam",
+  "title": "Por que avisos como “só restam 3” funcionam?",
+  "hook": "A ideia de perder uma oportunidade pode mudar o valor que damos a ela.",
+  "summary": "A escassez percebida pode aumentar o desejo e a urgência, mas o efeito depende do contexto.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "Você vê “só restam 3” ao lado de um produto. A mensagem sugere que a chance de comprá-lo pode acabar logo. Quando algo parece limitado, podemos atribuir mais valor à oportunidade e sentir mais urgência. Esse é o princípio da escassez, usado também no marketing."
+    },
+    {
+      "type": "paragraph",
+      "text": "A palavra “podemos” importa. Em experimentos sobre mensagens promocionais, o efeito variou conforme o prazo e a maneira de apresentar o limite. Numa condição, aumentar a escassez de quantidade até reduziu a intenção de comprar. Portanto, o aviso não aperta um botão igual em toda pessoa. Antes de decidir, separe duas perguntas: o item é útil para você, e o limite anunciado é relevante para essa escolha?"
+    },
+    {
+      "type": "takeaway",
+      "text": "Um limite pode aumentar o desejo, mas não prova que o produto vale a compra."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Para ir além"
+    },
+    {
+      "type": "paragraph",
+      "text": "A Associação Americana de Psicologia descreve a escassez como uma tendência a valorizar mais recursos percebidos como raros. Um estudo com dois experimentos distinguiu limites de tempo e de quantidade. Quando a promoção começaria num futuro distante, os tipos de mensagem não tiveram efeito significativo; perto do início, os resultados variaram."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Ilustração provisória.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Recursos ou oportunidades percebidos como limitados podem parecer mais valiosos e urgentes.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_dictionary_apa_org_scarcity_758aca",
+          "excerpt": "in psychology, the principle that people assign greater value to resources, opportunities, or information that are perceived as limited or rare, therefore increasing desire and urgency."
+        },
+        {
+          "sourceId": "src_kmr_kasba_or_kr_en_viewer_7a59fa",
+          "excerpt": "Scarcity messages are known as effective promotional tools that stimulate consumer purchases."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "O efeito de mensagens de escassez sobre intenção de compra variou com prazo e tipo de limite em dois experimentos.",
+      "highStakes": false,
+      "support": [
+        {
+          "sourceId": "src_kmr_kasba_or_kr_en_viewer_7a59fa",
+          "excerpt": "This study consisted of two experiments (Experiment 1: new product launch, Experiment 2: price discount). The results showed identical patterns across both experiments. When scarcity messages were presented for the distant future, the effects of scarcity message type and scarcity level were not significant; however, when presented for the near future, consumer purchase intention varied according to scarcity message type and scarcity level."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c3",
+      "text": "Em uma condição, limites de quantidade mais fortes reduziram a intenção de compra.",
+      "highStakes": false,
+      "support": [
+        {
+          "sourceId": "src_kmr_kasba_or_kr_en_viewer_7a59fa",
+          "excerpt": "Specifically, for time-limited messages, higher scarcity levels led to higher purchase intention, whereas for quantity-limited messages, higher scarcity levels actually led to lower purchase intention, revealing differential results."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": ["src_dictionary_apa_org_scarcity_758aca", "src_kmr_kasba_or_kr_en_viewer_7a59fa"],
+  "quizIds": ["q_scarcity_messages_1__pt-BR", "q_scarcity_messages_2__pt-BR"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_thinking_traps"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T17:08:31.161Z"
+}

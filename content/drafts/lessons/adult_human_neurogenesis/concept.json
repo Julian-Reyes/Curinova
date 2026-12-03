@@ -1,0 +1,35 @@
+{
+  "id": "concept_adult_human_neurogenesis",
+  "topicId": "brain",
+  "clusterId": "cluster_brain_myths",
+  "clusterOrder": 4,
+  "tags": ["neurogenesis", "hippocampus", "brain-cells"],
+  "difficulty": "beginner",
+  "related": [
+    {
+      "conceptId": "concept_brain_training_transfer",
+      "type": "next",
+      "reason": {
+        "pt-BR": "Compare outra afirmação popular sobre o cérebro.",
+        "en": "Compare another popular claim about the brain."
+      }
+    },
+    {
+      "conceptId": "concept_learning_styles_myth",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Compare outra afirmação popular sobre o cérebro.",
+        "en": "Compare another popular claim about the brain."
+      }
+    },
+    {
+      "conceptId": "concept_sleep_memory",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Veja uma pesquisa sobre memória e atenção.",
+        "en": "Explore research on memory and attention."
+      }
+    }
+  ],
+  "variants": ["pt-BR", "en"]
+}

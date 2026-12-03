@@ -1,0 +1,89 @@
+{
+  "id": "lesson_stars_twinkle__en",
+  "conceptId": "concept_stars_twinkle",
+  "locale": "en",
+  "slug": "why-stars-twinkle",
+  "title": "Why do stars twinkle?",
+  "hook": "Air between us and them changes the light’s path.",
+  "summary": "Stars appear to twinkle because turbulent air in Earth’s atmosphere bends their light.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "A star does not have to switch on and off to look as though it twinkles. Its light travels through space, then passes through Earth’s atmosphere just before reaching us. Moving pockets of air act like uneven little lenses and bend the light in changing directions."
+    },
+    {
+      "type": "paragraph",
+      "text": "Those rapid changes make the bright point seem to shift and vary in brightness. The flicker comes from the air, not a sudden change in the star. Astronomers can use shape-changing mirrors to correct some of this distortion when observing through telescopes. Above Earth’s atmosphere, the same air-induced shimmer is absent."
+    },
+    {
+      "type": "takeaway",
+      "text": "Moving air in Earth’s atmosphere makes starlight appear to twinkle."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Turbulence and telescopes"
+    },
+    {
+      "type": "paragraph",
+      "text": "NASA explains how pockets of air bend starlight. ESO describes adaptive optics: deformable mirrors correct some atmospheric distortion in astronomical observations."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Temporary illustration.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Turbulence in Earth’s atmosphere makes starlight appear to twinkle.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_science_nasa_gov_mission_hubble_multimedia_a4996a",
+          "excerpt": "As starlight travels through the atmosphere, pockets of air act like little lenses and bend the light in unpredictable ways."
+        },
+        {
+          "sourceId": "src_supernova_eso_org_exhibition_0818_b241b5",
+          "excerpt": "How do astronomers \"untwinkle\" the stars? Turbulence in the air causes starlight to twinkle."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "Astronomers use deformable mirrors to correct some of that effect.",
+      "highStakes": false,
+      "support": [
+        {
+          "sourceId": "src_supernova_eso_org_exhibition_0818_b241b5",
+          "excerpt": "To get rid of the effect, astronomers measure air turbulence and correct for it with deformable mirrors – a technique known as adaptive optics."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_science_nasa_gov_mission_hubble_multimedia_a4996a",
+    "src_supernova_eso_org_exhibition_0818_b241b5"
+  ],
+  "quizIds": ["q_stars_twinkle_1__en", "q_stars_twinkle_2__en"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_stars_and_universe"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T19:28:49.807Z"
+}

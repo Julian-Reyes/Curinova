@@ -1,0 +1,27 @@
+{
+  "id": "concept_seafloor_moon_mapping",
+  "topicId": "nature",
+  "clusterId": "cluster_ocean_life",
+  "clusterOrder": 5,
+  "tags": ["ocean", "mapping", "moon"],
+  "difficulty": "beginner",
+  "related": [
+    {
+      "conceptId": "concept_why_sea_salty",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Explore outra pergunta sobre o oceano.",
+        "en": "Explore another ocean question."
+      }
+    },
+    {
+      "conceptId": "concept_sea_turtle_natal_beach",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Explore outra pergunta sobre o oceano.",
+        "en": "Explore another ocean question."
+      }
+    }
+  ],
+  "variants": ["pt-BR", "en"]
+}

@@ -1,0 +1,94 @@
+{
+  "id": "lesson_sun_size__en",
+  "conceptId": "concept_sun_size",
+  "locale": "en",
+  "slug": "how-big-is-the-sun",
+  "title": "How big is the Sun?",
+  "hook": "About 109 Earths fit across its diameter.",
+  "summary": "The Sun is about 1.4 million kilometers across and holds 99.8% of the Solar System’s mass.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "From Earth, the Sun looks like a small circle. In reality it is about 1.4 million kilometers across, roughly 109 Earths lined up side by side. That is a comparison of width, not a count of how many planets fit inside its volume. Its apparent size is set by distance."
+    },
+    {
+      "type": "paragraph",
+      "text": "The Sun also dominates by mass. It contains about 99.8% of all the mass in the Solar System; planets, moons, and other objects share what remains. With so much material concentrated in one star, its gravity helps hold the system together. Our sky view hides an enormous difference in scale."
+    },
+    {
+      "type": "takeaway",
+      "text": "The Sun is about 109 Earths wide and contains almost all Solar System mass."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Width and mass"
+    },
+    {
+      "type": "paragraph",
+      "text": "NASA gives a diameter of about 1.4 million kilometers. ESA compares that width with 109 Earths. NASA and ESO report that the Sun holds about 99.8% of Solar System mass."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Temporary illustration.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "The Sun is about 1.4 million kilometers across, roughly 109 Earth diameters.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_science_nasa_gov_sun_facts_3c409e",
+          "excerpt": "Its diameter is about 865,000 miles (1.4 million kilometers)."
+        },
+        {
+          "sourceId": "src_kids_esa_int_our_nearest_star_b5a617",
+          "excerpt": "This huge ball of superhot gas is 1.4 million kilometres across, equal to 109 Earths set side by side."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "The Sun contains about 99.8% of Solar System mass.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_science_nasa_gov_sun_facts_3c409e",
+          "excerpt": "Most of the nebula's material was pulled toward the center to form our Sun, which accounts for 99.8% of our solar system’s mass."
+        },
+        {
+          "sourceId": "src_supernova_eso_org_germany_exhibition_images_23557d",
+          "excerpt": "the Sun contains 99.8 percent of all the mass of the Solar System."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_kids_esa_int_our_nearest_star_b5a617",
+    "src_science_nasa_gov_sun_facts_3c409e",
+    "src_supernova_eso_org_germany_exhibition_images_23557d"
+  ],
+  "quizIds": ["q_sun_size_1__en", "q_sun_size_2__en"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_solar_system_strange"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T19:22:36.253Z"
+}

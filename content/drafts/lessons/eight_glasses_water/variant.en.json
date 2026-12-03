@@ -1,0 +1,93 @@
+{
+  "id": "lesson_eight_glasses_water__en",
+  "conceptId": "concept_eight_glasses_water",
+  "locale": "en",
+  "slug": "eight-glasses-of-water",
+  "title": "Do you really need 8 glasses of water a day?",
+  "hook": "The number is memorable, but it does not fit everyone.",
+  "summary": "There is no universal requirement for eight glasses of plain water; drinks and food also supply water, and needs vary.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "Eight glasses a day is a simple rule, but bodies do not need the same amount in every situation. Some water comes from food, especially fruit and other moist foods. Other drinks also count toward fluid intake."
+    },
+    {
+      "type": "paragraph",
+      "text": "Needs change with heat, physical activity, illness, and other circumstances. For many healthy adults, rarely feeling thirsty and having pale urine are useful clues, though neither is a perfect measurement. Health guidance may offer six to eight cups of fluid as a practical guide. That does not mean every person must drink eight extra glasses of plain water on top of food and other drinks. The right amount depends on the setting."
+    },
+    {
+      "type": "takeaway",
+      "text": "Eight glasses is a guide, not a universal plain-water rule."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Sources of water"
+    },
+    {
+      "type": "paragraph",
+      "text": "Food and other beverages contribute to total intake. Eight glasses can be a practical target, while individual needs vary."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Temporary illustration.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Foods and other drinks also supply water to the body.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_nhs_uk_live_well_eat_well_8f492b",
+          "excerpt": "to stay hydrated.Water is a healthy and cheap choice to keep you hydrated, but other drinks can also count towards your fluid intake."
+        },
+        {
+          "sourceId": "src_mayoclinic_org_healthy_lifestyle_nutrition_and_138f66",
+          "excerpt": "To live and be healthy, you need to replace water in the body through what you drink and eat."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "Eight glasses of water is not a fixed requirement for everyone.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_mayoclinic_org_healthy_lifestyle_nutrition_and_138f66",
+          "excerpt": "But some people may need less fluid, while others may need more."
+        },
+        {
+          "sourceId": "src_nhs_uk_live_well_eat_well_8f492b",
+          "excerpt": "This is just a guide and you may need to drink more fluids if you're:pregnant or breastfeedingin a hot environmentphysically active for long periodsill or recovering from illnessWater, lower-fat milk and lower-sugar drinks, including tea and coffee, all count as part of your daily intake."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_mayoclinic_org_healthy_lifestyle_nutrition_and_138f66",
+    "src_nhs_uk_live_well_eat_well_8f492b"
+  ],
+  "quizIds": ["q_eight_glasses_water_1__en", "q_eight_glasses_water_2__en"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_food_caffeine"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T20:33:22.335Z"
+}

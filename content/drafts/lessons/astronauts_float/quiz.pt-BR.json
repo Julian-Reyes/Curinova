@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_astronauts_float_1__pt-BR",
+    "questionGroupId": "qg_astronauts_float_1",
+    "conceptId": "concept_astronauts_float",
+    "locale": "pt-BR",
+    "prompt": "Quanto da gravidade terrestre ainda há na altitude da ISS?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cerca de 90%"
+      },
+      {
+        "id": "b",
+        "text": "Zero"
+      },
+      {
+        "id": "c",
+        "text": "Menos de 1%"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "A gravidade continua forte.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_astronauts_float_2__pt-BR",
+    "questionGroupId": "qg_astronauts_float_2",
+    "conceptId": "concept_astronauts_float",
+    "locale": "pt-BR",
+    "prompt": "Por que os astronautas flutuam?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Caem junto com a estação"
+      },
+      {
+        "id": "b",
+        "text": "A Terra não os atrai"
+      },
+      {
+        "id": "c",
+        "text": "O ar os empurra para cima"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Estação e tripulação compartilham a queda livre.",
+    "claimIds": ["c2"],
+    "status": "draft"
+  }
+]

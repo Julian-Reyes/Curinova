@@ -1,0 +1,27 @@
+{
+  "id": "concept_araripe_fossils",
+  "topicId": "nature",
+  "clusterId": "cluster_dinosaurs_brazil",
+  "clusterOrder": 6,
+  "tags": ["brazil", "fossils", "araripe"],
+  "difficulty": "beginner",
+  "related": [
+    {
+      "conceptId": "concept_oldest_dinosaurs_brazil",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Explore outra pista do passado.",
+        "en": "Explore another clue to the past."
+      }
+    },
+    {
+      "conceptId": "concept_dinosaur_colors",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Explore outra pista do passado.",
+        "en": "Explore another clue to the past."
+      }
+    }
+  ],
+  "variants": ["pt-BR", "en"]
+}

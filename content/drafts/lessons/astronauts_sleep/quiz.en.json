@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_astronauts_sleep_1__en",
+    "questionGroupId": "qg_astronauts_sleep_1",
+    "conceptId": "concept_astronauts_sleep",
+    "locale": "en",
+    "prompt": "Why secure a sleeping bag?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To avoid drifting"
+      },
+      {
+        "id": "b",
+        "text": "To create gravity"
+      },
+      {
+        "id": "c",
+        "text": "To warm the Sun"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "A fixed bag keeps the sleeper in place.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_astronauts_sleep_2__en",
+    "questionGroupId": "qg_astronauts_sleep_2",
+    "conceptId": "concept_astronauts_sleep",
+    "locale": "en",
+    "prompt": "How many sunrises does the ISS see each day?",
+    "options": [
+      {
+        "id": "a",
+        "text": "About 16"
+      },
+      {
+        "id": "b",
+        "text": "One"
+      },
+      {
+        "id": "c",
+        "text": "None"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "It circles Earth many times each day.",
+    "claimIds": ["c2"],
+    "status": "draft"
+  }
+]

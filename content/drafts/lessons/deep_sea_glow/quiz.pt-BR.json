@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_deep_sea_glow_1__pt-BR",
+    "questionGroupId": "qg_deep_sea_glow_1",
+    "conceptId": "concept_deep_sea_glow",
+    "locale": "pt-BR",
+    "prompt": "De onde vem a luz bioluminescente?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Reação química"
+      },
+      {
+        "id": "b",
+        "text": "Reflexo de faróis"
+      },
+      {
+        "id": "c",
+        "text": "Eletricidade da areia"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Organismos produzem a própria luz.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_deep_sea_glow_2__pt-BR",
+    "questionGroupId": "qg_deep_sea_glow_2",
+    "conceptId": "concept_deep_sea_glow",
+    "locale": "pt-BR",
+    "prompt": "Qual pode ser um uso dessa luz?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Atrair presas"
+      },
+      {
+        "id": "b",
+        "text": "Criar oxigênio para o planeta"
+      },
+      {
+        "id": "c",
+        "text": "Subir montanhas"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Alguns animais usam brilho como isca.",
+    "claimIds": ["c2"],
+    "status": "draft"
+  }
+]

@@ -1,0 +1,76 @@
+{
+  "id": "lesson_pororoca__pt-BR",
+  "conceptId": "concept_pororoca",
+  "locale": "pt-BR",
+  "slug": "o-que-e-pororoca",
+  "title": "O que é a pororoca?",
+  "hook": "Uma maré forte pode empurrar uma onda rio acima.",
+  "summary": "A pororoca é uma onda de maré que avança contra o fluxo de rios e estuários da costa amazônica, como no Amapá.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "Perto da costa amazônica, a maré alta pode entrar com força em certos rios e estuários. Em canais rasos e estreitos, a frente da água se comprime e forma uma onda que corre rio acima, contra a direção normal do rio. No Brasil, essa onda de maré recebe o nome de pororoca. Um exemplo conhecido ocorre em rios do Amapá."
+    },
+    {
+      "type": "paragraph",
+      "text": "Ela não é um tsunami produzido por terremoto. A causa é o encontro da maré que sobe com a água do rio, em uma geografia que favorece a concentração da onda. Nem toda maré gera a mesma pororoca; sua forma e força dependem da altura da maré, do canal e do nível do rio. Fenômenos parecidos ocorrem em outros países com nomes diferentes."
+    },
+    {
+      "type": "takeaway",
+      "text": "Pororoca é uma onda de maré que avança rio acima."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Maré em canal estreito"
+    },
+    {
+      "type": "paragraph",
+      "text": "Quando uma maré alta entra por um estuário raso, parte da água pode avançar como uma frente única contra a corrente do rio."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Ilustração temporária.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "A pororoca é uma onda de maré que pode avançar rio acima na costa amazônica.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_oceanservice_noaa_gov_ocean_five_ocean_533e9c",
+          "excerpt": "Also called mascaret (French), pororoca (Brazilian), and “the Bono” (Indonesian) — tidal bores occur when the water in relatively shallow, sloping estuaries or rivers moves as one massive solitary wave."
+        },
+        {
+          "sourceId": "src_gov_br_suframa_pt_br_assuntos_70fed7",
+          "excerpt": "Turistas também podem se encantar com a Fortaleza de São José de Macapá, bela construção do gênero, uma das sete maravilhas do Brasil, ou se aventurar com o incrível fenômeno natural da pororoca, uma onda que no Amapá resulta do encontro das águas do Oceano Atlântico com as do rio Araguari."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_gov_br_suframa_pt_br_assuntos_70fed7",
+    "src_oceanservice_noaa_gov_ocean_five_ocean_533e9c"
+  ],
+  "quizIds": ["q_pororoca_1__pt-BR", "q_pororoca_2__pt-BR"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_brazil_landscapes"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T23:33:30.370Z"
+}

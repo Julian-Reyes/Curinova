@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_sky_blue_1__en",
+    "questionGroupId": "qg_sky_blue_1",
+    "conceptId": "concept_sky_blue",
+    "locale": "en",
+    "prompt": "Which color is scattered more by air molecules?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Blue"
+      },
+      {
+        "id": "b",
+        "text": "Red"
+      },
+      {
+        "id": "c",
+        "text": "Black"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Shorter wavelengths scatter more.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_sky_blue_2__en",
+    "questionGroupId": "qg_sky_blue_2",
+    "conceptId": "concept_sky_blue",
+    "locale": "en",
+    "prompt": "Why can a sunset look red?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Light crosses more air"
+      },
+      {
+        "id": "b",
+        "text": "The Sun changes color"
+      },
+      {
+        "id": "c",
+        "text": "Earth stops spinning"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "More blue leaves the direct path.",
+    "claimIds": ["c2"],
+    "status": "draft"
+  }
+]

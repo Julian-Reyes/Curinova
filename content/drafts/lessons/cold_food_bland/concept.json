@@ -1,0 +1,27 @@
+{
+  "id": "concept_cold_food_bland",
+  "topicId": "body",
+  "clusterId": "cluster_senses_up_close",
+  "clusterOrder": 2,
+  "tags": ["taste", "smell", "cold"],
+  "difficulty": "beginner",
+  "related": [
+    {
+      "conceptId": "concept_inverted_color_experience",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Explore outra forma de perceber o mundo.",
+        "en": "Explore another way we perceive the world."
+      }
+    },
+    {
+      "conceptId": "concept_carrots_night_vision",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Explore outra forma de perceber o mundo.",
+        "en": "Explore another way we perceive the world."
+      }
+    }
+  ],
+  "variants": ["pt-BR", "en"]
+}

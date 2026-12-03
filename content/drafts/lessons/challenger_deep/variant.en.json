@@ -1,0 +1,76 @@
+{
+  "id": "lesson_challenger_deep__en",
+  "conceptId": "concept_challenger_deep",
+  "locale": "en",
+  "slug": "deepest-point-ocean",
+  "title": "How deep is the deepest point in the ocean?",
+  "hook": "Challenger Deep reaches nearly eleven kilometres.",
+  "summary": "Challenger Deep in the Mariana Trench is the deepest known ocean area, about 11 km below sea level.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "The Mariana Trench lies in the western Pacific. Within it is Challenger Deep, the deepest known area of the oceans. A modern measurement puts its floor about 10,935 meters below mean sea level: rounded off, nearly eleven kilometers. That is roughly three times the average ocean depth."
+    },
+    {
+      "type": "paragraph",
+      "text": "Measuring such a distance is not simple. Ships use sound to map the terrain, while submersibles can measure pressure near the bottom. Results vary somewhat with the exact spot, instruments, and corrections. “Eleven kilometers” is therefore a useful scale, not a perfect ruler that settles every measurement."
+    },
+    {
+      "type": "takeaway",
+      "text": "Challenger Deep is approximately 11 km below sea level."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Measuring the bottom"
+    },
+    {
+      "type": "paragraph",
+      "text": "Sonar estimates distance with sound waves; pressure sensors on dives give another measurement that needs corrections."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Temporary illustration.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Challenger Deep in the Mariana Trench is the deepest known ocean area, about 11 km deep.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_oceanservice_noaa_gov_facts_oceandepth_html_146e90",
+          "excerpt": "Challenger Deep is approximately 10,935 meters (35,876 feet) deep."
+        },
+        {
+          "sourceId": "src_jamstec_go_jp_quelle2013_e_quests_edb5a9",
+          "excerpt": "t JAMSTEC, we have investigated the Challenger Deep in the Marianas Trench, the deepest known point in the world’s oceans (10,911 m)."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_jamstec_go_jp_quelle2013_e_quests_edb5a9",
+    "src_oceanservice_noaa_gov_facts_oceandepth_html_146e90"
+  ],
+  "quizIds": ["q_challenger_deep_1__en", "q_challenger_deep_2__en"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_ocean_life"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T22:52:50.029Z"
+}

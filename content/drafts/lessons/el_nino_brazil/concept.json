@@ -1,0 +1,27 @@
+{
+  "id": "concept_el_nino_brazil",
+  "topicId": "everyday_science",
+  "clusterId": "cluster_weather_planet",
+  "clusterOrder": 4,
+  "tags": ["climate", "el-nino", "brazil"],
+  "difficulty": "beginner",
+  "related": [
+    {
+      "conceptId": "concept_clouds_float",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Explore outro fenômeno do tempo.",
+        "en": "Explore another weather phenomenon."
+      }
+    },
+    {
+      "conceptId": "concept_lightning_forms",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Explore outro fenômeno do tempo.",
+        "en": "Explore another weather phenomenon."
+      }
+    }
+  ],
+  "variants": ["pt-BR", "en"]
+}

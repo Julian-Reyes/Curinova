@@ -1,0 +1,113 @@
+{
+  "id": "lesson_winter_colds__en",
+  "conceptId": "concept_winter_colds",
+  "locale": "en",
+  "slug": "more-colds-in-cold-weather",
+  "title": "Why do we catch more colds in cold weather?",
+  "hook": "Cold air is not a germ: a cold requires a virus.",
+  "summary": "Indoor contact aids transmission; temperature and humidity may also affect some viruses, with effects that vary.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "A common cold is caused by a virus, not by cold air itself. In colder months, people may spend more time together indoors. Close contact, especially where airflow is poor, makes it easier to breathe in particles carrying respiratory viruses."
+    },
+    {
+      "type": "paragraph",
+      "text": "The environment may matter as well. Research suggests that temperature and humidity affect some respiratory viruses, and dry air may change the airways’ defenses. There is no single explanation that fits every virus or place, however. How much humidity changes survival outside the laboratory remains debated. Colds also occur in other seasons, so the season is a clue about transmission conditions, not a rule for who can become ill."
+    },
+    {
+      "type": "takeaway",
+      "text": "Viruses cause colds; indoor contact and air conditions can affect spread."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "More than one factor"
+    },
+    {
+      "type": "paragraph",
+      "text": "Close indoor contact increases opportunities for transmission. Studies find possible humidity effects, but their real-world contribution is still uncertain."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Temporary illustration.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Colds are viral infections, not caused by cold weather alone.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_cdc_gov_common_cold_about_index_e0ffb1",
+          "excerpt": "Overview A cold is a viral infection of the upper respiratory tract (also called an upper respiratory infection or URI)."
+        },
+        {
+          "sourceId": "src_newsnetwork_mayoclinic_org_discussion_1_16mayo_80d288",
+          "excerpt": "But, he says, the cold weather itself doesn't cause the common cold."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "Indoor contact can favor respiratory-virus spread.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_cdc_gov_respiratory_viruses_prevention_air_5b1d72",
+          "excerpt": "Respiratory viruses can spread in the air you breathe, especially in indoor and crowded spaces."
+        },
+        {
+          "sourceId": "src_newsnetwork_mayoclinic_org_discussion_1_16mayo_80d288",
+          "excerpt": "However, as winter temps dip down, the chances of spreading a respiratory virus go up because more time is spent indoors with others."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c3",
+      "text": "Temperature and humidity may affect transmission of some respiratory viruses, but humidity’s effect outside the laboratory is still debated.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_cdc_gov_niosh_ventilation_faq_index_f8a562",
+          "excerpt": "Thus, there is still debate within the scientific community over how much humidity affects virus survival outside of the laboratory."
+        },
+        {
+          "sourceId": "src_science_nasa_gov_earth_earth_observatory_c2e677",
+          "excerpt": "Some research indicates that these lipid envelopes become disorganized in warm, humid conditions, making it more difficult for viruses to spread."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_cdc_gov_common_cold_about_index_e0ffb1",
+    "src_cdc_gov_niosh_ventilation_faq_index_f8a562",
+    "src_cdc_gov_respiratory_viruses_prevention_air_5b1d72",
+    "src_newsnetwork_mayoclinic_org_discussion_1_16mayo_80d288",
+    "src_science_nasa_gov_earth_earth_observatory_c2e677"
+  ],
+  "quizIds": ["q_winter_colds_1__en", "q_winter_colds_2__en"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_germs_immune"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T20:21:25.273Z"
+}

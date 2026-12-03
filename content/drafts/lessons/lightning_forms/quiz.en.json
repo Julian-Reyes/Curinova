@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_lightning_forms_1__en",
+    "questionGroupId": "qg_lightning_forms_1",
+    "conceptId": "concept_lightning_forms",
+    "locale": "en",
+    "prompt": "What helps separate charge in a storm?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ice and water collisions"
+      },
+      {
+        "id": "b",
+        "text": "Thunder sound"
+      },
+      {
+        "id": "c",
+        "text": "Moonlight"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Particles collide inside the cloud.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_lightning_forms_2__en",
+    "questionGroupId": "qg_lightning_forms_2",
+    "conceptId": "concept_lightning_forms",
+    "locale": "en",
+    "prompt": "What do we see as a lightning flash?",
+    "options": [
+      {
+        "id": "a",
+        "text": "An electrical discharge"
+      },
+      {
+        "id": "b",
+        "text": "A shadow"
+      },
+      {
+        "id": "c",
+        "text": "Still vapor"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Separated charge allows the discharge.",
+    "claimIds": ["c2"],
+    "status": "draft"
+  }
+]

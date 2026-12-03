@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_why_fever_1__pt-BR",
+    "questionGroupId": "qg_why_fever_1",
+    "conceptId": "concept_why_fever",
+    "locale": "pt-BR",
+    "prompt": "O que muda no cérebro durante a febre?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O ajuste de temperatura do hipotálamo"
+      },
+      {
+        "id": "b",
+        "text": "A cor dos olhos"
+      },
+      {
+        "id": "c",
+        "text": "O número de ossos"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "O hipotálamo eleva seu ponto de ajuste.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_why_fever_2__pt-BR",
+    "questionGroupId": "qg_why_fever_2",
+    "conceptId": "concept_why_fever",
+    "locale": "pt-BR",
+    "prompt": "Toda febre tem a mesma causa?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Não"
+      },
+      {
+        "id": "b",
+        "text": "Sim, sempre um vírus"
+      },
+      {
+        "id": "c",
+        "text": "Sim, sempre frio externo"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Infecção é comum, mas há outras causas.",
+    "claimIds": ["c2"],
+    "status": "draft"
+  }
+]

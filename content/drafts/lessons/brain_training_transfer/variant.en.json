@@ -1,0 +1,110 @@
+{
+  "id": "lesson_brain_training_transfer__en",
+  "conceptId": "concept_brain_training_transfer",
+  "locale": "en",
+  "slug": "do-brain-training-games-make-you-smarter",
+  "title": "Do brain-training games make you smarter?",
+  "hook": "Getting better at a game does not prove broader gains beyond it.",
+  "summary": "Practice improves the trained task, but convincing evidence of broad intelligence or everyday benefits is limited.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "You play the same memory game for weeks and your score rises. That shows you have learned the game. To claim that you became broadly smarter, improvement would need to appear on different, untrained tasks or in daily life. Researchers call that carryover “transfer.”"
+    },
+    {
+      "type": "paragraph",
+      "text": "In a study with adults, training improved performance on practiced exercises but did not produce broad gains on untrained intelligence tests. Health guidance likewise warns that a higher game score is not the same as a general brain upgrade. Small gains on similar tasks have been studied, but the sweeping promise of greater intelligence remains poorly supported."
+    },
+    {
+      "type": "takeaway",
+      "text": "Practice improves the trained task, but convincing evidence of broad intelligence or everyday benefits is limited."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Practice versus transfer"
+    },
+    {
+      "type": "paragraph",
+      "text": "Near transfer means improvement on a task much like the one practiced. Far transfer means improvement on substantially different tasks. In cognitive-training studies, gains on the practiced activity are easier to show than distant benefits. Comparing with groups doing another activity helps separate task practice from a general gain."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Temporary illustration.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Brain-training practice can improve performance on the trained tasks.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_journals_plos_org_plosone_article_22ce0d",
+          "excerpt": "improved performance on the WM or PS training tasks did not demonstrate far-transfer to a broad range of cognitive domains measured by a traditional comprehensive test of intelligence."
+        },
+        {
+          "sourceId": "src_health_harvard_edu_blog_can_computer_f99b5a",
+          "excerpt": "people who play these games might get better at the tasks they practice while playing, but the games don’t seem to improve users’ overall brain skills, such as attention, memory, use of language, and ability to navigate."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "Evidence that commercial brain training broadly improves untrained intelligence or everyday skills is weak.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_journals_plos_org_plosone_article_22ce0d",
+          "excerpt": "did not demonstrate far-transfer to a broad range of cognitive domains measured by a traditional comprehensive test of intelligence."
+        },
+        {
+          "sourceId": "src_health_harvard_edu_blog_can_computer_f99b5a",
+          "excerpt": "the games don’t seem to improve users’ overall brain skills, such as attention, memory, use of language, and ability to navigate."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c3",
+      "text": "Transfer is improvement on tasks other than the trained task.",
+      "highStakes": false,
+      "support": [
+        {
+          "sourceId": "src_journals_plos_org_plosone_article_22ce0d",
+          "excerpt": "examples of far-transfer (i.e. facilitation of untrained abilities by WM training)"
+        },
+        {
+          "sourceId": "src_health_harvard_edu_blog_can_computer_f99b5a",
+          "excerpt": "the games don’t seem to improve users’ overall brain skills, such as attention, memory, use of language, and ability to navigate."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_health_harvard_edu_blog_can_computer_f99b5a",
+    "src_journals_plos_org_plosone_article_22ce0d"
+  ],
+  "quizIds": ["q_brain_training_transfer_1__en", "q_brain_training_transfer_2__en"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_brain_myths"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T18:43:59.080Z"
+}

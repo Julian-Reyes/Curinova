@@ -1,0 +1,94 @@
+{
+  "id": "lesson_sun_size__pt-BR",
+  "conceptId": "concept_sun_size",
+  "locale": "pt-BR",
+  "slug": "qual-e-o-tamanho-do-sol",
+  "title": "Qual é o tamanho do Sol?",
+  "hook": "Cerca de 109 Terras caberiam lado a lado em seu diâmetro.",
+  "summary": "O Sol tem cerca de 1,4 milhão de quilômetros de diâmetro e concentra 99,8% da massa do Sistema Solar.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "Da Terra, o Sol parece um pequeno círculo no céu. Na verdade, seu diâmetro é de cerca de 1,4 milhão de quilômetros: aproximadamente 109 Terras enfileiradas de um lado ao outro. A comparação é de largura, não de quantidade de planetas que caberiam em seu volume."
+    },
+    {
+      "type": "paragraph",
+      "text": "O Sol também domina pela massa. Ele reúne cerca de 99,8% de toda a massa do Sistema Solar; planetas, luas e outros objetos dividem o restante. Essa enorme quantidade de matéria explica sua influência gravitacional sobre os corpos em órbita. A aparência pequena vem da distância: a escala real da nossa estrela é muito maior que a de qualquer planeta próximo."
+    },
+    {
+      "type": "takeaway",
+      "text": "O Sol mede cerca de 109 Terras de largura e guarda quase toda a massa do Sistema Solar."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Largura e massa"
+    },
+    {
+      "type": "paragraph",
+      "text": "A NASA informa um diâmetro de aproximadamente 1,4 milhão de quilômetros. A ESA usa a comparação de 109 Terras lado a lado. NASA e ESO registram que o Sol contém cerca de 99,8% da massa do Sistema Solar."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Ilustração temporária.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "O Sol tem cerca de 1,4 milhão de quilômetros de diâmetro, aproximadamente 109 diâmetros terrestres.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_science_nasa_gov_sun_facts_3c409e",
+          "excerpt": "Its diameter is about 865,000 miles (1.4 million kilometers)."
+        },
+        {
+          "sourceId": "src_kids_esa_int_our_nearest_star_b5a617",
+          "excerpt": "This huge ball of superhot gas is 1.4 million kilometres across, equal to 109 Earths set side by side."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "O Sol concentra cerca de 99,8% da massa do Sistema Solar.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_science_nasa_gov_sun_facts_3c409e",
+          "excerpt": "Most of the nebula's material was pulled toward the center to form our Sun, which accounts for 99.8% of our solar system’s mass."
+        },
+        {
+          "sourceId": "src_supernova_eso_org_germany_exhibition_images_23557d",
+          "excerpt": "the Sun contains 99.8 percent of all the mass of the Solar System."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_kids_esa_int_our_nearest_star_b5a617",
+    "src_science_nasa_gov_sun_facts_3c409e",
+    "src_supernova_eso_org_germany_exhibition_images_23557d"
+  ],
+  "quizIds": ["q_sun_size_1__pt-BR", "q_sun_size_2__pt-BR"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_solar_system_strange"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T19:22:36.253Z"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "concept_confirmation_bias_evidence",
+  "topicId": "brain",
+  "clusterId": "cluster_thinking_traps",
+  "clusterOrder": 3,
+  "tags": ["confirmation-bias", "beliefs", "evidence"],
+  "difficulty": "beginner",
+  "related": [
+    {
+      "conceptId": "concept_sunk_cost_trap",
+      "type": "next",
+      "reason": {
+        "pt-BR": "A próxima armadilha mostra outra forma de decidir.",
+        "en": "The next trap shows another way a decision can be shaped."
+      }
+    },
+    {
+      "conceptId": "concept_loss_aversion_context",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Compare esta armadilha com a anterior.",
+        "en": "Compare this trap with the previous one."
+      }
+    }
+  ],
+  "variants": ["pt-BR", "en"]
+}

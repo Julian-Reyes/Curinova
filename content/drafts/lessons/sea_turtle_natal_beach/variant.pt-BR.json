@@ -1,0 +1,90 @@
+{
+  "id": "lesson_sea_turtle_natal_beach__pt-BR",
+  "conceptId": "concept_sea_turtle_natal_beach",
+  "locale": "pt-BR",
+  "slug": "tartarugas-encontram-praia-natal",
+  "title": "Como tartarugas marinhas acham a praia onde nasceram?",
+  "hook": "O campo magnético pode ajudar na viagem de volta.",
+  "summary": "Tartarugas usam pistas magnéticas para se orientar; há evidência de que a assinatura da costa ajuda fêmeas a voltar à região natal.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "Uma tartaruga marinha pode passar anos longe da costa e ainda voltar para desovar perto de onde nasceu. Experimentos mostram que filhotes conseguem usar o campo magnético da Terra como informação de posição. Estudos com ninhos também encontraram padrões compatíveis com fêmeas adultas reconhecendo assinaturas magnéticas da costa. A ideia de uma “impressão” magnética da região natal tem apoio, mas o mecanismo completo ainda é investigado."
+    },
+    {
+      "type": "paragraph",
+      "text": "O magnetismo provavelmente não entrega sozinho o ponto exato na areia. Cheiros, paisagem e outras pistas podem ajudar na aproximação final, e nem toda fêmea retorna à mesma praia. No Brasil, o Projeto TAMAR monitora ninhos e protege áreas de reprodução: uma navegação impressionante ainda depende de praias seguras para dar certo."
+    },
+    {
+      "type": "takeaway",
+      "text": "Pistas magnéticas ajudam a encontrar a região; outras pistas podem refinar a chegada."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Uma pista em várias escalas"
+    },
+    {
+      "type": "paragraph",
+      "text": "O campo magnético varia entre regiões. A hipótese de impressão magnética explica parte do retorno, mas não exige uma coordenada perfeita para cada praia."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Ilustração temporária.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Tartarugas marinhas usam pistas magnéticas para orientação; estudos dão apoio ao papel dessas pistas no retorno à costa natal.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_sciencedaily_com_releases_2015_01_150115134713_b861f5",
+          "excerpt": "\"Our results provide evidence that turtles imprint on the unique magnetic field of their natal beach as hatchlings and then use this information to return as adults.\" While earlier studies have shown that sea turtles use the Earth's magnetic field as a guide while out at sea, it has remained unclear whether adult turtles also depend on magnetic features to recognize and return to the nesting sites chosen by their mothers before them, the researchers explain."
+        },
+        {
+          "sourceId": "src_nsf_gov_resources_nsf_gov_about_49de54",
+          "excerpt": "Studies with loggerhead turtle hatchlings provided the first direct experimental evidence that animals can derive positional information from the earth's magnetic field."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "O Projeto TAMAR monitora ninhos e protege áreas de reprodução de tartarugas marinhas.",
+      "highStakes": false,
+      "support": [
+        {
+          "sourceId": "src_visite_museus_gov_br_instituicoes_fundacao_3dc3a3",
+          "excerpt": "Suas principais atividades incluem: Proteger áreas de reprodução e alimentação das tartarugas marinhas; Monitorar ninhos, fêmeas, filhotes e animais encontrados no litoral; Desenvolver pesquisas científicas sobre as espécies; Promover educação ambiental para moradores e visitantes; Incentivar ativid"
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_nsf_gov_resources_nsf_gov_about_49de54",
+    "src_sciencedaily_com_releases_2015_01_150115134713_b861f5",
+    "src_visite_museus_gov_br_instituicoes_fundacao_3dc3a3"
+  ],
+  "quizIds": ["q_sea_turtle_natal_beach_1__pt-BR", "q_sea_turtle_natal_beach_2__pt-BR"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_ocean_life"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T22:52:50.029Z"
+}

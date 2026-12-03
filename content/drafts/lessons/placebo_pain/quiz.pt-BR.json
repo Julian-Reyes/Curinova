@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_placebo_pain_1__pt-BR",
+    "questionGroupId": "qg_placebo_pain_1",
+    "conceptId": "concept_placebo_pain",
+    "locale": "pt-BR",
+    "prompt": "O que é um placebo em um ensaio clínico?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Uma substância inativa parecida com o tratamento"
+      },
+      {
+        "id": "b",
+        "text": "Uma dose maior do remédio testado"
+      },
+      {
+        "id": "c",
+        "text": "Um remédio que sempre cura a doença"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Ele não contém o tratamento ativo que está sendo avaliado.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_placebo_pain_2__pt-BR",
+    "questionGroupId": "qg_placebo_pain_2",
+    "conceptId": "concept_placebo_pain",
+    "locale": "pt-BR",
+    "prompt": "Por que comparar grupos em um estudo com placebo?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Para separar melhor o efeito do tratamento de outras mudanças"
+      },
+      {
+        "id": "b",
+        "text": "Para garantir que todo participante melhore"
+      },
+      {
+        "id": "c",
+        "text": "Para provar que expectativa nunca muda sintomas"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "A comparação ajuda a avaliar o que se deve ao tratamento.",
+    "claimIds": ["c3"],
+    "status": "draft"
+  }
+]

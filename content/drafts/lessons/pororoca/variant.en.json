@@ -1,0 +1,76 @@
+{
+  "id": "lesson_pororoca__en",
+  "conceptId": "concept_pororoca",
+  "locale": "en",
+  "slug": "what-is-pororoca",
+  "title": "What is the pororoca?",
+  "hook": "A strong incoming tide can drive a wave upriver.",
+  "summary": "The pororoca is a tidal bore moving against river flow in Amazon-coast estuaries, including in Amapá.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "Near the Amazon coast, a high tide can push strongly into certain rivers and estuaries. In shallow, narrowing channels, the advancing water forms a wave that moves upriver, against the river’s usual flow. In Brazil, this tidal bore is called the pororoca. A well-known example occurs in rivers of Amapá."
+    },
+    {
+      "type": "paragraph",
+      "text": "It is not a tsunami caused by an earthquake. Its source is the incoming tide meeting river water where the channel concentrates the wave. Not every tide makes the same pororoca; its shape and strength depend on tidal height, channel shape, and river level. Similar events occur in other countries under different names."
+    },
+    {
+      "type": "takeaway",
+      "text": "The pororoca is a tidal wave that travels upriver."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Tide in a narrow channel"
+    },
+    {
+      "type": "paragraph",
+      "text": "When a high tide enters a shallow estuary, water can advance as one front against the river current."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Temporary illustration.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "The pororoca is a tidal bore that can travel upriver along the Amazon coast.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_oceanservice_noaa_gov_ocean_five_ocean_533e9c",
+          "excerpt": "Also called mascaret (French), pororoca (Brazilian), and “the Bono” (Indonesian) — tidal bores occur when the water in relatively shallow, sloping estuaries or rivers moves as one massive solitary wave."
+        },
+        {
+          "sourceId": "src_gov_br_suframa_pt_br_assuntos_70fed7",
+          "excerpt": "Turistas também podem se encantar com a Fortaleza de São José de Macapá, bela construção do gênero, uma das sete maravilhas do Brasil, ou se aventurar com o incrível fenômeno natural da pororoca, uma onda que no Amapá resulta do encontro das águas do Oceano Atlântico com as do rio Araguari."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_gov_br_suframa_pt_br_assuntos_70fed7",
+    "src_oceanservice_noaa_gov_ocean_five_ocean_533e9c"
+  ],
+  "quizIds": ["q_pororoca_1__en", "q_pororoca_2__en"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_brazil_landscapes"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T23:33:30.370Z"
+}

@@ -1,0 +1,106 @@
+{
+  "id": "lesson_learning_styles_myth__pt-BR",
+  "conceptId": "concept_learning_styles_myth",
+  "locale": "pt-BR",
+  "slug": "aprendemos-melhor-no-nosso-estilo-de-aprendizagem",
+  "title": "Aprendemos melhor quando a aula combina com nosso “estilo de aprendizagem”?",
+  "hook": "Gostar mais de imagens ou de áudio não prova que só assim você aprende melhor.",
+  "summary": "Pessoas têm preferências, mas faltam evidências convincentes de que adaptar a aula ao “estilo” de cada uma melhore o aprendizado.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "Você prefere um desenho a uma explicação falada? Essa preferência é real, mas não prova que uma aula feita sob medida para seu suposto “estilo” trará melhores resultados. A ideia de casar ensino e preferência é chamada de hipótese do encaixe. Para testá-la, é preciso comparar alunos com preferências diferentes, ensinados de modos diferentes, na mesma avaliação."
+    },
+    {
+      "type": "paragraph",
+      "text": "Revisões encontraram pouco apoio confiável para usar rótulos de estilo na escolha das aulas. Estudos de alta qualidade são escassos, e o padrão previsto não apareceu de forma consistente. Em vez de encaixar cada pessoa numa categoria fixa, faz mais sentido escolher explicações adequadas ao conteúdo e verificar se houve aprendizagem."
+    },
+    {
+      "type": "takeaway",
+      "text": "Pessoas têm preferências, mas faltam evidências convincentes de que adaptar a aula ao “estilo” de cada uma melhore o aprendizado."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Como testar o encaixe"
+    },
+    {
+      "type": "paragraph",
+      "text": "Não basta que uma turma goste de vídeos ou que tire boas notas após usá-los. A hipótese exige uma interação: pessoas classificadas como visuais deveriam se sair melhor com um formato, e pessoas de outro “estilo”, com outro. As evidências disponíveis não mostram esse padrão de modo confiável o bastante para orientar aulas por rótulos de estilo."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Ilustração temporária.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Pessoas podem ter preferências sobre como recebem informações.",
+      "highStakes": false,
+      "support": [
+        {
+          "sourceId": "src_pmc_ncbi_nlm_nih_gov_articles_a0dd64",
+          "excerpt": "It is not controversial that there are substantial individual differences in student learning—teacher education and cognitive science scholars agree on this concept."
+        },
+        {
+          "sourceId": "src_educationendowmentfoundation_org_uk_education_evidence_teaching_c03fa3",
+          "excerpt": "Individual learning preferences do change in different situations and over time, and there is some evidence that cognitive preference and task type may be connected (for example, visualisation is particularly valuable for some areas of mathematics)."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "Não há evidência convincente de que adaptar a aula a um estilo atribuído melhore o aprendizado de forma confiável.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_pmc_ncbi_nlm_nih_gov_articles_a0dd64",
+          "excerpt": "it is far from conclusive that there is actually a benefit to matching the modality of instruction to students’ learning styles."
+        },
+        {
+          "sourceId": "src_educationendowmentfoundation_org_uk_education_evidence_teaching_c03fa3",
+          "excerpt": "The number of high-quality studies of learning styles is extremely low."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c3",
+      "text": "Um teste da hipótese do encaixe compara se grupos diferentes de alunos se beneficiam de formatos de ensino diferentes.",
+      "highStakes": false,
+      "support": [
+        {
+          "sourceId": "src_pmc_ncbi_nlm_nih_gov_articles_a0dd64",
+          "excerpt": "A key aspect of the matching hypothesis is that there is a crossover interaction (Kirschner, 2017), also known as a qualitative interaction, in which a particular treatment (in the case of learning styles, a particular modality of instruction) is effective for at least one subgroup but a different treatment is effective for another subgroup (Qiu and Wang, 2019)."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_educationendowmentfoundation_org_uk_education_evidence_teaching_c03fa3",
+    "src_pmc_ncbi_nlm_nih_gov_articles_a0dd64"
+  ],
+  "quizIds": ["q_learning_styles_myth_1__pt-BR", "q_learning_styles_myth_2__pt-BR"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_brain_myths"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T18:43:59.080Z"
+}

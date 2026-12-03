@@ -1,0 +1,106 @@
+{
+  "id": "lesson_brazil_hurricanes__en",
+  "conceptId": "concept_brazil_hurricanes",
+  "locale": "en",
+  "slug": "why-hurricanes-rare-brazil",
+  "title": "Why do hurricanes almost never hit Brazil?",
+  "hook": "The South Atlantic usually makes hurricane formation difficult.",
+  "summary": "Relatively cool water and strong wind shear discourage hurricanes in the South Atlantic; Catarina reached southern Brazil in 2004 as a rare exception.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "Hurricanes need favorable conditions in both ocean and atmosphere. Across much of the South Atlantic, relatively cool water and winds that change strongly with height usually hinder their organization. That vertical change is called wind shear. Hurricanes are therefore very rare near Brazil, though other storms and cyclones do occur."
+    },
+    {
+      "type": "paragraph",
+      "text": "One famous exception was Catarina, which struck the coast of Santa Catarina in 2004. It shows that rare does not mean impossible. Nor does the rarity of hurricanes make ordinary storms harmless. The usual South Atlantic conditions explain the low frequency, while an unusual combination of conditions can still allow a powerful storm to develop."
+    },
+    {
+      "type": "takeaway",
+      "text": "Wind shear and cooler water make hurricanes rare; Catarina was an exception."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "An unfavorable setting"
+    },
+    {
+      "type": "paragraph",
+      "text": "Hurricanes need to stay organized. Vertical wind shear can disrupt them, and cooler water offers less energy. Catarina showed exceptions are possible."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Temporary illustration.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Strong wind shear helps make hurricanes rare in the South Atlantic.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_nesdis_noaa_gov_news_rare_tropical_e262eb",
+          "excerpt": "The lack of tropical cyclones in the region is generally attributed to cool sea surface temperatures and strong vertical wind shear, according to Dr."
+        },
+        {
+          "sourceId": "src_science_nasa_gov_earth_earth_observatory_aa2910",
+          "excerpt": "The South Atlantic off the east coast of Brazil isn’t favorable for hurricanes for a variety of reasons, including prevalent wind shear (variation of wind speed or direction at different altitudes.) In 2004, a rare—perhaps unique—tropical cyclone formed in this region, eventually making landfall in Brazil; the track of this storm, Hurricane Catarina, stands alone in the South Atlantic."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "Catarina was a rare hurricane-strength storm that reached Brazil in 2004.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_nesdis_noaa_gov_news_rare_tropical_e262eb",
+          "excerpt": "Hurricane Catarina made landfall over the state of Santa Catarina, Brazil, as a Category 1 storm on March 27, 2004."
+        },
+        {
+          "sourceId": "src_science_nasa_gov_earth_earth_observatory_aa2910",
+          "excerpt": "in this region, eventually making landfall in Brazil; the track of this storm, Hurricane Catarina, stands alone in the South Atlantic."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c3",
+      "text": "Relatively cool water in parts of the South Atlantic also discourages hurricane formation.",
+      "highStakes": false,
+      "support": [
+        {
+          "sourceId": "src_nesdis_noaa_gov_news_rare_tropical_e262eb",
+          "excerpt": "The lack of tropical cyclones in the region is generally attributed to cool sea surface temperatures and strong vertical wind shear, according to Dr."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_nesdis_noaa_gov_news_rare_tropical_e262eb",
+    "src_science_nasa_gov_earth_earth_observatory_aa2910"
+  ],
+  "quizIds": ["q_brazil_hurricanes_1__en", "q_brazil_hurricanes_2__en"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_weather_planet"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-03T01:09:22.429Z"
+}

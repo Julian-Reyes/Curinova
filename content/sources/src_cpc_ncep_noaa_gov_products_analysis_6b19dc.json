@@ -1,0 +1,10 @@
+{
+  "id": "src_cpc_ncep_noaa_gov_products_analysis_6b19dc",
+  "title": "Climate Prediction Center - El Niño Temperature and Precipitation Patterns",
+  "publisher": "www.cpc.ncep.noaa.gov",
+  "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/ensocycle/elninosfc.shtml",
+  "language": "en",
+  "type": "reference",
+  "accessedAt": "2026-12-03T00:11:05.143Z",
+  "snapshotHash": "sha256:7e3b7128ff10211d162197d42716057d51678567059ff9943acea5adc1e925b8"
+}

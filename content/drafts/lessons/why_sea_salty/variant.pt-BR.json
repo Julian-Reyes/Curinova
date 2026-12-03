@@ -1,0 +1,159 @@
+{
+  "id": "lesson_why_sea_salty__pt-BR",
+  "conceptId": "concept_why_sea_salty",
+  "locale": "pt-BR",
+  "slug": "por-que-mar-salgado",
+  "title": "Por que o mar é salgado?",
+  "hook": "Rochas, rios e evaporação ajudam a explicar o sabor do mar.",
+  "summary": "A chuva desgasta rochas; rios levam íons ao oceano e a evaporação retira água, deixando sais dissolvidos.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "A água da chuva desgasta rochas em terra. Nesse processo, minerais se dissolvem, e rios levam parte desses íons até o oceano. A água também circula por fendas no fundo do mar e pode ganhar minerais ali. Ao evaporar, só as moléculas de água saem para a atmosfera; os sais dissolvidos ficam. Essa combinação ajuda a explicar por que o mar tem sabor salgado."
+    },
+    {
+      "type": "paragraph",
+      "text": "Nem todo íon dissolvido simplesmente se acumula. Organismos marinhos usam e retiram alguns; reações com rochas do fundo removem outros. Esses processos compensam parte dos minerais que chegam. A salinidade também muda de lugar para lugar: chuva e rios diluem certas áreas, enquanto a evaporação concentra os sais em outras."
+    },
+    {
+      "type": "takeaway",
+      "text": "Rios e fontes no fundo trazem sais; a evaporação deixa os sais para trás."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Um ciclo, não um depósito sem saída"
+    },
+    {
+      "type": "paragraph",
+      "text": "Rochas liberam íons, a água os transporta e a vida marinha e as reações com rochas do fundo removem parte deles. A salinidade também muda com a água doce."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Ilustração temporária.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "A erosão das rochas libera sais que os rios transportam para o oceano.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_oceanservice_noaa_gov_facts_whysalty_html_4aadcf",
+          "excerpt": "Rocks on land are the major source of salts dissolved in seawater."
+        },
+        {
+          "sourceId": "src_usgs_gov_special_topics_water_science_77bad6",
+          "excerpt": "ool HOME • Water Basics topics •Why is the Ocean Salty? Why is the ocean salty? Rivers discharge mineral-rich water to the oceans."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "Fontes hidrotermais no fundo do mar acrescentam minerais dissolvidos à água oceânica.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_oceanservice_noaa_gov_facts_whysalty_html_4aadcf",
+          "excerpt": "Another source of salts in the ocean is hydrothermal fluids, which come from vents in the seafloor."
+        },
+        {
+          "sourceId": "src_usgs_gov_special_topics_water_science_77bad6",
+          "excerpt": "Hydrothermal vents are recently-discovered features on the crest of oceanic ridges that contribute dissolved minerals to the oceans."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c3",
+      "text": "Quando a água do mar evapora, a água sai e os sais dissolvidos permanecem.",
+      "highStakes": false,
+      "support": [
+        {
+          "sourceId": "src_divediscover_whoi_edu_archives_expedition14_activities_022d57",
+          "excerpt": "Every cubic meter of seawater contains more than 2 pounds (0.9 kilograms or 900 grams) of salt, and when the water evaporates, all that salt is left behind."
+        },
+        {
+          "sourceId": "src_seagrant_whoi_edu_regional_topics_water_a06e4d",
+          "excerpt": "Conversely, the salt concentration may be increased by evaporation or drought."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c4",
+      "text": "Organismos marinhos utilizam e retiram alguns íons dissolvidos.",
+      "highStakes": false,
+      "support": [
+        {
+          "sourceId": "src_oceanservice_noaa_gov_facts_whysalty_html_4aadcf",
+          "excerpt": "Many of the dissolved ions are used by organisms in the ocean and are removed from the water."
+        },
+        {
+          "sourceId": "src_usgs_gov_special_topics_water_science_77bad6",
+          "excerpt": "Many of the dissolved ions are used by organisms in the ocean and are removed from the water."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c5",
+      "text": "Reações químicas com rochas do fundo retiram alguns sais dissolvidos da água do mar.",
+      "highStakes": false,
+      "support": [
+        {
+          "sourceId": "src_usgs_gov_special_topics_water_science_77bad6",
+          "excerpt": "The reactions between seawater and oceanic basalt, the rock of ocean crust, are not one-way, however; some of the dissolved salts react with the rock and are removed from seawater."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c6",
+      "text": "A salinidade do oceano varia conforme o lugar, a evaporação e a entrada de água doce.",
+      "highStakes": false,
+      "support": [
+        {
+          "sourceId": "src_oceanservice_noaa_gov_facts_whysalty_html_4aadcf",
+          "excerpt": "The concentration of salt in seawater (salinity) varies with temperature, evaporation, and precipitation."
+        },
+        {
+          "sourceId": "src_seagrant_whoi_edu_regional_topics_water_a06e4d",
+          "excerpt": "The percentage of salts dissolved in full strength seawater is approximately 3.5% (or 35 ppt) and can vary slightly depending on location, depth and season. Factors that may dilute or lower salt concentrations include precipitation, river or storm water runoff, and ice melt."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_divediscover_whoi_edu_archives_expedition14_activities_022d57",
+    "src_oceanservice_noaa_gov_facts_whysalty_html_4aadcf",
+    "src_seagrant_whoi_edu_regional_topics_water_a06e4d",
+    "src_usgs_gov_special_topics_water_science_77bad6"
+  ],
+  "quizIds": ["q_why_sea_salty_1__pt-BR", "q_why_sea_salty_2__pt-BR"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_ocean_life"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-03T12:22:39.276Z"
+}

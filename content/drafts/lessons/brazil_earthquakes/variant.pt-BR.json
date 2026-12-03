@@ -1,0 +1,73 @@
+{
+  "id": "lesson_brazil_earthquakes__pt-BR",
+  "conceptId": "concept_brazil_earthquakes",
+  "locale": "pt-BR",
+  "slug": "por-que-brasil-poucos-terremotos",
+  "title": "Por que o Brasil quase não tem grandes terremotos?",
+  "hook": "O país está longe das bordas mais ativas das placas.",
+  "summary": "O Brasil fica no interior da placa Sul-Americana, onde terremotos fortes são menos frequentes, mas tremores menores ainda ocorrem.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "A maioria dos grandes terremotos acontece onde placas tectônicas se encontram e acumulam tensão. O Brasil está no interior da placa Sul-Americana, distante da borda ativa nos Andes. Por isso, terremotos muito fortes são incomuns aqui em comparação com países sobre limites de placas. A posição ajuda a explicar a diferença; não é uma proteção absoluta."
+    },
+    {
+      "type": "paragraph",
+      "text": "A crosta dentro de uma placa também pode guardar fraturas antigas. A tensão transmitida por grandes distâncias pode reativá-las e produzir tremores brasileiros, geralmente menores. Além disso, ondas de um terremoto distante podem ser percebidas no país. Dizer “no Brasil nunca há terremoto” apagaria esses eventos e atrapalharia a compreensão do risco real."
+    },
+    {
+      "type": "takeaway",
+      "text": "Longe das bordas, grandes sismos são raros; pequenos tremores ainda acontecem."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Interior não significa imóvel"
+    },
+    {
+      "type": "paragraph",
+      "text": "Tensões vindas dos limites das placas podem alcançar falhas antigas no interior e causar sismos menos frequentes."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Ilustração temporária.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "O Brasil está no interior da placa Sul-Americana, onde terremotos grandes são menos comuns do que nas bordas tectônicas.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_sgb_gov_br_terremotos_712d4c",
+          "excerpt": "Terremotos no Brasil Embora se situe no interior de uma placa litosférica e, portanto, em área tectonicamente estável, o Brasil tem uma atividade sísmica que não pode ser ignorada."
+        },
+        {
+          "sourceId": "src_usgs_gov_faqs_why_do_earthquakes_4804ca",
+          "excerpt": "Most earthquakes occur near tectonic plate boundaries, where the Earth's crust is composed of large fragments that interact with one another."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": ["src_sgb_gov_br_terremotos_712d4c", "src_usgs_gov_faqs_why_do_earthquakes_4804ca"],
+  "quizIds": ["q_brazil_earthquakes_1__pt-BR", "q_brazil_earthquakes_2__pt-BR"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_brazil_landscapes"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T23:33:30.370Z"
+}

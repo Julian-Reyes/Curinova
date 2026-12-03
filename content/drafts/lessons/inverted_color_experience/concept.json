@@ -1,0 +1,27 @@
+{
+  "id": "concept_inverted_color_experience",
+  "topicId": "body",
+  "clusterId": "cluster_senses_up_close",
+  "clusterOrder": 3,
+  "tags": ["color", "vision", "philosophy"],
+  "difficulty": "beginner",
+  "related": [
+    {
+      "conceptId": "concept_carrots_night_vision",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Explore outra forma de perceber o mundo.",
+        "en": "Explore another way we perceive the world."
+      }
+    },
+    {
+      "conceptId": "concept_more_than_five_senses",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Explore outra forma de perceber o mundo.",
+        "en": "Explore another way we perceive the world."
+      }
+    }
+  ],
+  "variants": ["pt-BR", "en"]
+}

@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_cold_food_bland_1__pt-BR",
+    "questionGroupId": "qg_cold_food_bland_1",
+    "conceptId": "concept_cold_food_bland",
+    "locale": "pt-BR",
+    "prompt": "Qual sentido perde parte do sinal com o nariz entupido?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Olfato"
+      },
+      {
+        "id": "b",
+        "text": "Visão"
+      },
+      {
+        "id": "c",
+        "text": "Equilíbrio"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Aromas não chegam tão bem às células olfativas.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_cold_food_bland_2__pt-BR",
+    "questionGroupId": "qg_cold_food_bland_2",
+    "conceptId": "concept_cold_food_bland",
+    "locale": "pt-BR",
+    "prompt": "A língua para completamente de perceber gostos?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Não"
+      },
+      {
+        "id": "b",
+        "text": "Sim"
+      },
+      {
+        "id": "c",
+        "text": "Só à noite"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Gostos básicos ainda podem ser percebidos.",
+    "claimIds": ["c2"],
+    "status": "draft"
+  }
+]

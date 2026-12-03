@@ -1,0 +1,94 @@
+{
+  "id": "lesson_dinosaur_extinction__en",
+  "conceptId": "concept_dinosaur_extinction",
+  "locale": "en",
+  "slug": "dinosaur-extinction",
+  "title": "What really killed the dinosaurs?",
+  "hook": "An impact triggered a global crisis; volcanoes were also changing the climate.",
+  "summary": "An asteroid hit Earth 66 million years ago and played a central role in non-avian dinosaur extinction; the role of volcanism remains debated.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "About 66 million years ago, an asteroid struck the area now called Mexico. Dust and gases thrown into the atmosphere blocked sunlight and disrupted food chains. Non-avian dinosaurs went extinct at the same geological boundary. That timing and the impact evidence make it the leading explanation for a sudden worldwide loss."
+    },
+    {
+      "type": "paragraph",
+      "text": "There were also huge eruptions in what is now India. Their gases were already changing climate, but researchers still debate how much the eruptions contributed and how they interacted with the impact. The phrase “all dinosaurs died” has an important exception: some bird lineages survived. Birds are living dinosaurs."
+    },
+    {
+      "type": "takeaway",
+      "text": "The impact was decisive; the eruptions’ contribution remains under study."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Why the debate?"
+    },
+    {
+      "type": "paragraph",
+      "text": "The impact coincides with abrupt extinction; volcanic activity lasted much longer. Separating effects requires rocks, dates, and fossils."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Temporary illustration.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "An asteroid impact 66 million years ago played a central role in non-avian dinosaur extinction; the eruptions’ effect is harder to measure.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_nhm_ac_uk_discover_how_an_94dce0",
+          "excerpt": "An event like this – although on a much smaller scale – ocurred 66 million years ago, causing 75% of all animals to die out."
+        },
+        {
+          "sourceId": "src_profiles_si_edu_display_sro_135460_300814",
+          "excerpt": "The abruptness of the dinosaur extinction suggests a key role for the bolide impact, although the coarseness of the fossil record makes testing the effects of Deccan volcanism difficult."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "Some bird lineages survived the extinction that eliminated non-avian dinosaurs.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_nhm_ac_uk_discover_how_an_94dce0",
+          "excerpt": "All of the non-bird dinosaurs died out, but dinosaurs survived as birds. Some types of bird did go extinct, but the lineages that led to modern birds survived."
+        },
+        {
+          "sourceId": "src_floridamuseum_ufl_edu_science_scientists_lay_4cf2dc",
+          "excerpt": "Ten million years earlier, an asteroid impact killed off all the non-avian dinosaurs, but birds stuck around and, with their keen eyesight, they soon cornered the daytime aerial hunting market."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_floridamuseum_ufl_edu_science_scientists_lay_4cf2dc",
+    "src_nhm_ac_uk_discover_how_an_94dce0",
+    "src_profiles_si_edu_display_sro_135460_300814"
+  ],
+  "quizIds": ["q_dinosaur_extinction_1__en", "q_dinosaur_extinction_2__en"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_dinosaurs_brazil"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-03T11:51:45.964Z"
+}

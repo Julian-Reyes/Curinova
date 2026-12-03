@@ -1,0 +1,89 @@
+{
+  "id": "lesson_birds_are_dinosaurs__en",
+  "conceptId": "concept_birds_are_dinosaurs",
+  "locale": "en",
+  "slug": "are-birds-dinosaurs",
+  "title": "Are birds dinosaurs?",
+  "hook": "The pigeon at your window belongs on the dinosaur family tree.",
+  "summary": "Birds evolved from small feathered theropods and are the living branch of dinosaurs.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "Yes. “Dinosaur” names a branch of the evolutionary tree, and birds arose within it. Their ancestors were small theropods, distant relatives of predators such as Tyrannosaurus rex. Fossils with feathers, teeth, bony tails, and birdlike skeleton features show steps in this history. Feathers appeared before modern flight."
+    },
+    {
+      "type": "paragraph",
+      "text": "A living bird did not descend from a T. rex that lived at the end of the Cretaceous. They belong to different branches of a larger group. When the impact 66 million years ago eliminated non-avian dinosaurs, some bird lineages survived. Scientists say “non-avian dinosaurs” when they mean the extinct relatives without excluding the birds we see today."
+    },
+    {
+      "type": "takeaway",
+      "text": "Birds are the dinosaurs still living today."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "A family tree"
+    },
+    {
+      "type": "paragraph",
+      "text": "Classification includes descendants within their ancestral group. Birds therefore remain theropods and dinosaurs."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Temporary illustration.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Birds evolved from small theropod dinosaurs and are living dinosaurs.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_nhm_ac_uk_discover_why_are_e095c3",
+          "excerpt": "The beginning of birds Birds evolved from a group of meat-eating dinosaurs called theropods."
+        },
+        {
+          "sourceId": "src_qrius_si_edu_taxonomy_term_12038_afea65",
+          "excerpt": "The origin of birds was long debated but now there is general agreement that birds evolved from a group of small, ground-dwelling dinosaurs called theropods."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "T. rex was a theropod relative of birds, not a direct ancestor of living birds.",
+      "highStakes": false,
+      "support": [
+        {
+          "sourceId": "src_nhm_ac_uk_discover_why_are_e095c3",
+          "excerpt": "That’s the same group that Tyrannosaurus rex belonged to, although birds evolved from small theropods, not huge ones like T. rex."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_nhm_ac_uk_discover_why_are_e095c3",
+    "src_qrius_si_edu_taxonomy_term_12038_afea65"
+  ],
+  "quizIds": ["q_birds_are_dinosaurs_1__en", "q_birds_are_dinosaurs_2__en"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_dinosaurs_brazil"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-03T11:51:45.974Z"
+}

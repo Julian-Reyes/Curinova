@@ -1,0 +1,27 @@
+{
+  "id": "concept_loss_aversion_context",
+  "topicId": "brain",
+  "clusterId": "cluster_thinking_traps",
+  "clusterOrder": 2,
+  "tags": ["loss-aversion", "decisions", "emotion"],
+  "difficulty": "beginner",
+  "related": [
+    {
+      "conceptId": "concept_confirmation_bias_evidence",
+      "type": "next",
+      "reason": {
+        "pt-BR": "A próxima armadilha mostra outra forma de decidir.",
+        "en": "The next trap shows another way a decision can be shaped."
+      }
+    },
+    {
+      "conceptId": "concept_first_price_anchor",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Compare esta armadilha com a anterior.",
+        "en": "Compare this trap with the previous one."
+      }
+    }
+  ],
+  "variants": ["pt-BR", "en"]
+}

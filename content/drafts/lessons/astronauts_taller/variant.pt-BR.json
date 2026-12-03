@@ -1,0 +1,94 @@
+{
+  "id": "lesson_astronauts_taller__pt-BR",
+  "conceptId": "concept_astronauts_taller",
+  "locale": "pt-BR",
+  "slug": "por-que-astronautas-voltam-mais-altos",
+  "title": "Por que astronautas voltam mais altos?",
+  "hook": "A coluna se alonga sem a compressão usual.",
+  "summary": "A coluna pode se alongar alguns centímetros na microgravidade; o ganho de altura é temporário.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "Uma fita métrica pode surpreender quando astronautas retornam à Terra: alguns estão um pouco mais altos. Em órbita, a coluna vertebral não recebe a compressão habitual causada pelo peso do corpo. Ela pode se alongar, aumentando a altura em alguns centímetros. Não é crescimento de novos ossos nem uma mudança permanente."
+    },
+    {
+      "type": "paragraph",
+      "text": "Relatos de agências espaciais descrevem uma diferença de alguns centímetros, que varia de pessoa para pessoa. Quando a gravidade volta a comprimir a coluna, a altura retorna ao normal. Essa mudança ajuda a mostrar como a gravidade afeta nosso corpo a cada dia, mesmo sem percebermos."
+    },
+    {
+      "type": "takeaway",
+      "text": "A coluna se alonga no espaço; a altura extra desaparece após o retorno."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Uma mudança passageira"
+    },
+    {
+      "type": "paragraph",
+      "text": "A ESA relaciona o aumento de altura ao alongamento da coluna. A NASA também descreve esse mecanismo e observa que a altura volta ao normal após o retorno à Terra."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Ilustração temporária.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Astronautas podem ficar alguns centímetros mais altos em órbita porque a coluna se alonga.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_nasa_gov_space_science_and_astrobiology_373a10",
+          "excerpt": "Without gravity, the spine is free to expand, making the space flyers taller, even when they first return to Earth."
+        },
+        {
+          "sourceId": "src_esa_int_articles_skin_muscle_and_97677e",
+          "excerpt": "Thomas Pesquet Skinsuit Astronauts have been known to grow by up to 7 cm as their spines lengthen in weightlessness."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "O aumento de altura é temporário e reverte após a volta à gravidade terrestre.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_nasa_gov_space_science_and_astrobiology_373a10",
+          "excerpt": "Fortunately, however, the astronauts return to their preflight height after a few months of being back within the Earth’s gravity."
+        },
+        {
+          "sourceId": "src_missionx_esa_int_whats_your_space_3c1e41",
+          "excerpt": "As soon as astronauts return back to Earth, gravity pulls on them once again and astronauts will typically return to their pre-flight height in a short amount of time."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_esa_int_articles_skin_muscle_and_97677e",
+    "src_missionx_esa_int_whats_your_space_3c1e41",
+    "src_nasa_gov_space_science_and_astrobiology_373a10"
+  ],
+  "quizIds": ["q_astronauts_taller_1__pt-BR", "q_astronauts_taller_2__pt-BR"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_living_in_space"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T19:35:24.677Z"
+}

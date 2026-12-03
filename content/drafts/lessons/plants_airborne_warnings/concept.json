@@ -1,0 +1,27 @@
+{
+  "id": "concept_plants_airborne_warnings",
+  "topicId": "nature",
+  "clusterId": "cluster_smart_plants",
+  "clusterOrder": 1,
+  "tags": ["plants", "chemical-signals", "insects"],
+  "difficulty": "beginner",
+  "related": [
+    {
+      "conceptId": "concept_water_up_tree",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Explore outro processo vegetal.",
+        "en": "Explore another plant process."
+      }
+    },
+    {
+      "conceptId": "concept_autumn_leaf_colors",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Explore outro processo vegetal.",
+        "en": "Explore another plant process."
+      }
+    }
+  ],
+  "variants": ["pt-BR", "en"]
+}

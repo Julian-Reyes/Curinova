@@ -1,0 +1,111 @@
+{
+  "id": "lesson_carrots_night_vision__en",
+  "conceptId": "concept_carrots_night_vision",
+  "locale": "en",
+  "slug": "do-carrots-help-night-vision",
+  "title": "Do carrots help you see in the dark?",
+  "hook": "Vitamin A matters; superhuman night vision is a myth.",
+  "summary": "Carrots can help when vitamin A is lacking but do not grant extraordinary night vision; the WWII radar-cover story is disputed.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "Carrots contain substances the body can turn into vitamin A, which is important for seeing in dim light. A deficiency can cause night blindness. Correcting it may restore ordinary vision, but eating extra carrots will not give a well-nourished person exceptional night sight."
+    },
+    {
+      "type": "paragraph",
+      "text": "During World War II, British publicity promoted the idea that pilots saw better because they ate carrots. A familiar version says this was designed to conceal airborne radar. Historians disagree about that motive: a Royal Air Force Museum curator says the Air Ministry did not set out to deceive Germany in this way. The campaign is real; its precise purpose is less certain."
+    },
+    {
+      "type": "takeaway",
+      "text": "Carrots can address vitamin A deficiency, not create superhuman night vision."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Nutrition and publicity"
+    },
+    {
+      "type": "paragraph",
+      "text": "WHO links vitamin A deficiency to difficulty seeing in low light. British carrot publicity is documented, but whether hiding radar was its aim is contested. Publicity and nutrition are separate questions."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Temporary illustration.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Vitamin A deficiency can cause difficulty seeing in low light.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_who_int_data_nutrition_nlis_info_940f3b",
+          "excerpt": "Xerophthalmia is the clinical spectrum of ocular manifestations of vitamin A deficiency; these range from the milder stages of night blindness and Bitot spots to the potentially blinding stages of corneal xerosis, ulceration and necrosis (keratomalacia)."
+        },
+        {
+          "sourceId": "src_scientificamerican_com_article_fact_or_fiction_96050e",
+          "excerpt": "In settings where undernourished people suffer from extreme vitamin A deficiencies, such as Nepal or India, supplements of the vitamin or beta-carotene have been shown to improve night vision."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "Correcting a deficiency may help night vision, but extra carrots do not grant better-than-normal sight.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_scientificamerican_com_article_fact_or_fiction_96050e",
+          "excerpt": "Binging on carrots would also not improve most Americans’ eyesight."
+        },
+        {
+          "sourceId": "src_sciencefocus_com_the_human_body_do_033f91",
+          "excerpt": "Eating carrots would correct this and improve your night vision, but only to the point of an ordinary healthy person – it won’t ever let you see in complete darkness."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c3",
+      "text": "Britain promoted carrots during World War II; the claim that the goal was to hide radar is disputed.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_scientificamerican_com_article_fact_or_fiction_96050e",
+          "excerpt": "“I would say that whilst the [British] Air Ministry were happy to go along with the story [of carrot-improved vision], they never set out to use it to fool the Germans,” Legate says."
+        },
+        {
+          "sourceId": "src_sciencefocus_com_the_human_body_do_033f91",
+          "excerpt": "To prevent the Germans finding out that Britain was using radar to intercept bombers on night raids, they issued press releases stating that British pilots were eating lots of carrots to give them exceptional night vision."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_sciencefocus_com_the_human_body_do_033f91",
+    "src_scientificamerican_com_article_fact_or_fiction_96050e",
+    "src_who_int_data_nutrition_nlis_info_940f3b"
+  ],
+  "quizIds": ["q_carrots_night_vision_1__en", "q_carrots_night_vision_2__en"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_senses_up_close"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T20:05:45.341Z"
+}

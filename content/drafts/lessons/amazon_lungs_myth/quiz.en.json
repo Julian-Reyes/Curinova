@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_amazon_lungs_myth_1__en",
+    "questionGroupId": "qg_amazon_lungs_myth_1",
+    "conceptId": "concept_amazon_lungs_myth",
+    "locale": "en",
+    "prompt": "Why is the forest’s net oxygen small?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Respiration and decay use nearly all of it"
+      },
+      {
+        "id": "b",
+        "text": "Trees do not photosynthesize"
+      },
+      {
+        "id": "c",
+        "text": "There are no animals"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Count both production and consumption.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_amazon_lungs_myth_2__en",
+    "questionGroupId": "qg_amazon_lungs_myth_2",
+    "conceptId": "concept_amazon_lungs_myth",
+    "locale": "en",
+    "prompt": "Does the faulty metaphor make the forest unimportant?",
+    "options": [
+      {
+        "id": "a",
+        "text": "No"
+      },
+      {
+        "id": "b",
+        "text": "Yes"
+      },
+      {
+        "id": "c",
+        "text": "Only in summer"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Carbon, water, and biodiversity still matter.",
+    "claimIds": ["c2", "c3", "c4"],
+    "status": "draft"
+  }
+]

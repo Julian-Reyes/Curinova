@@ -1,0 +1,93 @@
+{
+  "id": "lesson_deep_sea_glow__pt-BR",
+  "conceptId": "concept_deep_sea_glow",
+  "locale": "pt-BR",
+  "slug": "por-que-animais-marinhos-brilham",
+  "title": "Por que animais do mar profundo brilham?",
+  "hook": "Luz química pode servir como isca, disfarce ou sinal.",
+  "summary": "Bioluminescência é luz produzida por reação química; espécies marinhas a usam para atrair presas, se esconder ou se comunicar.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "No mar profundo, a luz do Sol quase não chega. Mesmo assim, muitos organismos produzem luz por reações químicas: isso se chama bioluminescência. Algumas espécies formam a luz em seus próprios tecidos; outras dependem de bactérias luminosas. Não é o mesmo que refletir a luz de uma lanterna."
+    },
+    {
+      "type": "paragraph",
+      "text": "Uma luz pode atrair uma presa para perto da boca de um peixe. Em outros animais, brilhar na barriga ajuda a esconder a silhueta contra a claridade que ainda vem de cima. Flashes também podem afastar predadores ou funcionar como sinais entre indivíduos. Não existe uma única função para todo brilho: ela depende da espécie e da situação."
+    },
+    {
+      "type": "takeaway",
+      "text": "A bioluminescência é luz química com vários usos no oceano."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Luz feita por seres vivos"
+    },
+    {
+      "type": "paragraph",
+      "text": "Reações químicas liberam energia em forma de luz. Alguns animais usam órgãos próprios; outros hospedam micróbios luminosos."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Ilustração temporária.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "A bioluminescência é luz produzida por uma reação química em seres vivos.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_oceantoday_noaa_gov_bioluminescence_02026f",
+          "excerpt": "Transcript NARRATOR: What is bioluminescence? Bioluminescence is a chemical process that allows living things to produce light."
+        },
+        {
+          "sourceId": "src_nhm_ac_uk_discover_what_is_b15c7e",
+          "excerpt": "This light is created by a chemical reaction, and it is one example of a phenomenon called bioluminescence."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "No mar, a luz biológica pode atrair presas ou ajudar a evitar predadores.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_oceantoday_noaa_gov_bioluminescence_02026f",
+          "excerpt": "We don’t know all the uses of bioluminescence, but some animals use it to warn or evade predators ..."
+        },
+        {
+          "sourceId": "src_nhm_ac_uk_discover_what_is_b15c7e",
+          "excerpt": "In the deep sea, light is used to attract prey or a mate, to frighten away predators, to observe surroundings, or - like the bobtail squid and the lanternfish - for camouflage and protection."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_nhm_ac_uk_discover_what_is_b15c7e",
+    "src_oceantoday_noaa_gov_bioluminescence_02026f"
+  ],
+  "quizIds": ["q_deep_sea_glow_1__pt-BR", "q_deep_sea_glow_2__pt-BR"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_ocean_life"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T22:52:50.029Z"
+}

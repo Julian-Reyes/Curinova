@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_seafloor_moon_mapping_1__pt-BR",
+    "questionGroupId": "qg_seafloor_moon_mapping_1",
+    "conceptId": "concept_seafloor_moon_mapping",
+    "locale": "pt-BR",
+    "prompt": "Por que a comparação com a Lua precisa de cuidado?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Mapa geral e mapa detalhado são diferentes"
+      },
+      {
+        "id": "b",
+        "text": "O oceano não tem fundo"
+      },
+      {
+        "id": "c",
+        "text": "A Lua tem oceanos líquidos"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "A palavra “mapeado” pode indicar resoluções diferentes.",
+    "claimIds": ["c1", "c3"],
+    "status": "draft"
+  },
+  {
+    "id": "q_seafloor_moon_mapping_2__pt-BR",
+    "questionGroupId": "qg_seafloor_moon_mapping_2",
+    "conceptId": "concept_seafloor_moon_mapping",
+    "locale": "pt-BR",
+    "prompt": "Qual parcela o Seabed 2030 informou como mapeada em abril de 2026?",
+    "options": [
+      {
+        "id": "a",
+        "text": "28,7%"
+      },
+      {
+        "id": "b",
+        "text": "100%"
+      },
+      {
+        "id": "c",
+        "text": "1%"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Os 28,7% são cobertura mapeada, não apenas cobertura por sonar.",
+    "claimIds": ["c2"],
+    "status": "draft"
+  }
+]

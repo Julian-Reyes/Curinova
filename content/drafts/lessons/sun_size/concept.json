@@ -1,0 +1,27 @@
+{
+  "id": "concept_sun_size",
+  "topicId": "space",
+  "clusterId": "cluster_solar_system_strange",
+  "clusterOrder": 6,
+  "tags": ["sun", "scale", "mass"],
+  "difficulty": "beginner",
+  "related": [
+    {
+      "conceptId": "concept_venus_hotter_than_mercury",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Continue explorando o Sistema Solar.",
+        "en": "Keep exploring the Solar System."
+      }
+    },
+    {
+      "conceptId": "concept_water_on_mars",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Continue explorando o Sistema Solar.",
+        "en": "Keep exploring the Solar System."
+      }
+    }
+  ],
+  "variants": ["pt-BR", "en"]
+}

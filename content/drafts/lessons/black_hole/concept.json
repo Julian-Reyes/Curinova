@@ -1,0 +1,27 @@
+{
+  "id": "concept_black_hole",
+  "topicId": "space",
+  "clusterId": "cluster_stars_and_universe",
+  "clusterOrder": 1,
+  "tags": ["black-hole", "gravity", "stars"],
+  "difficulty": "beginner",
+  "related": [
+    {
+      "conceptId": "concept_stars_twinkle",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Continue explorando estrelas e o Universo.",
+        "en": "Keep exploring stars and the universe."
+      }
+    },
+    {
+      "conceptId": "concept_made_of_stardust",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Continue explorando estrelas e o Universo.",
+        "en": "Keep exploring stars and the universe."
+      }
+    }
+  ],
+  "variants": ["pt-BR", "en"]
+}

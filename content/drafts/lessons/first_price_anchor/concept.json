@@ -1,0 +1,35 @@
+{
+  "id": "concept_first_price_anchor",
+  "topicId": "brain",
+  "clusterId": "cluster_thinking_traps",
+  "clusterOrder": 1,
+  "tags": ["anchoring", "judgment", "prices"],
+  "difficulty": "beginner",
+  "related": [
+    {
+      "conceptId": "concept_loss_aversion_context",
+      "type": "next",
+      "reason": {
+        "pt-BR": "A próxima armadilha mostra outra forma de decidir.",
+        "en": "The next trap shows another way a decision can be shaped."
+      }
+    },
+    {
+      "conceptId": "concept_placebo_pain",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Compare esta armadilha com a anterior.",
+        "en": "Compare this trap with the previous one."
+      }
+    },
+    {
+      "conceptId": "concept_invisible_gorilla",
+      "type": "related",
+      "reason": {
+        "pt-BR": "A atenção também determina o que conseguimos perceber.",
+        "en": "Attention also shapes what we notice."
+      }
+    }
+  ],
+  "variants": ["pt-BR", "en"]
+}

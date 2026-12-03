@@ -1,0 +1,90 @@
+{
+  "id": "lesson_more_than_five_senses__pt-BR",
+  "conceptId": "concept_more_than_five_senses",
+  "locale": "pt-BR",
+  "slug": "temos-so-cinco-sentidos",
+  "title": "Temos mesmo só cinco sentidos?",
+  "hook": "Seu corpo sente posição, equilíbrio, temperatura e dor.",
+  "summary": "Não: os cinco sentidos clássicos são apenas uma forma simples de agrupar vários sistemas sensoriais.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "Feche os olhos e levante a mão. Mesmo sem vê-la, você sabe onde ela está. Essa percepção da posição do corpo se chama propriocepção. Ela é um exemplo de sentido que não costuma entrar na lista escolar de visão, audição, olfato, paladar e tato."
+    },
+    {
+      "type": "paragraph",
+      "text": "O equilíbrio usa informações do ouvido interno, dos olhos e dos músculos. Receptores da pele também distinguem temperatura e estímulos dolorosos; não são apenas um único “tato” indiferenciado. Cientistas podem agrupar essas sensações de maneiras diferentes, mas a conclusão é a mesma: cinco é uma lista útil, não o total de formas pelas quais o corpo percebe o mundo e a si mesmo."
+    },
+    {
+      "type": "takeaway",
+      "text": "Os cinco sentidos clássicos não esgotam a percepção do corpo."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Além da lista escolar"
+    },
+    {
+      "type": "paragraph",
+      "text": "Propriocepção informa a posição e o movimento das partes do corpo. O sistema vestibular do ouvido interno contribui para o equilíbrio. Dor e temperatura também têm vias sensoriais próprias."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Ilustração temporária.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Além dos cinco sentidos clássicos, percebemos posição corporal, temperatura e dor.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_brainfacts_org_thinking_sensing_and_behaving_04c9cd",
+          "excerpt": "Somatosensory System The \"fifth sense,\" touch, is actually one of several that operate through the peripheral, spinal, and cranial nerves of the somatosensory system: others are proprioception (body position and movement), temperature, and pain."
+        },
+        {
+          "sourceId": "src_openstax_org_books_biology_2e_pages_785e79",
+          "excerpt": "Additionally, we possess general senses, also called somatosensation, which respond to stimuli like temperature, pain, pressure, and vibration."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "O equilíbrio usa sinais dos olhos, ouvidos, músculos e sensores de toque.",
+      "highStakes": false,
+      "support": [
+        {
+          "sourceId": "src_nidcd_nih_gov_health_balance_disorders_5d6715",
+          "excerpt": "How does my body keep its balance? Your sense of balance relies on a series of signals to your brain from several organs and structures in your body, specifically your eyes, ears, and the muscles and touch sensors in your legs."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_brainfacts_org_thinking_sensing_and_behaving_04c9cd",
+    "src_nidcd_nih_gov_health_balance_disorders_5d6715",
+    "src_openstax_org_books_biology_2e_pages_785e79"
+  ],
+  "quizIds": ["q_more_than_five_senses_1__pt-BR", "q_more_than_five_senses_2__pt-BR"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_senses_up_close"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T20:05:45.341Z"
+}

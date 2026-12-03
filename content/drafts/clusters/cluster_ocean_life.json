@@ -1,0 +1,39 @@
+{
+  "id": "cluster_ocean_life",
+  "topicId": "nature",
+  "slug": {
+    "pt-BR": "vida-no-oceano",
+    "en": "life-in-the-ocean"
+  },
+  "title": {
+    "pt-BR": "A vida no oceano",
+    "en": "Life in the ocean"
+  },
+  "hook": {
+    "pt-BR": "Sal, luz, navegação e profundidade revelam um mundo escondido.",
+    "en": "Salt, light, navigation, and depth reveal a hidden world."
+  },
+  "conceptIds": [
+    "concept_why_sea_salty",
+    "concept_sea_turtle_natal_beach",
+    "concept_deep_sea_glow",
+    "concept_challenger_deep",
+    "concept_seafloor_moon_mapping"
+  ],
+  "links": [
+    {
+      "clusterId": "cluster_dinosaurs_brazil",
+      "reason": {
+        "pt-BR": "Explore outra história da natureza.",
+        "en": "Explore another natural history story."
+      }
+    },
+    {
+      "clusterId": "cluster_animal_superpowers",
+      "reason": {
+        "pt-BR": "Conheça adaptações animais.",
+        "en": "Discover animal adaptations."
+      }
+    }
+  ]
+}

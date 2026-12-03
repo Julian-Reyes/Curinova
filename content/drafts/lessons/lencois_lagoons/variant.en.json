@@ -1,0 +1,89 @@
+{
+  "id": "lesson_lencois_lagoons__en",
+  "conceptId": "concept_lencois_lagoons",
+  "locale": "en",
+  "slug": "how-lencois-maranhenses-have-lagoons",
+  "title": "How do Lençóis Maranhenses have lagoons in a “desert”?",
+  "hook": "The dunes look desertlike, but rain fills the spaces between them.",
+  "summary": "Seasonal rain forms freshwater lagoons between the Lençóis dunes; sandy scenery does not mean a desert climate.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "At first glance, Lençóis Maranhenses looks like a white-sand desert. But the landscape has a substantial rainy season. Rainwater gathers between dunes and creates freshwater lagoons, many of them temporary. To understand the park, picture coastal dunes and seasonal rain working together."
+    },
+    {
+      "type": "paragraph",
+      "text": "Wind moves the sand and changes dune shapes. When the dry season arrives, many lagoons shrink or vanish; some areas hold water longer. Mangroves, coastal scrub, and other habitats also show this is more than empty sand. “Desert” describes the appearance, but it does not explain the water cycle that makes the lagoons appear."
+    },
+    {
+      "type": "takeaway",
+      "text": "At Lençóis, seasonal rain fills spaces between dunes."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Dunes and freshwater"
+    },
+    {
+      "type": "paragraph",
+      "text": "Sand and wind create hollows; in the wet season, rain forms lagoons between the dunes."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Temporary illustration.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Seasonal rain forms freshwater lagoons among the Lençóis Maranhenses dunes.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_turismo_ma_gov_br_programas_ou_a505d8",
+          "excerpt": "por mais de 70 Km de praias desertas.Em determinada época do ano, em função das chuvas intensas que se estendem de janeiro a julho, se formam, em meio as suas montanhas de areia branca, inúmeras lagoas de água doce e cristalina, em tons de azul e verde, parada obrigatória de quem caminha ali."
+        },
+        {
+          "sourceId": "src_science_nasa_gov_earth_earth_observatory_8a5743",
+          "excerpt": "This place receives about 125 centimeters (50 inches) of rain per year—slightly more than Seattle and double what falls in London."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "Most Lençóis Maranhenses lagoons dry up as rain subsides and the water table falls during the dry season.",
+      "highStakes": false,
+      "support": [
+        {
+          "sourceId": "src_science_nasa_gov_earth_earth_observatory_8a5743",
+          "excerpt": "However, as rains subside between August and November, the water table falls, and by December, most of the lagoons dry up."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_science_nasa_gov_earth_earth_observatory_8a5743",
+    "src_turismo_ma_gov_br_programas_ou_a505d8"
+  ],
+  "quizIds": ["q_lencois_lagoons_1__en", "q_lencois_lagoons_2__en"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_brazil_landscapes"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-03T12:25:13.000Z"
+}

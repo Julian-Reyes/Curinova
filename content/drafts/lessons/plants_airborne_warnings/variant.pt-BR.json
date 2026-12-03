@@ -1,0 +1,76 @@
+{
+  "id": "lesson_plants_airborne_warnings__pt-BR",
+  "conceptId": "concept_plants_airborne_warnings",
+  "locale": "pt-BR",
+  "slug": "plantas-avisam-umas-as-outras",
+  "title": "As plantas avisam umas às outras?",
+  "hook": "Um aviso pode viajar pelo ar como moléculas.",
+  "summary": "Algumas plantas danificadas liberam compostos voláteis que fazem vizinhas ativarem defesas.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "Uma planta não grita quando um inseto come suas folhas. Mas certas espécies liberam compostos voláteis no ar quando são danificadas. Em experimentos com artemísia e tabaco selvagem, plantas vizinhas expostas a esses sinais produziram mais enzimas de defesa e sofreram menos danos."
+    },
+    {
+      "type": "paragraph",
+      "text": "Outro estudo com plantas do gênero solidago encontrou respostas defensivas em vizinhas que receberam os compostos de plantas atacadas. Isso é comunicação química em um sentido biológico: uma mudança em uma planta fornece informação útil a outra. Não precisamos imaginar uma decisão consciente de “avisar”. O efeito depende da espécie e das condições, e pesquisadores ainda investigam quais moléculas e distâncias importam mais."
+    },
+    {
+      "type": "takeaway",
+      "text": "Algumas plantas respondem a sinais químicos liberados por vizinhas atacadas."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Sinais, não palavras"
+    },
+    {
+      "type": "paragraph",
+      "text": "Plantas danificadas podem emitir compostos orgânicos voláteis. Certas vizinhas detectam esses compostos e mudam suas defesas contra insetos."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Ilustração temporária.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Algumas plantas atacadas liberam compostos voláteis que induzem respostas defensivas em plantas vizinhas.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_ucdavis_edu_news_plant_neighbors_transmit_0dda2d",
+          "excerpt": "When experimentally clipped to mimic the effect of leaf-feeding caterpillars and grasshoppers, sagebrush plants emitted a volatile chemical known to trigger a defensive biochemical response in wild tobacco."
+        },
+        {
+          "sourceId": "src_news_cornell_edu_stories_2017_01_178b03",
+          "excerpt": "The airborne chemicals are also noticed by undamaged neighboring plants, warning them to produce their own chemical defenses so they are ready for approaching enemies."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_news_cornell_edu_stories_2017_01_178b03",
+    "src_ucdavis_edu_news_plant_neighbors_transmit_0dda2d"
+  ],
+  "quizIds": ["q_plants_airborne_warnings_1__pt-BR", "q_plants_airborne_warnings_2__pt-BR"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_smart_plants"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T20:48:39.090Z"
+}

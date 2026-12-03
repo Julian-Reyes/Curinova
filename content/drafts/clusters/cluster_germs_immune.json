@@ -1,0 +1,33 @@
+{
+  "id": "cluster_germs_immune",
+  "topicId": "body",
+  "slug": {
+    "pt-BR": "germes-e-sistema-imune",
+    "en": "germs-and-immune-system"
+  },
+  "title": {
+    "pt-BR": "Germes e sistema imune",
+    "en": "Germs and your immune system"
+  },
+  "hook": {
+    "pt-BR": "Como o corpo responde e como vírus se espalham.",
+    "en": "How the body responds and viruses spread."
+  },
+  "conceptIds": ["concept_soap_virus_envelope", "concept_why_fever", "concept_winter_colds"],
+  "links": [
+    {
+      "clusterId": "cluster_senses_up_close",
+      "reason": {
+        "pt-BR": "Explore como o corpo percebe o mundo.",
+        "en": "Explore how the body senses the world."
+      }
+    },
+    {
+      "clusterId": "cluster_body_renews",
+      "reason": {
+        "pt-BR": "Conheça outros processos do corpo.",
+        "en": "Learn more about body processes."
+      }
+    }
+  ]
+}

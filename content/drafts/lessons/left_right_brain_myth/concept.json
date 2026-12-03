@@ -1,0 +1,27 @@
+{
+  "id": "concept_left_right_brain_myth",
+  "topicId": "brain",
+  "clusterId": "cluster_brain_myths",
+  "clusterOrder": 1,
+  "tags": ["brain-hemispheres", "lateralization", "neuromyth"],
+  "difficulty": "beginner",
+  "related": [
+    {
+      "conceptId": "concept_mozart_babies_myth",
+      "type": "next",
+      "reason": {
+        "pt-BR": "Compare outra afirmação popular sobre o cérebro.",
+        "en": "Compare another popular claim about the brain."
+      }
+    },
+    {
+      "conceptId": "concept_invisible_gorilla",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Veja uma pesquisa sobre memória e atenção.",
+        "en": "Explore research on memory and attention."
+      }
+    }
+  ],
+  "variants": ["pt-BR", "en"]
+}

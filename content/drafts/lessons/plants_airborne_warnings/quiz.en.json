@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_plants_airborne_warnings_1__en",
+    "questionGroupId": "qg_plants_airborne_warnings_1",
+    "conceptId": "concept_plants_airborne_warnings",
+    "locale": "en",
+    "prompt": "How can the signal reach a neighboring plant?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Through airborne chemicals"
+      },
+      {
+        "id": "b",
+        "text": "Through words"
+      },
+      {
+        "id": "c",
+        "text": "Through electric wires"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Some plants release volatile compounds.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_plants_airborne_warnings_2__en",
+    "questionGroupId": "qg_plants_airborne_warnings_2",
+    "conceptId": "concept_plants_airborne_warnings",
+    "locale": "en",
+    "prompt": "What may the neighbor do?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Increase defenses"
+      },
+      {
+        "id": "b",
+        "text": "Become an animal"
+      },
+      {
+        "id": "c",
+        "text": "Stop all photosynthesis"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "The observed response involves chemical defenses.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  }
+]

@@ -1,0 +1,94 @@
+{
+  "id": "lesson_lightning_forms__pt-BR",
+  "conceptId": "concept_lightning_forms",
+  "locale": "pt-BR",
+  "slug": "como-se-formam-raios",
+  "title": "Como se formam os raios?",
+  "hook": "Colisões dentro da tempestade separam cargas elétricas.",
+  "summary": "Em nuvens de tempestade, colisões entre partículas de gelo, granizo mole e água ajudam a separar cargas; quando a diferença fica grande, ocorre uma descarga elétrica: o raio.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "Dentro de uma nuvem de tempestade, correntes fortes levam gotículas e cristais de gelo para cima enquanto partículas maiores de gelo podem descer. Elas se chocam muitas vezes. Essas colisões ajudam a separar cargas elétricas: regiões diferentes da nuvem ficam com mais carga positiva ou negativa. O ar normalmente dificulta a passagem da corrente elétrica."
+    },
+    {
+      "type": "paragraph",
+      "text": "Quando a diferença de carga cresce o suficiente, o ar deixa passar uma descarga rápida: vemos um raio. A descarga pode ocorrer dentro de uma nuvem, entre nuvens ou entre nuvem e solo. Os detalhes da separação de cargas ainda são pesquisados, mas as colisões entre gelo e granizo mole são uma parte central do modelo atual. Relâmpago é a luz dessa descarga; trovão é o som produzido depois."
+    },
+    {
+      "type": "takeaway",
+      "text": "Colisões separam cargas; uma descarga intensa produz o relâmpago."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Carga em regiões diferentes"
+    },
+    {
+      "type": "paragraph",
+      "text": "Cristais pequenos e granizo mole se chocam em correntes de ar. Suas cargas se separam na nuvem; uma diferença suficiente rompe a resistência elétrica do ar."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Ilustração temporária.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Colisões entre partículas de água e gelo em tempestades ajudam a separar cargas elétricas na nuvem.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_weather_gov_safety_lightning_science_electrification_13082b",
+          "excerpt": "When the rising ice crystals collide with graupel, the ice crystals become positively charged and the graupel becomes negatively charged (Figure 2)."
+        },
+        {
+          "sourceId": "src_science_nasa_gov_universe_stories_quick_cdca51",
+          "excerpt": "The upward-moving water droplets bump into downward-moving ice crystals, stripping off electrons and creating a static charge in the cloud."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "O raio é uma descarga que ocorre quando a diferença de cargas supera a resistência elétrica do ar.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_weather_gov_safety_lightning_science_overview_a82c0e",
+          "excerpt": "In the initial stages of development, air acts as an insulator between the positive and negative charges in the cloud and between the cloud and the ground; however, when the differences in charges becomes too great, this insulating capacity of the air breaks down and there is a rapid discharge of electricity that we know as lightning."
+        },
+        {
+          "sourceId": "src_science_nasa_gov_universe_stories_quick_cdca51",
+          "excerpt": "Eventually the opposite charges build enough to overcome the insulating properties of the surrounding air – and zap! You get lightning."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_science_nasa_gov_universe_stories_quick_cdca51",
+    "src_weather_gov_safety_lightning_science_electrification_13082b",
+    "src_weather_gov_safety_lightning_science_overview_a82c0e"
+  ],
+  "quizIds": ["q_lightning_forms_1__pt-BR", "q_lightning_forms_2__pt-BR"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_weather_planet"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-03T01:09:22.429Z"
+}

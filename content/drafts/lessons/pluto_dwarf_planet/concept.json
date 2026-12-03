@@ -1,0 +1,27 @@
+{
+  "id": "concept_pluto_dwarf_planet",
+  "topicId": "space",
+  "clusterId": "cluster_solar_system_strange",
+  "clusterOrder": 5,
+  "tags": ["pluto", "dwarf-planet", "classification"],
+  "difficulty": "beginner",
+  "related": [
+    {
+      "conceptId": "concept_sun_size",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Continue explorando o Sistema Solar.",
+        "en": "Keep exploring the Solar System."
+      }
+    },
+    {
+      "conceptId": "concept_venus_hotter_than_mercury",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Continue explorando o Sistema Solar.",
+        "en": "Keep exploring the Solar System."
+      }
+    }
+  ],
+  "variants": ["pt-BR", "en"]
+}

@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_inverted_color_experience_1__en",
+    "questionGroupId": "qg_inverted_color_experience_1",
+    "conceptId": "concept_inverted_color_experience",
+    "locale": "en",
+    "prompt": "Has an inverted spectrum been shown to occur?",
+    "options": [
+      {
+        "id": "a",
+        "text": "No, it is a philosophical hypothesis"
+      },
+      {
+        "id": "b",
+        "text": "Yes, in everyone"
+      },
+      {
+        "id": "c",
+        "text": "Yes, only in children"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "It asks about private experience.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_inverted_color_experience_2__en",
+    "questionGroupId": "qg_inverted_color_experience_2",
+    "conceptId": "concept_inverted_color_experience",
+    "locale": "en",
+    "prompt": "What can be measured?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Differences in color vision"
+      },
+      {
+        "id": "b",
+        "text": "Another person’s private color feeling"
+      },
+      {
+        "id": "c",
+        "text": "A universal blue-yellow swap"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Tests measure color discrimination and eye function.",
+    "claimIds": ["c2"],
+    "status": "draft"
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_loss_aversion_context_1__pt-BR",
+    "questionGroupId": "qg_loss_aversion_context_1",
+    "conceptId": "concept_loss_aversion_context",
+    "locale": "pt-BR",
+    "prompt": "O que a aversão à perda descreve em uma escolha?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Dar mais peso à possível perda do que a um ganho equivalente"
+      },
+      {
+        "id": "b",
+        "text": "Sentir exatamente o dobro de dor ao perder"
+      },
+      {
+        "id": "c",
+        "text": "Nunca aceitar apostas"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Ela descreve como ganhos e perdas podem pesar na decisão, sem impor uma proporção universal.",
+    "claimIds": ["c1", "c3"],
+    "status": "draft"
+  },
+  {
+    "id": "q_loss_aversion_context_2__pt-BR",
+    "questionGroupId": "qg_loss_aversion_context_2",
+    "conceptId": "concept_loss_aversion_context",
+    "locale": "pt-BR",
+    "prompt": "O peso das perdas é igual em todos os contextos?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sim, sempre é o dobro"
+      },
+      {
+        "id": "b",
+        "text": "Não; mudou com as opções apresentadas"
+      },
+      {
+        "id": "c",
+        "text": "Sim, independe de como a escolha é apresentada"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "A faixa dos ganhos e perdas mudou o padrão observado.",
+    "claimIds": ["c2"],
+    "status": "draft"
+  }
+]

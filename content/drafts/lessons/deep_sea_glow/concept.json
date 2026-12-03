@@ -1,0 +1,27 @@
+{
+  "id": "concept_deep_sea_glow",
+  "topicId": "nature",
+  "clusterId": "cluster_ocean_life",
+  "clusterOrder": 3,
+  "tags": ["ocean", "bioluminescence", "deep-sea"],
+  "difficulty": "beginner",
+  "related": [
+    {
+      "conceptId": "concept_challenger_deep",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Explore outra pergunta sobre o oceano.",
+        "en": "Explore another ocean question."
+      }
+    },
+    {
+      "conceptId": "concept_seafloor_moon_mapping",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Explore outra pergunta sobre o oceano.",
+        "en": "Explore another ocean question."
+      }
+    }
+  ],
+  "variants": ["pt-BR", "en"]
+}

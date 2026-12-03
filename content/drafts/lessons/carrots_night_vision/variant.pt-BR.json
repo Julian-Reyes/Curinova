@@ -1,0 +1,111 @@
+{
+  "id": "lesson_carrots_night_vision__pt-BR",
+  "conceptId": "concept_carrots_night_vision",
+  "locale": "pt-BR",
+  "slug": "cenoura-ajuda-ver-no-escuro",
+  "title": "Cenoura ajuda a enxergar no escuro?",
+  "hook": "Vitamina A importa; uma “supervisão noturna” é mito.",
+  "summary": "Cenouras podem ajudar quando há deficiência de vitamina A, mas não dão visão noturna acima do normal; a história do radar na Segunda Guerra é disputada.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "A cenoura contém substâncias que o corpo pode transformar em vitamina A, necessária para enxergar com pouca luz. Quando falta essa vitamina, a visão noturna pode piorar. Corrigir a deficiência ajuda a recuperar a visão normal; comer mais cenoura não transforma olhos saudáveis em binóculos noturnos."
+    },
+    {
+      "type": "paragraph",
+      "text": "Na Segunda Guerra Mundial, uma campanha britânica divulgou a ideia de pilotos com visão melhor graças à cenoura. Uma explicação popular diz que a história servia para esconder o radar usado pelos aviões. Historiadores discordam sobre essa intenção: um curador do Museu da RAF afirma que o governo não planejou enganar os alemães assim. A campanha existiu; seu motivo exato exige cautela."
+    },
+    {
+      "type": "takeaway",
+      "text": "Cenoura ajuda contra falta de vitamina A, não cria superpoderes visuais."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Nutrição e propaganda"
+    },
+    {
+      "type": "paragraph",
+      "text": "A OMS liga deficiência de vitamina A à dificuldade de enxergar em pouca luz. A campanha britânica com cenouras é documentada, mas o papel da ocultação do radar é contestado. Não confunda propaganda com benefício nutricional."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Ilustração temporária.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "A deficiência de vitamina A pode causar dificuldade para enxergar com pouca luz.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_who_int_data_nutrition_nlis_info_940f3b",
+          "excerpt": "Xerophthalmia is the clinical spectrum of ocular manifestations of vitamin A deficiency; these range from the milder stages of night blindness and Bitot spots to the potentially blinding stages of corneal xerosis, ulceration and necrosis (keratomalacia)."
+        },
+        {
+          "sourceId": "src_scientificamerican_com_article_fact_or_fiction_96050e",
+          "excerpt": "In settings where undernourished people suffer from extreme vitamin A deficiencies, such as Nepal or India, supplements of the vitamin or beta-carotene have been shown to improve night vision."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "Corrigir uma deficiência pode ajudar a visão noturna, mas cenouras extras não dão visão acima do normal.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_scientificamerican_com_article_fact_or_fiction_96050e",
+          "excerpt": "Binging on carrots would also not improve most Americans’ eyesight."
+        },
+        {
+          "sourceId": "src_sciencefocus_com_the_human_body_do_033f91",
+          "excerpt": "Eating carrots would correct this and improve your night vision, but only to the point of an ordinary healthy person – it won’t ever let you see in complete darkness."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c3",
+      "text": "A Grã-Bretanha promoveu cenouras na Segunda Guerra; a ideia de que o objetivo era esconder o radar é disputada.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_scientificamerican_com_article_fact_or_fiction_96050e",
+          "excerpt": "“I would say that whilst the [British] Air Ministry were happy to go along with the story [of carrot-improved vision], they never set out to use it to fool the Germans,” Legate says."
+        },
+        {
+          "sourceId": "src_sciencefocus_com_the_human_body_do_033f91",
+          "excerpt": "To prevent the Germans finding out that Britain was using radar to intercept bombers on night raids, they issued press releases stating that British pilots were eating lots of carrots to give them exceptional night vision."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_sciencefocus_com_the_human_body_do_033f91",
+    "src_scientificamerican_com_article_fact_or_fiction_96050e",
+    "src_who_int_data_nutrition_nlis_info_940f3b"
+  ],
+  "quizIds": ["q_carrots_night_vision_1__pt-BR", "q_carrots_night_vision_2__pt-BR"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_senses_up_close"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T20:05:45.341Z"
+}

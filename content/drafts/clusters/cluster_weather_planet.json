@@ -1,0 +1,40 @@
+{
+  "id": "cluster_weather_planet",
+  "topicId": "everyday_science",
+  "slug": {
+    "pt-BR": "tempo-e-planeta",
+    "en": "weather-and-our-planet"
+  },
+  "title": {
+    "pt-BR": "O tempo e o nosso planeta",
+    "en": "Weather and our planet"
+  },
+  "hook": {
+    "pt-BR": "Luz, inclinação, ventos e água contam a história do céu.",
+    "en": "Light, tilt, winds, and water tell the sky’s story."
+  },
+  "conceptIds": [
+    "concept_sky_blue",
+    "concept_earth_seasons",
+    "concept_brazil_hurricanes",
+    "concept_el_nino_brazil",
+    "concept_clouds_float",
+    "concept_lightning_forms"
+  ],
+  "links": [
+    {
+      "clusterId": "cluster_brazil_landscapes",
+      "reason": {
+        "pt-BR": "Veja como a água molda paisagens brasileiras.",
+        "en": "See how water shapes Brazilian landscapes."
+      }
+    },
+    {
+      "clusterId": "cluster_ocean_life",
+      "reason": {
+        "pt-BR": "Veja como a água circula e sustenta a vida.",
+        "en": "Explore how water moves and supports life."
+      }
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_clouds_float_1__pt-BR",
+    "questionGroupId": "qg_clouds_float_1",
+    "conceptId": "concept_clouds_float",
+    "locale": "pt-BR",
+    "prompt": "Como a água se distribui numa nuvem?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Em muitas gotículas pequenas"
+      },
+      {
+        "id": "b",
+        "text": "Num bloco sólido"
+      },
+      {
+        "id": "c",
+        "text": "Apenas como vapor invisível"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Gotículas minúsculas espalham o peso.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_clouds_float_2__pt-BR",
+    "questionGroupId": "qg_clouds_float_2",
+    "conceptId": "concept_clouds_float",
+    "locale": "pt-BR",
+    "prompt": "O que pode acontecer quando as gotículas crescem?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Caem como chuva"
+      },
+      {
+        "id": "b",
+        "text": "Viraram rochas"
+      },
+      {
+        "id": "c",
+        "text": "Param a gravidade"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Gotas maiores caem mais facilmente.",
+    "claimIds": ["c2"],
+    "status": "draft"
+  }
+]

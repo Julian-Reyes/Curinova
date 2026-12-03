@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_brazil_earthquakes_1__en",
+    "questionGroupId": "qg_brazil_earthquakes_1",
+    "conceptId": "concept_brazil_earthquakes",
+    "locale": "en",
+    "prompt": "Where are big earthquakes more common?",
+    "options": [
+      {
+        "id": "a",
+        "text": "At plate boundaries"
+      },
+      {
+        "id": "b",
+        "text": "At every plate center"
+      },
+      {
+        "id": "c",
+        "text": "Only in deserts"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Plate edges host many quakes.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_brazil_earthquakes_2__en",
+    "questionGroupId": "qg_brazil_earthquakes_2",
+    "conceptId": "concept_brazil_earthquakes",
+    "locale": "en",
+    "prompt": "Does that mean Brazil never shakes?",
+    "options": [
+      {
+        "id": "a",
+        "text": "No"
+      },
+      {
+        "id": "b",
+        "text": "Yes"
+      },
+      {
+        "id": "c",
+        "text": "Only during hurricanes"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Faults within plates can also produce tremors.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  }
+]

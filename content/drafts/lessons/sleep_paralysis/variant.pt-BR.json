@@ -1,0 +1,114 @@
+{
+  "id": "lesson_sleep_paralysis__pt-BR",
+  "conceptId": "concept_sleep_paralysis",
+  "locale": "pt-BR",
+  "slug": "o-que-e-paralisia-do-sono",
+  "title": "O que é paralisia do sono?",
+  "hook": "A consciência pode voltar antes de os músculos saírem do modo de sono.",
+  "summary": "Na paralisia do sono, a imobilidade do sono REM persiste ao despertar e pode vir com percepções vívidas.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "Você percebe o quarto, mas por alguns instantes não consegue se mexer ou falar. Isso é a paralisia do sono. No sono REM, fase associada a muitos sonhos, os músculos ficam temporariamente imóveis. Às vezes a consciência volta enquanto essa imobilidade ainda não acabou."
+    },
+    {
+      "type": "paragraph",
+      "text": "A experiência pode incluir a impressão de que há alguém no quarto ou uma pressão no corpo. Essas percepções podem assustar, mas não significam que haja uma presença real. O episódio costuma passar. Entender a mistura entre sono e vigília ajuda a dar nome à experiência sem tratá-la como algo sobrenatural."
+    },
+    {
+      "type": "takeaway",
+      "text": "Na paralisia do sono, consciência e imobilidade do REM se sobrepõem por um tempo."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Quando dois estados se cruzam"
+    },
+    {
+      "type": "paragraph",
+      "text": "O sono REM inclui uma redução da atividade dos músculos, chamada atonia. Esse mecanismo ajuda a impedir que a pessoa execute movimentos dos sonhos. Na paralisia do sono, a percepção do ambiente reaparece antes de a mobilidade voltar. Sensações de presença ou pressão podem acompanhar o episódio, e ele pode ser assustador mesmo sendo passageiro."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Ilustração temporária.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "A paralisia do sono impede temporariamente movimento ou fala ao adormecer ou despertar.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_nhs_uk_conditions_sleep_paralysis_973cdd",
+          "excerpt": "Sleep paralysis is when you cannot move or speak as you are waking up or falling asleep."
+        },
+        {
+          "sourceId": "src_my_clevelandclinic_org_health_diseases_21974_007a61",
+          "excerpt": "During a sleep paralysis episode, you’re aware of your surroundings but can’t move or speak."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "A atonia muscular do sono REM pode persistir quando a consciência retorna.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_my_clevelandclinic_org_health_diseases_21974_007a61",
+          "excerpt": "Sleep paralysis happens when you regain awareness going into or coming out of rapid eye movement (REM) sleep."
+        },
+        {
+          "sourceId": "src_nhs_uk_conditions_sleep_paralysis_973cdd",
+          "excerpt": "Sleep paralysis happens when you cannot move your muscles as you are waking up or falling asleep."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c3",
+      "text": "Paralisia do sono pode incluir sensação de presença ou pressão e costuma ser breve.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_nhs_uk_conditions_sleep_paralysis_973cdd",
+          "excerpt": "During sleep paralysis you may feel:awake but cannot move, speak or open your eyeslike someone is in your roomlike something is pushing you downfrightenedThese feelings can last up to several minutes."
+        },
+        {
+          "sourceId": "src_my_clevelandclinic_org_health_diseases_21974_007a61",
+          "excerpt": "Hallucinations (like there’s a dangerous person in your room)."
+        },
+        {
+          "sourceId": "src_my_clevelandclinic_org_health_diseases_21974_007a61",
+          "excerpt": "It usually only lasts a couple of minutes."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_my_clevelandclinic_org_health_diseases_21974_007a61",
+    "src_nhs_uk_conditions_sleep_paralysis_973cdd"
+  ],
+  "quizIds": ["q_sleep_paralysis_1__pt-BR", "q_sleep_paralysis_2__pt-BR"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_sleep_and_dreams"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T18:04:21.923Z"
+}

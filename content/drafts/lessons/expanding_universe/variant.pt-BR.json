@@ -1,0 +1,127 @@
+{
+  "id": "lesson_expanding_universe__pt-BR",
+  "conceptId": "concept_expanding_universe",
+  "locale": "pt-BR",
+  "slug": "universo-esta-crescendo",
+  "title": "O Universo está ficando maior?",
+  "hook": "A distância entre galáxias distantes aumenta.",
+  "summary": "Sim: observações mostram que o Universo está se expandindo, e essa expansão está acelerando.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "Imagine marcar pontos numa folha elástica e esticá-la. Os pontos se afastam sem precisar caminhar sobre a folha. De modo parecido, a expansão do Universo aumenta a distância entre galáxias muito separadas. A luz dessas galáxias chega alongada para comprimentos de onda mais vermelhos, um sinal chamado desvio cosmológico para o vermelho."
+    },
+    {
+      "type": "paragraph",
+      "text": "Essa comparação ajuda, mas o Universo não precisa se esticar para dentro de um espaço externo como a folha. Medidas modernas mostram algo ainda mais curioso: a taxa de expansão está aumentando. A causa física dessa aceleração é tema de pesquisa. “Ficando maior” descreve distâncias cósmicas em crescimento; não quer dizer que cada pessoa, planeta ou galáxia esteja aumentando de tamanho."
+    },
+    {
+      "type": "takeaway",
+      "text": "As distâncias cósmicas crescem, e a expansão observada está acelerando."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Pistas na luz"
+    },
+    {
+      "type": "paragraph",
+      "text": "A NASA descreve o desvio para o vermelho como alongamento da luz de galáxias que se afastam. A ESA registra que a expansão não é constante: observações indicam aceleração."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Ilustração temporária.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "O desvio cosmológico para o vermelho é o alongamento da luz de galáxias que se afastam com a expansão.",
+      "highStakes": false,
+      "support": [
+        {
+          "sourceId": "src_science_nasa_gov_mission_hubble_science_0cf9a4",
+          "excerpt": "As space expands, galaxies move farther away from each other, and their light elongates while becoming a redder color."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "Observações indicam que a expansão do Universo está acelerando.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_esa_int_media_the_universe_across_f5bc26",
+          "excerpt": "Recent cosmological observations showed that the Universe does not expand at a constant rate; rather, the Universe's expansion is accelerating."
+        },
+        {
+          "sourceId": "src_science_nasa_gov_mission_hubble_science_0cf9a4",
+          "excerpt": "However, our universe’s expansion rate began accelerating roughly five billion years ago due to a force called dark energy."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c3",
+      "text": "A expansão cósmica não exige que o Universo cresça para dentro de um espaço externo.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_ls_berkeley_edu_node_627_0ebda9",
+          "excerpt": "Well, nothing is expanding into anything else: it’s just that we apparently have more distance between every two points in the Universe, between every two galaxies."
+        },
+        {
+          "sourceId": "src_pages_astro_umd_edu_mcmiller_teaching_31f664",
+          "excerpt": "The problem is that there is no empty space that the universe is expanding into. Space, time, matter, and energy are all part of the universe. So while the universe is getting bigger, it is not expanding into something else."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c4",
+      "text": "A expansão cósmica não aumenta o tamanho de objetos ligados por forças, como pessoas, planetas e galáxias individuais.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_oyc_yale_edu_astronomy_astr_160_ba25e3",
+          "excerpt": "You're not expanding. The galaxy's not expanding. We talked about this a little. That's because there are forces holding it together. The Earth isn't expanding because its gravitational force holds it together."
+        },
+        {
+          "sourceId": "src_evolution_calpoly_edu_dark_matter_day_6d4cf9",
+          "excerpt": "our planet, stars, and local galaxies are not expanding or being pulled apart by dark energy."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_esa_int_media_the_universe_across_f5bc26",
+    "src_science_nasa_gov_mission_hubble_science_0cf9a4",
+    "src_ls_berkeley_edu_node_627_0ebda9",
+    "src_pages_astro_umd_edu_mcmiller_teaching_31f664",
+    "src_oyc_yale_edu_astronomy_astr_160_ba25e3",
+    "src_evolution_calpoly_edu_dark_matter_day_6d4cf9"
+  ],
+  "quizIds": ["q_expanding_universe_1__pt-BR", "q_expanding_universe_2__pt-BR"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_stars_and_universe"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T19:28:49.807Z"
+}

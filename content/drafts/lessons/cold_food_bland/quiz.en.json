@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_cold_food_bland_1__en",
+    "questionGroupId": "qg_cold_food_bland_1",
+    "conceptId": "concept_cold_food_bland",
+    "locale": "en",
+    "prompt": "Which sense loses input when your nose is blocked?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Smell"
+      },
+      {
+        "id": "b",
+        "text": "Sight"
+      },
+      {
+        "id": "c",
+        "text": "Balance"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Aromas reach smell receptors less well.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_cold_food_bland_2__en",
+    "questionGroupId": "qg_cold_food_bland_2",
+    "conceptId": "concept_cold_food_bland",
+    "locale": "en",
+    "prompt": "Does the tongue stop sensing all tastes?",
+    "options": [
+      {
+        "id": "a",
+        "text": "No"
+      },
+      {
+        "id": "b",
+        "text": "Yes"
+      },
+      {
+        "id": "c",
+        "text": "Only at night"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Basic tastes can still be detected.",
+    "claimIds": ["c2"],
+    "status": "draft"
+  }
+]

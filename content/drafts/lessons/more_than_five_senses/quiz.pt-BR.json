@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_more_than_five_senses_1__pt-BR",
+    "questionGroupId": "qg_more_than_five_senses_1",
+    "conceptId": "concept_more_than_five_senses",
+    "locale": "pt-BR",
+    "prompt": "Qual sentido informa a posição da mão sem olhar?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Propriocepção"
+      },
+      {
+        "id": "b",
+        "text": "Paladar"
+      },
+      {
+        "id": "c",
+        "text": "Olfato"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Ela ajuda a perceber a posição do corpo.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_more_than_five_senses_2__pt-BR",
+    "questionGroupId": "qg_more_than_five_senses_2",
+    "conceptId": "concept_more_than_five_senses",
+    "locale": "pt-BR",
+    "prompt": "O que contribui para o equilíbrio?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ouvido interno e outros sinais"
+      },
+      {
+        "id": "b",
+        "text": "Só a língua"
+      },
+      {
+        "id": "c",
+        "text": "Só a pele"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "O cérebro combina sinais de vários lugares.",
+    "claimIds": ["c2"],
+    "status": "draft"
+  }
+]

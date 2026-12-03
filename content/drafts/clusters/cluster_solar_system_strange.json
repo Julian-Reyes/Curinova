@@ -1,0 +1,40 @@
+{
+  "id": "cluster_solar_system_strange",
+  "topicId": "space",
+  "slug": {
+    "pt-BR": "estranhezas-do-sistema-solar",
+    "en": "solar-system-strangeness"
+  },
+  "title": {
+    "pt-BR": "Estranhezas do Sistema Solar",
+    "en": "Solar system’s strangest"
+  },
+  "hook": {
+    "pt-BR": "Seis perguntas sobre os vizinhos mais surpreendentes da Terra.",
+    "en": "Six questions about Earth’s most surprising neighbors."
+  },
+  "conceptIds": [
+    "concept_venus_hotter_than_mercury",
+    "concept_water_on_mars",
+    "concept_saturn_rings",
+    "concept_life_on_europa",
+    "concept_pluto_dwarf_planet",
+    "concept_sun_size"
+  ],
+  "links": [
+    {
+      "clusterId": "cluster_moon_shapes_earth",
+      "reason": {
+        "pt-BR": "Compare nossa Lua com outros mundos próximos.",
+        "en": "Compare our Moon with other nearby worlds."
+      }
+    },
+    {
+      "clusterId": "cluster_brazil_in_space",
+      "reason": {
+        "pt-BR": "Veja como exploramos o espaço.",
+        "en": "See how we explore space."
+      }
+    }
+  ]
+}

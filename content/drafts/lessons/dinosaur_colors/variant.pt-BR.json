@@ -1,0 +1,76 @@
+{
+  "id": "lesson_dinosaur_colors__pt-BR",
+  "conceptId": "concept_dinosaur_colors",
+  "locale": "pt-BR",
+  "slug": "cores-dos-dinossauros",
+  "title": "Como sabemos qual era a cor dos dinossauros?",
+  "hook": "Alguns fósseis guardam pistas microscópicas de pigmento.",
+  "summary": "Melanossomos preservados em certas penas ou peles permitem inferir algumas cores e padrões, mas não a aparência de todos os dinossauros.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "Ossos fossilizados mostram a forma do esqueleto, não a cor do animal. Raramente, penas ou pele também deixam vestígios. Ao microscópio, pesquisadores encontram melanossomos, estruturas que guardavam melanina. Ao comparar seu formato e distribuição com os de animais vivos, podem reconstruir parte das cores e dos padrões de alguns dinossauros."
+    },
+    {
+      "type": "paragraph",
+      "text": "Um fóssil de Psittacosaurus, por exemplo, ajudou a revelar dorso mais escuro e barriga mais clara. Outros estudos detectaram melanossomos em pele de saurópodes, embora não permitam dizer sua cor exata. Muitos fósseis não preservam tecidos adequados, e nem todas as cores dependem de melanina. Portanto, uma ilustração pode misturar evidência direta com escolhas artísticas."
+    },
+    {
+      "type": "takeaway",
+      "text": "Melanossomos dão pistas de cor em alguns fósseis; há limites importantes."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Pistas, não uma foto"
+    },
+    {
+      "type": "paragraph",
+      "text": "O formato dos melanossomos pode sugerir pigmentos, mas a preservação é rara e nem toda cor deixa a mesma pista."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Ilustração temporária.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Melanossomos preservados em certos fósseis permitem inferir algumas cores e padrões de dinossauros.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_nhm_ac_uk_discover_how_to_6e15dd",
+          "excerpt": "Using powerful electron microscopes, scientists have been able to zoom in on impressions in the rock and observe small structures called melanosomes, which store the pigment melanin."
+        },
+        {
+          "sourceId": "src_mscpalaeo_blogs_bristol_ac_uk_2025_449244",
+          "excerpt": "rch by a Bristol MSc in Palaeobiology student shows that sauropod dinosaurs had colour-bearing melanosomes in their skin."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_mscpalaeo_blogs_bristol_ac_uk_2025_449244",
+    "src_nhm_ac_uk_discover_how_to_6e15dd"
+  ],
+  "quizIds": ["q_dinosaur_colors_1__pt-BR", "q_dinosaur_colors_2__pt-BR"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_dinosaurs_brazil"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T21:05:24.285Z"
+}

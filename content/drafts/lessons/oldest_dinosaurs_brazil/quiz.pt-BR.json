@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_oldest_dinosaurs_brazil_1__pt-BR",
+    "questionGroupId": "qg_oldest_dinosaurs_brazil_1",
+    "conceptId": "concept_oldest_dinosaurs_brazil",
+    "locale": "pt-BR",
+    "prompt": "Em qual estado estão esses fósseis muito antigos?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Rio Grande do Sul"
+      },
+      {
+        "id": "b",
+        "text": "Amapá"
+      },
+      {
+        "id": "c",
+        "text": "Bahia"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "A Formação Santa Maria fica no Rio Grande do Sul.",
+    "claimIds": ["c2"],
+    "status": "draft"
+  },
+  {
+    "id": "q_oldest_dinosaurs_brazil_2__pt-BR",
+    "questionGroupId": "qg_oldest_dinosaurs_brazil_2",
+    "conceptId": "concept_oldest_dinosaurs_brazil",
+    "locale": "pt-BR",
+    "prompt": "O fóssil mais antigo prova onde nasceu o primeiro dinossauro?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Não, o registro é incompleto"
+      },
+      {
+        "id": "b",
+        "text": "Sim, com certeza"
+      },
+      {
+        "id": "c",
+        "text": "Só se for grande"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "A evolução pode ter começado antes dos fósseis conhecidos.",
+    "claimIds": ["c3"],
+    "status": "draft"
+  }
+]

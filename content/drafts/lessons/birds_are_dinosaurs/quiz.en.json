@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_birds_are_dinosaurs_1__en",
+    "questionGroupId": "qg_birds_are_dinosaurs_1",
+    "conceptId": "concept_birds_are_dinosaurs",
+    "locale": "en",
+    "prompt": "Which group gave rise to birds?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Theropods"
+      },
+      {
+        "id": "b",
+        "text": "Pterosaurs"
+      },
+      {
+        "id": "c",
+        "text": "Mammals"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Their ancestors were small theropods.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_birds_are_dinosaurs_2__en",
+    "questionGroupId": "qg_birds_are_dinosaurs_2",
+    "conceptId": "concept_birds_are_dinosaurs",
+    "locale": "en",
+    "prompt": "Was T. rex a direct ancestor of living birds?",
+    "options": [
+      {
+        "id": "a",
+        "text": "No, it was another branch"
+      },
+      {
+        "id": "b",
+        "text": "Yes"
+      },
+      {
+        "id": "c",
+        "text": "It was a mammal"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "They share older ancestors.",
+    "claimIds": ["c2"],
+    "status": "draft"
+  }
+]

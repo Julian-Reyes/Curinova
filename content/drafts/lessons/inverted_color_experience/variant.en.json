@@ -1,0 +1,113 @@
+{
+  "id": "lesson_inverted_color_experience__en",
+  "conceptId": "concept_inverted_color_experience",
+  "locale": "en",
+  "slug": "could-blue-be-someone-elses-yellow",
+  "title": "Could someone’s blue be someone else’s yellow?",
+  "hook": "An open philosophical puzzle meets measurable visual differences.",
+  "summary": "We cannot directly compare two people’s felt color experiences, though differences in color vision can be measured.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "Two people point at the sky and agree it is “blue.” Could the private feeling of that color differ between them? Philosophers call the idea of swapped color experiences the inverted-spectrum problem. It is a thought experiment, not evidence that such a swap actually occurs."
+    },
+    {
+      "type": "paragraph",
+      "text": "Science can test more concrete differences: which colors a person distinguishes and how the eye responds. Some color-vision differences involve cone cells in the retina, and red-green deficiency is more common in men. Those tests show that vision really varies between people. They do not let us place one person’s private experience beside another’s for a direct comparison."
+    },
+    {
+      "type": "takeaway",
+      "text": "Inverted color experience remains an open puzzle, not a demonstrated fact."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "What a test measures"
+    },
+    {
+      "type": "paragraph",
+      "text": "Color-vision tests compare responses to stimuli. They do not directly display how a color “feels inside.” Inverted-spectrum scenarios are debated in philosophy, while cone function and color discrimination can be studied."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Temporary illustration.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "The inverted spectrum is a philosophical possibility experiment, not proof that people have swapped color experiences.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_plato_stanford_edu_entries_qualia_inverted_b0236d",
+          "excerpt": "Inverted qualia scenarios Let’s say that a scenario is a (more-or-less detailed) story, which may be possible or impossible."
+        },
+        {
+          "sourceId": "src_iep_utm_edu_consciousness_628729",
+          "excerpt": "Isn’t it possible that there are two individuals whose color experiences are inverted with respect to the objects of perception? (For more on the importance of color in philosophy, see Hardin 1986.) A somewhat different twist on the inverted spectrum is famously put forth in Block’s (1990) Inverted Earth case."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "Color-vision deficiency can involve absent or altered cones.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_aao_org_eye_health_diseases_what_9ccc11",
+          "excerpt": "Color blindness can happen when one or more of the color cone cells are absent, not working, or detect a different color than normal."
+        },
+        {
+          "sourceId": "src_medlineplus_gov_genetics_condition_color_vision_8aa7c1",
+          "excerpt": "Pathogenic variants in the OPN1LW or OPN1MW gene can cause cells to produce abnormal versions of the opsins for the L or M cones, or they can prevent these cells from producing opsins at all."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c3",
+      "text": "Red-green color-vision deficiency is more common in men.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_nei_nih_gov_eye_health_information_307d0f",
+          "excerpt": "This means red-green color vision deficiency is more common in men because:Males have only 1 X chromosome from their mother."
+        },
+        {
+          "sourceId": "src_aao_org_eye_health_diseases_what_9ccc11",
+          "excerpt": "Who Is at Risk for Color Blindness? Men are at much higher risk for being born with color blindness than women, who seldom have the problem."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_aao_org_eye_health_diseases_what_9ccc11",
+    "src_iep_utm_edu_consciousness_628729",
+    "src_medlineplus_gov_genetics_condition_color_vision_8aa7c1",
+    "src_nei_nih_gov_eye_health_information_307d0f",
+    "src_plato_stanford_edu_entries_qualia_inverted_b0236d"
+  ],
+  "quizIds": ["q_inverted_color_experience_1__en", "q_inverted_color_experience_2__en"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_senses_up_close"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T20:05:45.341Z"
+}

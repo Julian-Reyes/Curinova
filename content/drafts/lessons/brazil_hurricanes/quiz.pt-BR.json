@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_brazil_hurricanes_1__pt-BR",
+    "questionGroupId": "qg_brazil_hurricanes_1",
+    "conceptId": "concept_brazil_hurricanes",
+    "locale": "pt-BR",
+    "prompt": "O que dificulta furacões no Atlântico Sul?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Forte cisalhamento do vento"
+      },
+      {
+        "id": "b",
+        "text": "Ausência de água"
+      },
+      {
+        "id": "c",
+        "text": "Falta de rotação da Terra"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Ventos mudando com a altura atrapalham a organização.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_brazil_hurricanes_2__pt-BR",
+    "questionGroupId": "qg_brazil_hurricanes_2",
+    "conceptId": "concept_brazil_hurricanes",
+    "locale": "pt-BR",
+    "prompt": "Qual foi uma exceção em 2004?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Catarina"
+      },
+      {
+        "id": "b",
+        "text": "El Niño"
+      },
+      {
+        "id": "c",
+        "text": "Pororoca"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Catarina atingiu Santa Catarina.",
+    "claimIds": ["c2"],
+    "status": "draft"
+  }
+]

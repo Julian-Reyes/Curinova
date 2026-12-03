@@ -1,0 +1,85 @@
+{
+  "id": "lesson_water_on_mars__en",
+  "conceptId": "concept_water_on_mars",
+  "locale": "en",
+  "slug": "is-there-water-on-mars",
+  "title": "Is there water on Mars?",
+  "hook": "Yes — but start by looking for ice.",
+  "summary": "Mars has water ice today and evidence of liquid water on its surface long ago.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "Mars looks like a dry red desert, but it is not waterless. Ice sits in the polar caps and beneath parts of the ground. An ESA mission found evidence for layers of water ice several kilometers deep below a formation near the equator. The ice is hidden, so a picture of the surface tells only part of the story."
+    },
+    {
+      "type": "paragraph",
+      "text": "The landscape also records an older Mars. NASA missions have found abundant evidence that the planet was warmer and wetter billions of years ago. “Is there water?” therefore has two time frames: ice today and evidence of flowing liquid in the distant past. That does not mean open rivers run across its surface now."
+    },
+    {
+      "type": "takeaway",
+      "text": "Mars holds water ice today and evidence of a wetter past."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Hidden ice"
+    },
+    {
+      "type": "paragraph",
+      "text": "ESA’s Mars Express studied deposits beneath Medusae Fossae. Its findings suggest buried water ice beneath dust. NASA also reports evidence of a much wetter ancient Mars."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Temporary illustration.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Water ice lies buried on Mars, including near the equator.",
+      "highStakes": false,
+      "support": [
+        {
+          "sourceId": "src_esa_int_science_exploration_space_science_6aef88",
+          "excerpt": "Its findings suggest layers of water ice stretching several kilometres below ground – the most water ever found in this part of the planet."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "Mars was warmer and wetter billions of years ago.",
+      "highStakes": false,
+      "support": [
+        {
+          "sourceId": "src_science_nasa_gov_mars_facts_800804",
+          "excerpt": "NASA missions have found lots of evidence that Mars was much wetter and warmer, with a thicker atmosphere, billions of years ago."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_esa_int_science_exploration_space_science_6aef88",
+    "src_science_nasa_gov_mars_facts_800804"
+  ],
+  "quizIds": ["q_water_on_mars_1__en", "q_water_on_mars_2__en"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_solar_system_strange"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T19:22:36.253Z"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "concept_sunflowers_follow_sun",
+  "topicId": "nature",
+  "clusterId": "cluster_smart_plants",
+  "clusterOrder": 4,
+  "tags": ["sunflowers", "circadian-rhythm", "pollination"],
+  "difficulty": "beginner",
+  "related": [
+    {
+      "conceptId": "concept_amazon_lungs_myth",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Explore outro processo vegetal.",
+        "en": "Explore another plant process."
+      }
+    },
+    {
+      "conceptId": "concept_plants_airborne_warnings",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Explore outro processo vegetal.",
+        "en": "Explore another plant process."
+      }
+    }
+  ],
+  "variants": ["pt-BR", "en"]
+}

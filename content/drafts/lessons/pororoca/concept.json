@@ -1,0 +1,27 @@
+{
+  "id": "concept_pororoca",
+  "topicId": "everyday_science",
+  "clusterId": "cluster_brazil_landscapes",
+  "clusterOrder": 5,
+  "tags": ["brazil", "tides", "amazon"],
+  "difficulty": "beginner",
+  "related": [
+    {
+      "conceptId": "concept_amazon_no_bridge",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Explore outra paisagem brasileira.",
+        "en": "Explore another Brazilian landscape."
+      }
+    },
+    {
+      "conceptId": "concept_brazil_earthquakes",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Explore outra paisagem brasileira.",
+        "en": "Explore another Brazilian landscape."
+      }
+    }
+  ],
+  "variants": ["pt-BR", "en"]
+}

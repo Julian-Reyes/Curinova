@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_black_hole_1__pt-BR",
+    "questionGroupId": "qg_black_hole_1",
+    "conceptId": "concept_black_hole",
+    "locale": "pt-BR",
+    "prompt": "Qual é a fronteira sem retorno?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Horizonte de eventos"
+      },
+      {
+        "id": "b",
+        "text": "Órbita da Terra"
+      },
+      {
+        "id": "c",
+        "text": "Superfície do Sol"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Além do horizonte, a luz não escapa.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_black_hole_2__pt-BR",
+    "questionGroupId": "qg_black_hole_2",
+    "conceptId": "concept_black_hole",
+    "locale": "pt-BR",
+    "prompt": "O que pode acontecer longe dele?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Objetos podem orbitar"
+      },
+      {
+        "id": "b",
+        "text": "A gravidade desaparece"
+      },
+      {
+        "id": "c",
+        "text": "Toda luz para"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "A gravidade ainda permite órbitas fora da região crítica.",
+    "claimIds": ["c2"],
+    "status": "draft"
+  }
+]

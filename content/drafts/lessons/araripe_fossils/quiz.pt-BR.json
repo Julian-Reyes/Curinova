@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_araripe_fossils_1__pt-BR",
+    "questionGroupId": "qg_araripe_fossils_1",
+    "conceptId": "concept_araripe_fossils",
+    "locale": "pt-BR",
+    "prompt": "Qual região cearense reúne esses fósseis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Bacia do Araripe"
+      },
+      {
+        "id": "b",
+        "text": "Ilha de Marajó"
+      },
+      {
+        "id": "c",
+        "text": "Serra Gaúcha"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "O Araripe fica no sul do Ceará.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_araripe_fossils_2__pt-BR",
+    "questionGroupId": "qg_araripe_fossils_2",
+    "conceptId": "concept_araripe_fossils",
+    "locale": "pt-BR",
+    "prompt": "Pterossauro era um dinossauro?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Não, era outro réptil voador"
+      },
+      {
+        "id": "b",
+        "text": "Sim, uma ave atual"
+      },
+      {
+        "id": "c",
+        "text": "Era um peixe"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Pterossauros eram parentes, não dinossauros.",
+    "claimIds": ["c2"],
+    "status": "draft"
+  }
+]

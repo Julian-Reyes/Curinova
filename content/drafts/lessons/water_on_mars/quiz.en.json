@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_water_on_mars_1__en",
+    "questionGroupId": "qg_water_on_mars_1",
+    "conceptId": "concept_water_on_mars",
+    "locale": "en",
+    "prompt": "In what form is water found on Mars today?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ice"
+      },
+      {
+        "id": "b",
+        "text": "Open oceans"
+      },
+      {
+        "id": "c",
+        "text": "Tropical rain"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Ice occurs at the poles and underground.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_water_on_mars_2__en",
+    "questionGroupId": "qg_water_on_mars_2",
+    "conceptId": "concept_water_on_mars",
+    "locale": "en",
+    "prompt": "What does the landscape suggest about the past?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Mars was wetter"
+      },
+      {
+        "id": "b",
+        "text": "It never had water"
+      },
+      {
+        "id": "c",
+        "text": "Mars was a star"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Evidence points to a warmer, wetter past.",
+    "claimIds": ["c2"],
+    "status": "draft"
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_first_price_anchor_1__pt-BR",
+    "questionGroupId": "qg_first_price_anchor_1",
+    "conceptId": "concept_first_price_anchor",
+    "locale": "pt-BR",
+    "prompt": "O que é ancoragem?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Dar peso demais ao primeiro número visto"
+      },
+      {
+        "id": "b",
+        "text": "Esquecer imediatamente todos os preços"
+      },
+      {
+        "id": "c",
+        "text": "Calcular um preço sem referência"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "O valor inicial pode puxar a estimativa posterior.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_first_price_anchor_2__pt-BR",
+    "questionGroupId": "qg_first_price_anchor_2",
+    "conceptId": "concept_first_price_anchor",
+    "locale": "pt-BR",
+    "prompt": "No experimento da roleta, o número apresentado era:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Uma informação sobre países africanos"
+      },
+      {
+        "id": "b",
+        "text": "Aparentemente aleatório, mas ainda influenciou estimativas"
+      },
+      {
+        "id": "c",
+        "text": "A resposta correta para a pergunta"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Mesmo sem relação com geografia, o número afetou as estimativas.",
+    "claimIds": ["c2"],
+    "status": "draft"
+  }
+]

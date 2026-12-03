@@ -1,0 +1,27 @@
+{
+  "id": "concept_expanding_universe",
+  "topicId": "space",
+  "clusterId": "cluster_stars_and_universe",
+  "clusterOrder": 5,
+  "tags": ["universe", "expansion", "galaxies"],
+  "difficulty": "beginner",
+  "related": [
+    {
+      "conceptId": "concept_black_hole",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Continue explorando estrelas e o Universo.",
+        "en": "Keep exploring stars and the universe."
+      }
+    },
+    {
+      "conceptId": "concept_stars_twinkle",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Continue explorando estrelas e o Universo.",
+        "en": "Keep exploring stars and the universe."
+      }
+    }
+  ],
+  "variants": ["pt-BR", "en"]
+}

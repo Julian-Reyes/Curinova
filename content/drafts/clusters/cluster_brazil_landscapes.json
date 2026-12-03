@@ -1,0 +1,40 @@
+{
+  "id": "cluster_brazil_landscapes",
+  "topicId": "everyday_science",
+  "slug": {
+    "pt-BR": "paisagens-estranhas-brasil",
+    "en": "brazils-strange-landscapes"
+  },
+  "title": {
+    "pt-BR": "As paisagens estranhas do Brasil",
+    "en": "Brazil’s strange landscapes"
+  },
+  "hook": {
+    "pt-BR": "Placas, rochas, dunas, vapor e marés ajudam a explicar o mapa.",
+    "en": "Plates, rocks, dunes, vapor, and tides help explain the map."
+  },
+  "conceptIds": [
+    "concept_brazil_earthquakes",
+    "concept_sugarloaf_formation",
+    "concept_lencois_lagoons",
+    "concept_amazon_flying_rivers",
+    "concept_pororoca",
+    "concept_amazon_no_bridge"
+  ],
+  "links": [
+    {
+      "clusterId": "cluster_ocean_life",
+      "reason": {
+        "pt-BR": "Veja outra história da água.",
+        "en": "Explore another water story."
+      }
+    },
+    {
+      "clusterId": "cluster_amazon_survival",
+      "reason": {
+        "pt-BR": "Conheça o ambiente amazônico.",
+        "en": "Discover the Amazon environment."
+      }
+    }
+  ]
+}

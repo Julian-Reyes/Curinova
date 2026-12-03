@@ -1,0 +1,27 @@
+{
+  "id": "concept_sleepy_after_lunch",
+  "topicId": "body",
+  "clusterId": "cluster_food_caffeine",
+  "clusterOrder": 5,
+  "tags": ["sleepiness", "circadian-rhythm", "food"],
+  "difficulty": "beginner",
+  "related": [
+    {
+      "conceptId": "concept_caffeine_adenosine",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Veja outro efeito da alimentação ou do sono.",
+        "en": "Explore another food or sleep effect."
+      }
+    },
+    {
+      "conceptId": "concept_coffee_tolerance",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Veja outro efeito da alimentação ou do sono.",
+        "en": "Explore another food or sleep effect."
+      }
+    }
+  ],
+  "variants": ["pt-BR", "en"]
+}

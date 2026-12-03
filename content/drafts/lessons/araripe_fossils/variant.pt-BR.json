@@ -1,0 +1,95 @@
+{
+  "id": "lesson_araripe_fossils__pt-BR",
+  "conceptId": "concept_araripe_fossils",
+  "locale": "pt-BR",
+  "slug": "ceara-famoso-fosseis",
+  "title": "Por que o Ceará é famoso por fósseis?",
+  "hook": "Rochas do Araripe conservaram detalhes de uma vida muito antiga.",
+  "summary": "A Bacia do Araripe, no Ceará, preserva fósseis diversos e detalhados, de peixes e insetos a pterossauros.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "No sul do Ceará, camadas da Bacia do Araripe guardam um retrato do período Cretáceo. Em certos depósitos, restos de animais e plantas foram enterrados em condições favoráveis à preservação. Pesquisadores encontraram peixes, insetos, plantas e pterossauros, alguns com detalhes raros. A UNESCO destaca a riqueza e a qualidade desses fósseis."
+    },
+    {
+      "type": "paragraph",
+      "text": "O local não é um único cemitério de dinossauros. Diferentes camadas registram ambientes e momentos diferentes, inclusive um antigo lago. Peixes e insetos ajudam a reconstituir ecossistemas, enquanto fósseis de pterossauros mostram répteis voadores que não eram dinossauros. O valor científico também explica por que coleções e exemplares recuperados precisam de proteção e estudo público."
+    },
+    {
+      "type": "takeaway",
+      "text": "O Araripe é especial pela diversidade e preservação de seus fósseis."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Várias janelas para o passado"
+    },
+    {
+      "type": "paragraph",
+      "text": "A região preserva grupos diferentes em camadas diferentes. Juntar esses registros revela mais do ecossistema antigo do que um único animal poderia mostrar."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Ilustração temporária.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "A Bacia do Araripe preserva uma grande diversidade de fósseis, entre eles peixes e insetos.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_unesco_org_en_iggp_araripe_unesco_fc7c07",
+          "excerpt": "The site has yielded dozens of fish and plant species, as well as a remarkable diversity of well-preserved insect remains including crickets, wasps, ants, cockroaches, termites, beetles, butterflies, flies, mosquitoes and others."
+        },
+        {
+          "sourceId": "src_centroculturaldocariri_cultura_ce_gov_br_pedras_da0b9b",
+          "excerpt": "São apresentados mais de 400 fósseis de diversos grupos, como insetos, plantas, aracnídeos, crustáceos, moluscos, peixes, tartarugas, sapos, crocodilos, além de exemplares de pterossauros e dinossauros."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "Pterossauros eram répteis voadores aparentados aos dinossauros, mas não eram dinossauros.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_nhm_ac_uk_discover_the_truth_2208dc",
+          "excerpt": "Pterosaurs and dinosaurs are both members of a group called the archosaurs, which means they’re related to one another. But dinosaurs didn’t evolve into pterosaurs, and pterosaurs didn’t evolve into dinosaurs."
+        },
+        {
+          "sourceId": "src_nhmu_utah_edu_articles_why_arent_779902",
+          "excerpt": "It wasn’t a dinosaur. It was a flying reptile."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_centroculturaldocariri_cultura_ce_gov_br_pedras_da0b9b",
+    "src_nhm_ac_uk_discover_the_truth_2208dc",
+    "src_nhmu_utah_edu_articles_why_arent_779902",
+    "src_unesco_org_en_iggp_araripe_unesco_fc7c07"
+  ],
+  "quizIds": ["q_araripe_fossils_1__pt-BR", "q_araripe_fossils_2__pt-BR"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_dinosaurs_brazil"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-03T11:51:46.032Z"
+}

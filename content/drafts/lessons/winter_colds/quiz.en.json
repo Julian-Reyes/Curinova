@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_winter_colds_1__en",
+    "questionGroupId": "qg_winter_colds_1",
+    "conceptId": "concept_winter_colds",
+    "locale": "en",
+    "prompt": "What causes a common cold?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A virus"
+      },
+      {
+        "id": "b",
+        "text": "Cold air alone"
+      },
+      {
+        "id": "c",
+        "text": "Not wearing a coat"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "A virus is the infectious cause.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_winter_colds_2__en",
+    "questionGroupId": "qg_winter_colds_2",
+    "conceptId": "concept_winter_colds",
+    "locale": "en",
+    "prompt": "Does cold weather affect every virus the same way?",
+    "options": [
+      {
+        "id": "a",
+        "text": "No; effects vary"
+      },
+      {
+        "id": "b",
+        "text": "Yes; all die"
+      },
+      {
+        "id": "c",
+        "text": "Yes; all double"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Environmental effects depend on the virus and setting.",
+    "claimIds": ["c3"],
+    "status": "draft"
+  }
+]

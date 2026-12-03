@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_sea_turtle_natal_beach_1__en",
+    "questionGroupId": "qg_sea_turtle_natal_beach_1",
+    "conceptId": "concept_sea_turtle_natal_beach",
+    "locale": "en",
+    "prompt": "What cue can guide a long journey?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Earth’s magnetic field"
+      },
+      {
+        "id": "b",
+        "text": "Car headlights"
+      },
+      {
+        "id": "c",
+        "text": "The sound of one beach"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Studies support magnetic navigation.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_sea_turtle_natal_beach_2__en",
+    "questionGroupId": "qg_sea_turtle_natal_beach_2",
+    "conceptId": "concept_sea_turtle_natal_beach",
+    "locale": "en",
+    "prompt": "What does Projeto TAMAR monitor?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Nests"
+      },
+      {
+        "id": "b",
+        "text": "Volcanoes"
+      },
+      {
+        "id": "c",
+        "text": "Lunar craters"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "The project follows nests and breeding areas.",
+    "claimIds": ["c2"],
+    "status": "draft"
+  }
+]

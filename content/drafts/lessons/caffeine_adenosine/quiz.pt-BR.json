@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_caffeine_adenosine_1__pt-BR",
+    "questionGroupId": "qg_caffeine_adenosine_1",
+    "conceptId": "concept_caffeine_adenosine",
+    "locale": "pt-BR",
+    "prompt": "Que sinal a cafeína bloqueia?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A ação da adenosina"
+      },
+      {
+        "id": "b",
+        "text": "A visão de cores"
+      },
+      {
+        "id": "c",
+        "text": "O equilíbrio"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "A adenosina participa da pressão para dormir.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_caffeine_adenosine_2__pt-BR",
+    "questionGroupId": "qg_caffeine_adenosine_2",
+    "conceptId": "concept_caffeine_adenosine",
+    "locale": "pt-BR",
+    "prompt": "A cafeína substitui o sono?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Não"
+      },
+      {
+        "id": "b",
+        "text": "Sim, sempre"
+      },
+      {
+        "id": "c",
+        "text": "Só se for café forte"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "O bloqueio do sinal é temporário.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  }
+]

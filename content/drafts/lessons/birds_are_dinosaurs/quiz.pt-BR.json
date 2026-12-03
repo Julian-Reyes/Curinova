@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_birds_are_dinosaurs_1__pt-BR",
+    "questionGroupId": "qg_birds_are_dinosaurs_1",
+    "conceptId": "concept_birds_are_dinosaurs",
+    "locale": "pt-BR",
+    "prompt": "De que grupo vieram as aves?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Terópodes"
+      },
+      {
+        "id": "b",
+        "text": "Pterossauros"
+      },
+      {
+        "id": "c",
+        "text": "Mamíferos"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Os antepassados eram pequenos terópodes.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_birds_are_dinosaurs_2__pt-BR",
+    "questionGroupId": "qg_birds_are_dinosaurs_2",
+    "conceptId": "concept_birds_are_dinosaurs",
+    "locale": "pt-BR",
+    "prompt": "O T. rex foi avô direto das aves atuais?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Não, era outro ramo"
+      },
+      {
+        "id": "b",
+        "text": "Sim"
+      },
+      {
+        "id": "c",
+        "text": "Era um mamífero"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Eles compartilham ancestrais mais antigos.",
+    "claimIds": ["c2"],
+    "status": "draft"
+  }
+]

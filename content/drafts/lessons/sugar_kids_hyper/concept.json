@@ -1,0 +1,27 @@
+{
+  "id": "concept_sugar_kids_hyper",
+  "topicId": "body",
+  "clusterId": "cluster_food_caffeine",
+  "clusterOrder": 4,
+  "tags": ["sugar", "children", "myth"],
+  "difficulty": "beginner",
+  "related": [
+    {
+      "conceptId": "concept_sleepy_after_lunch",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Veja outro efeito da alimentação ou do sono.",
+        "en": "Explore another food or sleep effect."
+      }
+    },
+    {
+      "conceptId": "concept_caffeine_adenosine",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Veja outro efeito da alimentação ou do sono.",
+        "en": "Explore another food or sleep effect."
+      }
+    }
+  ],
+  "variants": ["pt-BR", "en"]
+}

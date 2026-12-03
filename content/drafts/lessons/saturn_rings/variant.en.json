@@ -1,0 +1,94 @@
+{
+  "id": "lesson_saturn_rings__en",
+  "conceptId": "concept_saturn_rings",
+  "locale": "en",
+  "slug": "why-saturn-has-rings",
+  "title": "Why does Saturn have rings?",
+  "hook": "A swarm of particles orbits the planet.",
+  "summary": "Saturn’s rings are countless particles, mostly ice, orbiting the planet; their origin remains debated.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "From far away, Saturn’s rings look like smooth disks. Up close, they are separate particles orbiting the planet. ESA describes them as mostly water ice, from tiny grains to pieces meters across. A ring is therefore neither a solid sheet nor a painted stripe on Saturn."
+    },
+    {
+      "type": "paragraph",
+      "text": "How did the material get there? Scientists still debate the rings’ age and the event that formed them. The evidence does not settle a single origin story. We know much more confidently what the particles are than how this spectacular system began."
+    },
+    {
+      "type": "takeaway",
+      "text": "Saturn’s rings are orbiting particles; their origin remains unresolved."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "An open origin"
+    },
+    {
+      "type": "paragraph",
+      "text": "Ring particles travel around Saturn as small orbiting bodies. ESA notes that both the rings’ age and the event that formed them remain under debate."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Temporary illustration.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Saturn’s rings consist mainly of water-ice particles orbiting the planet.",
+      "highStakes": false,
+      "support": [
+        {
+          "sourceId": "src_esa_int_articles_about_us_directorates_b9502c",
+          "excerpt": "Beyond that are two far fainter rings named G and E.The particles in Saturn's rings are composed primarily of water ice and range from microns to metres in size."
+        },
+        {
+          "sourceId": "src_esa_int_nl_media_hubble_reveals_ba67a6",
+          "excerpt": "but we now know them to be composed of orbiting particles of ice and dust."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "The age and origin of Saturn’s rings are still debated.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_esa_int_nl_media_hubble_reveals_ba67a6",
+          "excerpt": "Though all of the gas giants boast rings, Saturn’s are the largest and most spectacular.The age of Saturn’s ring system continues to be debated."
+        },
+        {
+          "sourceId": "src_science_nasa_gov_asset_hubble_saturn_2dd316",
+          "excerpt": "And they are constantly moving around the planet in an intricate cosmic dance.The age of Saturn's ring system continues to be debated."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_esa_int_articles_about_us_directorates_b9502c",
+    "src_esa_int_nl_media_hubble_reveals_ba67a6",
+    "src_science_nasa_gov_asset_hubble_saturn_2dd316"
+  ],
+  "quizIds": ["q_saturn_rings_1__en", "q_saturn_rings_2__en"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_solar_system_strange"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-03T13:23:06.000Z"
+}

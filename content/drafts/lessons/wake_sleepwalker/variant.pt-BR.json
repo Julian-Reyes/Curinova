@@ -1,0 +1,111 @@
+{
+  "id": "lesson_wake_sleepwalker__pt-BR",
+  "conceptId": "concept_wake_sleepwalker",
+  "locale": "pt-BR",
+  "slug": "e-perigoso-acordar-um-sonambulo",
+  "title": "É perigoso acordar um sonâmbulo?",
+  "hook": "O risco está mais no trajeto da pessoa do que no ato de acordá-la.",
+  "summary": "Acordar um sonâmbulo não é perigoso por si só, mas pode deixá-lo confuso; o melhor é guiá-lo com calma para longe de riscos.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "Imagine encontrar alguém andando pela casa, de olhos abertos, mas sem estar plenamente acordado. O mito diz que acordá-lo seria perigoso. Não é o ato de despertar que causa o problema: a pessoa pode ficar confusa ou assustada se for acordada de repente."
+    },
+    {
+      "type": "paragraph",
+      "text": "O risco mais concreto é ela tropeçar, cair ou sair de casa enquanto anda dormindo. Se possível, fale com calma e conduza-a de volta à cama. Se for necessário acordá-la para evitar um perigo, faça isso gentilmente. Deixar o caminho livre de obstáculos ajuda a reduzir acidentes."
+    },
+    {
+      "type": "takeaway",
+      "text": "Pode acordar um sonâmbulo com cuidado; proteja-o de quedas e outros riscos."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Primeiro, a segurança"
+    },
+    {
+      "type": "paragraph",
+      "text": "O sonambulismo é um despertar parcial do sono profundo: a pessoa se move, mas ainda não está plenamente desperta. Ela pode parecer acordada e responder pouco ao ambiente. Por isso, orientar com voz calma costuma ser melhor. Se acordar for necessário, a confusão pode durar um momento. O ambiente também importa: escadas e objetos no chão aumentam o risco de acidente."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Ilustração temporária.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Acordar um sonâmbulo não é perigoso por si só, mas o despertar brusco pode confundi-lo.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_medlineplus_gov_ency_article_000808_htm_4848a2",
+          "excerpt": "It is not dangerous to awaken a sleepwalker, although it is common for the person to be confused or disoriented for a short time when they wake up."
+        },
+        {
+          "sourceId": "src_sleepfoundation_org_parasomnias_what_happens_if_85eb41",
+          "excerpt": "Waking someone who’s sleepwalking isn’t inherently dangerous, but it may temporarily confuse or disorient a person, and they may not remember the incident."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "O sonambulismo é um despertar parcial do sono profundo, com movimento e consciência incompleta.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_nhs_uk_conditions_sleepwalking_531f06",
+          "excerpt": "Sleepwalking happens when you partly wake from deep sleep in a way that means you can move but your brain is not fully awake."
+        },
+        {
+          "sourceId": "src_sleepfoundation_org_parasomnias_what_happens_if_85eb41",
+          "excerpt": "Sleepwalking is a common parasomnia, or an abnormal behavior during sleep, that happens as a result of incomplete arousal from deep sleep."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c3",
+      "text": "Um sonâmbulo pode se machucar; guiá-lo gentilmente e tirar obstáculos reduz riscos.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_nhs_uk_conditions_sleepwalking_531f06",
+          "excerpt": "If someone's sleepwalking, try to gently guide them back to bed."
+        },
+        {
+          "sourceId": "src_medlineplus_gov_ency_article_000808_htm_4848a2",
+          "excerpt": "Sleepwalkers are commonly injured when they trip and lose their balance."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_medlineplus_gov_ency_article_000808_htm_4848a2",
+    "src_nhs_uk_conditions_sleepwalking_531f06",
+    "src_sleepfoundation_org_parasomnias_what_happens_if_85eb41"
+  ],
+  "quizIds": ["q_wake_sleepwalker_1__pt-BR", "q_wake_sleepwalker_2__pt-BR"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_sleep_and_dreams"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T18:04:21.923Z"
+}

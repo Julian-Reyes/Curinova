@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_brazil_hurricanes_1__en",
+    "questionGroupId": "qg_brazil_hurricanes_1",
+    "conceptId": "concept_brazil_hurricanes",
+    "locale": "en",
+    "prompt": "What hinders hurricanes in the South Atlantic?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Strong wind shear"
+      },
+      {
+        "id": "b",
+        "text": "No water"
+      },
+      {
+        "id": "c",
+        "text": "No Earth rotation"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Winds changing with height disrupt organization.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_brazil_hurricanes_2__en",
+    "questionGroupId": "qg_brazil_hurricanes_2",
+    "conceptId": "concept_brazil_hurricanes",
+    "locale": "en",
+    "prompt": "What was a rare 2004 exception?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Catarina"
+      },
+      {
+        "id": "b",
+        "text": "El Niño"
+      },
+      {
+        "id": "c",
+        "text": "A tidal bore"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Catarina reached Santa Catarina.",
+    "claimIds": ["c2"],
+    "status": "draft"
+  }
+]

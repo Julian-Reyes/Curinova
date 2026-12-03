@@ -1,0 +1,89 @@
+{
+  "id": "lesson_cold_food_bland__pt-BR",
+  "conceptId": "concept_cold_food_bland",
+  "locale": "pt-BR",
+  "slug": "comida-sem-gosto-resfriado",
+  "title": "Por que a comida fica sem graça quando estamos resfriados?",
+  "hook": "O nariz participa muito do sabor.",
+  "summary": "O nariz congestionado impede que aromas cheguem ao olfato, reduzindo grande parte da sensação de sabor.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "Uma maçã ainda pode parecer doce quando você está resfriado, mas seu sabor específico fica apagado. Isso acontece porque “sabor” não vem só da língua. Ao mastigar, moléculas aromáticas sobem da boca para a região do olfato, por uma passagem atrás do nariz."
+    },
+    {
+      "type": "paragraph",
+      "text": "Quando o nariz está congestionado, menos aromas chegam aos receptores olfativos. A língua continua percebendo gostos básicos, como doce, salgado e azedo, mas falta uma parte importante da experiência. Por isso, alimentos diferentes podem parecer parecidos e sem graça. O resfriado não transforma a comida: muda temporariamente uma das vias que o cérebro usa para reconhecer seus aromas."
+    },
+    {
+      "type": "takeaway",
+      "text": "O olfato, e não só a língua, participa do sabor da comida."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Cheiro vindo da boca"
+    },
+    {
+      "type": "paragraph",
+      "text": "A via retronasal leva aromas da boca até células olfativas. Congestão nasal reduz esse caminho. O NHS também registra que infecções como resfriados podem alterar o olfato e o sabor percebido."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Ilustração temporária.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Um resfriado pode bloquear a passagem dos aromas da comida para o olfato, deixando o sabor apagado.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_nidcd_nih_gov_health_taste_disorders_b6857f",
+          "excerpt": "If this channel is blocked, such as when your nose is stuffed up by a cold or flu, odors can’t reach sensory cells in the nose that are stimulated by smells."
+        },
+        {
+          "sourceId": "src_nhs_uk_symptoms_lost_or_changed_9198a1",
+          "excerpt": "Causes of lost or changed sense of smell Changes in sense of smell are most often caused by:illnesses such as a cold, flu or COVID-19sinusitis (sinus infection)an allergy, like hay fevergrowths in your nose (nasal polyps)It can also be caused by some medicines and, rarely, by more serious conditions like Parkinson’s disease or epilepsy.These problems can cause:loss of smell (anosmia)smelling things that are not there (phantosmia), like smoke or burnt toastreduced sense of smell (hyposmia)changes to how things smell (parosmia)It's also common to lose some of your sense of smell as you get older."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "O sabor combina gostos detectados pela língua com aroma, textura e temperatura.",
+      "highStakes": false,
+      "support": [
+        {
+          "sourceId": "src_nidcd_nih_gov_health_taste_disorders_b6857f",
+          "excerpt": "Other specialized nerves create the sensations of heat, cold, and texture."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_nhs_uk_symptoms_lost_or_changed_9198a1",
+    "src_nidcd_nih_gov_health_taste_disorders_b6857f"
+  ],
+  "quizIds": ["q_cold_food_bland_1__pt-BR", "q_cold_food_bland_2__pt-BR"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_senses_up_close"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T20:05:45.341Z"
+}

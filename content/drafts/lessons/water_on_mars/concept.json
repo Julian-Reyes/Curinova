@@ -1,0 +1,27 @@
+{
+  "id": "concept_water_on_mars",
+  "topicId": "space",
+  "clusterId": "cluster_solar_system_strange",
+  "clusterOrder": 2,
+  "tags": ["mars", "water", "ice"],
+  "difficulty": "beginner",
+  "related": [
+    {
+      "conceptId": "concept_saturn_rings",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Continue explorando o Sistema Solar.",
+        "en": "Keep exploring the Solar System."
+      }
+    },
+    {
+      "conceptId": "concept_life_on_europa",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Continue explorando o Sistema Solar.",
+        "en": "Keep exploring the Solar System."
+      }
+    }
+  ],
+  "variants": ["pt-BR", "en"]
+}

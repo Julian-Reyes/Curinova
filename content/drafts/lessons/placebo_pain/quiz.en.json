@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_placebo_pain_1__en",
+    "questionGroupId": "qg_placebo_pain_1",
+    "conceptId": "concept_placebo_pain",
+    "locale": "en",
+    "prompt": "What is a placebo in a clinical trial?",
+    "options": [
+      {
+        "id": "a",
+        "text": "An inactive substance resembling the treatment"
+      },
+      {
+        "id": "b",
+        "text": "A larger dose of the tested drug"
+      },
+      {
+        "id": "c",
+        "text": "A medicine that always cures the illness"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "It does not contain the active treatment under test.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_placebo_pain_2__en",
+    "questionGroupId": "qg_placebo_pain_2",
+    "conceptId": "concept_placebo_pain",
+    "locale": "en",
+    "prompt": "Why compare groups in a placebo study?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To better separate treatment effects from other changes"
+      },
+      {
+        "id": "b",
+        "text": "To guarantee everyone improves"
+      },
+      {
+        "id": "c",
+        "text": "To prove expectations never change symptoms"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "The comparison helps assess what the treatment did.",
+    "claimIds": ["c3"],
+    "status": "draft"
+  }
+]

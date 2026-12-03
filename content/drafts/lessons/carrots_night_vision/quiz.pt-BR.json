@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_carrots_night_vision_1__pt-BR",
+    "questionGroupId": "qg_carrots_night_vision_1",
+    "conceptId": "concept_carrots_night_vision",
+    "locale": "pt-BR",
+    "prompt": "Quando cenouras podem ajudar a visão em pouca luz?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Quando corrigem falta de vitamina A"
+      },
+      {
+        "id": "b",
+        "text": "Sempre, sem limite"
+      },
+      {
+        "id": "c",
+        "text": "Só durante guerras"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "A deficiência pode causar cegueira noturna.",
+    "claimIds": ["c2"],
+    "status": "draft"
+  },
+  {
+    "id": "q_carrots_night_vision_2__pt-BR",
+    "questionGroupId": "qg_carrots_night_vision_2",
+    "conceptId": "concept_carrots_night_vision",
+    "locale": "pt-BR",
+    "prompt": "O motivo da campanha britânica já é consenso?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Não, a ligação com radar é debatida"
+      },
+      {
+        "id": "b",
+        "text": "Sim, há prova única"
+      },
+      {
+        "id": "c",
+        "text": "Não houve campanha"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "A campanha existiu, mas a intenção de ocultar radar é disputada.",
+    "claimIds": ["c3"],
+    "status": "draft"
+  }
+]

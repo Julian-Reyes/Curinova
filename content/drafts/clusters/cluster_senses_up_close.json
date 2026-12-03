@@ -1,0 +1,38 @@
+{
+  "id": "cluster_senses_up_close",
+  "topicId": "body",
+  "slug": {
+    "pt-BR": "sentidos-de-perto",
+    "en": "senses-up-close"
+  },
+  "title": {
+    "pt-BR": "Seus sentidos de perto",
+    "en": "Your senses, up close"
+  },
+  "hook": {
+    "pt-BR": "O que sentimos vai muito além da lista de cinco.",
+    "en": "What we sense reaches beyond the familiar list of five."
+  },
+  "conceptIds": [
+    "concept_more_than_five_senses",
+    "concept_cold_food_bland",
+    "concept_inverted_color_experience",
+    "concept_carrots_night_vision"
+  ],
+  "links": [
+    {
+      "clusterId": "cluster_body_weird_things",
+      "reason": {
+        "pt-BR": "Veja outras surpresas do corpo humano.",
+        "en": "Explore more surprises of the human body."
+      }
+    },
+    {
+      "clusterId": "cluster_body_renews",
+      "reason": {
+        "pt-BR": "Conheça processos que sustentam o corpo.",
+        "en": "Learn about processes that sustain the body."
+      }
+    }
+  ]
+}

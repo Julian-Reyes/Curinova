@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_mozart_babies_myth_1__pt-BR",
+    "questionGroupId": "qg_mozart_babies_myth_1",
+    "conceptId": "concept_mozart_babies_myth",
+    "locale": "pt-BR",
+    "prompt": "Quem participou do estudo que criou o “efeito Mozart”?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Bebês"
+      },
+      {
+        "id": "b",
+        "text": "Universitários"
+      },
+      {
+        "id": "c",
+        "text": "Pessoas com mais de 80 anos"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "O experimento original não testou bebês.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_mozart_babies_myth_2__pt-BR",
+    "questionGroupId": "qg_mozart_babies_myth_2",
+    "conceptId": "concept_mozart_babies_myth",
+    "locale": "pt-BR",
+    "prompt": "O que foi relatado no estudo original?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Um aumento permanente de inteligência"
+      },
+      {
+        "id": "b",
+        "text": "Um ganho breve em tarefas espaciais"
+      },
+      {
+        "id": "c",
+        "text": "Um bebê aprendendo música mais rápido"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "O resultado era curto e restrito a certas tarefas.",
+    "claimIds": ["c2", "c3"],
+    "status": "draft"
+  }
+]

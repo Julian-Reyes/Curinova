@@ -1,0 +1,35 @@
+{
+  "id": "concept_wake_sleepwalker",
+  "topicId": "brain",
+  "clusterId": "cluster_sleep_and_dreams",
+  "clusterOrder": 4,
+  "tags": ["sleepwalking", "safety", "parasomnia"],
+  "difficulty": "beginner",
+  "related": [
+    {
+      "conceptId": "concept_sleep_loss_hunger",
+      "type": "next",
+      "reason": {
+        "pt-BR": "Continue explorando o que acontece durante o sono.",
+        "en": "Keep exploring what happens during sleep."
+      }
+    },
+    {
+      "conceptId": "concept_hypnic_jerks",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Relembre outra experiência durante o sono.",
+        "en": "Revisit another sleep experience."
+      }
+    },
+    {
+      "conceptId": "concept_sleep_memory",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Compare com o efeito do sono nas lembranças.",
+        "en": "Compare with sleep’s effect on memory."
+      }
+    }
+  ],
+  "variants": ["pt-BR", "en"]
+}

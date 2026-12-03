@@ -1,0 +1,89 @@
+{
+  "id": "lesson_venus_hotter_than_mercury__en",
+  "conceptId": "concept_venus_hotter_than_mercury",
+  "locale": "en",
+  "slug": "venus-hotter-than-mercury",
+  "title": "Why is Venus hotter than Mercury?",
+  "hook": "Distance from the Sun tells only part of the story.",
+  "summary": "Venus’s thick atmosphere traps heat, making it hotter than Mercury.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "Mercury is closer to the Sun, yet Venus has the hotter surface. The difference is the thick blanket of gas surrounding Venus. Its dense atmosphere makes it harder for heat to escape, producing an extreme greenhouse effect. Surface temperatures reach about 470°C, hot enough to melt lead. So the planet closest to the Sun does not hold the record for heat."
+    },
+    {
+      "type": "paragraph",
+      "text": "Mercury has almost no atmosphere to hold warmth, while Venus has plenty. Energy reaches Venus, but heat escapes much less easily. Comparing these neighbors shows why distance alone cannot tell you how hot a world will be: the gases around a planet matter, too."
+    },
+    {
+      "type": "takeaway",
+      "text": "Venus’s thick atmosphere makes it the Solar System’s hottest planet."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "A blanket of gas"
+    },
+    {
+      "type": "paragraph",
+      "text": "A greenhouse effect occurs when atmospheric gases slow the escape of heat. On Venus it is extreme. ESA explicitly compares Venus with Mercury, the closer planet."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Temporary illustration.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Venus is the Solar System’s hottest planet, hotter than Mercury despite being farther from the Sun, because its dense atmosphere produces an extreme greenhouse effect.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_science_nasa_gov_venus_venus_facts_46f616",
+          "excerpt": "Its thick atmosphere traps heat in a runaway greenhouse effect, making it the hottest planet in our solar system with surface temperatures hot enough to melt lead — about 872 degrees Fahrenheit (467 Celsius)."
+        },
+        {
+          "sourceId": "src_esa_int_articles_about_us_directorates_e797cb",
+          "excerpt": "Thanks to its dense atmosphere, it is even hotter than planet Mercury, which orbits closer to the Sun."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "Venus’s surface reaches about 470°C.",
+      "highStakes": false,
+      "support": [
+        {
+          "sourceId": "src_esa_int_articles_about_us_directorates_e797cb",
+          "excerpt": "Without the planetary recycling and regulation between the mantle, oceans and atmosphere, Earth may have ended up more like Venus.Extreme greenhouse effectVenus is sometimes referred to as Earth’s evil twin on account of it being almost the same size but plagued with a thick noxious atmosphere and a sweltering 470oC surface."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_esa_int_articles_about_us_directorates_e797cb",
+    "src_science_nasa_gov_venus_venus_facts_46f616"
+  ],
+  "quizIds": ["q_venus_hotter_than_mercury_1__en", "q_venus_hotter_than_mercury_2__en"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_solar_system_strange"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-03T13:36:37.000Z"
+}

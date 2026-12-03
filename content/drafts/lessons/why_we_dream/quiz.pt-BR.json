@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_why_we_dream_1__pt-BR",
+    "questionGroupId": "qg_why_we_dream_1",
+    "conceptId": "concept_why_we_dream",
+    "locale": "pt-BR",
+    "prompt": "A ciência já estabeleceu uma única razão para sonharmos?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sim, todos os sonhos guardam memórias"
+      },
+      {
+        "id": "b",
+        "text": "Não, há várias hipóteses em estudo"
+      },
+      {
+        "id": "c",
+        "text": "Sim, todos prevêem situações futuras"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "As teorias ainda não dão uma resposta definitiva.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_why_we_dream_2__pt-BR",
+    "questionGroupId": "qg_why_we_dream_2",
+    "conceptId": "concept_why_we_dream",
+    "locale": "pt-BR",
+    "prompt": "Qual opção é uma hipótese sobre os sonhos?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ensaiar situações possíveis"
+      },
+      {
+        "id": "b",
+        "text": "Parar toda atividade cerebral"
+      },
+      {
+        "id": "c",
+        "text": "Impedir qualquer emoção"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "O ensaio de situações é uma hipótese, não uma conclusão.",
+    "claimIds": ["c2"],
+    "status": "draft"
+  }
+]

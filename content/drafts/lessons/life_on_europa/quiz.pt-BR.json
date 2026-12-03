@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_life_on_europa_1__pt-BR",
+    "questionGroupId": "qg_life_on_europa_1",
+    "conceptId": "concept_life_on_europa",
+    "locale": "pt-BR",
+    "prompt": "O que pode existir sob o gelo de Europa?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Um oceano salgado"
+      },
+      {
+        "id": "b",
+        "text": "Um deserto de areia"
+      },
+      {
+        "id": "c",
+        "text": "Um núcleo de ferro exposto"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "As evidências apontam para um oceano.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_life_on_europa_2__pt-BR",
+    "questionGroupId": "qg_life_on_europa_2",
+    "conceptId": "concept_life_on_europa",
+    "locale": "pt-BR",
+    "prompt": "Já foi descoberta vida em Europa?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Não"
+      },
+      {
+        "id": "b",
+        "text": "Sim, peixes"
+      },
+      {
+        "id": "c",
+        "text": "Sim, árvores"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Habitabilidade possível não é prova de vida.",
+    "claimIds": ["c2"],
+    "status": "draft"
+  }
+]

@@ -1,0 +1,94 @@
+{
+  "id": "lesson_saturn_rings__pt-BR",
+  "conceptId": "concept_saturn_rings",
+  "locale": "pt-BR",
+  "slug": "por-que-saturno-tem-aneis",
+  "title": "Por que Saturno tem anéis?",
+  "hook": "Um enxame de partículas orbita o planeta.",
+  "summary": "Os anéis de Saturno são incontáveis partículas, sobretudo de gelo, que giram ao redor do planeta; sua origem ainda é debatida.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "De longe, os anéis de Saturno parecem discos lisos. De perto, são muitas partículas separadas que giram ao redor do planeta. A ESA descreve seus componentes como principalmente gelo de água, em tamanhos que vão de grãos minúsculos a pedaços de metros."
+    },
+    {
+      "type": "paragraph",
+      "text": "Como essas partículas chegaram ali? Cientistas ainda debatem a idade dos anéis e o evento que os formou. As evidências não apontam para uma história única de origem. Sabemos do que os anéis são feitos muito melhor do que sabemos exatamente como começaram."
+    },
+    {
+      "type": "takeaway",
+      "text": "Os anéis são partículas em órbita; a história de sua formação segue aberta."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Uma origem em aberto"
+    },
+    {
+      "type": "paragraph",
+      "text": "As partículas dos anéis giram em torno de Saturno como pequenos corpos em órbita. A ESA afirma que a idade do sistema e o evento que o formou continuam em debate."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Ilustração temporária.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Os anéis de Saturno são compostos principalmente de partículas de gelo de água que orbitam o planeta.",
+      "highStakes": false,
+      "support": [
+        {
+          "sourceId": "src_esa_int_articles_about_us_directorates_b9502c",
+          "excerpt": "Beyond that are two far fainter rings named G and E.The particles in Saturn's rings are composed primarily of water ice and range from microns to metres in size."
+        },
+        {
+          "sourceId": "src_esa_int_nl_media_hubble_reveals_ba67a6",
+          "excerpt": "but we now know them to be composed of orbiting particles of ice and dust."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "A idade e a origem dos anéis de Saturno ainda são debatidas.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_esa_int_nl_media_hubble_reveals_ba67a6",
+          "excerpt": "Though all of the gas giants boast rings, Saturn’s are the largest and most spectacular.The age of Saturn’s ring system continues to be debated."
+        },
+        {
+          "sourceId": "src_science_nasa_gov_asset_hubble_saturn_2dd316",
+          "excerpt": "And they are constantly moving around the planet in an intricate cosmic dance.The age of Saturn's ring system continues to be debated."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_esa_int_articles_about_us_directorates_b9502c",
+    "src_esa_int_nl_media_hubble_reveals_ba67a6",
+    "src_science_nasa_gov_asset_hubble_saturn_2dd316"
+  ],
+  "quizIds": ["q_saturn_rings_1__pt-BR", "q_saturn_rings_2__pt-BR"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_solar_system_strange"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-03T13:23:06.000Z"
+}

@@ -1,0 +1,106 @@
+{
+  "id": "lesson_learning_styles_myth__en",
+  "conceptId": "concept_learning_styles_myth",
+  "locale": "en",
+  "slug": "do-we-learn-best-in-our-own-learning-style",
+  "title": "Do we learn best in our own “learning style”?",
+  "hook": "Preferring pictures or audio does not prove that matching them improves learning.",
+  "summary": "People have preferences, but convincing evidence that matching lessons to an assigned style improves learning is lacking.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "You may prefer a diagram to a spoken explanation. That preference is real, but it does not show that you learn best when every lesson is tailored to a supposed personal “style.” The matching hypothesis says students learn more when teaching fits their preferred format. A proper test must compare different learners and teaching formats on the same assessment."
+    },
+    {
+      "type": "paragraph",
+      "text": "Reviews have found too little dependable support for using style labels to choose lessons. High-quality studies are scarce, and the predicted pattern has not appeared consistently. A preference is useful to know, but it is not a reliable label that dictates how someone must be taught."
+    },
+    {
+      "type": "takeaway",
+      "text": "People have preferences, but convincing evidence that matching lessons to an assigned style improves learning is lacking."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "How matching is tested"
+    },
+    {
+      "type": "paragraph",
+      "text": "Liking videos or doing well after watching them is not enough. The hypothesis predicts a crossover: learners classified as visual should do best with one format, while a different group should do best with another. The available evidence does not show this pattern reliably enough to guide teaching by style labels."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Temporary illustration.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "People can have preferences for how information is presented.",
+      "highStakes": false,
+      "support": [
+        {
+          "sourceId": "src_pmc_ncbi_nlm_nih_gov_articles_a0dd64",
+          "excerpt": "It is not controversial that there are substantial individual differences in student learning—teacher education and cognitive science scholars agree on this concept."
+        },
+        {
+          "sourceId": "src_educationendowmentfoundation_org_uk_education_evidence_teaching_c03fa3",
+          "excerpt": "Individual learning preferences do change in different situations and over time, and there is some evidence that cognitive preference and task type may be connected (for example, visualisation is particularly valuable for some areas of mathematics)."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "There is no convincing evidence that matching teaching to an assigned learning style reliably improves learning.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_pmc_ncbi_nlm_nih_gov_articles_a0dd64",
+          "excerpt": "it is far from conclusive that there is actually a benefit to matching the modality of instruction to students’ learning styles."
+        },
+        {
+          "sourceId": "src_educationendowmentfoundation_org_uk_education_evidence_teaching_c03fa3",
+          "excerpt": "The number of high-quality studies of learning styles is extremely low."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c3",
+      "text": "A crossover test of the matching hypothesis compares whether different learner groups benefit from different teaching formats.",
+      "highStakes": false,
+      "support": [
+        {
+          "sourceId": "src_pmc_ncbi_nlm_nih_gov_articles_a0dd64",
+          "excerpt": "A key aspect of the matching hypothesis is that there is a crossover interaction (Kirschner, 2017), also known as a qualitative interaction, in which a particular treatment (in the case of learning styles, a particular modality of instruction) is effective for at least one subgroup but a different treatment is effective for another subgroup (Qiu and Wang, 2019)."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_educationendowmentfoundation_org_uk_education_evidence_teaching_c03fa3",
+    "src_pmc_ncbi_nlm_nih_gov_articles_a0dd64"
+  ],
+  "quizIds": ["q_learning_styles_myth_1__en", "q_learning_styles_myth_2__en"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_brain_myths"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T18:43:59.080Z"
+}

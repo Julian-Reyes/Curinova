@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_brain_training_transfer_1__en",
+    "questionGroupId": "qg_brain_training_transfer_1",
+    "conceptId": "concept_brain_training_transfer",
+    "locale": "en",
+    "prompt": "What does a higher game score directly show?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Improvement on the practiced task"
+      },
+      {
+        "id": "b",
+        "text": "A permanent IQ increase"
+      },
+      {
+        "id": "c",
+        "text": "Guaranteed protection against disease"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Practice can teach the specific task.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_brain_training_transfer_2__en",
+    "questionGroupId": "qg_brain_training_transfer_2",
+    "conceptId": "concept_brain_training_transfer",
+    "locale": "en",
+    "prompt": "What would count as far transfer?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Playing the same level faster"
+      },
+      {
+        "id": "b",
+        "text": "Improving on very different untrained tasks"
+      },
+      {
+        "id": "c",
+        "text": "Liking the game music more"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Transfer requires gains beyond the practiced exercise.",
+    "claimIds": ["c2", "c3"],
+    "status": "draft"
+  }
+]

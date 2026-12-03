@@ -1,0 +1,40 @@
+{
+  "id": "cluster_thinking_traps",
+  "topicId": "brain",
+  "slug": {
+    "pt-BR": "armadilhas-do-pensamento",
+    "en": "thinking-traps"
+  },
+  "title": {
+    "pt-BR": "Armadilhas do pensamento",
+    "en": "Thinking traps"
+  },
+  "hook": {
+    "pt-BR": "Seis atalhos mentais que podem puxar escolhas e julgamentos.",
+    "en": "Six mental shortcuts that can pull our choices and judgments."
+  },
+  "conceptIds": [
+    "concept_first_price_anchor",
+    "concept_loss_aversion_context",
+    "concept_confirmation_bias_evidence",
+    "concept_sunk_cost_trap",
+    "concept_scarcity_messages",
+    "concept_placebo_pain"
+  ],
+  "links": [
+    {
+      "clusterId": "cluster_where_attention_goes",
+      "reason": {
+        "pt-BR": "A atenção também influencia o que percebemos antes de decidir.",
+        "en": "Attention also shapes what we notice before deciding."
+      }
+    },
+    {
+      "clusterId": "cluster_how_memory_works",
+      "reason": {
+        "pt-BR": "Veja como lembranças entram nos nossos julgamentos.",
+        "en": "See how memories enter our judgments."
+      }
+    }
+  ]
+}

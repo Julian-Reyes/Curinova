@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_learning_styles_myth_1__en",
+    "questionGroupId": "qg_learning_styles_myth_1",
+    "conceptId": "concept_learning_styles_myth",
+    "locale": "en",
+    "prompt": "Does preferring diagrams prove you learn best only with diagrams?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Yes, preference proves effectiveness"
+      },
+      {
+        "id": "b",
+        "text": "No, preference and better outcomes differ"
+      },
+      {
+        "id": "c",
+        "text": "Yes, everyone has one fixed style"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "A preference alone does not show a test benefit.",
+    "claimIds": ["c1", "c2"],
+    "status": "draft"
+  },
+  {
+    "id": "q_learning_styles_myth_2__en",
+    "questionGroupId": "qg_learning_styles_myth_2",
+    "conceptId": "concept_learning_styles_myth",
+    "locale": "en",
+    "prompt": "What would make the matching hypothesis more convincing?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Different style groups each doing best with their matching format on comparable tests"
+      },
+      {
+        "id": "b",
+        "text": "Everyone saying they like videos"
+      },
+      {
+        "id": "c",
+        "text": "One lesson using only text"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Different groups would need to show different matching advantages.",
+    "claimIds": ["c2", "c3"],
+    "status": "draft"
+  }
+]

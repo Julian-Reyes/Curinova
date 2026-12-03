@@ -1,0 +1,27 @@
+{
+  "id": "concept_coffee_tolerance",
+  "topicId": "body",
+  "clusterId": "cluster_food_caffeine",
+  "clusterOrder": 2,
+  "tags": ["caffeine", "tolerance", "coffee"],
+  "difficulty": "beginner",
+  "related": [
+    {
+      "conceptId": "concept_eight_glasses_water",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Veja outro efeito da alimentação ou do sono.",
+        "en": "Explore another food or sleep effect."
+      }
+    },
+    {
+      "conceptId": "concept_sugar_kids_hyper",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Veja outro efeito da alimentação ou do sono.",
+        "en": "Explore another food or sleep effect."
+      }
+    }
+  ],
+  "variants": ["pt-BR", "en"]
+}

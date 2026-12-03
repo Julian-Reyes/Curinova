@@ -1,0 +1,110 @@
+{
+  "id": "lesson_adult_human_neurogenesis__en",
+  "conceptId": "concept_adult_human_neurogenesis",
+  "locale": "en",
+  "slug": "can-adults-grow-new-brain-cells",
+  "title": "Can adults grow new brain cells?",
+  "hook": "Evidence points to new neurons in the adult hippocampus, with the rate and role still under study.",
+  "summary": "Recent evidence supports some new neuron formation in the adult hippocampus, while its amount and role remain uncertain.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "It used to sound as if the neurons you had at birth were the complete set for life. Researchers now find evidence of new neuron formation in the adult hippocampus, a small brain region. Studies have identified precursor cells, which can develop into neurons, and immature neurons in human tissue."
+    },
+    {
+      "type": "paragraph",
+      "text": "That does not mean the whole brain renews itself or that every person makes many new neurons. One study found substantial differences between people. Researchers are still working out how many neurons form over adulthood and what those cells do. The current answer needs those limits, rather than an unqualified yes or no."
+    },
+    {
+      "type": "takeaway",
+      "text": "Recent evidence supports some new neuron formation in the adult hippocampus, while its amount and role remain uncertain."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "What changed in the research"
+    },
+    {
+      "type": "paragraph",
+      "text": "Neurogenesis means the formation of new neurons. Human brain tissue is difficult to study: preservation and methods of identifying cells can change what is detected. Newer methods have identified precursor cells and immature neurons in the adult hippocampus. Evidence now favors some formation, while the rate, survival and contribution of these cells to behavior remain open questions."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Temporary illustration.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Recent evidence supports formation of some new neurons in the adult human hippocampus.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_news_ki_se_new_research_confirms_d045f1",
+          "excerpt": "ongoing formation of neurons in the hippocampus of the adult brain,” says Jonas Frisén, professor of stem cell research at the Department of Cell and Molecular Biology, Karolinska Institutet, who led the research."
+        },
+        {
+          "sourceId": "src_doi_org_10_37349_en_2026_2333b4",
+          "excerpt": "the adult human hippocampus is not entirely quiescent but maintains a subdued trickle of neuron production, which modern methods can discern if we look closely enough."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "Researchers identified neural progenitor cells in adult human hippocampus samples.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_news_ki_se_new_research_confirms_d045f1",
+          "excerpt": "By combining this with machine learning, they were able to identify different stages of neuronal development, from stem cells to immature neurons, many of which were in the division phase."
+        },
+        {
+          "sourceId": "src_doi_org_10_37349_en_2026_2333b4",
+          "excerpt": "molecular fingerprints of putative adult human neural progenitors and neuroblasts, which opens new possibilities for understanding how these cells are regulated."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c3",
+      "text": "The rate of adult human neurogenesis and the function of new cells remain uncertain.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_doi_org_10_37349_en_2026_2333b4",
+          "excerpt": "Key open issues include (i) the true rate of AHN across individuals and contexts (healthy aging, neurodegeneration, psychiatric illness, and TBI), (ii) whether adult-born neurons reliably survive and integrate into human hippocampal circuits, and (iii) whether this process measurably contributes to cognition, affect, or recovery."
+        },
+        {
+          "sourceId": "src_news_ki_se_new_research_confirms_d045f1",
+          "excerpt": "large variations between individuals – some adult humans had many neural progenitor cells, others hardly any at all."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_doi_org_10_37349_en_2026_2333b4",
+    "src_news_ki_se_new_research_confirms_d045f1"
+  ],
+  "quizIds": ["q_adult_human_neurogenesis_1__en", "q_adult_human_neurogenesis_2__en"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_brain_myths"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": "2027-06-02T00:00:00.000Z",
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T18:43:59.080Z"
+}

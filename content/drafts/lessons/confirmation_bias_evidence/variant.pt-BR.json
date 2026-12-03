@@ -1,0 +1,108 @@
+{
+  "id": "lesson_confirmation_bias_evidence__pt-BR",
+  "conceptId": "concept_confirmation_bias_evidence",
+  "locale": "pt-BR",
+  "slug": "por-que-notamos-provas-que-confirmam-nossas-ideias",
+  "title": "Por que notamos mais as provas que confirmam nossas ideias?",
+  "hook": "Ao testar uma ideia, é fácil procurar o que combina com ela.",
+  "summary": "O viés de confirmação favorece informações que apoiam crenças anteriores.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "Você acha que uma regra está certa e procura exemplos que a confirmem. Cada acerto parece fortalecer sua hipótese, mas nenhum deles mostra o que aconteceria se ela estivesse errada. Esse impulso de buscar ou valorizar provas favoráveis se chama viés de confirmação. Ele pode afetar tanto a busca quanto a interpretação da informação."
+    },
+    {
+      "type": "paragraph",
+      "text": "Num experimento clássico descrito pela OpenStax, participantes tentaram descobrir uma regra para sequências de números. Depois de formar uma hipótese, muitos testaram exemplos que combinavam com ela e não descobriram a regra real. A saída é formular também um teste que poderia contrariar sua ideia. Se ela resistir, você aprendeu mais do que aprenderia colecionando apenas exemplos favoráveis."
+    },
+    {
+      "type": "takeaway",
+      "text": "Para testar uma ideia, procure também o que poderia mostrar que ela está errada."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Para ir além"
+    },
+    {
+      "type": "paragraph",
+      "text": "A OpenStax explica que viés de confirmação pode envolver procurar, interpretar, favorecer e lembrar informações alinhadas à crença anterior. Na tarefa de Wason, a regra verdadeira abrangia qualquer sequência crescente, mas muitos participantes testaram apenas sequências compatíveis com a hipótese mais estreita que já tinham."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Ilustração provisória.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Viés de confirmação favorece a busca e interpretação de informações que apoiam crenças anteriores.",
+      "highStakes": false,
+      "support": [
+        {
+          "sourceId": "src_openstax_org_books_introduction_philosophy_pages_5d3f27",
+          "excerpt": "Confirmation Bias One of the most common cognitive biases is confirmation bias, which is the tendency to search for, interpret, favor, and recall information that confirms or supports your prior beliefs."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "Em uma tarefa de sequências numéricas, participantes preferiram testes que confirmavam suas hipóteses e perderam a regra verdadeira.",
+      "highStakes": false,
+      "support": [
+        {
+          "sourceId": "src_openstax_org_books_introduction_philosophy_pages_5d3f27",
+          "excerpt": "What he found is that once a subject settled on a particular hypothesis, they were much more likely to select examples that confirmed their hypothesis rather than negated it."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c3",
+      "text": "Buscar testes capazes de refutar uma hipótese ajuda a evitar o viés de confirmação.",
+      "highStakes": false,
+      "support": [
+        {
+          "sourceId": "src_openstax_org_books_introduction_philosophy_pages_5d3f27",
+          "excerpt": "Falsification is an important tool in the scientist’s toolkit when they are testing hypotheses and is an effective way to avoid confirmation bias."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c4",
+      "text": "Na tarefa de Wason, a regra verdadeira era qualquer sequência crescente de números.",
+      "highStakes": false,
+      "support": [
+        {
+          "sourceId": "src_openstax_org_books_introduction_philosophy_pages_5d3f27",
+          "excerpt": "As a result, they were unable to identify the real rule (any ascending sequence of numbers) and failed to “falsify” their initial assumptions."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": ["src_openstax_org_books_introduction_philosophy_pages_5d3f27"],
+  "quizIds": ["q_confirmation_bias_evidence_1__pt-BR", "q_confirmation_bias_evidence_2__pt-BR"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_thinking_traps"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T17:08:31.161Z"
+}

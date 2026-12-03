@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_first_price_anchor_1__en",
+    "questionGroupId": "qg_first_price_anchor_1",
+    "conceptId": "concept_first_price_anchor",
+    "locale": "en",
+    "prompt": "What is anchoring?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Giving too much weight to the first number seen"
+      },
+      {
+        "id": "b",
+        "text": "Forgetting every price immediately"
+      },
+      {
+        "id": "c",
+        "text": "Calculating a price without a reference"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "An initial value can pull a later estimate.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_first_price_anchor_2__en",
+    "questionGroupId": "qg_first_price_anchor_2",
+    "conceptId": "concept_first_price_anchor",
+    "locale": "en",
+    "prompt": "In the wheel experiment, the number shown was:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Information about African countries"
+      },
+      {
+        "id": "b",
+        "text": "Seemingly random, yet still influential"
+      },
+      {
+        "id": "c",
+        "text": "The correct answer to the question"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "The unrelated number still affected estimates.",
+    "claimIds": ["c2"],
+    "status": "draft"
+  }
+]

@@ -1,0 +1,94 @@
+{
+  "id": "lesson_el_nino_brazil__en",
+  "conceptId": "concept_el_nino_brazil",
+  "locale": "en",
+  "slug": "what-el-nino-means-brazil",
+  "title": "What is El Niño, and why does it matter in Brazil?",
+  "hook": "A warmer equatorial Pacific shifts circulation and rainfall odds.",
+  "summary": "El Niño is persistent equatorial Pacific warming that shifts circulation; in Brazil it tends to raise drought risk in parts of the North and Northeast and heavy-rain risk in the South.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "El Niño begins in the equatorial Pacific when the sea surface stays warmer than usual for months. That change shifts winds and large-scale atmospheric circulation. Its effects reach Brazil: in many events, the risk of less rain rises in parts of the North and Northeast, while the South has a greater chance of above-average rain."
+    },
+    {
+      "type": "paragraph",
+      "text": "This is a climate tendency, not a timetable promising drought or floods in every city. The season, the event’s strength, and Atlantic conditions also affect the outcome. Meteorologists monitor both ocean and atmosphere to estimate risks and update forecasts. Knowing El Niño is active helps interpret alerts, but a local forecast still matters."
+    },
+    {
+      "type": "takeaway",
+      "text": "El Niño changes rainfall odds; effects vary by region and season."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "From ocean to climate"
+    },
+    {
+      "type": "paragraph",
+      "text": "Equatorial Pacific warming shifts atmospheric circulation. In Brazil it can change rainfall odds in different directions between north and south."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Temporary illustration.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "El Niño involves persistent equatorial Pacific warming and changes in atmospheric circulation.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_portal_inmet_gov_br_noticias_o_b7300c",
+          "excerpt": "O El Niño é caracterizado pelo aquecimento anormal e persistente da superfície do Oceano Pacífico na região da Linha do Equador, podendo se estender desde a costa da América do Sul até o meio do Pacífico Equatorial."
+        },
+        {
+          "sourceId": "src_oceanservice_noaa_gov_facts_ninonina_html_372c47",
+          "excerpt": "El Niño During El Niño, trade winds weaken."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "El Niño raises drought risk in parts of northern and northeastern Brazil and above-average-rain risk in the South without determining each location’s weather.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_portal_inmet_gov_br_noticias_o_b7300c",
+          "excerpt": "O que é e quais os impactos do El Niño? Entenda agora! No Brasil, o fenômeno aumenta o risco de seca na faixa norte das regiões Norte e Nordeste e de grandes volumes de chuva no Sul do País Publicado em 20/04/2023 11h24 ."
+        },
+        {
+          "sourceId": "src_cpc_ncep_noaa_gov_products_analysis_6b19dc",
+          "excerpt": "Elsewhere, wetter than normal conditions tend to be observed 1) during December-February (DJF) along coastal Ecuador, northwestern Peru, southern Brazil, central Argentina, and equatorial eastern Africa, and 2) during June-August (JJA) in the intermountain regions of the United States and over central Chile."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_cpc_ncep_noaa_gov_products_analysis_6b19dc",
+    "src_oceanservice_noaa_gov_facts_ninonina_html_372c47",
+    "src_portal_inmet_gov_br_noticias_o_b7300c"
+  ],
+  "quizIds": ["q_el_nino_brazil_1__en", "q_el_nino_brazil_2__en"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_weather_planet"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-03T01:09:22.429Z"
+}

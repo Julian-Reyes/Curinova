@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_amazon_no_bridge_1__pt-BR",
+    "questionGroupId": "qg_amazon_no_bridge_1",
+    "conceptId": "concept_amazon_no_bridge",
+    "locale": "pt-BR",
+    "prompt": "Qual rio tem ponte em Manaus?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Negro"
+      },
+      {
+        "id": "b",
+        "text": "Canal principal do Amazonas"
+      },
+      {
+        "id": "c",
+        "text": "Nilo"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "A ponte de Manaus cruza um afluente.",
+    "claimIds": ["c4"],
+    "status": "draft"
+  },
+  {
+    "id": "q_amazon_no_bridge_2__pt-BR",
+    "questionGroupId": "qg_amazon_no_bridge_2",
+    "conceptId": "concept_amazon_no_bridge",
+    "locale": "pt-BR",
+    "prompt": "Por que a demanda por ponte é menor em muitos trechos?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Há poucas estradas a conectar"
+      },
+      {
+        "id": "b",
+        "text": "O rio é invisível"
+      },
+      {
+        "id": "c",
+        "text": "Não existem barcos"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Rios e barcos já estruturam o transporte regional.",
+    "claimIds": ["c2"],
+    "status": "draft"
+  }
+]

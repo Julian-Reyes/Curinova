@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_terror_bird_1__pt-BR",
+    "questionGroupId": "qg_terror_bird_1",
+    "conceptId": "concept_terror_bird",
+    "locale": "pt-BR",
+    "prompt": "Toda ave do terror tinha três metros?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Não, havia espécies menores"
+      },
+      {
+        "id": "b",
+        "text": "Sim"
+      },
+      {
+        "id": "c",
+        "text": "Eram todas do mesmo tamanho"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "O nome cobre um grupo diverso.",
+    "claimIds": ["c1", "c2"],
+    "status": "draft"
+  },
+  {
+    "id": "q_terror_bird_2__pt-BR",
+    "questionGroupId": "qg_terror_bird_2",
+    "conceptId": "concept_terror_bird",
+    "locale": "pt-BR",
+    "prompt": "As maiores aves do terror voavam?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Não"
+      },
+      {
+        "id": "b",
+        "text": "Todas voavam"
+      },
+      {
+        "id": "c",
+        "text": "Só à noite"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Os forusracídeos maiores eram aves terrestres não voadoras.",
+    "claimIds": ["c3"],
+    "status": "draft"
+  }
+]

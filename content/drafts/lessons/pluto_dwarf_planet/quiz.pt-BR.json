@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_pluto_dwarf_planet_1__pt-BR",
+    "questionGroupId": "qg_pluto_dwarf_planet_1",
+    "conceptId": "concept_pluto_dwarf_planet",
+    "locale": "pt-BR",
+    "prompt": "O que mudou em 2006?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A definição de planeta"
+      },
+      {
+        "id": "b",
+        "text": "O tamanho de Plutão"
+      },
+      {
+        "id": "c",
+        "text": "A órbita da Terra"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "A IAU adotou critérios de classificação.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_pluto_dwarf_planet_2__pt-BR",
+    "questionGroupId": "qg_pluto_dwarf_planet_2",
+    "conceptId": "concept_pluto_dwarf_planet",
+    "locale": "pt-BR",
+    "prompt": "Qual critério Plutão não cumpre?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Limpar a vizinhança orbital"
+      },
+      {
+        "id": "b",
+        "text": "Girar em torno do Sol"
+      },
+      {
+        "id": "c",
+        "text": "Ter forma quase redonda"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Plutão compartilha sua região orbital.",
+    "claimIds": ["c2"],
+    "status": "draft"
+  }
+]

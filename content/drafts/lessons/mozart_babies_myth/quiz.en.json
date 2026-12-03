@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_mozart_babies_myth_1__en",
+    "questionGroupId": "qg_mozart_babies_myth_1",
+    "conceptId": "concept_mozart_babies_myth",
+    "locale": "en",
+    "prompt": "Who took part in the study behind the “Mozart effect”?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Babies"
+      },
+      {
+        "id": "b",
+        "text": "College students"
+      },
+      {
+        "id": "c",
+        "text": "People over 80"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "The original experiment did not test babies.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_mozart_babies_myth_2__en",
+    "questionGroupId": "qg_mozart_babies_myth_2",
+    "conceptId": "concept_mozart_babies_myth",
+    "locale": "en",
+    "prompt": "What did the original study report?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A permanent intelligence boost"
+      },
+      {
+        "id": "b",
+        "text": "A brief gain on spatial tasks"
+      },
+      {
+        "id": "c",
+        "text": "Babies learning music faster"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "The result was brief and limited to certain tasks.",
+    "claimIds": ["c2", "c3"],
+    "status": "draft"
+  }
+]

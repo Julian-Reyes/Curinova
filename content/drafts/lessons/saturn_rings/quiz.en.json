@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_saturn_rings_1__en",
+    "questionGroupId": "qg_saturn_rings_1",
+    "conceptId": "concept_saturn_rings",
+    "locale": "en",
+    "prompt": "Are the rings one solid disk?",
+    "options": [
+      {
+        "id": "a",
+        "text": "No, orbiting particles"
+      },
+      {
+        "id": "b",
+        "text": "Yes, a metal plate"
+      },
+      {
+        "id": "c",
+        "text": "Yes, a motionless cloud"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "They consist of particles, mostly ice.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_saturn_rings_2__en",
+    "questionGroupId": "qg_saturn_rings_2",
+    "conceptId": "concept_saturn_rings",
+    "locale": "en",
+    "prompt": "Is their origin settled?",
+    "options": [
+      {
+        "id": "a",
+        "text": "No, it remains debated"
+      },
+      {
+        "id": "b",
+        "text": "Yes, it was filmed"
+      },
+      {
+        "id": "c",
+        "text": "Yes, they came from Earth"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Their age and origin remain debated.",
+    "claimIds": ["c2"],
+    "status": "draft"
+  }
+]

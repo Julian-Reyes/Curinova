@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_venus_hotter_than_mercury_1__en",
+    "questionGroupId": "qg_venus_hotter_than_mercury_1",
+    "conceptId": "concept_venus_hotter_than_mercury",
+    "locale": "en",
+    "prompt": "Which planet has the hottest surface?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Mercury"
+      },
+      {
+        "id": "b",
+        "text": "Venus"
+      },
+      {
+        "id": "c",
+        "text": "Mars"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Venus’s atmosphere traps heat.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_venus_hotter_than_mercury_2__en",
+    "questionGroupId": "qg_venus_hotter_than_mercury_2",
+    "conceptId": "concept_venus_hotter_than_mercury",
+    "locale": "en",
+    "prompt": "What explains its temperature?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A thick atmosphere"
+      },
+      {
+        "id": "b",
+        "text": "No gravity"
+      },
+      {
+        "id": "c",
+        "text": "A closer Sun"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "An extreme greenhouse effect holds heat.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  }
+]

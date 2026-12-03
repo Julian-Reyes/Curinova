@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_lightning_forms_1__pt-BR",
+    "questionGroupId": "qg_lightning_forms_1",
+    "conceptId": "concept_lightning_forms",
+    "locale": "pt-BR",
+    "prompt": "O que ajuda a separar cargas na tempestade?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Colisões de gelo e água"
+      },
+      {
+        "id": "b",
+        "text": "Som do trovão"
+      },
+      {
+        "id": "c",
+        "text": "Luz da Lua"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Partículas se chocam dentro da nuvem.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_lightning_forms_2__pt-BR",
+    "questionGroupId": "qg_lightning_forms_2",
+    "conceptId": "concept_lightning_forms",
+    "locale": "pt-BR",
+    "prompt": "O que vemos como relâmpago?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Uma descarga elétrica"
+      },
+      {
+        "id": "b",
+        "text": "Uma sombra"
+      },
+      {
+        "id": "c",
+        "text": "Vapor parado"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "A diferença de carga permite a descarga.",
+    "claimIds": ["c2"],
+    "status": "draft"
+  }
+]

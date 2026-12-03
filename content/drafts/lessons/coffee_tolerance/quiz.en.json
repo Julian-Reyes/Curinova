@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_coffee_tolerance_1__en",
+    "questionGroupId": "qg_coffee_tolerance_1",
+    "conceptId": "concept_coffee_tolerance",
+    "locale": "en",
+    "prompt": "What is a weaker effect from the same dose after regular use called?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Tolerance"
+      },
+      {
+        "id": "b",
+        "text": "Photosynthesis"
+      },
+      {
+        "id": "c",
+        "text": "Digestion"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "The body can adapt to repeated exposure.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_coffee_tolerance_2__en",
+    "questionGroupId": "qg_coffee_tolerance_2",
+    "conceptId": "concept_coffee_tolerance",
+    "locale": "en",
+    "prompt": "Does tolerance erase every effect?",
+    "options": [
+      {
+        "id": "a",
+        "text": "No, it can be partial"
+      },
+      {
+        "id": "b",
+        "text": "Always"
+      },
+      {
+        "id": "c",
+        "text": "Only at night"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Responses vary among people and effects.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  }
+]

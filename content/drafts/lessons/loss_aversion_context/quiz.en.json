@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_loss_aversion_context_1__en",
+    "questionGroupId": "qg_loss_aversion_context_1",
+    "conceptId": "concept_loss_aversion_context",
+    "locale": "en",
+    "prompt": "What does loss aversion describe in a choice?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Giving a possible loss more weight than an equal gain"
+      },
+      {
+        "id": "b",
+        "text": "Feeling exactly twice as bad after losing"
+      },
+      {
+        "id": "c",
+        "text": "Never accepting any gamble"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "It concerns decision weights, not a universal emotional ratio.",
+    "claimIds": ["c1", "c3"],
+    "status": "draft"
+  },
+  {
+    "id": "q_loss_aversion_context_2__en",
+    "questionGroupId": "qg_loss_aversion_context_2",
+    "conceptId": "concept_loss_aversion_context",
+    "locale": "en",
+    "prompt": "Is the weight of a loss the same in every setting?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Yes, always exactly double"
+      },
+      {
+        "id": "b",
+        "text": "No; it changed with the options shown"
+      },
+      {
+        "id": "c",
+        "text": "Yes, the choice setting never matters"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Changing the gain and loss ranges changed the observed pattern.",
+    "claimIds": ["c2"],
+    "status": "draft"
+  }
+]

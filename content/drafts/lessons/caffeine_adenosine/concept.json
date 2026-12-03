@@ -1,0 +1,27 @@
+{
+  "id": "concept_caffeine_adenosine",
+  "topicId": "body",
+  "clusterId": "cluster_food_caffeine",
+  "clusterOrder": 1,
+  "tags": ["caffeine", "adenosine", "sleep"],
+  "difficulty": "beginner",
+  "related": [
+    {
+      "conceptId": "concept_coffee_tolerance",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Veja outro efeito da alimentação ou do sono.",
+        "en": "Explore another food or sleep effect."
+      }
+    },
+    {
+      "conceptId": "concept_eight_glasses_water",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Veja outro efeito da alimentação ou do sono.",
+        "en": "Explore another food or sleep effect."
+      }
+    }
+  ],
+  "variants": ["pt-BR", "en"]
+}

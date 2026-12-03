@@ -1,0 +1,27 @@
+{
+  "id": "concept_challenger_deep",
+  "topicId": "nature",
+  "clusterId": "cluster_ocean_life",
+  "clusterOrder": 4,
+  "tags": ["ocean", "depth", "mariana-trench"],
+  "difficulty": "beginner",
+  "related": [
+    {
+      "conceptId": "concept_seafloor_moon_mapping",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Explore outra pergunta sobre o oceano.",
+        "en": "Explore another ocean question."
+      }
+    },
+    {
+      "conceptId": "concept_why_sea_salty",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Explore outra pergunta sobre o oceano.",
+        "en": "Explore another ocean question."
+      }
+    }
+  ],
+  "variants": ["pt-BR", "en"]
+}

@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_lencois_lagoons_1__pt-BR",
+    "questionGroupId": "qg_lencois_lagoons_1",
+    "conceptId": "concept_lencois_lagoons",
+    "locale": "pt-BR",
+    "prompt": "De onde vem a água das lagoas?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Da chuva"
+      },
+      {
+        "id": "b",
+        "text": "De um vulcão"
+      },
+      {
+        "id": "c",
+        "text": "De neve anual"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "A estação chuvosa enche as depressões.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_lencois_lagoons_2__pt-BR",
+    "questionGroupId": "qg_lencois_lagoons_2",
+    "conceptId": "concept_lencois_lagoons",
+    "locale": "pt-BR",
+    "prompt": "Todas as lagoas duram o ano inteiro?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Não"
+      },
+      {
+        "id": "b",
+        "text": "Sim"
+      },
+      {
+        "id": "c",
+        "text": "Só as azuis"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Muitas são temporárias.",
+    "claimIds": ["c2"],
+    "status": "draft"
+  }
+]

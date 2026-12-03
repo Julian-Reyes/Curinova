@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_amazon_no_bridge_1__en",
+    "questionGroupId": "qg_amazon_no_bridge_1",
+    "conceptId": "concept_amazon_no_bridge",
+    "locale": "en",
+    "prompt": "Which river has a bridge at Manaus?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Negro"
+      },
+      {
+        "id": "b",
+        "text": "Amazon main channel"
+      },
+      {
+        "id": "c",
+        "text": "Nile"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "The Manaus bridge crosses a tributary.",
+    "claimIds": ["c4"],
+    "status": "draft"
+  },
+  {
+    "id": "q_amazon_no_bridge_2__en",
+    "questionGroupId": "qg_amazon_no_bridge_2",
+    "conceptId": "concept_amazon_no_bridge",
+    "locale": "en",
+    "prompt": "Why is bridge demand lower in many stretches?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Few roads connect across it"
+      },
+      {
+        "id": "b",
+        "text": "The river is invisible"
+      },
+      {
+        "id": "c",
+        "text": "There are no boats"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Rivers and boats already structure transport.",
+    "claimIds": ["c2"],
+    "status": "draft"
+  }
+]

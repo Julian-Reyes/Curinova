@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_sleepy_after_lunch_1__pt-BR",
+    "questionGroupId": "qg_sleepy_after_lunch_1",
+    "conceptId": "concept_sleepy_after_lunch",
+    "locale": "pt-BR",
+    "prompt": "A queda de alerta depende obrigatoriamente do almoço?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Não"
+      },
+      {
+        "id": "b",
+        "text": "Sim"
+      },
+      {
+        "id": "c",
+        "text": "Só de arroz"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Ela também acompanha o ritmo do corpo.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_sleepy_after_lunch_2__pt-BR",
+    "questionGroupId": "qg_sleepy_after_lunch_2",
+    "conceptId": "concept_sleepy_after_lunch",
+    "locale": "pt-BR",
+    "prompt": "O que pode acrescentar sonolência?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Certas refeições"
+      },
+      {
+        "id": "b",
+        "text": "A gravidade acabar"
+      },
+      {
+        "id": "c",
+        "text": "A luz virar som"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Alimentos e horário podem se combinar.",
+    "claimIds": ["c2"],
+    "status": "draft"
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_made_of_stardust_1__en",
+    "questionGroupId": "qg_made_of_stardust_1",
+    "conceptId": "concept_made_of_stardust",
+    "locale": "en",
+    "prompt": "Which named elements have stellar origins?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Carbon and oxygen"
+      },
+      {
+        "id": "b",
+        "text": "Only hydrogen"
+      },
+      {
+        "id": "c",
+        "text": "No elements"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Stars made carbon and oxygen.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_made_of_stardust_2__en",
+    "questionGroupId": "qg_made_of_stardust_2",
+    "conceptId": "concept_made_of_stardust",
+    "locale": "en",
+    "prompt": "Was hydrogen first made in stars?",
+    "options": [
+      {
+        "id": "a",
+        "text": "No, it existed earlier"
+      },
+      {
+        "id": "b",
+        "text": "Yes, exclusively"
+      },
+      {
+        "id": "c",
+        "text": "Only in the Sun"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Hydrogen existed in the early universe.",
+    "claimIds": ["c2"],
+    "status": "draft"
+  }
+]

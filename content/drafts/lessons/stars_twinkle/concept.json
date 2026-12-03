@@ -1,0 +1,27 @@
+{
+  "id": "concept_stars_twinkle",
+  "topicId": "space",
+  "clusterId": "cluster_stars_and_universe",
+  "clusterOrder": 2,
+  "tags": ["stars", "atmosphere", "light"],
+  "difficulty": "beginner",
+  "related": [
+    {
+      "conceptId": "concept_made_of_stardust",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Continue explorando estrelas e o Universo.",
+        "en": "Keep exploring stars and the universe."
+      }
+    },
+    {
+      "conceptId": "concept_seeing_starlight_past",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Continue explorando estrelas e o Universo.",
+        "en": "Keep exploring stars and the universe."
+      }
+    }
+  ],
+  "variants": ["pt-BR", "en"]
+}

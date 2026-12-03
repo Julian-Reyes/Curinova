@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_made_of_stardust_1__pt-BR",
+    "questionGroupId": "qg_made_of_stardust_1",
+    "conceptId": "concept_made_of_stardust",
+    "locale": "pt-BR",
+    "prompt": "Quais elementos citados têm origem em estrelas antigas?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Carbono e oxigênio"
+      },
+      {
+        "id": "b",
+        "text": "Só hidrogênio"
+      },
+      {
+        "id": "c",
+        "text": "Nenhum elemento"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Estrelas produziram carbono e oxigênio.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_made_of_stardust_2__pt-BR",
+    "questionGroupId": "qg_made_of_stardust_2",
+    "conceptId": "concept_made_of_stardust",
+    "locale": "pt-BR",
+    "prompt": "O hidrogênio nasceu nas estrelas?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Não, já existia antes"
+      },
+      {
+        "id": "b",
+        "text": "Sim, exclusivamente"
+      },
+      {
+        "id": "c",
+        "text": "Só no Sol"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "O hidrogênio existia no Universo jovem.",
+    "claimIds": ["c2"],
+    "status": "draft"
+  }
+]

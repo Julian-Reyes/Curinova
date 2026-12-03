@@ -1,0 +1,107 @@
+{
+  "id": "lesson_seafloor_moon_mapping__pt-BR",
+  "conceptId": "concept_seafloor_moon_mapping",
+  "locale": "pt-BR",
+  "slug": "fundo-mar-mapeado-lua",
+  "title": "Conhecemos menos o fundo do mar do que a superfície da Lua?",
+  "hook": "A resposta depende do detalhe que chamamos de “mapa”.",
+  "summary": "Há um mapa global do fundo do mar, e o Seabed 2030 informou 28,7% mapeado em abril de 2026; o relevo lunar tem mapas mais completos.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "Há mapas do fundo do oceano inteiro, feitos ao combinar medidas de navios e estimativas indiretas de satélites. Mas um mapa geral pode esconder montanhas e vales pequenos. Em abril de 2026, o Seabed 2030 informou que 28,7% do assoalho oceânico estava mapeado. Os dados reunidos incluem levantamentos multifeixe de navios e batimetria derivada de satélites; a porcentagem não mede só o uso de sonar."
+    },
+    {
+      "type": "paragraph",
+      "text": "Sondas em órbita observam diretamente a superfície da Lua, cujo relevo tem mapas mais completos. Na Terra, a água impede que lasers enxerguem o fundo profundo; sonar de navios precisa percorrer grandes áreas para revelar detalhes. Por isso a comparação depende de resolução e cobertura. O dado do Seabed 2030 não diz qual parcela teve levantamento direto por sonar nem significa que o resto seja totalmente desconhecido."
+    },
+    {
+      "type": "takeaway",
+      "text": "O fundo do mar tem mapa global; falta cobertura detalhada de grande parte dele."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "O que significa “mapeado”?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Um mapa global pode conter profundidades estimadas. Levantamentos diretos, em geral com sonar, revelam detalhes menores. O Seabed 2030 também incorpora batimetria derivada de satélites; sua porcentagem não é uma contagem de levantamentos diretos."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Ilustração temporária.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Mapas do relevo lunar são mais completos ou detalhados do que os mapas de grande parte do fundo oceânico.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_gebco_net_news_atlantis_found_55b9ec",
+          "excerpt": "Since its launch, there has been intense interest in the ridges, seamounts and trenches shown and even suggestions that the legendary lost city of Atlantis has been found! It is true that we have better topographic maps of Mars, Venus and Earth's Moon than we do of Earth's ocean floor."
+        },
+        {
+          "sourceId": "src_science_nasa_gov_solar_system_moon_bb76b2",
+          "excerpt": "The reason we have better topographic maps of the Moon than of Earth is because our planet is mostly covered by oceans, and laser light cannot penetrate them all the way to their rocky surface."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "Em abril de 2026, o Seabed 2030 informou que 28,7% do assoalho oceânico estava mapeado.",
+      "highStakes": false,
+      "support": [
+        {
+          "sourceId": "src_seabed2030_org_2026_04_20_global_66f960",
+          "excerpt": "ril 2026 – The Nippon Foundation-GEBCO Seabed 2030 Project today announces that 28.7% of the world’s ocean floor has now been mapped, with almost five million square kilometres of data added over the past year."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c3",
+      "text": "A atualização do Seabed 2030 inclui batimetria derivada de satélites e dados de levantamentos multifeixe.",
+      "highStakes": false,
+      "support": [
+        {
+          "sourceId": "src_seabed2030_org_2026_04_20_global_66f960",
+          "excerpt": "Notable satellite-derived bathymetry from the Greenwater Foundation, in partnership with TCarta and Caladan Oceanic"
+        },
+        {
+          "sourceId": "src_seabed2030_org_2026_04_20_global_66f960",
+          "excerpt": "Multibeam survey data contributed by the Directorate of Hydrography and Navigation of the Brazilian Navy"
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_gebco_net_news_atlantis_found_55b9ec",
+    "src_science_nasa_gov_solar_system_moon_bb76b2",
+    "src_seabed2030_org_2026_04_20_global_66f960"
+  ],
+  "quizIds": ["q_seafloor_moon_mapping_1__pt-BR", "q_seafloor_moon_mapping_2__pt-BR"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_ocean_life"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": "2027-04-01T00:00:00.000Z",
+  "publishedAt": null,
+  "updatedAt": "2026-12-03T12:22:39.279Z"
+}

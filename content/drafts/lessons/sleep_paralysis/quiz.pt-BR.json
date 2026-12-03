@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_sleep_paralysis_1__pt-BR",
+    "questionGroupId": "qg_sleep_paralysis_1",
+    "conceptId": "concept_sleep_paralysis",
+    "locale": "pt-BR",
+    "prompt": "O que acontece na paralisia do sono?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A pessoa perde a consciência por dias"
+      },
+      {
+        "id": "b",
+        "text": "A consciência volta enquanto os músculos ainda estão imóveis"
+      },
+      {
+        "id": "c",
+        "text": "Os músculos ficam imóveis para sempre"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "A imobilidade do sono REM pode persistir no despertar.",
+    "claimIds": ["c1", "c2"],
+    "status": "draft"
+  },
+  {
+    "id": "q_sleep_paralysis_2__pt-BR",
+    "questionGroupId": "qg_sleep_paralysis_2",
+    "conceptId": "concept_sleep_paralysis",
+    "locale": "pt-BR",
+    "prompt": "Uma sensação de presença durante o episódio significa que há alguém no quarto?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sim, sempre"
+      },
+      {
+        "id": "b",
+        "text": "Não; pode ser uma percepção do episódio"
+      },
+      {
+        "id": "c",
+        "text": "Só se também houver um sonho"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Percepções vívidas podem acompanhar a paralisia do sono.",
+    "claimIds": ["c3"],
+    "status": "draft"
+  }
+]

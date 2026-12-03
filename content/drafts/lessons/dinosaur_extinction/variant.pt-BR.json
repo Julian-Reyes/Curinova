@@ -1,0 +1,94 @@
+{
+  "id": "lesson_dinosaur_extinction__pt-BR",
+  "conceptId": "concept_dinosaur_extinction",
+  "locale": "pt-BR",
+  "slug": "extincao-dinossauros",
+  "title": "O que realmente matou os dinossauros?",
+  "hook": "Um impacto desencadeou uma crise global; vulcões também alteravam o clima.",
+  "summary": "Um asteroide atingiu a Terra há 66 milhões de anos e teve papel central na extinção dos dinossauros não aviários; o peso do vulcanismo ainda é debatido.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "Há cerca de 66 milhões de anos, um asteroide atingiu a região do atual México. Poeira e gases lançados na atmosfera bloquearam luz e abalaram cadeias alimentares. A extinção dos dinossauros não aviários ocorreu na mesma fronteira geológica. A coincidência e as pistas do impacto fazem dele a principal explicação para uma perda súbita em escala mundial."
+    },
+    {
+      "type": "paragraph",
+      "text": "Também havia grandes erupções na região hoje chamada Índia. Seus gases já alteravam o clima, mas pesquisadores ainda discutem quanto elas contribuíram para a extinção e como se combinaram com o impacto. A frase “todos os dinossauros morreram” tem uma exceção importante: algumas linhagens de aves sobreviveram. As aves são dinossauros vivos."
+    },
+    {
+      "type": "takeaway",
+      "text": "O impacto foi decisivo; a contribuição das erupções segue em estudo."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Por que há debate?"
+    },
+    {
+      "type": "paragraph",
+      "text": "O impacto coincide com a extinção abrupta; a atividade vulcânica se estendeu por muito tempo. Separar os efeitos exige combinar rochas, datas e fósseis."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Ilustração temporária.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "O impacto de um asteroide há 66 milhões de anos teve papel central na extinção dos dinossauros não aviários; o efeito das erupções é mais difícil de medir.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_nhm_ac_uk_discover_how_an_94dce0",
+          "excerpt": "An event like this – although on a much smaller scale – ocurred 66 million years ago, causing 75% of all animals to die out."
+        },
+        {
+          "sourceId": "src_profiles_si_edu_display_sro_135460_300814",
+          "excerpt": "The abruptness of the dinosaur extinction suggests a key role for the bolide impact, although the coarseness of the fossil record makes testing the effects of Deccan volcanism difficult."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "Algumas linhagens de aves sobreviveram à extinção que eliminou os dinossauros não aviários.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_nhm_ac_uk_discover_how_an_94dce0",
+          "excerpt": "All of the non-bird dinosaurs died out, but dinosaurs survived as birds. Some types of bird did go extinct, but the lineages that led to modern birds survived."
+        },
+        {
+          "sourceId": "src_floridamuseum_ufl_edu_science_scientists_lay_4cf2dc",
+          "excerpt": "Ten million years earlier, an asteroid impact killed off all the non-avian dinosaurs, but birds stuck around and, with their keen eyesight, they soon cornered the daytime aerial hunting market."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_floridamuseum_ufl_edu_science_scientists_lay_4cf2dc",
+    "src_nhm_ac_uk_discover_how_an_94dce0",
+    "src_profiles_si_edu_display_sro_135460_300814"
+  ],
+  "quizIds": ["q_dinosaur_extinction_1__pt-BR", "q_dinosaur_extinction_2__pt-BR"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_dinosaurs_brazil"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-03T11:51:46.003Z"
+}

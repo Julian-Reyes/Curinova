@@ -1,0 +1,94 @@
+{
+  "id": "lesson_sleepy_after_lunch__en",
+  "conceptId": "concept_sleepy_after_lunch",
+  "locale": "en",
+  "slug": "sleepy-after-lunch",
+  "title": "Why do we get sleepy after lunch?",
+  "hook": "The body clock already has a dip in alertness.",
+  "summary": "Early afternoon brings a natural alertness dip even without lunch; some meals can add drowsiness.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "Sleepiness after lunch is not always caused by the food. The body clock often reduces its wakefulness signal in the early afternoon, while sleep pressure built since morning keeps rising. That dip can appear even when someone skips lunch."
+    },
+    {
+      "type": "paragraph",
+      "text": "A meal can add to the timing effect. Some studies observe more drowsiness after certain foods or larger meals. The effect depends on the meal, the person, and the previous night’s sleep; the exact mix remains difficult to pin down. The safest explanation begins with the body’s timing and allows that lunch can contribute. It does not rely on the popular story that digestion steals blood from the brain."
+    },
+    {
+      "type": "takeaway",
+      "text": "The afternoon dip can occur without lunch; food may add to it."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Two influences"
+    },
+    {
+      "type": "paragraph",
+      "text": "Circadian alertness falls in early afternoon. Meals can increase sleepiness in some conditions, but are not required for the dip."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Temporary illustration.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "In early afternoon, circadian alertness falls as sleep pressure rises.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_cdc_gov_niosh_work_hour_training_ad160b",
+          "excerpt": "At this time, circadian rhythms that promote wakefulness dip, and sleep drive builds up enough so that pressure to sleep dominates."
+        },
+        {
+          "sourceId": "src_sleepfoundation_org_nutrition_why_do_i_99b928",
+          "excerpt": "The timing of meals and your body’s natural circadian rhythms can also play a role in post-meal sleepiness, especially during the “afternoon slump.” Underlying health issues, such as sleep apnea, insulin resistance, anemia, or thyroid disorders, may contribute to excessive tiredness after eating and warrant medical evaluation."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "The afternoon dip can occur without lunch, though meals may add drowsiness.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_sleepfoundation_org_nutrition_why_do_i_99b928",
+          "excerpt": "In fact, you may still experience the post-lunch dip even if you skip lunch."
+        },
+        {
+          "sourceId": "src_mdpi_com_2304_8158_8_9_3b4052",
+          "excerpt": "According to Monk (2005), this ‘post-lunch dip’ can occur even without having lunch, or one being unaware of the time of day [57]."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_cdc_gov_niosh_work_hour_training_ad160b",
+    "src_mdpi_com_2304_8158_8_9_3b4052",
+    "src_sleepfoundation_org_nutrition_why_do_i_99b928"
+  ],
+  "quizIds": ["q_sleepy_after_lunch_1__en", "q_sleepy_after_lunch_2__en"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_food_caffeine"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T20:33:22.335Z"
+}

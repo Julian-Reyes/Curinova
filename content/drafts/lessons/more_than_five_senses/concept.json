@@ -1,0 +1,27 @@
+{
+  "id": "concept_more_than_five_senses",
+  "topicId": "body",
+  "clusterId": "cluster_senses_up_close",
+  "clusterOrder": 1,
+  "tags": ["senses", "proprioception", "balance"],
+  "difficulty": "beginner",
+  "related": [
+    {
+      "conceptId": "concept_cold_food_bland",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Explore outra forma de perceber o mundo.",
+        "en": "Explore another way we perceive the world."
+      }
+    },
+    {
+      "conceptId": "concept_inverted_color_experience",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Explore outra forma de perceber o mundo.",
+        "en": "Explore another way we perceive the world."
+      }
+    }
+  ],
+  "variants": ["pt-BR", "en"]
+}

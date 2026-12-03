@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_hypnic_jerks_1__en",
+    "questionGroupId": "qg_hypnic_jerks_1",
+    "conceptId": "concept_hypnic_jerks",
+    "locale": "en",
+    "prompt": "When does a hypnic jerk usually happen?",
+    "options": [
+      {
+        "id": "a",
+        "text": "During the transition to sleep"
+      },
+      {
+        "id": "b",
+        "text": "Only in deep REM sleep"
+      },
+      {
+        "id": "c",
+        "text": "Only after fully waking"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "It is a movement that can occur as you fall asleep.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_hypnic_jerks_2__en",
+    "questionGroupId": "qg_hypnic_jerks_2",
+    "conceptId": "concept_hypnic_jerks",
+    "locale": "en",
+    "prompt": "Which statement about its cause is most accurate?",
+    "options": [
+      {
+        "id": "a",
+        "text": "One cause has been proved"
+      },
+      {
+        "id": "b",
+        "text": "The mechanism is not fully settled"
+      },
+      {
+        "id": "c",
+        "text": "It always signals a serious disease"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "There are associated factors, but no single proved explanation.",
+    "claimIds": ["c2", "c3"],
+    "status": "draft"
+  }
+]

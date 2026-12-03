@@ -1,0 +1,120 @@
+{
+  "id": "lesson_sunk_cost_trap__en",
+  "conceptId": "concept_sunk_cost_trap",
+  "locale": "en",
+  "slug": "why-is-it-hard-to-quit-something-you-paid-for",
+  "title": "Why is it hard to quit something you've paid for?",
+  "hook": "Money and time already spent can tie a decision to the past.",
+  "summary": "In the sunk-cost trap, a past expense improperly weighs on the decision to continue.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "You bought a ticket, but on the day of the event you no longer want to go. The money is gone whether you attend or stay home. Still, going can feel like the only way not to “waste” the purchase. That spent money is a sunk cost: a past expense you cannot recover."
+    },
+    {
+      "type": "paragraph",
+      "text": "The trap appears when that expense keeps you with an option less appealing than what is available now. In one study, participants stayed with an option they had invested in even after learning it offered a lower chance of winning. Looking at what each option offers from this point forward helps separate today’s decision from yesterday’s payment."
+    },
+    {
+      "type": "takeaway",
+      "text": "A cost you cannot recover does not improve the options you have now."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Go deeper"
+    },
+    {
+      "type": "paragraph",
+      "text": "Sunk costs can include time and effort as well as money. In economic choice models, an unrecoverable past cost should not change the present decision because neither option returns it. That does not make walking away easy; it clarifies which information belongs to the choice you face now."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Temporary illustration.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "A sunk cost is time, effort, or money already spent that cannot be recovered.",
+      "highStakes": false,
+      "support": [
+        {
+          "sourceId": "src_openstax_org_books_introduction_philosophy_pages_5d3f27",
+          "excerpt": "Sunk Cost Fallacy Sunk costs refer to the time, energy, money, or other costs that have been paid in the past. These costs are “sunk” because they cannot be recovered."
+        },
+        {
+          "sourceId": "src_openstax_org_books_principles_microeconomics_3e_507104",
+          "excerpt": "Thus, the budget constraint framework assumes that sunk costs, which are costs that were incurred in the past and cannot be recovered, should not affect the current decision."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "The sunk-cost effect can make someone persist with an invested option despite a better alternative.",
+      "highStakes": false,
+      "support": [
+        {
+          "sourceId": "src_pmc_ncbi_nlm_nih_gov_articles_714299",
+          "excerpt": "This means that when individuals exhibit sunk-cost effect behavior, they persist with the option which they have already invested in and resist changing to another option that might be more suitable regarding the future requirements of the situation (Arkes and Ayton, 1999; Hastie and Dawes, 2001)."
+        },
+        {
+          "sourceId": "src_openstax_org_books_introduction_philosophy_pages_5d3f27",
+          "excerpt": "The sunk cost fallacy is thinking that attaches a value to things in which you have already invested resources that is greater than the value those things have today."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c3",
+      "text": "In a study, people persisted with the invested option even when it had a lower chance of a prize.",
+      "highStakes": false,
+      "support": [
+        {
+          "sourceId": "src_pmc_ncbi_nlm_nih_gov_articles_714299",
+          "excerpt": "If the participants persisted with their own option, on which they had invested time, money, and effort, despite being informed that this would generate, on an average, a lower chance of winning, it was rated a “sunk-cost effect.”"
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c4",
+      "text": "Unrecoverable past costs should not determine a present choice among alternatives.",
+      "highStakes": false,
+      "support": [
+        {
+          "sourceId": "src_openstax_org_books_principles_microeconomics_3e_507104",
+          "excerpt": "Thus, the budget constraint framework assumes that sunk costs, which are costs that were incurred in the past and cannot be recovered, should not affect the current decision."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_openstax_org_books_introduction_philosophy_pages_5d3f27",
+    "src_openstax_org_books_principles_microeconomics_3e_507104",
+    "src_pmc_ncbi_nlm_nih_gov_articles_714299"
+  ],
+  "quizIds": ["q_sunk_cost_trap_1__en", "q_sunk_cost_trap_2__en"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_thinking_traps"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T17:08:31.161Z"
+}

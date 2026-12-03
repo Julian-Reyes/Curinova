@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_earth_seasons_1__en",
+    "questionGroupId": "qg_earth_seasons_1",
+    "conceptId": "concept_earth_seasons",
+    "locale": "en",
+    "prompt": "What mainly causes seasons?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Earth’s axial tilt"
+      },
+      {
+        "id": "b",
+        "text": "Daily Sun distance"
+      },
+      {
+        "id": "c",
+        "text": "Moon phases"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Tilt changes incoming sunlight.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_earth_seasons_2__en",
+    "questionGroupId": "qg_earth_seasons_2",
+    "conceptId": "concept_earth_seasons",
+    "locale": "en",
+    "prompt": "When it is summer in the south, what is it in the north?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Winter"
+      },
+      {
+        "id": "b",
+        "text": "The same summer"
+      },
+      {
+        "id": "c",
+        "text": "No season"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "The hemispheres receive sunlight differently.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  }
+]

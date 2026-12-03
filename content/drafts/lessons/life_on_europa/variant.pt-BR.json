@@ -1,0 +1,115 @@
+{
+  "id": "lesson_life_on_europa__pt-BR",
+  "conceptId": "concept_life_on_europa",
+  "locale": "pt-BR",
+  "slug": "pode-existir-vida-em-europa",
+  "title": "Pode existir vida na lua Europa?",
+  "hook": "Um oceano sob o gelo torna a pergunta interessante.",
+  "summary": "Europa pode reunir condições para a vida em seu oceano subterrâneo, mas nenhuma vida foi encontrada lá.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "Europa, uma lua de Júpiter, parece coberta por gelo. Por baixo dessa crosta, as observações apontam para um oceano salgado de água líquida. Água é um ingrediente importante para a vida como a conhecemos. O telescópio Webb detectou dióxido de carbono na superfície; cientistas consideram possível que esse carbono tenha vindo do oceano."
+    },
+    {
+      "type": "paragraph",
+      "text": "Isso torna Europa um lugar promissor para investigar habitabilidade: a possibilidade de um ambiente capaz de sustentar vida. Ainda não é uma descoberta de seres vivos. A missão Europa Clipper foi planejada para estudar se esse mundo gelado tem condições adequadas, não para anunciar que há vida. Separar possibilidade de prova é a parte mais importante da pergunta."
+    },
+    {
+      "type": "takeaway",
+      "text": "Europa pode ser habitável; até agora, vida ali é hipótese, não descoberta."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Habitável não é habitada"
+    },
+    {
+      "type": "paragraph",
+      "text": "A NASA descreve um oceano salgado sob a camada de gelo de Europa. A ESA relata a detecção de dióxido de carbono pelo Webb na superfície e uma possível ligação com o oceano. Esses indícios ajudam a avaliar condições para vida, sem provar que ela existe."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Ilustração temporária.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Há fortes evidências de um oceano salgado sob o gelo de Europa.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_science_nasa_gov_mission_europa_clipper_dfcced",
+          "excerpt": "Scientists are almost certain that hidden beneath the icy surface of Europa is a saltwater ocean containing about twice as much water as Earth’s global ocean."
+        },
+        {
+          "sourceId": "src_esa_int_science_exploration_space_science_0c508f",
+          "excerpt": "Previous research has shown that beneath its water-ice crust lies a salty ocean of liquid water with a rocky seafloor."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "Europa pode ter condições adequadas à vida, mas a presença de vida não foi confirmada.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_science_nasa_gov_mission_europa_clipper_dfcced",
+          "excerpt": "Europa Clipper is not a life detection mission – its main science goal is to determine whether there are places below Europa’s surface that could support life."
+        },
+        {
+          "sourceId": "src_esa_int_science_exploration_space_science_0c508f",
+          "excerpt": "Jupiter’s moon Europa is one of a handful of worlds in our Solar System that could potentially harbour conditions suitable for life."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c3",
+      "text": "O Webb detectou dióxido de carbono na superfície de Europa, e cientistas consideram possível que esse carbono tenha vindo do oceano subterrâneo.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_esa_int_science_exploration_space_science_0c508f",
+          "excerpt": "Webb finds that on Europa’s surface, carbon dioxide is most abundant in a region called Tara Regio – a geologically young area of generally resurfaced terrain known as ‘chaos terrain’."
+        },
+        {
+          "sourceId": "src_esa_int_science_exploration_space_science_0c508f",
+          "excerpt": "We think this implies that the carbon probably has its ultimate origin in the internal ocean."
+        },
+        {
+          "sourceId": "src_science_nasa_gov_missions_webb_nasas_938598",
+          "excerpt": "Astronomers using data from NASA’s James Webb Space Telescope have identified carbon dioxide in a specific region on the icy surface of Europa. Analysis indicates that this carbon likely originated in the subsurface ocean and was not delivered by meteorites or other external sources."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_esa_int_science_exploration_space_science_0c508f",
+    "src_science_nasa_gov_mission_europa_clipper_dfcced",
+    "src_science_nasa_gov_missions_webb_nasas_938598"
+  ],
+  "quizIds": ["q_life_on_europa_1__pt-BR", "q_life_on_europa_2__pt-BR"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_solar_system_strange"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T19:22:36.253Z"
+}

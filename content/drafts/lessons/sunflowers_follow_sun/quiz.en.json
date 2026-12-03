@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_sunflowers_follow_sun_1__en",
+    "questionGroupId": "qg_sunflowers_follow_sun_1",
+    "conceptId": "concept_sunflowers_follow_sun",
+    "locale": "en",
+    "prompt": "Which stage tracks the Sun?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Young plants"
+      },
+      {
+        "id": "b",
+        "text": "Every mature flower"
+      },
+      {
+        "id": "c",
+        "text": "Dry seeds"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Tracking slows as the sunflower matures.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_sunflowers_follow_sun_2__en",
+    "questionGroupId": "qg_sunflowers_follow_sun_2",
+    "conceptId": "concept_sunflowers_follow_sun",
+    "locale": "en",
+    "prompt": "Which way does a mature head face?",
+    "options": [
+      {
+        "id": "a",
+        "text": "East"
+      },
+      {
+        "id": "b",
+        "text": "Always west"
+      },
+      {
+        "id": "c",
+        "text": "Down at noon"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "It faces the morning Sun.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  }
+]

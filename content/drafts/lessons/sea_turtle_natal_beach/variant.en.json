@@ -1,0 +1,90 @@
+{
+  "id": "lesson_sea_turtle_natal_beach__en",
+  "conceptId": "concept_sea_turtle_natal_beach",
+  "locale": "en",
+  "slug": "how-sea-turtles-find-natal-beach",
+  "title": "How do sea turtles find the beach where they hatched?",
+  "hook": "Earth’s magnetic field can help guide the return trip.",
+  "summary": "Sea turtles use magnetic cues; evidence suggests coastal magnetic signatures help females return to their natal region.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "A sea turtle may spend years far from shore and still return to nest near where she hatched. Experiments show hatchlings can use Earth’s magnetic field as positional information. Nesting studies also found patterns consistent with adult females recognizing coastal magnetic signatures. The idea of imprinting on a natal region has support, though the full mechanism is still being investigated."
+    },
+    {
+      "type": "paragraph",
+      "text": "Magnetism probably does not pinpoint the exact patch of sand by itself. Smell, landmarks, and other cues may help at the end, and not every female returns to precisely the same beach. In Brazil, Projeto TAMAR monitors nests and protects breeding areas: impressive navigation still depends on safe beaches."
+    },
+    {
+      "type": "takeaway",
+      "text": "Magnetic cues help locate a region; other cues may refine the final approach."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "A cue at several scales"
+    },
+    {
+      "type": "paragraph",
+      "text": "The magnetic field varies between regions. Magnetic imprinting may explain part of the return without providing a perfect coordinate for each beach."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Temporary illustration.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Sea turtles use magnetic cues for orientation; studies support a role for them in returning to the natal coast.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_sciencedaily_com_releases_2015_01_150115134713_b861f5",
+          "excerpt": "\"Our results provide evidence that turtles imprint on the unique magnetic field of their natal beach as hatchlings and then use this information to return as adults.\" While earlier studies have shown that sea turtles use the Earth's magnetic field as a guide while out at sea, it has remained unclear whether adult turtles also depend on magnetic features to recognize and return to the nesting sites chosen by their mothers before them, the researchers explain."
+        },
+        {
+          "sourceId": "src_nsf_gov_resources_nsf_gov_about_49de54",
+          "excerpt": "Studies with loggerhead turtle hatchlings provided the first direct experimental evidence that animals can derive positional information from the earth's magnetic field."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "Projeto TAMAR monitors nests and protects sea turtle breeding areas.",
+      "highStakes": false,
+      "support": [
+        {
+          "sourceId": "src_visite_museus_gov_br_instituicoes_fundacao_3dc3a3",
+          "excerpt": "Suas principais atividades incluem: Proteger áreas de reprodução e alimentação das tartarugas marinhas; Monitorar ninhos, fêmeas, filhotes e animais encontrados no litoral; Desenvolver pesquisas científicas sobre as espécies; Promover educação ambiental para moradores e visitantes; Incentivar ativid"
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_nsf_gov_resources_nsf_gov_about_49de54",
+    "src_sciencedaily_com_releases_2015_01_150115134713_b861f5",
+    "src_visite_museus_gov_br_instituicoes_fundacao_3dc3a3"
+  ],
+  "quizIds": ["q_sea_turtle_natal_beach_1__en", "q_sea_turtle_natal_beach_2__en"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_ocean_life"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T22:52:50.029Z"
+}

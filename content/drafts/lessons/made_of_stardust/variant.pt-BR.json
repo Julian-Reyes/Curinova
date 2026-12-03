@@ -1,0 +1,89 @@
+{
+  "id": "lesson_made_of_stardust__pt-BR",
+  "conceptId": "concept_made_of_stardust",
+  "locale": "pt-BR",
+  "slug": "somos-feitos-de-poeira-de-estrelas",
+  "title": "Somos feitos de poeira de estrelas?",
+  "hook": "Parte dos átomos do nosso corpo nasceu em estrelas antigas.",
+  "summary": "Elementos como carbono e oxigênio foram produzidos em estrelas, embora o hidrogênio tenha origem mais antiga.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "A frase “somos poeira de estrelas” tem um fundo científico. O carbono do corpo e o oxigênio que respiramos foram produzidos por estrelas que viveram antes do Sistema Solar. Quando estrelas envelhecem e lançam material ao espaço, esses elementos podem entrar em novas nuvens de gás, planetas e seres vivos."
+    },
+    {
+      "type": "paragraph",
+      "text": "Mas a frase não vale para cada átomo. O hidrogênio já existia no Universo jovem, antes das primeiras estrelas. A história dos elementos mistura etapas diferentes: alguns nasceram no início do Universo, outros foram fabricados no interior de estrelas. A versão precisa é ainda impressionante: parte da matéria que nos compõe passou por gerações anteriores de estrelas."
+    },
+    {
+      "type": "takeaway",
+      "text": "Carbono e oxigênio têm história estelar; o hidrogênio é mais antigo."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Nem todo átomo tem a mesma origem"
+    },
+    {
+      "type": "paragraph",
+      "text": "A NASA explica que hidrogênio e hélio já existiam antes das estrelas. A ESA destaca o carbono do corpo e o oxigênio que respiramos como produtos de estrelas anteriores ao Sistema Solar."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Ilustração temporária.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Carbono do corpo e oxigênio que respiramos foram produzidos em estrelas anteriores ao Sistema Solar.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_science_nasa_gov_astrobiology_learning_resources_c99b0e",
+          "excerpt": "If you think about all of the elements on the periodic table, things like oxygen and carbon and iron, almost all of those elements that we see and that make up the stuff around us formed inside of stars long ago.When the universe was young, before there were any galaxies or stars or planets, the only elements that existed were hydrogen and helium and a little bit of lithium."
+        },
+        {
+          "sourceId": "src_kids_esa_int_the_death_of_308d29",
+          "excerpt": "The carbon in your body and the oxygen you breathe contain elements made by stars that lived long before our Solar System existed."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "O hidrogênio já existia antes das primeiras estrelas.",
+      "highStakes": false,
+      "support": [
+        {
+          "sourceId": "src_science_nasa_gov_astrobiology_learning_resources_c99b0e",
+          "excerpt": "If you think about all of the elements on the periodic table, things like oxygen and carbon and iron, almost all of those elements that we see and that make up the stuff around us formed inside of stars long ago.When the universe was young, before there were any galaxies or stars or planets, the only elements that existed were hydrogen and helium and a little bit of lithium."
+        }
+      ],
+      "autoVerdict": "supported",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_kids_esa_int_the_death_of_308d29",
+    "src_science_nasa_gov_astrobiology_learning_resources_c99b0e"
+  ],
+  "quizIds": ["q_made_of_stardust_1__pt-BR", "q_made_of_stardust_2__pt-BR"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_stars_and_universe"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T19:28:49.807Z"
+}
