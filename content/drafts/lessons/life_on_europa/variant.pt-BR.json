@@ -89,7 +89,7 @@
           "excerpt": "Astronomers using data from NASA’s James Webb Space Telescope have identified carbon dioxide in a specific region on the icy surface of Europa. Analysis indicates that this carbon likely originated in the subsurface ocean and was not delivered by meteorites or other external sources."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     }
   ],
