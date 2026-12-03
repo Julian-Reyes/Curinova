@@ -61,6 +61,8 @@ These notes record source limits, wording decisions, and dedupe results for the 
 - The Lençóis rain-and-lagoon claim is supported directly by Maranhão tourism and NASA Earth Observatory snapshots. A federal tourism page was found but could not be saved as a usable snapshot, so it is not cited.
 - “Flying rivers” names atmospheric water-vapor transport; the draft says it can contribute to rainfall elsewhere, not that it supplies all such rain. The pororoca is a tidal bore, with the Araguari example tied to tidal conditions.
 - “No bridge” refers to the Amazon's main channel, not tributaries such as the Negro. Sparse roads, river navigation, width, and changing water levels are separate factors; no claim says construction is impossible. The seasonal floodplain detail is supported by a separate DNIT snapshot.
+- Writer repair after verifier commit `f5b87e7` (2026-12-03): the Lençóis lesson now has a separate seasonal-drying claim based on NASA Earth Observatory's saved snapshot, and its second quiz cites that claim. The Amazon lesson now separates its main-channel no-bridge claim (LiveScience and Deccan Herald) from the Manaus Negro River bridge detail (Deccan Herald); its first quiz cites the latter. The no-bridge lesson has a 2027-06-01 review date because that status could change. These new and changed claims await targeted verification.
+- Repair checks passed: `pnpm content:check-drafts` exited 0 with no partial claims, and `pnpm content:dedupe` exited 0. Dedupe still flags only the existing Marcos Pontes pair (0.66 pt-BR, 0.62 en); no landscape pair was flagged.
 - `content:dedupe` found no new near-duplicate. The pre-existing row 6 Marcos Pontes pair remains (0.66 pt-BR, 0.62 en).
 
 ## Row 14 — Weather and our planet

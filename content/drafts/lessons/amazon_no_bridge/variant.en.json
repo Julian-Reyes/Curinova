@@ -39,7 +39,7 @@
   "claims": [
     {
       "id": "c1",
-      "text": "No bridge crosses the Amazon River’s main channel, though tributaries such as the Negro have bridges.",
+      "text": "No bridge crosses the Amazon River’s main channel.",
       "highStakes": true,
       "support": [
         {
@@ -51,7 +51,7 @@
           "excerpt": "But across the main Amazon itself? None at all.This makes the Amazon unique among the world’s great rivers."
         }
       ],
-      "autoVerdict": "partial",
+      "autoVerdict": "pending",
       "humanVerdict": "pending"
     },
     {
@@ -83,6 +83,19 @@
       ],
       "autoVerdict": "supported",
       "humanVerdict": "pending"
+    },
+    {
+      "id": "c4",
+      "text": "A bridge crosses the Negro River, an Amazon tributary, at Manaus.",
+      "highStakes": false,
+      "support": [
+        {
+          "sourceId": "src_deccanherald_com_dhie_environment_2025_09_02bfb3",
+          "excerpt": "There is one exception: in the Brazilian city of Manaus, a bridge crosses the Rio Negro, one of the Amazon’s big tributaries."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
     }
   ],
   "sourceIds": [
@@ -102,7 +115,7 @@
   "publicationStatus": "draft",
   "reviewedBy": null,
   "reviewedAt": null,
-  "reviewAfter": null,
+  "reviewAfter": "2027-06-01T00:00:00.000Z",
   "publishedAt": null,
-  "updatedAt": "2026-12-02T23:33:30.370Z"
+  "updatedAt": "2026-12-03T12:25:13.000Z"
 }

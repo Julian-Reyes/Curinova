@@ -53,6 +53,19 @@
       ],
       "autoVerdict": "supported",
       "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "A maioria das lagoas dos Lençóis Maranhenses seca quando a chuva diminui e o nível do lençol freático baixa na estação seca.",
+      "highStakes": false,
+      "support": [
+        {
+          "sourceId": "src_science_nasa_gov_earth_earth_observatory_8a5743",
+          "excerpt": "However, as rains subside between August and November, the water table falls, and by December, most of the lagoons dry up."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
     }
   ],
   "sourceIds": [
@@ -72,5 +85,5 @@
   "reviewedAt": null,
   "reviewAfter": null,
   "publishedAt": null,
-  "updatedAt": "2026-12-02T23:33:30.370Z"
+  "updatedAt": "2026-12-03T12:25:13.000Z"
 }
