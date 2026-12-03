@@ -239,6 +239,35 @@ Same style as batch 3: use the batch 3 style line after each prompt. Each lesson
 - **Prompt:** `Why colds spread more in winter: viruses, not cold air, cause colds. A wide cut-away scene. On the left, outside in the snow, a single person walks alone in a scarf, breathing out a little puff of clean white breath, with no germs around them. On the right, inside a warm cosy room with closed windows, several people sit close together around a table drinking hot drinks; one person sneezes into their elbow, and tiny green virus particles drift through the still indoor air between the people. A small dial on the wall shows a dry-air droplet icon. A gentle arrow from the snowy outside to the warm inside shows people moving indoors in winter. Calm winter colours.`
 - **Check:** Viruses spread indoors, not from cold air itself.
 
+### Food, caffeine, sleepiness
+
+#### caffeine_adenosine
+
+- **Prompt:** `How caffeine keeps you awake. A magnified close-up of a nerve cell's surface with several round receiving docks, shown as cup-shaped receptors. Left half, without caffeine: small soft purple 'sleepiness' molecules (adenosine) slot neatly into the docks, and each filled dock glows sleepy purple; a little drowsy moon icon floats above. Right half, with caffeine: brown coffee-bean-shaped caffeine molecules now sit in the docks instead, blocking them, while the purple sleepiness molecules drift around unable to get in, piling up nearby; a little bright sun icon floats above. A small coffee cup at the top right pours the caffeine molecules in. Calm colours, light background.`
+- **Check:** Caffeine blocks the docks; the sleepiness molecules are still there, piling up.
+
+#### coffee_tolerance
+
+- **Prompt:** `Why daily coffee stops working as well. Three matching side-by-side scenes of the same person at the same desk drinking the same size cup of coffee, joined by gentle arrows like days passing (a small sun moves across a little sky strip above them). Scene 1, first day: after the coffee, a big bright energy glow surrounds the person, and they sit up very alert. Scene 2, a week later: the same cup gives a medium glow. Scene 3, many weeks later: the same cup gives only a small glow, though still some. Above each person, a simple level bar showing alertness gets shorter from scene to scene but never empty. Light neutral background.`
+- **Fix sent:** The first picture showed one sun moving across the sky, which read as a single day. Resent with a tear-off wall calendar that loses pages from scene to scene, with blank pages.
+- **Check:** Same cup, shrinking but never empty effect.
+
+#### eight_glasses_water
+
+- **Prompt:** `Where the body's water comes from: not only plain water. In the centre, a friendly person stands with a large see-through outline of a water tank inside their body, about two thirds full of calm blue water. Around them, several sources pour gentle blue streams into the tank: a glass of water, a cup of tea, a bowl of soup, a slice of watermelon, an orange, a plate of salad with cucumber, and a glass of milk. On the right edge, three small scenes with arrows going out of the tank show times you need more: a person jogging in the sun with sweat drops, a hot sun over a beach, and a person resting in bed with a fever. Light neutral background.`
+- **Check:** Food and other drinks supply water too; needs change with heat, exercise and illness.
+
+#### sugar_kids_hyper
+
+- **Prompt:** `The sugar-rush experiment: expectations change what parents see. Two matching scenes side by side of a mother and her young son in a living room. In both scenes, the boy is drinking from an identical cup and playing calmly with building blocks in exactly the same way. Left scene: the mother has a thought bubble showing a sugar cube, and she imagines the boy bouncing wildly, shown as faint swirly motion lines and a ghostly outline of the boy jumping around, only inside her imagination bubble; she looks worried. Right scene: the mother's thought bubble shows a plain glass of water, and she watches calmly, smiling. A small inset under both cups shows that both cups hold the same sugar-free drink. Light neutral background.`
+- **Fix sent:** The first two attempts returned "Image generation failed" (once read as an edit request). Resent as a simpler, calmer scene, with the boy identical in both halves and the sugar only inside the mother's thought; the cups inset was dropped.
+- **Check:** The boy behaves the same; only the mother's expectation differs.
+
+#### sleepy_after_lunch
+
+- **Prompt:** `Why we feel sleepy in the early afternoon. Across the top, a wide gentle curve of daytime alertness drawn as a soft glowing line over a strip of sky moving from sunrise on the left to night on the right: it rises through the morning, dips gently in the early afternoon, rises again in the late afternoon, and falls at night. Under the dip, two people at desks are both yawning: one has just finished a large plate of lunch, the other has skipped lunch and has only a glass of water, showing the dip happens either way. A little clock icon above the dip points to early afternoon without numbers. Light neutral background.`
+- **Check:** The dip happens with or without lunch.
+
 ## Batch 3 (36 lessons, started 2026-11-24)
 
 The founder asked for a style between realistic and cartoon this time, not the realistic house style below. Use the batch 3 style line instead. The founder asked for **one** ChatGPT chat for all of batch 3 (2026-11-24), but a chat stops answering after about 8 to 10 images (the prompt is sent and no reply ever comes, even after a reload), so after `when_rome_fell` each lesson got its own fresh chat, with its fixes sent there.

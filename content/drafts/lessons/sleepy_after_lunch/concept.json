@@ -23,5 +23,78 @@
       }
     }
   ],
-  "variants": ["pt-BR", "en"]
+  "variants": ["pt-BR", "en"],
+  "media": {
+    "deeper": {
+      "width": 1200,
+      "height": 700,
+      "alt": {
+        "pt-BR": "Um garçom levando pratos de comida pelo restaurante",
+        "en": "A waiter carrying plates of food through a restaurant"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Matheus Bertelli",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/waiter-carrying-plates-with-salad-25809277/"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-03",
+      "hash": "8688cb71"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "Uma linha brilhante de atenção atravessa o céu do amanhecer à noite: sobe de manhã, cai no começo da tarde sob um relógio, volta a subir e cai à noite. Embaixo da queda, um homem que almoçou bem e uma mulher que só tomou água bocejam",
+        "en": "A glowing line of alertness runs across a sky from sunrise to night: it rises in the morning, dips in the early afternoon under a clock, rises again and falls at night. Under the dip, a man who ate a big lunch and a woman who had only water both yawn"
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-12-03"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-03",
+      "hash": "8ad21711"
+    },
+    "discover": {
+      "width": 1024,
+      "height": 1820,
+      "alt": {
+        "pt-BR": "Uma mulher bocejando no trabalho",
+        "en": "A woman yawning at work"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Mizuno K",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/woman-yawning-during-work-12912006/"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-03",
+      "hash": "cabf6dbc"
+    },
+    "review": {
+      "width": 1000,
+      "height": 562,
+      "alt": {
+        "pt-BR": "Um escritório vazio sob a luz quente da tarde",
+        "en": "An empty office in warm afternoon light"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Bingqian Li",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/cozy-empty-office-space-in-afternoon-light-31517321/"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-03",
+      "hash": "ed4c7a6b"
+    }
+  }
 }

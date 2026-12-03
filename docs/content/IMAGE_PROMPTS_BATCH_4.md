@@ -6,11 +6,29 @@ Pictures for the 14 batch 4 trails, done one trail at a time. Same slots and rul
 
 **How it works:** option 1 for each slot goes into the draft through `pnpm media:add`, with its credit and alt text filled in. All options, option 1 included, are saved in `.media-candidates/<lesson>/` (git-ignored) with `candidates.json`. To switch to another option, pick it in `/_review`, then press **Images checked**.
 
-## Still to do (6 trails)
+## Still to do (5 trails)
 
-Food, caffeine, sleepiness · Plants are smarter · Dinosaurs in Brazil · Life in the ocean · Brazil's landscapes · Weather and our planet.
+Plants are smarter · Dinosaurs in Brazil · Life in the ocean · Brazil's landscapes · Weather and our planet.
 
 ## Done
+
+### Food, caffeine, sleepiness (2026-12-03, waiting for review)
+
+All 15 photo slots have 3 options, all from Pexels (Pexels License). The five diagrams are ChatGPT pictures.
+
+| Lesson                | Discover (option 1)               | Deeper (option 1)                       | Review (option 1)               | Why the Review picture gives nothing away |
+| --------------------- | --------------------------------- | --------------------------------------- | ------------------------------- | ----------------------------------------- |
+| `caffeine_adenosine`  | Cup of coffee by a window         | Espresso pouring into a small glass jug | Roasted coffee beans on white   | No receptors, sleep or alertness          |
+| `coffee_tolerance`    | Orange mug on a desk              | Rows of paper cups of coffee            | Cappuccino in a blue cup        | No dose, effect or habit                  |
+| `eight_glasses_water` | Glass of water by a turquoise sea | Watermelons cut open at a market        | Water splash on blue            | No fruit, drinks or amounts               |
+| `sugar_kids_hyper`    | Girl looking at a birthday cake   | Children running in a playground        | Colourful sweets close up       | No children or behaviour                  |
+| `sleepy_after_lunch`  | Woman yawning at work             | Waiter carrying plates of food          | Empty office in afternoon light | No food or meal                           |
+
+**Points to check:**
+
+- `sugar_kids_hyper` Review option 3 is a bowl of a well-known brand of chocolate sweets; I put it last because of that.
+- `coffee_tolerance` Discover option 2 shows a branded computer mouse (no logo visible).
+- `sleepy_after_lunch` Review option 2 is a home office with framed pictures; option 3 is a building wall with air conditioners, a looser fit.
 
 ### Germs and immune system (2026-12-03, waiting for review)
 
