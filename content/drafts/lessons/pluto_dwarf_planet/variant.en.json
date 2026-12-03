@@ -52,15 +52,19 @@
     },
     {
       "id": "c2",
-      "text": "Pluto was classified as a dwarf planet under the 2006 definition.",
+      "text": "Pluto meets the orbit and roundness criteria but has not cleared its orbital neighborhood, so the IAU classifies it as a dwarf planet.",
       "highStakes": false,
       "support": [
         {
           "sourceId": "src_iau_org_iau_iau_news_pr2006_9a25b7",
           "excerpt": "IAU Resolution: Pluto RESOLUTION 6A The IAU further resolves: Pluto is a \"dwarf planet\" by the above definition and is recognized as the prototype of a new category of trans-Neptunian objects."
+        },
+        {
+          "sourceId": "src_iau_org_iau_iau_news_pr2006_9a25b7",
+          "excerpt": "(2) A \"dwarf planet\" is a celestial body that (a) is in orbit around the Sun, (b) has sufficient mass for its self-gravity to overcome rigid body forces so that it assumes a hydrostatic equilibrium (nearly round) shape [2], (c) has not cleared the neighbourhood around its orbit, and (d) is not a satellite."
         }
       ],
-      "autoVerdict": "supported",
+      "autoVerdict": "pending",
       "humanVerdict": "pending"
     }
   ],
@@ -78,5 +82,5 @@
   "reviewedAt": null,
   "reviewAfter": null,
   "publishedAt": null,
-  "updatedAt": "2026-12-02T19:22:36.253Z"
+  "updatedAt": "2026-12-03T13:36:37.000Z"
 }

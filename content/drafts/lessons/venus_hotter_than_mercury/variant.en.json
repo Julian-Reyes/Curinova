@@ -39,7 +39,7 @@
   "claims": [
     {
       "id": "c1",
-      "text": "Venus is hotter than Mercury because of its dense atmosphere and extreme greenhouse effect.",
+      "text": "Venus is the Solar System’s hottest planet, hotter than Mercury despite being farther from the Sun, because its dense atmosphere produces an extreme greenhouse effect.",
       "highStakes": true,
       "support": [
         {
@@ -51,7 +51,7 @@
           "excerpt": "Thanks to its dense atmosphere, it is even hotter than planet Mercury, which orbits closer to the Sun."
         }
       ],
-      "autoVerdict": "supported",
+      "autoVerdict": "pending",
       "humanVerdict": "pending"
     },
     {
@@ -85,5 +85,5 @@
   "reviewedAt": null,
   "reviewAfter": null,
   "publishedAt": null,
-  "updatedAt": "2026-12-03T13:23:06.000Z"
+  "updatedAt": "2026-12-03T13:36:37.000Z"
 }

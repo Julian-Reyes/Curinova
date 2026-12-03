@@ -39,7 +39,7 @@
   "claims": [
     {
       "id": "c1",
-      "text": "Vênus é mais quente que Mercúrio por causa de sua atmosfera densa e de um efeito estufa extremo.",
+      "text": "Vênus é o planeta mais quente do Sistema Solar, mais quente que Mercúrio apesar de estar mais longe do Sol, porque sua atmosfera densa produz um efeito estufa extremo.",
       "highStakes": true,
       "support": [
         {
@@ -51,7 +51,7 @@
           "excerpt": "Thanks to its dense atmosphere, it is even hotter than planet Mercury, which orbits closer to the Sun."
         }
       ],
-      "autoVerdict": "supported",
+      "autoVerdict": "pending",
       "humanVerdict": "pending"
     },
     {
@@ -85,5 +85,5 @@
   "reviewedAt": null,
   "reviewAfter": null,
   "publishedAt": null,
-  "updatedAt": "2026-12-03T13:23:06.000Z"
+  "updatedAt": "2026-12-03T13:36:37.000Z"
 }
