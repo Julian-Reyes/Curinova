@@ -51,7 +51,7 @@
           "excerpt": "But, he says, the cold weather itself doesn't cause the common cold."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     },
     {
@@ -68,7 +68,7 @@
           "excerpt": "However, as winter temps dip down, the chances of spreading a respiratory virus go up because more time is spent indoors with others."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     },
     {
@@ -85,7 +85,7 @@
           "excerpt": "Some research indicates that these lipid envelopes become disorganized in warm, humid conditions, making it more difficult for viruses to spread."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     }
   ],

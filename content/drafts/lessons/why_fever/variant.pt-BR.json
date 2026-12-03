@@ -51,7 +51,7 @@
           "excerpt": "Your hypothalamus increases your body temperature during a fever to fight off an illness or an infection.Hyperthermia is a body temperature higher than expected (99 or 100 F / 37.2 or 37.7 C)."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     },
     {
@@ -68,7 +68,7 @@
           "excerpt": "The body's innate febrile response to an infection mitigates and resolves the infection, improves survival by stimulating various immunologic mechanisms, and inhibits the growth of some microorganisms.However, extreme temperature elevation (typically > 41° C) may be damaging."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     }
   ],
