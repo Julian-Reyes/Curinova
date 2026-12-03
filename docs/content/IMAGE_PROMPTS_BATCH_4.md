@@ -6,11 +6,30 @@ Pictures for the 14 batch 4 trails, done one trail at a time. Same slots and rul
 
 **How it works:** option 1 for each slot goes into the draft through `pnpm media:add`, with its credit and alt text filled in. All options, option 1 included, are saved in `.media-candidates/<lesson>/` (git-ignored) with `candidates.json`. To switch to another option, pick it in `/_review`, then press **Images checked**.
 
-## Still to do (13 trails)
+## Still to do (12 trails)
 
-Thinking traps · Sleep and dreams · Brain myths · Stars and black holes · Living in space · Your senses, up close · Germs and immune system · Food, caffeine, sleepiness · Plants are smarter · Dinosaurs in Brazil · Life in the ocean · Brazil's landscapes · Weather and our planet.
+Thinking traps · Sleep and dreams · Brain myths · Stars and black holes (in progress) · Your senses, up close · Germs and immune system · Food, caffeine, sleepiness · Plants are smarter · Dinosaurs in Brazil · Life in the ocean · Brazil's landscapes · Weather and our planet.
 
 ## Done
+
+### Living in space (2026-12-03, waiting for review)
+
+All 15 photo slots have 3 options. Every photo is from the NASA Image and Video Library (public domain), credited to the astronaut who took it where NASA names one. The five diagrams are ChatGPT pictures.
+
+| Lesson                  | Discover (option 1)                       | Deeper (option 1)                      | Review (option 1)                     | Why the Review picture gives nothing away |
+| ----------------------- | ----------------------------------------- | -------------------------------------- | ------------------------------------- | ----------------------------------------- |
+| `astronauts_float`      | Reid Wiseman in the Cupola, toy giraffe   | Randy Bresnik dwarfed by solar arrays  | Soccer ball floating in the Cupola    | Shows floating, not why it happens        |
+| `space_effects_on_body` | Jasmin Moghbeli on the treadmill          | Luca Parmitano on the treadmill        | City lights and aurora at night       | Nothing about the body                    |
+| `astronauts_taller`     | Mark Lee's height measured on the shuttle | Helicopter leaving for a Soyuz landing | Soyuz undocking over snowy mountains  | No spine or measuring                     |
+| `astronauts_sleep`      | Samantha Cristoforetti in her crew cabin  | Orbital sunrise over Earth's edge      | Scott Tingle repairing a camera light | No sleeping bag or sunrise                |
+| `eating_in_space`       | Robert Behnken with a floating tortilla   | Terry Virts' tortilla "cheeseburger"   | Rick Mastracchio with floating fruit  | No bread, tortillas or crumbs             |
+
+**Points to check:**
+
+- `astronauts_float` Review option 2 is a US flag, which may feel too national for the app; option 1 is neutral.
+- `eating_in_space` Deeper option 1 is the same photo as Discover option 2, framed wider.
+- Several NASA photos had their photo-number strip cropped off the bottom.
+- Some Soyuz shots were taken through a window and have dark corners (`astronauts_taller` Deeper 2, Review 2).
 
 ### Solar system's strangest (2026-12-03, waiting for review)
 

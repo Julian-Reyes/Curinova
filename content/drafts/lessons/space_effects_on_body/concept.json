@@ -23,5 +23,78 @@
       }
     }
   ],
-  "variants": ["pt-BR", "en"]
+  "variants": ["pt-BR", "en"],
+  "media": {
+    "deeper": {
+      "width": 1200,
+      "height": 700,
+      "alt": {
+        "pt-BR": "O astronauta Luca Parmitano correndo na esteira da estação espacial, preso por um arnês e elásticos",
+        "en": "Astronaut Luca Parmitano running on the space station’s treadmill, held down by a harness and bungee cords"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "NASA",
+        "platform": "NASA Image and Video Library",
+        "license": "Public domain",
+        "sourceUrl": "https://images.nasa.gov/details/iss036e005384"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-03",
+      "hash": "423b1123"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "O mesmo astronauta duas vezes, com o corpo transparente. Na Terra: músculos das pernas grossos, ossos sólidos e o líquido do corpo, em azul, espalhado por igual, principalmente nas pernas. Depois de meses no espaço, flutuando: o rosto mais inchado, o líquido azul subindo para o peito e a cabeça com setas para cima, os músculos das pernas menores e os ossos mais claros e cheios de furos. Um detalhe redondo mostra o fundo do olho levemente achatado.",
+        "en": "The same astronaut twice, with a see-through body. On Earth: thick leg muscles, solid bones and blue body fluid spread evenly, mostly in the legs. After months in space, floating: the face puffier, the blue fluid moved up into the chest and head with upward arrows, the leg muscles smaller and the bones paler and full of holes. A round close-up shows the back of the eye slightly flattened."
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-12-03"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-03",
+      "hash": "9d9dc832"
+    },
+    "discover": {
+      "width": 1024,
+      "height": 1820,
+      "alt": {
+        "pt-BR": "A astronauta Jasmin Moghbeli correndo na esteira da estação espacial, presa por um arnês com elásticos",
+        "en": "Astronaut Jasmin Moghbeli running on the space station’s treadmill, strapped down by a harness with bungee cords"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "NASA/Jasmin Moghbeli",
+        "platform": "NASA Image and Video Library",
+        "license": "Public domain",
+        "sourceUrl": "https://images.nasa.gov/details/iss070e100775"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-03",
+      "hash": "b691fc95"
+    },
+    "review": {
+      "width": 1000,
+      "height": 562,
+      "alt": {
+        "pt-BR": "A Terra à noite vista da estação espacial: luzes de cidades sob as nuvens e um fino brilho azul no horizonte",
+        "en": "Earth at night from the space station: city lights under clouds and a thin blue glow along the horizon"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "NASA/Reid Wiseman",
+        "platform": "NASA Image and Video Library",
+        "license": "Public domain",
+        "sourceUrl": "https://images.nasa.gov/details/iss040e090122"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-03",
+      "hash": "b9732f5d"
+    }
+  }
 }

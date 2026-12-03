@@ -55,6 +55,63 @@ Same style as batch 3: use the batch 3 style line after each prompt. Each lesson
 - **Prompt:** `How big the Sun is compared with Earth, at true relative scale. The Sun as a huge glowing orange-yellow disc so big that only its left part fits in the picture: its round edge curves down through the middle of the image and it fills the left half, with soft surface granules and a few small dark sunspots. On the right half, in black space, a single tiny blue-and-white Earth. A thin horizontal dashed line runs straight across the Sun's visible part from its edge towards its hidden centre, with a short row of tiny Earths lined up edge to edge along the start of this line, starting a little in from the left edge of the picture. The Sun's full diameter is about 1600 pixels, so each Earth must be only about 14 pixels wide. Black space background with a few faint stars.`
 - **Check:** Measure it: Earth's width × 109 ≈ the Sun's diameter. The kept version comes to about 100.
 
+### Stars and black holes
+
+#### black_hole
+
+- **Prompt:** `What a black hole is, seen side-on against black starry space. In the centre, a perfectly black round sphere with no light coming from it, surrounded by a thin dashed circle just at its edge marking the boundary of no return. Around it, a glowing orange-and-gold disc of hot swirling gas seen at a slight tilt. Three thin light-ray arrows coming in from the left. The two upper rays pass above the black hole: each enters already high, runs perfectly flat and straight until it is directly above the black hole, then curves only downward, towards it, and leaves to the right on a straight line sloping gently downward; the closer ray bends more sharply than the far one, and neither ever rises. The third ray, aimed at the dashed circle, crosses it and curls inward, ending inside, never coming back out. Farther out, a small rocky planet travels safely along a large dashed circular orbit around the black hole.`
+- **Check:** Gravity bends light towards the black hole. ChatGPT twice drew the escaping rays bulging away from it.
+
+#### stars_twinkle
+
+- **Prompt:** `Why stars twinkle, as a side view from space down to the ground. At the top left, in black space, a small bright white star sending one thin straight beam of light down and to the right. The beam reaches Earth's atmosphere, shown as a wide band of pale blue air across the middle of the picture, filled with soft swirling translucent pockets of air of slightly different shades, like wavy lenses drifting sideways (small curved arrows show them moving). Inside this band the beam stops being straight: it zigzags and wobbles gently as each pocket bends it a little. Below the air band, at the bottom right, a dark night-time hilltop where a person stands looking up; the wobbly beam reaches their eye, and a small four-pointed sparkle by the star's position shows the star seeming to shimmer. Above the atmosphere the beam is perfectly straight and calm.`
+- **Check:** The beam is straight in space and wobbles only in the air.
+
+#### made_of_stardust
+
+- **Prompt:** `Where the atoms in your body came from, as one story in four scenes from left to right, joined by gentle curved arrows. Scene 1, far left: the young universe as a soft glowing haze filled with many tiny pale blue balls (hydrogen atoms), no stars yet. Scene 2: a huge old star in its final explosion, a bright burst throwing outward a spray of new coloured balls: black balls (carbon) and red balls (oxygen), mixed with some pale blue ones. Scene 3: a dark cloud of gas and dust holding these coloured balls, with a young yellow Sun and small planets forming in its centre. Scene 4, far right: a simple friendly person standing on a small curved piece of green Earth, with a few tiny black, red and pale blue balls floating around them to show these atoms are now in their body. Black-blue space background across the picture.`
+- **Check:** Only blue (hydrogen) balls before the first stars; black and red ones appear in the explosion.
+
+#### seeing_starlight_past
+
+- **Prompt:** `Why looking at the sky means seeing the past: light takes time to travel. At the right side, the small blue Earth with a tiny person standing on top, looking up and left through a small telescope. Two paths of light come to the person from the left, each drawn as a thin dashed line with small glowing light pulses spaced along it, all heading right towards the person. Upper path: short, from a bright white star fairly close by in the middle of the picture, with only a few pulses on the way. Lower path: much longer, starting at the far left from a small faint spiral galaxy far away, with many pulses spread along the whole long way. In both paths, the pulse nearest the Earth is just reaching the telescope. Black starry space background.`
+- **Check:** The galaxy's path is much longer than the star's.
+
+#### expanding_universe
+
+- **Prompt:** `The expanding universe, as three panels side by side from left to right showing the same patch of space at three times, joined by arrows. In each panel, the same five small spiral and elliptical galaxies sit on a faint four-by-four square grid drawn with thin dashed lines. Left panel: the grid squares are small and the galaxies close together. Middle panel: the grid squares are bigger and the galaxies farther apart. Right panel: the grid squares are much bigger and the galaxies much farther apart. Every galaxy is exactly the same size in all three panels: only the space between them grows. Along the bottom of the picture, one long wavy line of light runs under all three panels: under the left panel its waves are short and tightly packed and coloured blue, under the middle panel longer and yellow, under the right panel long, stretched out and red.`
+- **Check:** The galaxies don't grow (ChatGPT enlarged them at first), and all three grids are four by four.
+
+### Living in space
+
+#### astronauts_float
+
+- **Prompt:** `Why astronauts float: they are falling around Earth together with their space station. On the left, a large part of the blue Earth, its curved edge filling the lower left. Around it, a dashed circular orbit path, and on it the International Space Station, small but recognisable with its solar panels. From the station, two arrows: a long thick arrow pointing straight down towards the centre of the Earth (gravity, still strong), and an arrow pointing forward along the orbit (its very fast sideways speed). On the right, a large round magnified bubble connected to the station by a dashed line, showing a cutaway of the inside of the station with an astronaut floating in mid-air; the astronaut and the station walls each have an identical small arrow pointing in the same direction towards Earth, showing they fall together at the same rate. Black space background with a few stars.`
+- **Fix sent:** inside the station astronauts wear ordinary clothes, not spacesuits (polo shirt, cargo trousers, socks).
+- **Check:** The astronaut and the walls have the same arrow; nobody wears a spacesuit indoors.
+
+#### space_effects_on_body
+
+- **Prompt:** `What long stays in space do to the body, as two matching side-view figures of the same astronaut standing side by side on a plain soft grey background, joined by a gentle arrow from left to right. Left figure, on Earth: normal proportions, with a see-through view showing solid white leg and hip bones, full red thigh and calf muscles, and body fluid shown as soft blue shading spread evenly through the body, mostly in the legs. Right figure, after months in space, floating slightly off the ground: the face a little puffier and rounder, the blue fluid shading now gathered in the chest and head, with small upward arrows along the body showing fluid moving towards the head; the legs thinner, the thigh and calf muscles visibly smaller, and the leg and hip bones drawn paler and more porous. A small round inset by the right figure's eye shows the back of the eye slightly flattened.`
+- **Check:** Smaller muscles, more porous bones, fluid moving up, flattened eye. First try kept.
+
+#### astronauts_taller
+
+- **Prompt:** `Why astronauts come back slightly taller: their spine stretches without gravity. Two side views of the same astronaut in a simple polo shirt and trousers, with a see-through view of the spine showing the vertebrae as pale bones and the soft discs between them as small blue cushions. Left, on Earth: standing on the ground, a few downward arrows pressing on the head and shoulders, the blue discs slightly squashed flat and the vertebrae close together. Right, floating inside the space station: the same person floating upright, no arrows, the blue discs thicker and rounder and the vertebrae spread a little further apart, so the whole spine is a little longer. A thin horizontal dashed line runs across the picture at the top of the left figure's head, and the right figure's head rises just a little above that line, with a small double-headed arrow showing the small gain in height. Light neutral background.`
+- **Fix sent:** remove the planet from the Earth side (plain room instead), and put both figures' feet at the same height so only body length differs.
+- **Check:** The comparison is fair: the feet are nearly level and the head is only slightly higher.
+
+#### astronauts_sleep
+
+- **Prompt:** `How astronauts sleep on the space station, in two parts. Left part: a cutaway of a small crew cabin on the space station, about the size of a phone booth, with an astronaut asleep inside a sleeping bag that is strapped flat against the wall with straps at the top and bottom, arms floating gently in front, a small laptop and a lamp fixed to the wall beside them. Right part: the Earth seen from space, half in sunlight and half in night shadow, with the space station small on a dashed circular orbit around it; arrows along the orbit show it going round and round, and at the points where the orbit crosses from the night side into the sunlit side, a small bright sunrise burst marks each new sunrise. Black space background.`
+- **Fix sent:** a much smaller station inside the frame, the night half as the same globe in shadow (the first try showed a second copy of the Americas), and sunlight glowing from the left.
+- **Check:** One Earth, lit from the left; the station isn't cut off.
+
+#### eating_in_space
+
+- **Prompt:** `Why astronauts eat tortillas instead of bread, as two side-by-side scenes inside the space station, separated by a soft vertical divider. Left scene: a slice of bread floating in the air breaking apart, with a cloud of small crumbs drifting away in all directions, some of the crumbs heading towards an air vent grille and towards a control panel with small switches on the wall; a few thin dashed lines show the crumbs drifting. Right scene: a round flat tortilla holding a filling, neatly folded, floating calmly in one piece next to a strip of velcro on the wall holding a sealed food pouch, with no crumbs at all. Light, clean station interior with handrails.`
+- **Check:** Crumbs drift towards the vent and the switches; the tortilla has none. First try kept.
+
 ## Batch 3 (36 lessons, started 2026-11-24)
 
 The founder asked for a style between realistic and cartoon this time, not the realistic house style below. Use the batch 3 style line instead. The founder asked for **one** ChatGPT chat for all of batch 3 (2026-11-24), but a chat stops answering after about 8 to 10 images (the prompt is sent and no reply ever comes, even after a reload), so after `when_rome_fell` each lesson got its own fresh chat, with its fixes sent there.

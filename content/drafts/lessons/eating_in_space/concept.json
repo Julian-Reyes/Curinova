@@ -15,5 +15,78 @@
       }
     }
   ],
-  "variants": ["pt-BR", "en"]
+  "variants": ["pt-BR", "en"],
+  "media": {
+    "deeper": {
+      "width": 1200,
+      "height": 700,
+      "alt": {
+        "pt-BR": "Um ‘cheeseburguer espacial’ erguido na estação espacial: carne e queijo sobre uma tortilha, com embalagens flutuando em volta",
+        "en": "A ‘space cheeseburger’ held up on the space station: meat and cheese on a tortilla, floating packets all around"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "NASA",
+        "platform": "NASA Image and Video Library",
+        "license": "Public domain",
+        "sourceUrl": "https://images.nasa.gov/details/iss042e277408"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-03",
+      "hash": "a306d8c8"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "Duas cenas dentro da estação espacial. À esquerda: uma astronauta surpresa vê uma fatia de pão se desfazer, com as migalhas indo por linhas tracejadas em direção a uma saída de ar e a um painel de controle. À direita: a mesma astronauta, sorrindo, com uma tortilha dobrada flutuando inteira e uma embalagem de comida presa à parede por uma tira de velcro.",
+        "en": "Two scenes inside the space station. Left: a surprised astronaut watches a slice of bread break apart, its crumbs drifting along dashed lines towards an air vent and a control panel. Right: the same astronaut, smiling, with a folded tortilla floating in one piece and a food pouch held to the wall by a velcro strip."
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-12-03"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-03",
+      "hash": "9b263336"
+    },
+    "discover": {
+      "width": 1024,
+      "height": 1820,
+      "alt": {
+        "pt-BR": "O astronauta Robert Behnken no ônibus espacial, com uma tortilha flutuando livremente à sua frente",
+        "en": "Astronaut Robert Behnken on the space shuttle with a tortilla floating freely in front of him"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "NASA",
+        "platform": "NASA Image and Video Library",
+        "license": "Public domain",
+        "sourceUrl": "https://images.nasa.gov/details/s130e008378"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-03",
+      "hash": "5181fa95"
+    },
+    "review": {
+      "width": 1000,
+      "height": 562,
+      "alt": {
+        "pt-BR": "O astronauta Rick Mastracchio sorrindo ao lado de uma laranja e uma maçã flutuando na estação espacial",
+        "en": "Astronaut Rick Mastracchio smiling next to an orange and an apple floating in the space station"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "NASA/Rick Mastracchio",
+        "platform": "NASA Image and Video Library",
+        "license": "Public domain",
+        "sourceUrl": "https://images.nasa.gov/details/iss038e043011"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-03",
+      "hash": "51367a80"
+    }
+  }
 }

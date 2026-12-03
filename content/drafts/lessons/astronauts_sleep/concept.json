@@ -15,5 +15,78 @@
       }
     }
   ],
-  "variants": ["pt-BR", "en"]
+  "variants": ["pt-BR", "en"],
+  "media": {
+    "deeper": {
+      "width": 1200,
+      "height": 700,
+      "alt": {
+        "pt-BR": "Um nascer do sol em órbita visto da estação espacial: os primeiros raios do Sol surgindo na borda da Terra, iluminando uma fina linha azul de atmosfera",
+        "en": "An orbital sunrise from the space station: the Sun’s first rays peeking over Earth’s edge, lighting a thin blue line of atmosphere"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "NASA",
+        "platform": "NASA Image and Video Library",
+        "license": "Public domain",
+        "sourceUrl": "https://images.nasa.gov/details/iss059e027932"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-03",
+      "hash": "0c9a2445"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "À esquerda: uma astronauta dormindo num saco de dormir verde preso à parede de uma pequena cabine, com uma luminária e um notebook. À direita: o Sol ilumina metade da Terra enquanto a estação espacial gira em volta dela numa órbita tracejada; clarões marcam onde ela passa entre o dia e a noite, de novo e de novo.",
+        "en": "Left: an astronaut asleep in a green sleeping bag strapped to the wall of a small cabin, with a lamp and a laptop. Right: the Sun lights half of Earth while the space station circles it on a dashed orbit; bright bursts mark where it passes between day and night, again and again."
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-12-03"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-03",
+      "hash": "871ce100"
+    },
+    "discover": {
+      "width": 1024,
+      "height": 1820,
+      "alt": {
+        "pt-BR": "A astronauta Samantha Cristoforetti sorrindo dentro de sua pequena cabine na estação espacial, fechada num saco de dormir verde preso à parede",
+        "en": "Astronaut Samantha Cristoforetti smiling inside her small crew cabin on the space station, zipped into a green sleeping bag fixed to the wall"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "NASA/Samantha Cristoforetti",
+        "platform": "NASA Image and Video Library",
+        "license": "Public domain",
+        "sourceUrl": "https://images.nasa.gov/details/iss042e023422"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-03",
+      "hash": "a7eb0142"
+    },
+    "review": {
+      "width": 1000,
+      "height": 562,
+      "alt": {
+        "pt-BR": "O astronauta Scott Tingle, de camiseta vermelha e máscara, consertando a luz de uma câmera dentro da estação espacial",
+        "en": "Astronaut Scott Tingle in a red shirt and mask repairing a camera light inside the space station"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "NASA",
+        "platform": "NASA Image and Video Library",
+        "license": "Public domain",
+        "sourceUrl": "https://images.nasa.gov/details/iss055e032444"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-03",
+      "hash": "28e1ffc2"
+    }
+  }
 }
