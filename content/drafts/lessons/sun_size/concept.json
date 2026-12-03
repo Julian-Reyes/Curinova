@@ -23,5 +23,78 @@
       }
     }
   ],
-  "variants": ["pt-BR", "en"]
+  "variants": ["pt-BR", "en"],
+  "media": {
+    "deeper": {
+      "width": 1200,
+      "height": 700,
+      "alt": {
+        "pt-BR": "A superfície do Sol em close extremo pelo Telescópio Solar Inouye: um favo de células de gás fervente, cada uma do tamanho aproximado do Texas",
+        "en": "The Sun’s surface in extreme close-up from the Inouye Solar Telescope: a honeycomb of boiling gas cells, each about the size of Texas"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "NSO/NSF/AURA",
+        "platform": "Wikimedia Commons",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:NSF%E2%80%99s_Inouye_Solar_Telescope_First_Light_(NSO-DKIST-firstlight-full).jpg"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-03",
+      "hash": "bc43409b"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "O Sol tão enorme que só parte dele cabe na imagem, laranja e brilhante, com algumas manchas solares. Uma linha tracejada o atravessa a partir da esquerda, começando por uma fileira curta de Terras minúsculas encostadas umas nas outras, mostrando quantas seriam precisas para atravessar o Sol. Bem à direita, uma única Terra minúscula flutua no espaço escuro, para comparação.",
+        "en": "The Sun so huge that only part of it fits, glowing orange with a few sunspots. A dashed line runs across it from the left, starting with a short row of tiny Earths lined up edge to edge, showing how many it would take to span the Sun. Far to the right, a single tiny Earth floats in black space for comparison."
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-12-03"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-03",
+      "hash": "8000a7af"
+    },
+    "discover": {
+      "width": 1024,
+      "height": 1820,
+      "alt": {
+        "pt-BR": "O Sol inteiro em luz visível, pelo Observatório de Dinâmica Solar da NASA: um disco amarelo brilhante salpicado por um grupo de manchas solares escuras",
+        "en": "The whole Sun in visible light from NASA’s Solar Dynamics Observatory, a glowing yellow disc dotted with a cluster of dark sunspots"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "NASA/SDO/HMI",
+        "platform": "Wikimedia Commons",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Sun_with_sunspots_(iau1508d).jpg"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-03",
+      "hash": "817a92ba"
+    },
+    "review": {
+      "width": 1000,
+      "height": 562,
+      "alt": {
+        "pt-BR": "Close de uma mancha solar pelo Telescópio Solar Inouye: um núcleo escuro cercado por estrias de gás incandescente",
+        "en": "Close-up of a sunspot from the Inouye Solar Telescope: a dark core ringed by streaks of glowing gas"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "NSO/NSF/AURA",
+        "platform": "Wikimedia Commons",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:DKIST-First-Sunspot.jpg"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-03",
+      "hash": "448a52ce"
+    }
+  }
 }

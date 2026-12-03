@@ -1,0 +1,34 @@
+# Pictures for batch 4 (72 lessons)
+
+Pictures for the 14 batch 4 trails, done one trail at a time. Same slots and rules as `docs/content/IMAGE_PROMPTS_BATCH_3.md`. The diagram prompts are in `docs/content/HOW_IT_WORKS_PROMPTS.md` under **Batch 4**.
+
+**Founder's brief (2026-12-03):** real photos for Discover, Deeper and Review where possible (ChatGPT pictures are acceptable when no real one fits). Diagrams are AI-generated in the batch 3 style: between realistic and cartoon, not hyper-realistic. Every real-photo slot gets **at least 3 options** to choose from in `/_review` (D32).
+
+**How it works:** option 1 for each slot goes into the draft through `pnpm media:add`, with its credit and alt text filled in. All options, option 1 included, are saved in `.media-candidates/<lesson>/` (git-ignored) with `candidates.json`. To switch to another option, pick it in `/_review`, then press **Images checked**.
+
+## Still to do (13 trails)
+
+Thinking traps · Sleep and dreams · Brain myths · Stars and black holes · Living in space · Your senses, up close · Germs and immune system · Food, caffeine, sleepiness · Plants are smarter · Dinosaurs in Brazil · Life in the ocean · Brazil's landscapes · Weather and our planet.
+
+## Done
+
+### Solar system's strangest (2026-12-03, waiting for review)
+
+All 18 photo slots have 3 options. Most are NASA or ESA photos from Wikimedia Commons (public domain unless noted). The six diagrams are ChatGPT pictures.
+
+| Lesson                      | Discover (option 1)                       | Deeper (option 1)                                 | Review (option 1)                | Why the Review picture gives nothing away |
+| --------------------------- | ----------------------------------------- | ------------------------------------------------- | -------------------------------- | ----------------------------------------- |
+| `venus_hotter_than_mercury` | Venus's clouds, Mariner 10                | Maat Mons radar view (heights ×10)                | Mercury, MESSENGER               | Shows Mercury, a wrong answer, not Venus  |
+| `water_on_mars`             | Ice-filled Korolev crater (ESA, CC BY-SA) | Kodiak delta butte, Perseverance                  | Curiosity selfie at Namib Dune   | No ice, rivers or water traces            |
+| `saturn_rings`              | Saturn from above, Cassini                | Backlit Saturn, Cassini                           | Titan in front of Saturn         | Rings edge-on, no particles               |
+| `life_on_europa`            | Europa's cracked ice, Galileo             | Ice rafts, Galileo                                | Jupiter and moons, Voyager 1     | Europa only as a dot                      |
+| `pluto_dwarf_planet`        | Pluto in natural-looking colour           | Pluto's blue haze ring, New Horizons              | Charon                           | No orbit or neighbourhood                 |
+| `sun_size`                  | Sun with sunspots, SDO (CC BY)            | Surface cells "the size of Texas", Inouye (CC BY) | Sunspot close-up, Inouye (CC BY) | No size or mass comparison                |
+
+**Points to check:**
+
+- The Venus radar views have heights exaggerated (10× and 22.5×) and simulated colour; the alt text says they are computer-generated.
+- The Discover caption on the SDO Sun was painted out in black.
+- The SDO gold Sun (Discover option 3) is cropped to fill the card, because its glow runs off the square frame.
+- Mars Discover option 3 is 1013 px wide, slightly under the 1024 target.
+- The Sun diagram's Earths come to about 100 across the Sun, not quite the true 109. It took three tries to get that close.

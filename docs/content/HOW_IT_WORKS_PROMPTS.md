@@ -1,4 +1,4 @@
-# "How it works" diagram prompts (53 lessons, plus batch 3)
+# "How it works" diagram prompts (53 lessons, plus batches 3 and 4)
 
 ChatGPT prompts for the pictures in Go Deeper's **How it works** box. All 53 were generated on 2026-11-10 by Claude Code on the founder's ChatGPT account and checked for accuracy before being kept; the prompts below are the versions that worked, with any correction folded in.
 
@@ -15,6 +15,45 @@ ChatGPT prompts for the pictures in Go Deeper's **How it works** box. All 53 wer
 4. Save as `<lesson>_diagram.png` and run `pnpm media:add <folder>`; then fill in alt text and the origin in the lesson's `concept.json`.
 
 The old SVG reference pictures stay in `docs/content/how-it-works/` for comparison.
+
+## Batch 4 (72 lessons, started 2026-12-03)
+
+Same style as batch 3: use the batch 3 style line after each prompt. Each lesson gets a fresh ChatGPT chat. Originals are in `~/Downloads/lumen-diagrams-b4/final/` (every try in `tries/`).
+
+- **Check sizes in space scenes.** ChatGPT drew Pluto almost as big as Neptune, then too small to find. It also drew Earths far too big next to the Sun. Give sizes as fractions or pixel widths ("each Earth about 14 pixels wide"), not "smaller".
+- **Ancient Mars got grass.** Say "no green, no vegetation" in the first prompt.
+
+### Solar system's strangest
+
+#### venus_hotter_than_mercury
+
+- **Prompt:** `Why Venus is hotter than Mercury, as one picture in three parts from left to right. At the far left edge, part of the bright yellow Sun. Next to it, small grey cratered Mercury, close to the Sun, with no atmosphere: wavy yellow sunlight arrows hit its surface and wavy red heat arrows leave the surface and go straight back out to space. Further to the right, farther from the Sun, Venus, a bit larger, wrapped in a very thick pale yellow-cream cloudy atmosphere shown as a cutaway so the glowing orange-red rocky surface is visible underneath: yellow sunlight arrows pass through the clouds to the surface, and wavy red heat arrows rise from the surface but bend back down inside the thick atmosphere, trapped, with only one small red arrow escaping. Black starry space background.`
+- **Check:** Mercury's heat escapes; Venus's heat curls back down.
+
+#### water_on_mars
+
+- **Prompt:** `Water on Mars, then and now, as one picture split into two halves joined by a long curved arrow from left to right showing the passage of time. Left half, ancient Mars billions of years ago: a reddish landscape with no green and no vegetation, with a winding blue river flowing down into a crater that holds a blue lake, building a fan-shaped delta where it enters, under a hazy pale bluish-tan sky. Right half, Mars today: the same crater, now dry and red, the old river channel and delta still visible as dry dusty ground, under a thin butterscotch-pink sky; the front edge of the ground is shown as a cutaway slice revealing a bright white layer of ice buried just beneath the red soil, and a flat, low white polar ice cap lies on the far curved horizon in the upper right, like a thin white band at the edge of the planet. No rivers or lakes in the right half.`
+- **Check:** No green anywhere. The polar cap is a band on the horizon, not snow on a peak.
+
+#### saturn_rings
+
+- **Prompt:** `What Saturn's rings are made of. On the left, the planet Saturn with its broad rings, seen from slightly above at a gentle tilt, pale gold bands on the planet, against black space. A small dashed circle on the rings leads with a dashed line to a large round magnified inset on the right: inside it, countless separate pieces of white and slightly bluish water ice of very different sizes, from tiny sparkling grains and pebbles to a few rough chunks like small boulders, spread apart with black space between them, all drifting in the same direction along thin curved dashed orbit arrows. The inset shows clearly that the ring is not a solid sheet but many separate orbiting pieces.`
+- **Check:** The pieces are separate, and the arrows all point the same way.
+
+#### life_on_europa
+
+- **Prompt:** `Inside Jupiter's moon Europa, as a cutaway. In the centre-left, Europa shown as a sphere with a wedge cut out like a slice of cake, revealing its layers: on the outside, a thin bright white-and-pale-tan icy shell criss-crossed by long reddish-brown cracks; beneath the ice, a thick deep-blue liquid water ocean layer; at the centre, a brown-grey rocky interior. Behind it on the right, the giant banded planet Jupiter, large and partly cut off, glowing softly. A small dashed circle on Europa's surface marks a reddish-brown patch, and a thin dashed arrow rises from the blue ocean up through the ice to that patch. No living things, no fish, no creatures, no spacecraft. Black starry space background.`
+- **Check:** No life drawn, since none has been found.
+
+#### pluto_dwarf_planet
+
+- **Prompt:** `Why Pluto is a dwarf planet: comparing two orbits around the Sun, seen from above at a slight angle. A small glowing Sun at the far left edge. Two long gently curved orbit paths drawn as thin dashed lines arcing from left to right across the picture, one above the other. The lower, inner orbit belongs to Neptune, a large blue planet sitting on its path; its lane is completely clear and empty, with nothing else near it. The upper, outer orbit belongs to Pluto, a small round tan-and-cream world with a pale heart-shaped patch, the same size as the largest icy bodies around it, with a soft thin glowing ring around it so the eye finds it; its lane is crowded with many other small icy bodies of different sizes, scattered all along and around Pluto's path in a wide band, so Pluto clearly shares its neighbourhood. Black starry space background.`
+- **Check:** Neptune is much bigger than Pluto. Pluto is about the size of the largest icy bodies and still easy to find.
+
+#### sun_size
+
+- **Prompt:** `How big the Sun is compared with Earth, at true relative scale. The Sun as a huge glowing orange-yellow disc so big that only its left part fits in the picture: its round edge curves down through the middle of the image and it fills the left half, with soft surface granules and a few small dark sunspots. On the right half, in black space, a single tiny blue-and-white Earth. A thin horizontal dashed line runs straight across the Sun's visible part from its edge towards its hidden centre, with a short row of tiny Earths lined up edge to edge along the start of this line, starting a little in from the left edge of the picture. The Sun's full diameter is about 1600 pixels, so each Earth must be only about 14 pixels wide. Black space background with a few faint stars.`
+- **Check:** Measure it: Earth's width × 109 ≈ the Sun's diameter. The kept version comes to about 100.
 
 ## Batch 3 (36 lessons, started 2026-11-24)
 

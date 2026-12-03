@@ -23,5 +23,78 @@
       }
     }
   ],
-  "variants": ["pt-BR", "en"]
+  "variants": ["pt-BR", "en"],
+  "media": {
+    "deeper": {
+      "width": 1200,
+      "height": 700,
+      "alt": {
+        "pt-BR": "Kodiak, um morro de topo plano feito de camadas de rocha na cratera Jezero, em Marte, resto de um antigo delta de rio, visto pelo Perseverance",
+        "en": "Kodiak, a flat-topped butte of layered rock in Mars’s Jezero crater, a remnant of an ancient river delta, seen by Perseverance"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "NASA/JPL-Caltech/ASU/MSSS",
+        "platform": "NASA Image and Video Library",
+        "license": "Public domain",
+        "sourceUrl": "https://images.nasa.gov/details/PIA24485"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-03",
+      "hash": "6ac4aa51"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "Duas vistas da mesma cratera marciana ligadas por uma seta no tempo. Há muito tempo: um rio serpenteia até a cratera, forma um delta em leque e enche um lago azul. Hoje: a cratera está seca e vermelha, o antigo canal e o delta são marcas de poeira, um corte mostra uma camada de gelo sob o solo e uma calota polar branca aparece no horizonte.",
+        "en": "Two views of the same Martian crater joined by an arrow through time. Long ago: a river winds into the crater, builds a fan-shaped delta and fills a blue lake. Today: the crater is dry and red, the old channel and delta are dusty traces, a cutaway shows a layer of ice under the soil, and a white polar ice cap lies on the horizon."
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-12-03"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-03",
+      "hash": "27947424"
+    },
+    "discover": {
+      "width": 1024,
+      "height": 1820,
+      "alt": {
+        "pt-BR": "A cratera Korolev, em Marte, vista de cima: uma bacia de 82 quilômetros cheia de gelo de água brilhante no meio do solo avermelhado",
+        "en": "Korolev crater on Mars seen from above, an 82-kilometre bowl filled with bright water ice amid red ground"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "ESA/DLR/FU Berlin",
+        "platform": "Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Plan_view_of_Korolev_crater.jpg"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-03",
+      "hash": "874f3d73"
+    },
+    "review": {
+      "width": 1000,
+      "height": 562,
+      "alt": {
+        "pt-BR": "Selfie do jipe-robô Curiosity em Marte ao lado da duna Namib, uma duna de areia escura, sob um céu bege e enevoado",
+        "en": "The Curiosity rover’s selfie on Mars beside Namib Dune, a dark sand dune, under a hazy tan sky"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "NASA/JPL-Caltech/MSSS, processed by Simeon Schmauß",
+        "platform": "Wikimedia Commons",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Curiosity_rover_selfie_at_Namib_Dune_Sol_1128_(53678107023).jpg"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-03",
+      "hash": "a40b1aeb"
+    }
+  }
 }
