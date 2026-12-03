@@ -9,7 +9,7 @@
   "cardBlocks": [
     {
       "type": "paragraph",
-      "text": "From far away, Saturn’s rings look like smooth disks. Up close, they are separate particles orbiting the planet. ESA describes them as mostly water ice, from tiny grains to pieces meters across. Gravity shapes the material into bands, gaps, and ripples. A ring is therefore neither a solid sheet nor a painted stripe on Saturn."
+      "text": "From far away, Saturn’s rings look like smooth disks. Up close, they are separate particles orbiting the planet. ESA describes them as mostly water ice, from tiny grains to pieces meters across. A ring is therefore neither a solid sheet nor a painted stripe on Saturn."
     },
     {
       "type": "paragraph",
@@ -90,5 +90,5 @@
   "reviewedAt": null,
   "reviewAfter": null,
   "publishedAt": null,
-  "updatedAt": "2026-12-02T19:22:36.253Z"
+  "updatedAt": "2026-12-03T13:23:06.000Z"
 }

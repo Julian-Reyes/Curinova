@@ -9,7 +9,7 @@
   "cardBlocks": [
     {
       "type": "paragraph",
-      "text": "Mercúrio fica mais perto do Sol. Ainda assim, Vênus vence na temperatura da superfície. O motivo não é um Sol diferente: é o cobertor de gases que envolve Vênus. Sua atmosfera muito espessa retém a energia recebida e produz um efeito estufa extremo. A superfície chega a cerca de 470 °C, quente o bastante para derreter chumbo."
+      "text": "Mercúrio fica mais perto do Sol. Ainda assim, Vênus vence na temperatura da superfície. O motivo não é um Sol diferente: é o cobertor de gases que envolve Vênus. Sua atmosfera muito espessa dificulta a saída de calor e produz um efeito estufa extremo. A superfície chega a cerca de 470 °C, quente o bastante para derreter chumbo."
     },
     {
       "type": "paragraph",
@@ -85,5 +85,5 @@
   "reviewedAt": null,
   "reviewAfter": null,
   "publishedAt": null,
-  "updatedAt": "2026-12-02T19:22:36.253Z"
+  "updatedAt": "2026-12-03T13:23:06.000Z"
 }
