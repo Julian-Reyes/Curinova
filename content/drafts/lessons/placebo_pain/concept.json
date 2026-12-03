@@ -31,5 +31,78 @@
       }
     }
   ],
-  "variants": ["pt-BR", "en"]
+  "variants": ["pt-BR", "en"],
+  "media": {
+    "deeper": {
+      "width": 1200,
+      "height": 700,
+      "alt": {
+        "pt-BR": "Comprimidos brancos saindo de um frasco laranja sobre uma superfície cinza",
+        "en": "White pills spilling from an orange pill bottle onto a grey surface"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Towfiqu barbhuiya",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/bottle-with-pills-11361813/"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-03",
+      "hash": "a25f4930"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "Três grupos de pessoas com o joelho dolorido, mostrado como um brilho vermelho: quem toma o comprimido de verdade tem o brilho mais fraco, quem toma um comprimido igual de açúcar (mostrado partido, sem nada dentro) tem o brilho quase tão fraco, e quem não toma nada tem o brilho mais forte, enquanto uma pesquisadora com uma prancheta compara os grupos",
+        "en": "Three groups of people with sore knees, shown as red glows: those taking a real pill have the faintest glows, those taking an identical sugar pill (shown cut open, plain inside) have glows almost as faint, and those taking nothing have the strongest glows, while a researcher with a clipboard compares them"
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-12-03"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-03",
+      "hash": "6e6c2919"
+    },
+    "discover": {
+      "width": 1024,
+      "height": 1820,
+      "alt": {
+        "pt-BR": "Mãos em concha segurando cápsulas vermelhas e brancas contra um fundo vermelho",
+        "en": "Cupped hands holding red and white capsules against a red background"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Anna Shvets",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/person-holding-white-and-red-medical-pills-and-capsules-3786172/"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-03",
+      "hash": "6ea396d1"
+    },
+    "review": {
+      "width": 1000,
+      "height": 562,
+      "alt": {
+        "pt-BR": "Um médico auscultando o peito de um jovem paciente com um estetoscópio",
+        "en": "A doctor listening to a young patient’s chest with a stethoscope"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Vitaly Gariev",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/pediatric-checkup-with-doctor-using-stethoscope-39192344/"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-03",
+      "hash": "ef0369ce"
+    }
+  }
 }

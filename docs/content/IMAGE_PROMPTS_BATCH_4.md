@@ -6,11 +6,30 @@ Pictures for the 14 batch 4 trails, done one trail at a time. Same slots and rul
 
 **How it works:** option 1 for each slot goes into the draft through `pnpm media:add`, with its credit and alt text filled in. All options, option 1 included, are saved in `.media-candidates/<lesson>/` (git-ignored) with `candidates.json`. To switch to another option, pick it in `/_review`, then press **Images checked**.
 
-## Still to do (11 trails)
+## Still to do (10 trails)
 
-Thinking traps · Sleep and dreams · Brain myths · Your senses, up close · Germs and immune system · Food, caffeine, sleepiness · Plants are smarter · Dinosaurs in Brazil · Life in the ocean · Brazil's landscapes · Weather and our planet.
+Sleep and dreams · Brain myths · Your senses, up close · Germs and immune system · Food, caffeine, sleepiness · Plants are smarter · Dinosaurs in Brazil · Life in the ocean · Brazil's landscapes · Weather and our planet.
 
 ## Done
+
+### Thinking traps (2026-12-03, waiting for review)
+
+All 18 photo slots have 3 options, all from Pexels (Pexels License). The six diagrams are ChatGPT pictures.
+
+| Lesson                       | Discover (option 1)                      | Deeper (option 1)                 | Review (option 1)                    | Why the Review picture gives nothing away |
+| ---------------------------- | ---------------------------------------- | --------------------------------- | ------------------------------------ | ----------------------------------------- |
+| `first_price_anchor`         | Blank price tag on a red garment         | Arcade prize wheel                | Fruit and vegetable market stall     | No anchor or comparison shown             |
+| `loss_aversion_context`      | Hand holding up two coins                | Hand holding a coin over grass    | Two wooden dice                      | Chance only, no gain or loss              |
+| `confirmation_bias_evidence` | Older man reading a newspaper on a train | Magnifying glass over a book page | Library shelves                      | No search or evidence shown               |
+| `sunk_cost_trap`             | Cinema ticket and popcorn                | Empty red theatre seats           | Crowd at a night concert             | No ticket or choice shown                 |
+| `scarcity_messages`          | Shopper reaching for a supermarket shelf | Half-empty supermarket shelves    | Woman with shopping bags in a street | No stock levels or messages               |
+| `placebo_pain`               | Hands holding red and white capsules     | Pills spilling from a pill bottle | Doctor with a stethoscope            | No pills or trial groups                  |
+
+**Points to check:**
+
+- `first_price_anchor` Review options 2 and 3 and Deeper option 3 show small market price signs; they hint at prices, not at the answer.
+- `sunk_cost_trap` Discover 2 and all three Deeper options are from the same theatre series (Tima Miroshnichenko).
+- `loss_aversion_context` Deeper option 2 (poker chips) has a casino feel.
 
 ### Stars and black holes (2026-12-03, waiting for review)
 

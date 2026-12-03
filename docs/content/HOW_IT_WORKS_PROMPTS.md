@@ -112,6 +112,39 @@ Same style as batch 3: use the batch 3 style line after each prompt. Each lesson
 - **Prompt:** `Why astronauts eat tortillas instead of bread, as two side-by-side scenes inside the space station, separated by a soft vertical divider. Left scene: a slice of bread floating in the air breaking apart, with a cloud of small crumbs drifting away in all directions, some of the crumbs heading towards an air vent grille and towards a control panel with small switches on the wall; a few thin dashed lines show the crumbs drifting. Right scene: a round flat tortilla holding a filling, neatly folded, floating calmly in one piece next to a strip of velcro on the wall holding a sealed food pouch, with no crumbs at all. Light, clean station interior with handrails.`
 - **Check:** Crumbs drift towards the vent and the switches; the tortilla has none. First try kept.
 
+### Thinking traps
+
+#### first_price_anchor
+
+- **Prompt:** `The anchoring effect: a first number pulls later guesses towards it, even when it is random. Two matching scenes side by side, each with the same friendly person in casual clothes. In each scene, a colourful prize wheel stands on a small table; the wheel's segments are not numbers but small bars of different heights, from very short to very tall. Left scene: the wheel's pointer has stopped on a very short bar, which glows. Next to the wheel, the person is drawing their own guess as a bar on a small easel board, and the bar they draw is also short; a gentle dashed curved arrow runs from the glowing short bar on the wheel to their short guess bar. Right scene: the wheel's pointer has stopped on a very tall bar, which glows, and the same person draws a tall guess bar on the easel, with the same dashed arrow from the wheel to the guess. Above both people, a small identical thought bubble shows the same simple globe, to show they are guessing about the same question. Soft neutral background.`
+- **Fix sent:** `Very good; the left scene is perfect, keep it exactly. Fix the right scene only: rotate its wheel so that the very tall bar sits directly under the red pointer at the top and glows, and the dashed arrow must start from that tall bar and end at the tall bar he is drawing. In the right scene the short bar must not be under the pointer.`
+- **Check:** Bars instead of numbers keep the picture text-free. The first try pointed both wheels at the short bar.
+
+#### loss_aversion_context
+
+- **Prompt:** `Loss aversion: in a choice, a possible loss can weigh more than an equal gain. In the centre, a large old-fashioned balance scale on a wooden table. On the left pan, a small stack of five gold coins with a soft green glow and a small green upward arrow above it (the coins you could win). On the right pan, an identical stack of five gold coins with a soft red glow and a small red downward arrow (the same coins you could lose). Even though the two stacks are exactly the same size, the scale tips clearly down on the right, loss side, as if the lost coins were heavier. Beside the table, a thoughtful person in casual clothes stands looking at the tipped scale, one hand on their chin, about to decide whether to accept a coin-toss bet; a single coin spins in the air above their other hand. Soft neutral background.`
+- **Check:** The two stacks are the same size; only the loss side is heavier.
+
+#### confirmation_bias_evidence
+
+- **Prompt:** `Confirmation bias: we tend to look only for evidence that fits what we already believe. A dark, wide room seen from the side. In the middle, a curious person in casual clothes holds a torch (flashlight). Above their head, a small thought bubble shows one blue circle: the idea they believe. The torch's bright cone of light falls only on a cluster of blue circles on the floor and wall in front of them, which fit their idea, and they smile at them. All around the edges of the room, outside the beam and only dimly visible in the shadows, there are many orange triangles that do not fit the idea; some are even right behind the person. A faint dashed arc shows where the torch could turn to light them up.`
+- **Check:** Only fitting evidence (blue circles) is lit; the rest stays in shadow.
+
+#### sunk_cost_trap
+
+- **Prompt:** `The sunk-cost trap: money already spent is gone whichever way you choose, so only the options ahead should count. A person in casual clothes, holding a paper ticket, stands where a path splits in two, seen from the side. Behind them, back where they came from, a deep round pit holds a pile of gold coins they already spent; a dashed arrow tries to curve back up out of the pit but stops, showing the coins cannot come back either way. Ahead, the path forks: the upper-left branch leads to a grey, gloomy theatre building under a little rain cloud (the event they paid for but no longer want to attend); the lower-right branch leads to a bright, sunny park with friends having a picnic (what they would actually enjoy now). The person looks thoughtfully between the two branches, not back at the pit.`
+- **Check:** The spent coins stay in the pit whichever branch is chosen.
+
+#### scarcity_messages
+
+- **Prompt:** `Why 'only a few left' makes things seem more valuable. Two matching scenes side by side in a simple shop, separated by a soft vertical divider, with the same shopper in casual clothes. Left scene: a wooden shelf completely full of identical round glass jars of honey; the shopper strolls past calmly, glancing at them with a relaxed face and hands in pockets. Right scene: the very same shelf, now almost empty, with just three of the identical honey jars left at one end; a soft golden glow surrounds the three jars, the shopper's eyes are wide, and they hurry towards them reaching out a hand, with small motion lines behind them. The jars are exactly the same in both scenes: only how many are left has changed.`
+- **Check:** Same jars in both scenes; only the number left changes.
+
+#### placebo_pain
+
+- **Prompt:** `How a placebo trial works, as three groups of people side by side, each group of three seated adults on a simple bench, separated by soft gaps. Every person has a sore knee, shown as a soft red glow on one knee. Group one, on the left: each person holds a small white pill and a glass of water; their red knee glows have shrunk to small faint spots. Group two, in the middle: each holds an identical-looking small white pill, and a small round magnified bubble beside them shows the pill cut open, plain white inside with nothing active (a sugar pill); their red glows have also shrunk, a little less than group one but clearly. Group three, on the right: no pills at all; their red glows have shrunk only slightly. A researcher in a white coat with a clipboard stands at the far right edge, looking across all three groups. Light neutral background.`
+- **Check:** Glows go from faintest (real pill) to medium (sugar pill) to strongest (no pill). The differences are gentle, as in real trials.
+
 ## Batch 3 (36 lessons, started 2026-11-24)
 
 The founder asked for a style between realistic and cartoon this time, not the realistic house style below. Use the batch 3 style line instead. The founder asked for **one** ChatGPT chat for all of batch 3 (2026-11-24), but a chat stops answering after about 8 to 10 images (the prompt is sent and no reply ever comes, even after a reload), so after `when_rome_fell` each lesson got its own fresh chat, with its fixes sent there.

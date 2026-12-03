@@ -31,5 +31,78 @@
       }
     }
   ],
-  "variants": ["pt-BR", "en"]
+  "variants": ["pt-BR", "en"],
+  "media": {
+    "deeper": {
+      "width": 1200,
+      "height": 700,
+      "alt": {
+        "pt-BR": "Uma roda de prêmios de fliperama, com gomos coloridos e luzes",
+        "en": "A bright arcade prize wheel with coloured segments and lights"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Element5 Digital",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/closeup-photo-of-bulbs-1293266/"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-03",
+      "hash": "93b4b848"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "Duas cenas iguais: em cada uma, uma roda de prêmios para numa barra e a mesma pessoa desenha um palpite num cavalete. Quando a roda para numa barra baixa, o palpite é baixo; quando para numa barra alta, o palpite é alto, embora os dois palpites sejam sobre a mesma pergunta do globo",
+        "en": "Two matching scenes: in each, a prize wheel stops on a bar and the same person draws a guess on an easel. When the wheel stops on a short bar, the guess is short; when it stops on a tall bar, the guess is tall, though both guesses are about the same globe question"
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-12-03"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-03",
+      "hash": "b4b9785b"
+    },
+    "discover": {
+      "width": 1024,
+      "height": 1821,
+      "alt": {
+        "pt-BR": "Uma etiqueta de preço de papel em branco pendurada numa roupa vermelha, sob luz quente do sol",
+        "en": "A blank paper price tag hanging from a red garment in warm sunlight"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Anastasiya Doicheva",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/close-up-of-a-blouse-with-a-tag-18978674/"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-03",
+      "hash": "2f7798c8"
+    },
+    "review": {
+      "width": 1000,
+      "height": 562,
+      "alt": {
+        "pt-BR": "Uma barraca rústica de feira ao ar livre, com caixotes de frutas e verduras",
+        "en": "A rustic outdoor market stall with crates of fresh fruit and vegetables"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "tamira kanemägi",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/fresh-organic-fruit-and-vegetable-market-36567404/"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-03",
+      "hash": "756cab1b"
+    }
+  }
 }

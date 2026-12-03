@@ -23,5 +23,78 @@
       }
     }
   ],
-  "variants": ["pt-BR", "en"]
+  "variants": ["pt-BR", "en"],
+  "media": {
+    "deeper": {
+      "width": 1200,
+      "height": 700,
+      "alt": {
+        "pt-BR": "Uma mão segurando uma moeda contra a grama verde e clara",
+        "en": "A hand holding a coin up against bright green grass"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Caleb Oquendo",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/selective-focus-shot-of-a-hand-holding-a-silver-coin-7738887/"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-03",
+      "hash": "583cdad1"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "Uma balança tem duas pilhas iguais de moedas douradas: o prato da esquerda, com brilho verde e seta para cima, é o que se pode ganhar; o da direita, com brilho vermelho e seta para baixo, é o que se pode perder. A balança pende para o lado da perda, enquanto uma pessoa pensativa joga uma moeda para o alto",
+        "en": "A balance scale holds two identical stacks of gold coins: the left pan, glowing green with an up arrow, is what could be won; the right pan, glowing red with a down arrow, is what could be lost. The scale tips down on the loss side, while a thoughtful person tosses a coin"
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-12-03"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-03",
+      "hash": "9a78ca6a"
+    },
+    "discover": {
+      "width": 1024,
+      "height": 1820,
+      "alt": {
+        "pt-BR": "Uma mão segurando duas moedas entre dois dedos, com o fundo desfocado",
+        "en": "A hand holding up two coins between two fingers against a blurred background"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Jaime Reimer",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/coins-between-index-and-middle-finger-14380341/"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-03",
+      "hash": "32b827b3"
+    },
+    "review": {
+      "width": 1000,
+      "height": 562,
+      "alt": {
+        "pt-BR": "Dois dados de madeira sobre um fundo verde vivo",
+        "en": "Two wooden dice on a bright green background"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "DS stories",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/close-up-photo-of-two-wooden-dice-6990034/"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-03",
+      "hash": "0e99ff3f"
+    }
+  }
 }
