@@ -6,11 +6,29 @@ Pictures for the 14 batch 4 trails, done one trail at a time. Same slots and rul
 
 **How it works:** option 1 for each slot goes into the draft through `pnpm media:add`, with its credit and alt text filled in. All options, option 1 included, are saved in `.media-candidates/<lesson>/` (git-ignored) with `candidates.json`. To switch to another option, pick it in `/_review`, then press **Images checked**.
 
-## Still to do (9 trails)
+## Still to do (8 trails)
 
-Brain myths · Your senses, up close · Germs and immune system · Food, caffeine, sleepiness · Plants are smarter · Dinosaurs in Brazil · Life in the ocean · Brazil's landscapes · Weather and our planet.
+Your senses, up close · Germs and immune system · Food, caffeine, sleepiness · Plants are smarter · Dinosaurs in Brazil · Life in the ocean · Brazil's landscapes · Weather and our planet.
 
 ## Done
+
+### Brain myths (2026-12-03, waiting for review)
+
+All 15 photo slots have 3 options, from Pexels (Pexels License) except two `adult_human_neurogenesis` Discover options from Wikimedia Commons (Jason Snyder, CC BY 2.0). The five diagrams are ChatGPT pictures.
+
+| Lesson                     | Discover (option 1)                | Deeper (option 1)               | Review (option 1)               | Why the Review picture gives nothing away |
+| -------------------------- | ---------------------------------- | ------------------------------- | ------------------------------- | ----------------------------------------- |
+| `left_right_brain_myth`    | Grey brain model on black          | Sheets of brain scans           | Hand writing in a notebook      | No brain or sides shown                   |
+| `mozart_babies_myth`       | Baby in white headphones           | Sheet music on an organ         | Violinists in an orchestra      | No babies, students or puzzles            |
+| `learning_styles_myth`     | Young man studying his papers      | Teacher at a whiteboard diagram | Coloured pencil tips            | No learners or lessons                    |
+| `adult_human_neurogenesis` | Four-week-old neurons (microscope) | Older man with a tablet         | Older woman painting on a beach | No brain or region shown                  |
+| `brain_training_transfer`  | Young man playing a phone game     | Wooden brain-teaser puzzles     | Two chess pieces                | No score or training shown                |
+
+**Points to check:**
+
+- `adult_human_neurogenesis` Discover options 1 and 2 are research images from animal brains, not human ones; the lesson is about humans. Option 3 is a plain microscope.
+- `left_right_brain_myth` Deeper option 3 shows small on-screen interface text.
+- `brain_training_transfer` Discover option 3 is a recognisable handheld console (no logo visible).
 
 ### Sleep and dreams (2026-12-03, waiting for review)
 

@@ -172,6 +172,33 @@ Same style as batch 3: use the batch 3 style line after each prompt. Each lesson
 - **Prompt:** `Short sleep can shift the body's hunger signals. Two matching scenes side by side of the same person standing in the same kitchen in the morning, separated by a soft vertical divider. Left scene, after a good night's sleep: the person looks fresh and rested, a small full moon and bed icon in a soft bubble above their head; inside their see-through tummy, a small green 'full' signal glows calmly; they reach for a simple balanced breakfast of fruit and a bowl of oats, and an open fridge or snack cupboard behind them does not tempt them. Right scene, after a short night: the person looks tired with heavy eyelids and messy hair, a small thin crescent moon with a short bed icon in their bubble; inside their see-through tummy, a large orange 'hungry' signal glows strongly while the small green 'full' signal is dim; they reach eagerly towards a snack cupboard full of doughnuts, crisps and sweets, which glow invitingly.`
 - **Check:** Strong orange hunger signal and dim green fullness signal after the short night. The snack packets carry no brands or text.
 
+### Brain myths
+
+#### left_right_brain_myth
+
+- **Prompt:** `Left-brain versus right-brain is a myth: both halves work together. In the centre, a large human brain seen from above, its two halves clearly visible. Only two small separate patches glow: a soft blue patch on the left half near the side (the language area, with a tiny speech-bubble icon beside it) and a soft orange patch on the right half (with a tiny face icon beside it, for recognising faces). Many fine glowing threads cross the thick bridge in the middle between the halves, showing both sides constantly working together. On the far left and far right, two different friendly people (one painting at an easel, one solving a puzzle), each with a small see-through head in which both halves of the brain glow equally, the same in both people. Light neutral background.`
+- **Check:** Local specialisation (two small spots), no "left-brained" or "right-brained" person.
+
+#### mozart_babies_myth
+
+- **Prompt:** `What the famous 'Mozart effect' study really tested. Left side: a calm baby in a crib wearing small headphones, with a large soft grey dashed outline around the crib and a faded look, to show babies were never part of the study. Right side, in full bright colour: three young adult university students sitting at a table, wearing headphones with small music notes floating from them; in front of each student, a paper-folding and cutting puzzle (a folded paper square with holes punched). Above the students, a small gentle glow that rises like a little bump and then fades back down along a soft curved line from left to right, showing a small boost that lasts only a short time. Light neutral background.`
+- **Check:** The baby is faded out; the boost is small and brief.
+
+#### learning_styles_myth
+
+- **Prompt:** `The 'learning styles' test: does matching lessons to a person's preferred style help them learn more? Two friendly students side by side. The left student has a small thought bubble with a picture icon (prefers pictures); the right student has a thought bubble with an ear and sound waves (prefers listening). In front of each student are two identical lesson stations: one is a large illustrated poster, the other is a pair of headphones playing. Below each station is a simple glowing growth plant in a pot, showing how much was learned. For both students, the plants under the poster and under the headphones have grown to exactly the same height, whichever style each student prefers. A gentle dashed line runs level across the tops of all four plants to show they are equal. Light neutral background.`
+- **Check:** All four plants are the same height.
+
+#### adult_human_neurogenesis
+
+- **Prompt:** `New brain cells in adults: studies find new neurons forming in one small region, the hippocampus, but how many and what they do is still being studied. On the left, a calm adult person seen from the side with a see-through head; inside, the brain is drawn softly, and deep in its middle a small curved seahorse-shaped region (the hippocampus) glows warm gold. A dashed circle around that region connects with a dashed line to a large round magnified view on the right. Inside the magnified view: a network of mature nerve cells drawn in calm blue, with branching connections, and among them a few small young nerve cells glowing gold, with short new branches just starting to reach towards the blue cells. Next to them, a few faint dotted outlines of possible young cells show that the numbers are uncertain. Light neutral background.`
+- **Check:** One small region only; dotted outlines show the uncertainty.
+
+#### brain_training_transfer
+
+- **Prompt:** `Brain-training games make you better at the game, but not smarter in general. On the left, a friendly adult sits holding a tablet showing a simple colourful matching game made of shapes. Above them, a series of three small rising steps made of the same coloured shapes, getting higher from left to right, with a small gold star on the top step: their game skill keeps improving. On the right side, separated by a gentle gap, three very different everyday challenges stand in a row: a chess board, a stack of books, and a map with a winding route. Above each of these, a small flat level bar that stays exactly the same height, not rising. A dashed arrow from the person's rising steps tries to reach these three challenges but fades out halfway, showing the skill does not carry over. Light neutral background.`
+- **Check:** Game skill rises; the bars over the untrained tasks stay flat.
+
 ## Batch 3 (36 lessons, started 2026-11-24)
 
 The founder asked for a style between realistic and cartoon this time, not the realistic house style below. Use the batch 3 style line instead. The founder asked for **one** ChatGPT chat for all of batch 3 (2026-11-24), but a chat stops answering after about 8 to 10 images (the prompt is sent and no reply ever comes, even after a reload), so after `when_rome_fell` each lesson got its own fresh chat, with its fixes sent there.
