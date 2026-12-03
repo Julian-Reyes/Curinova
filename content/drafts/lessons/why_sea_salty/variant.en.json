@@ -6,6 +6,7 @@
   "title": "Why is the sea salty?",
   "hook": "Rocks, rivers, and evaporation help explain the taste of seawater.",
   "summary": "Rain weathers rock; rivers carry ions to the ocean, while evaporation removes water and leaves salts behind.",
+  "cardText": "Rain wears down rocks, and rivers carry the dissolved minerals to the sea. When seawater evaporates, only the water leaves; the salts stay behind.",
   "cardBlocks": [
     {
       "type": "paragraph",

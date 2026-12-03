@@ -6,6 +6,7 @@
   "title": "Why does the first price you see stick?",
   "hook": "An initial number can pull your estimate, even when it is irrelevant.",
   "summary": "Anchoring makes an initial number influence later estimates.",
+  "cardText": "It becomes a reference point. In one experiment, a random number from a wheel shifted people’s guesses about how many African countries were in the UN.",
   "cardBlocks": [
     {
       "type": "paragraph",

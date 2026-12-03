@@ -6,6 +6,7 @@
   "title": "Why do astronauts float?",
   "hook": "The station and its crew fall around Earth together.",
   "summary": "Astronauts float because they and their station are in continuous free fall, even though gravity is still strong there.",
+  "cardText": "Gravity at the space station is still about 90% as strong as on the ground. Astronauts float because they and the station are falling around Earth together.",
   "cardBlocks": [
     {
       "type": "paragraph",

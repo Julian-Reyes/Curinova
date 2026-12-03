@@ -6,6 +6,7 @@
   "title": "Como uma árvore alta leva água até o topo?",
   "hook": "A água sai das folhas e puxa a próxima molécula.",
   "summary": "A evaporação nas folhas cria tensão que puxa uma coluna de água pelo xilema; a coesão mantém a coluna unida.",
+  "cardText": "A água que evapora das folhas puxa a água logo abaixo, e a coesão entre as moléculas transmite o puxão por tubos finos até a raiz. Não há bomba no tronco.",
   "cardBlocks": [
     {
       "type": "paragraph",

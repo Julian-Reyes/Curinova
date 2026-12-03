@@ -6,6 +6,7 @@
   "title": "Why does daily coffee stop working as well?",
   "hook": "The brain can adapt to repeated caffeine.",
   "summary": "Habitual use can produce partial tolerance, so the same dose may feel weaker to some people.",
+  "cardText": "Your body adapts to repeated caffeine, so the same cup can feel weaker. The tolerance is often partial, and how much it fades depends on the person, dose and habit.",
   "cardBlocks": [
     {
       "type": "paragraph",

@@ -6,6 +6,7 @@
   "title": "O que o espaço faz com o corpo?",
   "hook": "A falta de apoio constante muda músculos, ossos e fluidos.",
   "summary": "Na microgravidade, músculos e ossos podem enfraquecer, fluidos se deslocam para a cabeça e a visão pode mudar.",
+  "cardText": "Sem o esforço diário de carregar o próprio peso, astronautas podem perder músculo e osso. Os fluidos sobem para a cabeça, o que pode afetar a visão de alguns.",
   "cardBlocks": [
     {
       "type": "paragraph",

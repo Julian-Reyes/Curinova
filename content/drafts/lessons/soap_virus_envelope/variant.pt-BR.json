@@ -6,6 +6,7 @@
   "title": "Por que o sabão elimina alguns vírus?",
   "hook": "Um revestimento gorduroso é um ponto fraco de certos vírus.",
   "summary": "O sabão pode desorganizar o envelope de gordura de certos vírus; a lavagem também os remove das mãos.",
+  "cardText": "Alguns vírus têm uma capa de gordura, e o sabão pode desmontá-la, deixando-os incapazes de infectar células. Esfregar e enxaguar também tira os germes das mãos.",
   "cardBlocks": [
     {
       "type": "paragraph",

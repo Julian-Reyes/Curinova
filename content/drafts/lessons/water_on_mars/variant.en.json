@@ -6,6 +6,7 @@
   "title": "Is there water on Mars?",
   "hook": "Yes — but start by looking for ice.",
   "summary": "Mars has water ice today and evidence of liquid water on its surface long ago.",
+  "cardText": "Yes, mostly as ice, in the polar caps and under the ground. Billions of years ago Mars was warmer and wetter, but no rivers run across it today.",
   "cardBlocks": [
     {
       "type": "paragraph",

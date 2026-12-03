@@ -3,9 +3,10 @@
   "conceptId": "concept_sleep_paralysis",
   "locale": "en",
   "slug": "what-is-sleep-paralysis",
-  "title": "What is sleep paralysis?",
+  "title": "Why do you sometimes wake up unable to move?",
   "hook": "Awareness can return before the muscles leave sleep mode.",
   "summary": "Sleep paralysis occurs when REM muscle stillness persists into awareness, sometimes with vivid perceptions.",
+  "cardText": "It’s sleep paralysis. In REM sleep your muscles are kept still, and sometimes awareness returns first. It can feel like someone is in the room, but it passes.",
   "cardBlocks": [
     {
       "type": "paragraph",

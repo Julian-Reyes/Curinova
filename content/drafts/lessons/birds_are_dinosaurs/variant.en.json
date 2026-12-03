@@ -6,6 +6,7 @@
   "title": "Are birds dinosaurs?",
   "hook": "The pigeon at your window belongs on the dinosaur family tree.",
   "summary": "Birds evolved from small feathered theropods and are the living branch of dinosaurs.",
+  "cardText": "Yes. Birds evolved from small feathered theropods, distant relatives of T. rex. When the other dinosaurs died out, some birds survived. They’re the dinosaurs still alive today.",
   "cardBlocks": [
     {
       "type": "paragraph",

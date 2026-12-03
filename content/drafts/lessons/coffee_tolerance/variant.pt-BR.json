@@ -6,6 +6,7 @@
   "title": "Por que o café diário para de fazer tanto efeito?",
   "hook": "O cérebro pode se adaptar à cafeína repetida.",
   "summary": "O uso habitual pode gerar tolerância parcial: a mesma dose passa a ser sentida com menos intensidade por algumas pessoas.",
+  "cardText": "O corpo se adapta à cafeína repetida, e a mesma xícara pode parecer mais fraca. A tolerância costuma ser parcial e depende da pessoa, da dose e do hábito.",
   "cardBlocks": [
     {
       "type": "paragraph",

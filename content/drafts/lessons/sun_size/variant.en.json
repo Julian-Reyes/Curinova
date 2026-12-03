@@ -6,6 +6,7 @@
   "title": "How big is the Sun?",
   "hook": "About 109 Earths fit across its diameter.",
   "summary": "The Sun is about 1.4 million kilometers across and holds 99.8% of the Solar System’s mass.",
+  "cardText": "About 1.4 million kilometers across, roughly 109 Earths side by side. It also holds about 99.8% of all the mass in the Solar System.",
   "cardBlocks": [
     {
       "type": "paragraph",

@@ -6,6 +6,7 @@
   "title": "Por que pegamos mais resfriados no frio?",
   "hook": "O frio não é o micróbio: a transmissão precisa de um vírus.",
   "summary": "Contato em lugares fechados facilita a transmissão; temperatura e umidade também podem influenciar alguns vírus, mas o efeito varia.",
+  "cardText": "O frio não causa resfriado; vírus causam. Nos meses frios ficamos mais em lugares fechados, onde eles passam com facilidade, e temperatura e umidade também podem influenciar alguns.",
   "cardBlocks": [
     {
       "type": "paragraph",

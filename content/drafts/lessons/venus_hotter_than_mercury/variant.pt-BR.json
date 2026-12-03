@@ -6,6 +6,7 @@
   "title": "Por que Vênus é mais quente que Mercúrio?",
   "hook": "A distância do Sol conta só parte da história.",
   "summary": "A atmosfera espessa de Vênus retém calor e o torna mais quente que Mercúrio.",
+  "cardText": "Sua atmosfera espessa prende o calor num efeito estufa extremo. A superfície chega a cerca de 470 °C, o bastante para derreter chumbo, enquanto Mercúrio, quase sem ar, deixa o calor escapar.",
   "cardBlocks": [
     {
       "type": "paragraph",

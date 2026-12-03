@@ -6,6 +6,7 @@
   "title": "How do heavy clouds float?",
   "hook": "Their total weight is spread among countless tiny droplets.",
   "summary": "Clouds contain tiny water droplets or ice crystals spread through a large volume of air; rising currents help keep them suspended.",
+  "cardText": "Their water is split into countless tiny droplets spread through a huge volume of air. Each falls very slowly, and rising air keeps them aloft until they grow into raindrops.",
   "cardBlocks": [
     {
       "type": "paragraph",

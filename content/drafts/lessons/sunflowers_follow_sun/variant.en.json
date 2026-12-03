@@ -6,6 +6,7 @@
   "title": "Do sunflowers follow the sun?",
   "hook": "Young plants move; mature flower heads face east.",
   "summary": "Young sunflowers track the Sun by day and reset at night; mature heads stop facing east.",
+  "cardText": "Only when young. Growing plants track the Sun by day and turn back east at night. Once they bloom, the heads stay facing east, where morning sun draws more pollinators.",
   "cardBlocks": [
     {
       "type": "paragraph",

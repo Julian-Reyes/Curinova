@@ -6,6 +6,7 @@
   "title": "Why do stars twinkle?",
   "hook": "Air between us and them changes the light’s path.",
   "summary": "Stars appear to twinkle because turbulent air in Earth’s atmosphere bends their light.",
+  "cardText": "The stars aren’t flickering; our air is. Moving pockets of air in Earth’s atmosphere bend starlight like uneven little lenses, making the point of light seem to shimmer.",
   "cardBlocks": [
     {
       "type": "paragraph",

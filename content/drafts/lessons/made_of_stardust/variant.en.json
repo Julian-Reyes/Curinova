@@ -6,6 +6,7 @@
   "title": "Are we made of stardust?",
   "hook": "Some atoms in our bodies were forged in ancient stars.",
   "summary": "Elements such as carbon and oxygen were made in stars, while hydrogen has an older origin.",
+  "cardText": "Partly. The carbon in your body and the oxygen you breathe were forged in stars that lived before the Solar System. Hydrogen is older: it predates the first stars.",
   "cardBlocks": [
     {
       "type": "paragraph",

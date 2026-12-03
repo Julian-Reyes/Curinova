@@ -6,6 +6,7 @@
   "title": "Por que o céu é azul?",
   "hook": "Moléculas do ar espalham mais a luz azul do Sol.",
   "summary": "A luz solar reúne cores diferentes; moléculas do ar espalham os comprimentos de onda curtos mais que os longos, fazendo a luz azul chegar aos olhos de muitos lados.",
+  "cardText": "A luz do Sol tem muitas cores, e as moléculas do ar espalham mais os comprimentos de onda curtos, azuis, que os longos, vermelhos. Assim, o azul chega de todo o céu.",
   "cardBlocks": [
     {
       "type": "paragraph",

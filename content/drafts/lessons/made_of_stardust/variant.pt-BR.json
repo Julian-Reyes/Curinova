@@ -6,6 +6,7 @@
   "title": "Somos feitos de poeira de estrelas?",
   "hook": "Parte dos átomos do nosso corpo nasceu em estrelas antigas.",
   "summary": "Elementos como carbono e oxigênio foram produzidos em estrelas, embora o hidrogênio tenha origem mais antiga.",
+  "cardText": "Em parte. O carbono do corpo e o oxigênio que respiramos foram forjados em estrelas anteriores ao Sistema Solar. O hidrogênio é mais antigo: veio antes das primeiras estrelas.",
   "cardBlocks": [
     {
       "type": "paragraph",

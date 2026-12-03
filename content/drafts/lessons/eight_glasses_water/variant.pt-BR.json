@@ -6,6 +6,7 @@
   "title": "Precisamos mesmo de oito copos de água por dia?",
   "hook": "O número é fácil de lembrar, mas não serve para todos.",
   "summary": "Não existe uma obrigação universal de oito copos de água pura; bebidas e alimentos também fornecem água, e a necessidade varia.",
+  "cardText": "Não como regra universal. Comida e outras bebidas também fornecem água, e a necessidade muda com calor, exercício e doença. Seis a oito copos de líquidos são um guia prático.",
   "cardBlocks": [
     {
       "type": "paragraph",

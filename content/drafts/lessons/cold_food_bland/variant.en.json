@@ -6,6 +6,7 @@
   "title": "Why does food taste bland when you have a cold?",
   "hook": "Your nose is a major part of flavor.",
   "summary": "A blocked nose keeps food aromas from reaching smell receptors, reducing much of flavor.",
+  "cardText": "Much of flavor comes from smell. Aromas rise from your mouth to smell receptors behind the nose; when it’s blocked, your tongue gets only the basic tastes.",
   "cardBlocks": [
     {
       "type": "paragraph",

@@ -6,6 +6,7 @@
   "title": "Como os astronautas dormem?",
   "hook": "Sacos de dormir presos impedem que saiam flutuando.",
   "summary": "Na estação, astronautas dormem em sacos fixados, enquanto um cronograma organiza o sono apesar de cerca de 16 amanheceres por dia.",
+  "cardText": "Em sacos de dormir presos à parede, para não saírem flutuando contra os equipamentos. Com cerca de 16 amanheceres por dia, quem marca a hora de dormir é o horário, não a janela.",
   "cardBlocks": [
     {
       "type": "paragraph",

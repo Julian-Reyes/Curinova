@@ -6,6 +6,7 @@
   "title": "Um comprimido sem remédio pode fazer você se sentir melhor?",
   "hook": "O contexto do tratamento pode mudar sintomas como a dor.",
   "summary": "Um placebo pode aliviar sintomas como a dor por efeitos de expectativa e contexto, mesmo sem princípio ativo.",
+  "cardText": "Sim. Um comprimido sem princípio ativo pode aliviar a dor pela expectativa e pelos sinais de cuidado, e o alívio é real. Mas não trata a causa.",
   "cardBlocks": [
     {
       "type": "paragraph",

@@ -6,6 +6,7 @@
   "title": "Why is Venus hotter than Mercury?",
   "hook": "Distance from the Sun tells only part of the story.",
   "summary": "Venus’s thick atmosphere traps heat, making it hotter than Mercury.",
+  "cardText": "Its thick atmosphere traps heat in an extreme greenhouse effect. Venus’s surface reaches about 470°C, hot enough to melt lead, while nearly airless Mercury lets heat escape.",
   "cardBlocks": [
     {
       "type": "paragraph",

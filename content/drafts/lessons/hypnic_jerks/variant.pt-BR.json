@@ -6,6 +6,7 @@
   "title": "Por que damos um tranco ao pegar no sono?",
   "hook": "Um movimento brusco pode interromper a passagem da vigília para o sono.",
   "summary": "Trancos hipnagógicos são movimentos comuns e geralmente benignos ao adormecer; a causa exata não é conhecida.",
+  "cardText": "É o tranco hipnagógico, um movimento comum e geralmente inofensivo ao adormecer. Cansaço, estresse e estimulantes estão ligados a ele, mas a causa exata não é conhecida.",
   "cardBlocks": [
     {
       "type": "paragraph",

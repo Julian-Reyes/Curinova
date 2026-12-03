@@ -6,6 +6,7 @@
   "title": "Why do you get a fever?",
   "hook": "Fever involves a regulated change in the body’s thermostat.",
   "summary": "During fever, immune signals raise the brain’s temperature setting; this can make conditions harder for microbes.",
+  "cardText": "Immune signals tell the brain to raise its temperature setting, like turning up a thermostat. The extra heat can make life harder for some microbes.",
   "cardBlocks": [
     {
       "type": "paragraph",

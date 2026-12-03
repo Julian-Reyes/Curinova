@@ -6,6 +6,7 @@
   "title": "Do plants warn each other?",
   "hook": "A warning can travel through air as molecules.",
   "summary": "Some damaged plants release airborne compounds that prompt neighbors to activate defenses.",
+  "cardText": "In a way. Some plants release airborne chemicals when insects attack, and neighbors that sense them boost their defenses and can suffer less damage. No conscious choice needed.",
   "cardBlocks": [
     {
       "type": "paragraph",

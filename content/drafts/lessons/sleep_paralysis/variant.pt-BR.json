@@ -3,9 +3,10 @@
   "conceptId": "concept_sleep_paralysis",
   "locale": "pt-BR",
   "slug": "o-que-e-paralisia-do-sono",
-  "title": "O que é paralisia do sono?",
+  "title": "Por que às vezes acordamos sem conseguir nos mexer?",
   "hook": "A consciência pode voltar antes de os músculos saírem do modo de sono.",
   "summary": "Na paralisia do sono, a imobilidade do sono REM persiste ao despertar e pode vir com percepções vívidas.",
+  "cardText": "É a paralisia do sono. No sono REM, os músculos ficam imóveis, e às vezes a consciência volta antes. Pode parecer que há alguém no quarto, mas passa.",
   "cardBlocks": [
     {
       "type": "paragraph",

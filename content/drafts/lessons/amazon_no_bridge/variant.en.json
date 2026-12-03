@@ -6,6 +6,7 @@
   "title": "Why is there no bridge over the Amazon River?",
   "hook": "Crossing the main channel involves demand, distance, and a changing floodplain.",
   "summary": "No bridge spans the Amazon’s main channel; sparse road links, wide crossings, and seasonal changes help explain reliance on boats.",
+  "cardText": "Not because it’s impossible. Few roads exist to link across, boats already carry people and cargo, and wide, seasonally flooded stretches make the job hard.",
   "cardBlocks": [
     {
       "type": "paragraph",

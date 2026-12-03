@@ -6,6 +6,7 @@
   "title": "Por que animais do mar profundo brilham?",
   "hook": "Luz química pode servir como isca, disfarce ou sinal.",
   "summary": "Bioluminescência é luz produzida por reação química; espécies marinhas a usam para atrair presas, se esconder ou se comunicar.",
+  "cardText": "A luz do Sol quase não chega ao fundo, então muitos animais produzem a própria luz com reações químicas. Ela serve para atrair presas, disfarçar a silhueta ou enviar sinais.",
   "cardBlocks": [
     {
       "type": "paragraph",
