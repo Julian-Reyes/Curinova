@@ -51,7 +51,7 @@
           "excerpt": "But across the main Amazon itself? None at all.This makes the Amazon unique among the world’s great rivers."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     },
     {
@@ -94,7 +94,7 @@
           "excerpt": "There is one exception: in the Brazilian city of Manaus, a bridge crosses the Rio Negro, one of the Amazon’s big tributaries."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     }
   ],

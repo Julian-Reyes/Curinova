@@ -68,7 +68,7 @@
           "excerpt": "Hydrothermal vents are recently-discovered features on the crest of oceanic ridges that contribute dissolved minerals to the oceans."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     },
     {
@@ -85,7 +85,7 @@
           "excerpt": "Conversely, the salt concentration may be increased by evaporation or drought."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     },
     {
@@ -102,7 +102,7 @@
           "excerpt": "Many of the dissolved ions are used by organisms in the ocean and are removed from the water."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     },
     {
@@ -115,7 +115,7 @@
           "excerpt": "The reactions between seawater and oceanic basalt, the rock of ocean crust, are not one-way, however; some of the dissolved salts react with the rock and are removed from seawater."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     },
     {
@@ -132,7 +132,7 @@
           "excerpt": "The percentage of salts dissolved in full strength seawater is approximately 3.5% (or 35 ppt) and can vary slightly depending on location, depth and season. Factors that may dilute or lower salt concentrations include precipitation, river or storm water runoff, and ice melt."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     }
   ],
