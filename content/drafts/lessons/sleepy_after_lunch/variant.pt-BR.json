@@ -51,7 +51,7 @@
           "excerpt": "The timing of meals and your body’s natural circadian rhythms can also play a role in post-meal sleepiness, especially during the “afternoon slump.” Underlying health issues, such as sleep apnea, insulin resistance, anemia, or thyroid disorders, may contribute to excessive tiredness after eating and warrant medical evaluation."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     },
     {
@@ -68,7 +68,7 @@
           "excerpt": "According to Monk (2005), this ‘post-lunch dip’ can occur even without having lunch, or one being unaware of the time of day [57]."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     }
   ],

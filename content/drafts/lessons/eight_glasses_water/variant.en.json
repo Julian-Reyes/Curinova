@@ -51,7 +51,7 @@
           "excerpt": "To live and be healthy, you need to replace water in the body through what you drink and eat."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     },
     {
@@ -68,7 +68,7 @@
           "excerpt": "This is just a guide and you may need to drink more fluids if you're:pregnant or breastfeedingin a hot environmentphysically active for long periodsill or recovering from illnessWater, lower-fat milk and lower-sugar drinks, including tea and coffee, all count as part of your daily intake."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     }
   ],

@@ -51,7 +51,7 @@
           "excerpt": "An article published last week in BMJ says that our skewed perception of hyper behavior post-sugar might be mostly in our heads.Most reviews, including this one, have concluded that if you slip kids some sugar without them knowing it, it doesn’t have a hyperactivity effect in most children, even ones with ADHD.One study shows that parents can fall prey to the placebo effect, seeing their kids as more hyperactive when under the false impression that"
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     },
     {
@@ -68,7 +68,7 @@
           "excerpt": "Carroll, is that in studies in which parents think their children have consumed sugar, parents rate their children’s behavior as more hyperactive, even if in fact no sugar was consumed."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     }
   ],
