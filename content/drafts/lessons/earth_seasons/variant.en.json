@@ -1,0 +1,76 @@
+{
+  "id": "lesson_earth_seasons__en",
+  "conceptId": "concept_earth_seasons",
+  "locale": "en",
+  "slug": "are-summers-hot-because-earth-closer-sun",
+  "title": "Are summers hot because Earth is closer to the Sun?",
+  "hook": "Earth’s tilt changes sunlight angle and day length.",
+  "summary": "Seasons mainly result from Earth’s axial tilt: in summer a hemisphere receives more direct sunlight and longer days.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "If distance from the Sun were the main cause of summer, both hemispheres would warm at once. Yet when Brazil has summer, much of the Northern Hemisphere has winter. The key is Earth’s tilted axis. During its orbit, one hemisphere tilts toward the Sun, receiving more direct rays and longer daylight."
+    },
+    {
+      "type": "paragraph",
+      "text": "The hemisphere tilted away gets sunlight at a lower angle and shorter days. Earth–Sun distance does change a little over the year, but it cannot explain the opposite seasons in north and south. Latitude also matters: the yearly change in daylight and sunlight angle differs from place to place, so seasons do not feel equally strong everywhere."
+    },
+    {
+      "type": "takeaway",
+      "text": "Seasons follow Earth’s tilt, not an annual move closer to the Sun."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Two hemispheres, opposite seasons"
+    },
+    {
+      "type": "paragraph",
+      "text": "Earth keeps its axis tilted as it orbits. When the south tilts toward the Sun, it receives more direct light and longer days; the north has the opposite pattern."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Temporary illustration.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Earth’s axial tilt causes seasons by changing how sunlight reaches each hemisphere.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_science_nasa_gov_helio_and_you_c3d29a",
+          "excerpt": "Earth has seasons because its axis of rotation (the line going through the North and South geographic poles around which it rotates) is tilted about 23 degrees off of pure North and South as compared to the plane of the ecliptic (the flat “plane” going through the Sun’s equator, along which most planets’ orbits can be roughly traced)."
+        },
+        {
+          "sourceId": "src_weather_metoffice_gov_uk_learn_about_6ba040",
+          "excerpt": "This tilt of 23.5 degrees is what causes our seasons."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_science_nasa_gov_helio_and_you_c3d29a",
+    "src_weather_metoffice_gov_uk_learn_about_6ba040"
+  ],
+  "quizIds": ["q_earth_seasons_1__en", "q_earth_seasons_2__en"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_weather_planet"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-03T01:09:22.429Z"
+}

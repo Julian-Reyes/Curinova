@@ -1,0 +1,27 @@
+{
+  "id": "concept_earth_seasons",
+  "topicId": "everyday_science",
+  "clusterId": "cluster_weather_planet",
+  "clusterOrder": 2,
+  "tags": ["earth", "seasons", "sunlight"],
+  "difficulty": "beginner",
+  "related": [
+    {
+      "conceptId": "concept_brazil_hurricanes",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Explore outro fenômeno do tempo.",
+        "en": "Explore another weather phenomenon."
+      }
+    },
+    {
+      "conceptId": "concept_el_nino_brazil",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Explore outro fenômeno do tempo.",
+        "en": "Explore another weather phenomenon."
+      }
+    }
+  ],
+  "variants": ["pt-BR", "en"]
+}

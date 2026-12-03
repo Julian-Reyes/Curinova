@@ -1,0 +1,95 @@
+{
+  "id": "lesson_clouds_float__pt-BR",
+  "conceptId": "concept_clouds_float",
+  "locale": "pt-BR",
+  "slug": "como-nuvens-flutuam",
+  "title": "Como nuvens pesadas flutuam?",
+  "hook": "O peso total está espalhado por incontáveis gotículas minúsculas.",
+  "summary": "Nuvens contêm gotículas de água ou cristais de gelo muito pequenos, distribuídos por grande volume de ar; correntes ascendentes ajudam a mantê-los suspensos.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "Uma nuvem pode conter muita água no total, mas essa água não está reunida num bloco. Ela se divide em incontáveis gotículas minúsculas ou cristais de gelo espalhados por um grande volume de ar. Cada gotícula cai muito devagar. O ar em movimento, especialmente quando sobe, pode mantê-la suspensa e formar uma nuvem visível."
+    },
+    {
+      "type": "paragraph",
+      "text": "Quando gotículas se juntam e crescem, ficam mais difíceis de sustentar. Se pesarem o bastante, caem como chuva. Por isso a pergunta não se resolve dizendo que a nuvem não tem peso: ela tem, mas suas partes são pequenas e se movem com o ar. Uma gota de chuva e uma gotícula de nuvem têm comportamentos bem diferentes."
+    },
+    {
+      "type": "takeaway",
+      "text": "Nuvens têm peso; gotículas pequenas e ar em movimento ajudam a sustentá-las."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Gotícula versus gota de chuva"
+    },
+    {
+      "type": "paragraph",
+      "text": "Uma gotícula de nuvem é muito pequena e se move com o ar. Quando muitas se unem em gotas maiores, a queda pode superar o movimento ascendente e virar chuva."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Ilustração temporária.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Nuvens são conjuntos de gotículas ou cristais muito pequenos, que podem permanecer suspensos no ar.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_scied_ucar_edu_learning_zone_clouds_926a8a",
+          "excerpt": "NOAA Clouds are made of water droplets or ice crystals that are so small and light they are able to stay up in the air."
+        },
+        {
+          "sourceId": "src_weather_metoffice_gov_uk_learn_about_5c471b",
+          "excerpt": "These droplets of water are only about a hundredth of a millimetre in diameter, but the cloud is made up of a large collection of these."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "Quando gotículas de nuvem crescem e ficam pesadas, podem cair como chuva.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_scied_ucar_edu_learning_zone_storms_f6a348",
+          "excerpt": "Raindrops start to fall through the cloud when the rising air can no longer hold them up."
+        },
+        {
+          "sourceId": "src_weather_metoffice_gov_uk_learn_about_0873d1",
+          "excerpt": "When these drops become too heavy to stay in the cloud, we get rain."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_scied_ucar_edu_learning_zone_clouds_926a8a",
+    "src_scied_ucar_edu_learning_zone_storms_f6a348",
+    "src_weather_metoffice_gov_uk_learn_about_0873d1",
+    "src_weather_metoffice_gov_uk_learn_about_5c471b"
+  ],
+  "quizIds": ["q_clouds_float_1__pt-BR", "q_clouds_float_2__pt-BR"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_weather_planet"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-03T01:09:22.429Z"
+}

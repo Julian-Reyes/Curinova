@@ -1,0 +1,106 @@
+{
+  "id": "lesson_brazil_hurricanes__pt-BR",
+  "conceptId": "concept_brazil_hurricanes",
+  "locale": "pt-BR",
+  "slug": "por-que-furacoes-raros-brasil",
+  "title": "Por que furacões quase nunca atingem o Brasil?",
+  "hook": "O Atlântico Sul costuma dificultar a formação de furacões.",
+  "summary": "Águas relativamente frias e forte cisalhamento do vento desfavorecem furacões no Atlântico Sul; Catarina atingiu o sul do Brasil em 2004 como exceção rara.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "Furacões precisam de condições favoráveis no oceano e na atmosfera. No Atlântico Sul, águas relativamente frias em muitas áreas e ventos que mudam bastante com a altura costumam atrapalhar sua organização. Essa mudança vertical do vento se chama cisalhamento. Por isso, furacões são muito raros perto do Brasil, embora outros tipos de tempestade e ciclone ocorram."
+    },
+    {
+      "type": "paragraph",
+      "text": "Uma exceção famosa foi Catarina, que atingiu o litoral de Santa Catarina em 2004. Sua existência mostra que “raro” não significa “impossível”. Também não quer dizer que uma tempestade comum seja inofensiva. O padrão do Atlântico Sul ajuda a explicar a frequência baixa; condições atmosféricas particulares ainda podem permitir casos extraordinários."
+    },
+    {
+      "type": "takeaway",
+      "text": "Cisalhamento e águas menos quentes tornam furacões raros; Catarina foi uma exceção."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Um ambiente pouco favorável"
+    },
+    {
+      "type": "paragraph",
+      "text": "Furacões precisam manter uma estrutura organizada. O cisalhamento vertical pode desmontá-la, e águas menos quentes fornecem menos energia. Catarina mostrou que exceções são possíveis."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Ilustração temporária.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "O forte cisalhamento do vento ajuda a tornar furacões raros no Atlântico Sul.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_nesdis_noaa_gov_news_rare_tropical_e262eb",
+          "excerpt": "The lack of tropical cyclones in the region is generally attributed to cool sea surface temperatures and strong vertical wind shear, according to Dr."
+        },
+        {
+          "sourceId": "src_science_nasa_gov_earth_earth_observatory_aa2910",
+          "excerpt": "The South Atlantic off the east coast of Brazil isn’t favorable for hurricanes for a variety of reasons, including prevalent wind shear (variation of wind speed or direction at different altitudes.) In 2004, a rare—perhaps unique—tropical cyclone formed in this region, eventually making landfall in Brazil; the track of this storm, Hurricane Catarina, stands alone in the South Atlantic."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "Catarina foi uma rara tempestade de intensidade de furacão que atingiu o Brasil em 2004.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_nesdis_noaa_gov_news_rare_tropical_e262eb",
+          "excerpt": "Hurricane Catarina made landfall over the state of Santa Catarina, Brazil, as a Category 1 storm on March 27, 2004."
+        },
+        {
+          "sourceId": "src_science_nasa_gov_earth_earth_observatory_aa2910",
+          "excerpt": "in this region, eventually making landfall in Brazil; the track of this storm, Hurricane Catarina, stands alone in the South Atlantic."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c3",
+      "text": "Águas relativamente frias em partes do Atlântico Sul também desfavorecem a formação de furacões.",
+      "highStakes": false,
+      "support": [
+        {
+          "sourceId": "src_nesdis_noaa_gov_news_rare_tropical_e262eb",
+          "excerpt": "The lack of tropical cyclones in the region is generally attributed to cool sea surface temperatures and strong vertical wind shear, according to Dr."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_nesdis_noaa_gov_news_rare_tropical_e262eb",
+    "src_science_nasa_gov_earth_earth_observatory_aa2910"
+  ],
+  "quizIds": ["q_brazil_hurricanes_1__pt-BR", "q_brazil_hurricanes_2__pt-BR"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_weather_planet"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-03T01:09:22.429Z"
+}

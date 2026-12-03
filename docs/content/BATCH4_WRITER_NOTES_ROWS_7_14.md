@@ -56,3 +56,12 @@ These notes record source limits, wording decisions, and dedupe results for the 
 - “Flying rivers” names atmospheric water-vapor transport; the draft says it can contribute to rainfall elsewhere, not that it supplies all such rain. The pororoca is a tidal bore, with the Araguari example tied to tidal conditions.
 - “No bridge” refers to the Amazon's main channel, not tributaries such as the Negro. Sparse roads, river navigation, width, and changing water levels are separate factors; no claim says construction is impossible. The seasonal floodplain detail is supported by a separate DNIT snapshot.
 - `content:dedupe` found no new near-duplicate. The pre-existing row 6 Marcos Pontes pair remains (0.66 pt-BR, 0.62 en).
+
+## Row 14 — Weather and our planet
+
+- The sky and season lessons use the familiar mechanisms of scattering and axial tilt. Distance to the Sun is not used to explain the opposite seasons of the hemispheres.
+- The hurricane lesson says hurricanes are rare in the South Atlantic, not that Brazil has no damaging storms. NOAA and NASA both support the wind-shear and Catarina claims; NOAA separately supports relatively cool waters. Catarina's exact intensity and classification have been discussed in the literature, so the lesson says “hurricane-strength” and gives no precise category.
+- El Niño is described as a shift in rainfall _risk_, with regional and seasonal variation. INMET supports both Brazilian tendencies; NOAA's climate patterns support drier northern South America and wetter southern Brazil. No city is promised drought or flooding.
+- Cloud droplets fall slowly and air motion can help keep them aloft. The precipitation claim is narrowly about droplets growing heavy enough to fall, directly supported by UCAR and the Met Office. This avoids treating a cloud as a weightless object or claiming that every cloud needs a strong updraft.
+- Thunderstorm charge separation is a model whose details remain under study. The lesson distinguishes the electric flash from the sound of thunder.
+- `content:dedupe` found no new near-duplicate, including for lightning. The pre-existing row 6 Marcos Pontes pair remains (0.66 pt-BR, 0.62 en).

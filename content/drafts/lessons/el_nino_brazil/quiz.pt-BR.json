@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_el_nino_brazil_1__pt-BR",
+    "questionGroupId": "qg_el_nino_brazil_1",
+    "conceptId": "concept_el_nino_brazil",
+    "locale": "pt-BR",
+    "prompt": "Onde começa o aquecimento do El Niño?",
+    "options": [
+      {
+        "id": "a",
+        "text": "No Pacífico equatorial"
+      },
+      {
+        "id": "b",
+        "text": "No rio Amazonas"
+      },
+      {
+        "id": "c",
+        "text": "No Atlântico Sul"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "A superfície do Pacífico equatorial fica anormalmente quente.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_el_nino_brazil_2__pt-BR",
+    "questionGroupId": "qg_el_nino_brazil_2",
+    "conceptId": "concept_el_nino_brazil",
+    "locale": "pt-BR",
+    "prompt": "El Niño garante seca em toda cidade do Norte?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Não"
+      },
+      {
+        "id": "b",
+        "text": "Sim"
+      },
+      {
+        "id": "c",
+        "text": "Apenas à noite"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Ele muda riscos, não determina cada previsão.",
+    "claimIds": ["c2"],
+    "status": "draft"
+  }
+]

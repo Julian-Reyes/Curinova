@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_sky_blue_1__pt-BR",
+    "questionGroupId": "qg_sky_blue_1",
+    "conceptId": "concept_sky_blue",
+    "locale": "pt-BR",
+    "prompt": "Que cor é mais espalhada por moléculas do ar?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Azul"
+      },
+      {
+        "id": "b",
+        "text": "Vermelho"
+      },
+      {
+        "id": "c",
+        "text": "Preto"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Comprimentos de onda curtos se espalham mais.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_sky_blue_2__pt-BR",
+    "questionGroupId": "qg_sky_blue_2",
+    "conceptId": "concept_sky_blue",
+    "locale": "pt-BR",
+    "prompt": "Por que o pôr do sol pode parecer vermelho?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A luz percorre mais ar"
+      },
+      {
+        "id": "b",
+        "text": "O Sol muda de tinta"
+      },
+      {
+        "id": "c",
+        "text": "A Terra para de girar"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Mais azul sai do caminho direto.",
+    "claimIds": ["c2"],
+    "status": "draft"
+  }
+]

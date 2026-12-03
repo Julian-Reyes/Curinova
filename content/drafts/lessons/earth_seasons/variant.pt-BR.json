@@ -1,0 +1,76 @@
+{
+  "id": "lesson_earth_seasons__pt-BR",
+  "conceptId": "concept_earth_seasons",
+  "locale": "pt-BR",
+  "slug": "verao-terra-perto-sol",
+  "title": "O verão é quente porque a Terra está mais perto do Sol?",
+  "hook": "A inclinação da Terra muda o ângulo da luz e a duração do dia.",
+  "summary": "As estações resultam principalmente da inclinação do eixo terrestre: no verão, um hemisfério recebe luz mais direta e dias mais longos.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "Se a distância ao Sol fosse a principal causa do verão, os dois hemisférios esquentariam juntos. Mas quando é verão no Brasil, é inverno em grande parte do hemisfério norte. A chave está no eixo inclinado da Terra. Ao longo da órbita, um hemisfério fica inclinado para o Sol e recebe raios mais diretos e dias mais longos."
+    },
+    {
+      "type": "paragraph",
+      "text": "No hemisfério inclinado para longe, a luz chega mais de lado e o período iluminado é menor. A distância Terra–Sol varia um pouco durante o ano, mas não explica esse revezamento entre os hemisférios. Isso também ajuda a entender por que as estações não têm a mesma intensidade em todos os lugares: a latitude muda a variação de luz ao longo do ano."
+    },
+    {
+      "type": "takeaway",
+      "text": "As estações seguem a inclinação terrestre, não uma aproximação anual ao Sol."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Dois hemisférios, estações opostas"
+    },
+    {
+      "type": "paragraph",
+      "text": "A Terra continua inclinada na mesma direção enquanto orbita. Quando o sul aponta mais para o Sol, recebe luz mais direta e dias mais longos; no norte ocorre o contrário."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Ilustração temporária.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "A inclinação do eixo da Terra causa as estações ao mudar a incidência de luz solar nos hemisférios.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_science_nasa_gov_helio_and_you_c3d29a",
+          "excerpt": "Earth has seasons because its axis of rotation (the line going through the North and South geographic poles around which it rotates) is tilted about 23 degrees off of pure North and South as compared to the plane of the ecliptic (the flat “plane” going through the Sun’s equator, along which most planets’ orbits can be roughly traced)."
+        },
+        {
+          "sourceId": "src_weather_metoffice_gov_uk_learn_about_6ba040",
+          "excerpt": "This tilt of 23.5 degrees is what causes our seasons."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_science_nasa_gov_helio_and_you_c3d29a",
+    "src_weather_metoffice_gov_uk_learn_about_6ba040"
+  ],
+  "quizIds": ["q_earth_seasons_1__pt-BR", "q_earth_seasons_2__pt-BR"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_weather_planet"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-03T01:09:22.429Z"
+}

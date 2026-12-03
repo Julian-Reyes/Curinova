@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_clouds_float_1__en",
+    "questionGroupId": "qg_clouds_float_1",
+    "conceptId": "concept_clouds_float",
+    "locale": "en",
+    "prompt": "How is water spread within a cloud?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Many tiny droplets"
+      },
+      {
+        "id": "b",
+        "text": "One solid block"
+      },
+      {
+        "id": "c",
+        "text": "Only invisible vapor"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Tiny droplets spread out the weight.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_clouds_float_2__en",
+    "questionGroupId": "qg_clouds_float_2",
+    "conceptId": "concept_clouds_float",
+    "locale": "en",
+    "prompt": "What can happen when droplets grow?",
+    "options": [
+      {
+        "id": "a",
+        "text": "They fall as rain"
+      },
+      {
+        "id": "b",
+        "text": "They become rocks"
+      },
+      {
+        "id": "c",
+        "text": "Gravity stops"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Larger drops fall more readily.",
+    "claimIds": ["c2"],
+    "status": "draft"
+  }
+]

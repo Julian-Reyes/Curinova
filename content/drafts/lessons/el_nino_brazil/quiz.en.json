@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_el_nino_brazil_1__en",
+    "questionGroupId": "qg_el_nino_brazil_1",
+    "conceptId": "concept_el_nino_brazil",
+    "locale": "en",
+    "prompt": "Where does El Niño warming begin?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Equatorial Pacific"
+      },
+      {
+        "id": "b",
+        "text": "Amazon River"
+      },
+      {
+        "id": "c",
+        "text": "South Atlantic"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "The equatorial Pacific surface becomes unusually warm.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_el_nino_brazil_2__en",
+    "questionGroupId": "qg_el_nino_brazil_2",
+    "conceptId": "concept_el_nino_brazil",
+    "locale": "en",
+    "prompt": "Does El Niño guarantee drought in every northern city?",
+    "options": [
+      {
+        "id": "a",
+        "text": "No"
+      },
+      {
+        "id": "b",
+        "text": "Yes"
+      },
+      {
+        "id": "c",
+        "text": "Only at night"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "It shifts risks rather than determining every forecast.",
+    "claimIds": ["c2"],
+    "status": "draft"
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "id": "concept_brazil_hurricanes",
+  "topicId": "everyday_science",
+  "clusterId": "cluster_weather_planet",
+  "clusterOrder": 3,
+  "tags": ["brazil", "hurricanes", "storms"],
+  "difficulty": "beginner",
+  "related": [
+    {
+      "conceptId": "concept_el_nino_brazil",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Explore outro fenômeno do tempo.",
+        "en": "Explore another weather phenomenon."
+      }
+    },
+    {
+      "conceptId": "concept_clouds_float",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Explore outro fenômeno do tempo.",
+        "en": "Explore another weather phenomenon."
+      }
+    }
+  ],
+  "variants": ["pt-BR", "en"]
+}

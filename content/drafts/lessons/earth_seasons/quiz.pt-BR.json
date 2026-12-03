@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_earth_seasons_1__pt-BR",
+    "questionGroupId": "qg_earth_seasons_1",
+    "conceptId": "concept_earth_seasons",
+    "locale": "pt-BR",
+    "prompt": "Qual é a principal causa das estações?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Inclinação do eixo da Terra"
+      },
+      {
+        "id": "b",
+        "text": "Distância diária ao Sol"
+      },
+      {
+        "id": "c",
+        "text": "Fases da Lua"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "A inclinação muda a luz recebida.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_earth_seasons_2__pt-BR",
+    "questionGroupId": "qg_earth_seasons_2",
+    "conceptId": "concept_earth_seasons",
+    "locale": "pt-BR",
+    "prompt": "Quando é verão no sul, o que ocorre no norte?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Inverno"
+      },
+      {
+        "id": "b",
+        "text": "Verão igual"
+      },
+      {
+        "id": "c",
+        "text": "Sem estações"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Os hemisférios recebem luz de modo oposto.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  }
+]

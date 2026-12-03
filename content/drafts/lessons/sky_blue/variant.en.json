@@ -1,0 +1,93 @@
+{
+  "id": "lesson_sky_blue__en",
+  "conceptId": "concept_sky_blue",
+  "locale": "en",
+  "slug": "why-sky-blue",
+  "title": "Why is the sky blue?",
+  "hook": "Air molecules scatter more blue sunlight.",
+  "summary": "Sunlight contains many colors; air molecules scatter short wavelengths more than long ones, sending blue light toward our eyes from many directions.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "Sunlight looks white, but it contains many colors. As it passes through the atmosphere, it meets gas molecules. They scatter short wavelengths, including blue and violet, more than long red wavelengths. Blue light therefore reaches our eyes from many parts of the sky, even when we are not looking straight at the Sun."
+    },
+    {
+      "type": "paragraph",
+      "text": "The sky is not a painted wall. Its color depends on light’s path through air and on our vision. At sunrise and sunset, sunlight crosses more atmosphere. Much of its blue light scatters out of the direct path, leaving stronger reds and oranges when we look near the horizon. The same scattering process explains both views."
+    },
+    {
+      "type": "takeaway",
+      "text": "Air scatters blue more; near the horizon, sunlight travels farther through it."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Light scattering"
+    },
+    {
+      "type": "paragraph",
+      "text": "Small molecules redirect shorter wavelengths more strongly. A longer path through air removes more blue from the direct beam."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Temporary illustration.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Air molecules scatter blue light more than red, helping make the sky blue.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_science_nasa_gov_earth_earth_observatory_b0a022",
+          "excerpt": "As a result of this longer path, the atmosphere scatters more of the shorter blue wavelengths of sunlight compared to longer orange and red wavelengths."
+        },
+        {
+          "sourceId": "src_weather_gov_fgz_skyblue_ffed9d",
+          "excerpt": "While all colors are scattered by air molecules, violet and blue are scattered most."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "The longer sunlight path at sunset scatters more blue out of the direct beam.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_science_nasa_gov_earth_earth_observatory_b0a022",
+          "excerpt": "As a result of this longer path, the atmosphere scatters more of the shorter blue wavelengths of sunlight compared to longer orange and red wavelengths."
+        },
+        {
+          "sourceId": "src_weather_gov_fgz_skyblue_ffed9d",
+          "excerpt": "So why are sunrises and sunsets red? At sunrise and sunset, the sunlight passes through more atmosphere than during the day when the sun is higher in the sky."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_science_nasa_gov_earth_earth_observatory_b0a022",
+    "src_weather_gov_fgz_skyblue_ffed9d"
+  ],
+  "quizIds": ["q_sky_blue_1__en", "q_sky_blue_2__en"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_weather_planet"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-03T01:09:22.429Z"
+}
