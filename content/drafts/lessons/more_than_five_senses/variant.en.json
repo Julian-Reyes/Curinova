@@ -51,7 +51,7 @@
           "excerpt": "Additionally, we possess general senses, also called somatosensation, which respond to stimuli like temperature, pain, pressure, and vibration."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     },
     {
@@ -64,7 +64,7 @@
           "excerpt": "How does my body keep its balance? Your sense of balance relies on a series of signals to your brain from several organs and structures in your body, specifically your eyes, ears, and the muscles and touch sensors in your legs."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     }
   ],

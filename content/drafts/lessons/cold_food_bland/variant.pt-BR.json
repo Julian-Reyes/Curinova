@@ -51,7 +51,7 @@
           "excerpt": "Causes of lost or changed sense of smell Changes in sense of smell are most often caused by:illnesses such as a cold, flu or COVID-19sinusitis (sinus infection)an allergy, like hay fevergrowths in your nose (nasal polyps)It can also be caused by some medicines and, rarely, by more serious conditions like Parkinson’s disease or epilepsy.These problems can cause:loss of smell (anosmia)smelling things that are not there (phantosmia), like smoke or burnt toastreduced sense of smell (hyposmia)changes to how things smell (parosmia)It's also common to lose some of your sense of smell as you get older."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     },
     {
@@ -64,7 +64,7 @@
           "excerpt": "Other specialized nerves create the sensations of heat, cold, and texture."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     }
   ],
