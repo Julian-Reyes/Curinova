@@ -45,7 +45,7 @@
       }
     ],
     "correctOptionId": "a",
-    "explanation": "Tortilhas soltam menos pedaços.",
+    "explanation": "Tortilhas são uma comida prática na estação.",
     "claimIds": ["c2"],
     "status": "draft"
   }

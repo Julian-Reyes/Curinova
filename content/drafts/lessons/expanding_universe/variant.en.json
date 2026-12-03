@@ -66,11 +66,49 @@
       ],
       "autoVerdict": "supported",
       "humanVerdict": "pending"
+    },
+    {
+      "id": "c3",
+      "text": "Cosmic expansion does not require the Universe to expand into an outside space.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_ls_berkeley_edu_node_627_0ebda9",
+          "excerpt": "Well, nothing is expanding into anything else: it’s just that we apparently have more distance between every two points in the Universe, between every two galaxies."
+        },
+        {
+          "sourceId": "src_pages_astro_umd_edu_mcmiller_teaching_31f664",
+          "excerpt": "The problem is that there is no empty space that the universe is expanding into. Space, time, matter, and energy are all part of the universe. So while the universe is getting bigger, it is not expanding into something else."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c4",
+      "text": "Cosmic expansion does not make bound objects such as people, planets, and individual galaxies grow.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_oyc_yale_edu_astronomy_astr_160_ba25e3",
+          "excerpt": "You're not expanding. The galaxy's not expanding. We talked about this a little. That's because there are forces holding it together. The Earth isn't expanding because its gravitational force holds it together."
+        },
+        {
+          "sourceId": "src_evolution_calpoly_edu_dark_matter_day_6d4cf9",
+          "excerpt": "our planet, stars, and local galaxies are not expanding or being pulled apart by dark energy."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
     }
   ],
   "sourceIds": [
     "src_esa_int_media_the_universe_across_f5bc26",
-    "src_science_nasa_gov_mission_hubble_science_0cf9a4"
+    "src_science_nasa_gov_mission_hubble_science_0cf9a4",
+    "src_ls_berkeley_edu_node_627_0ebda9",
+    "src_pages_astro_umd_edu_mcmiller_teaching_31f664",
+    "src_oyc_yale_edu_astronomy_astr_160_ba25e3",
+    "src_evolution_calpoly_edu_dark_matter_day_6d4cf9"
   ],
   "quizIds": ["q_expanding_universe_1__en", "q_expanding_universe_2__en"],
   "contentLicense": "pending",

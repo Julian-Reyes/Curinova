@@ -9,7 +9,7 @@
   "cardBlocks": [
     {
       "type": "paragraph",
-      "text": "Europa, a moon of Jupiter, has an icy exterior. Evidence points to a salty liquid ocean below that ice. Water is an important ingredient for life as we know it. Webb observations have also found carbon dioxide on its surface, with evidence linking it to the ocean. Those clues make Europa an intriguing place to investigate."
+      "text": "Europa, a moon of Jupiter, has an icy exterior. Evidence points to a salty liquid ocean below that ice. Water is an important ingredient for life as we know it. Webb observations have also found carbon dioxide on its surface; scientists think the carbon may have come from the ocean. Those clues make Europa an intriguing place to investigate."
     },
     {
       "type": "paragraph",
@@ -27,7 +27,7 @@
     },
     {
       "type": "paragraph",
-      "text": "NASA describes a salty ocean under Europa’s ice. ESA reports surface carbon linked to that ocean. These clues help evaluate possible living conditions without proving life is present."
+      "text": "NASA describes a salty ocean under Europa’s ice. ESA reports Webb’s detection of carbon dioxide on the surface and a proposed link to the ocean. These clues help evaluate possible living conditions without proving life is present."
     }
   ],
   "heroMedia": {
@@ -70,11 +70,33 @@
       ],
       "autoVerdict": "supported",
       "humanVerdict": "pending"
+    },
+    {
+      "id": "c3",
+      "text": "Webb detected carbon dioxide on Europa’s surface, and scientists infer that the carbon may have come from its subsurface ocean.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_esa_int_science_exploration_space_science_0c508f",
+          "excerpt": "Webb finds that on Europa’s surface, carbon dioxide is most abundant in a region called Tara Regio – a geologically young area of generally resurfaced terrain known as ‘chaos terrain’."
+        },
+        {
+          "sourceId": "src_esa_int_science_exploration_space_science_0c508f",
+          "excerpt": "We think this implies that the carbon probably has its ultimate origin in the internal ocean."
+        },
+        {
+          "sourceId": "src_science_nasa_gov_missions_webb_nasas_938598",
+          "excerpt": "Astronomers using data from NASA’s James Webb Space Telescope have identified carbon dioxide in a specific region on the icy surface of Europa. Analysis indicates that this carbon likely originated in the subsurface ocean and was not delivered by meteorites or other external sources."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
     }
   ],
   "sourceIds": [
     "src_esa_int_science_exploration_space_science_0c508f",
-    "src_science_nasa_gov_mission_europa_clipper_dfcced"
+    "src_science_nasa_gov_mission_europa_clipper_dfcced",
+    "src_science_nasa_gov_missions_webb_nasas_938598"
   ],
   "quizIds": ["q_life_on_europa_1__en", "q_life_on_europa_2__en"],
   "contentLicense": "pending",

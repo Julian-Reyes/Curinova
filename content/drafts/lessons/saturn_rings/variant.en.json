@@ -13,7 +13,7 @@
     },
     {
       "type": "paragraph",
-      "text": "How did the material get there? Scientists still debate the rings’ age and the event that formed them. A disrupted moon is one proposed path, but the evidence does not settle a single origin story. We know much more confidently what the particles are than how this spectacular system began."
+      "text": "How did the material get there? Scientists still debate the rings’ age and the event that formed them. The evidence does not settle a single origin story. We know much more confidently what the particles are than how this spectacular system began."
     },
     {
       "type": "takeaway",
@@ -39,12 +39,16 @@
   "claims": [
     {
       "id": "c1",
-      "text": "Saturn’s rings consist mainly of water-ice particles.",
+      "text": "Saturn’s rings consist mainly of water-ice particles orbiting the planet.",
       "highStakes": false,
       "support": [
         {
           "sourceId": "src_esa_int_articles_about_us_directorates_b9502c",
           "excerpt": "Beyond that are two far fainter rings named G and E.The particles in Saturn's rings are composed primarily of water ice and range from microns to metres in size."
+        },
+        {
+          "sourceId": "src_esa_int_nl_media_hubble_reveals_ba67a6",
+          "excerpt": "but we now know them to be composed of orbiting particles of ice and dust."
         }
       ],
       "autoVerdict": "supported",

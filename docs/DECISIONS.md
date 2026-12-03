@@ -400,6 +400,10 @@ The founder ticked 119 lessons in [`docs/content/TRAILS_BATCH_4.md`](content/TRA
 - **Trails shorter than 5 lessons are accepted** (§5.3 recommends 5–8; the validator warns, A4).
 - **Publishing batch 4 waits for D16 step 2** (lesson text loaded on demand). The founder chose to keep every lesson's text available offline through a background download, controlled by the offline switch. The plan for step 2 is awaiting approval.
 
+### D34 · Drop the duplicate Brazilian in space draft — Founder (2026-12-03)
+
+Drop `content/drafts/lessons/brazilian_in_space/` because its core answer repeats the published `marcos_pontes` lesson. Remove `concept_brazilian_in_space` from the Living in space trail and related links. Keep the trail's link to `cluster_brazil_in_space`; it now ends at five lessons with no replacement. Batch 4 has 72 lessons, and the selected total across batches 4 and 5 is 118. This supersedes D33's original counts of 73 and 119.
+
 ### P6 measurements (M2, 2026-10-25, before D11)
 
 Measured with Playwright on all 20 sample lessons (86–105-word bodies plus the takeaway), counting cards whose text fits with no inner scrolling. "Discover" has about 52px more room than trail mode, which shows a trail header.

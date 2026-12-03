@@ -13,7 +13,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Como essas partículas chegaram ali? Ainda não há uma resposta única. Uma lua despedaçada e material que nunca virou lua são possibilidades estudadas, mas a idade e a formação do sistema de anéis continuam em debate. Essa incerteza faz parte da resposta: sabemos do que os anéis são feitos muito melhor do que sabemos exatamente como começaram."
+      "text": "Como essas partículas chegaram ali? Cientistas ainda debatem a idade dos anéis e o evento que os formou. As evidências não apontam para uma história única de origem. Sabemos do que os anéis são feitos muito melhor do que sabemos exatamente como começaram."
     },
     {
       "type": "takeaway",
@@ -39,12 +39,16 @@
   "claims": [
     {
       "id": "c1",
-      "text": "Os anéis de Saturno são compostos principalmente de partículas de gelo de água.",
+      "text": "Os anéis de Saturno são compostos principalmente de partículas de gelo de água que orbitam o planeta.",
       "highStakes": false,
       "support": [
         {
           "sourceId": "src_esa_int_articles_about_us_directorates_b9502c",
           "excerpt": "Beyond that are two far fainter rings named G and E.The particles in Saturn's rings are composed primarily of water ice and range from microns to metres in size."
+        },
+        {
+          "sourceId": "src_esa_int_nl_media_hubble_reveals_ba67a6",
+          "excerpt": "but we now know them to be composed of orbiting particles of ice and dust."
         }
       ],
       "autoVerdict": "supported",

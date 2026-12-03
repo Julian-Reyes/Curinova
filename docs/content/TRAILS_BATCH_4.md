@@ -17,12 +17,13 @@
 - **The colour lesson is headed "Could someone's blue be someone else's yellow?"** That's the main heading on its Discover picture. See trail 9.
 - **Split into two batches** (see below). All four spare trails go in batch 4.
 - **Content size step 2 (D16) comes before batch 4 is published.** Lesson text will load when a lesson opens, not on the first visit. Writing can start before it's done: the budget only counts published lessons.
+- **Living in space revision (2026-12-03):** Drop `brazilian_in_space`, which duplicates the published `marcos_pontes` lesson. The trail ends with `eating_in_space` at five lessons; its link to `cluster_brazil_in_space` stays. No replacement is planned. Batch 4 now has 72 lessons (118 picks across batches 4 and 5).
 
 ### Batch 4 and batch 5
 
 | Batch | What                                                                                                                                                                                                                                     | Lessons      |
 | ----- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ |
-| **4** | Every trail in an existing topic: Senses, Germs, Plants, Dinosaurs, Thinking traps, Sleep, Solar system, Stars, Landscapes, Weather, plus spare trails A–D (Food & caffeine, Life in the ocean, Brain myths, Living in space): 14 trails | 52 + 21 = 73 |
+| **4** | Every trail in an existing topic: Senses, Germs, Plants, Dinosaurs, Thinking traps, Sleep, Solar system, Stars, Landscapes, Weather, plus spare trails A–D (Food & caffeine, Life in the ocean, Brain myths, Living in space): 14 trails | 52 + 20 = 72 |
 | **5** | The 3 new topics (Technology, Art & Music, Society & Culture): 9 trails, after the app change that adds them                                                                                                                             | 46           |
 
 Batch 4 needs no app change. Writing can start now; publishing waits for step 2.
@@ -62,7 +63,7 @@ Codex runs batch 4's writer and verifier sessions (founder, 2026-12-02). The fou
 | 3   | C. Brain myths                | `cluster_brain_myths`          | `brain`            | 5       |
 | 4   | 15. Solar system's strangest  | `cluster_solar_system_strange` | `space`            | 6       |
 | 5   | 16. Stars and black holes     | `cluster_stars_and_universe`   | `space`            | 5       |
-| 6   | D. Living in space            | `cluster_living_in_space`      | `space`            | 6       |
+| 6   | D. Living in space            | `cluster_living_in_space`      | `space`            | 5       |
 | 7   | 9. Your senses, up close      | `cluster_senses_up_close`      | `body`             | 4       |
 | 8   | 10. Germs and immune system   | `cluster_germs_immune`         | `body`             | 3       |
 | 9   | A. Food, caffeine, sleepiness | `cluster_food_caffeine`        | `body`             | 5       |
@@ -110,7 +111,7 @@ Your picks from the four spare trails.
   - [x] Why do astronauts come back taller? Without gravity the spine stretches out by a few centimetres _(verify)_.
   - [x] How do astronauts sleep? In sleeping bags fixed to the wall, with about 16 sunrises a day.
   - [x] How do you eat in space? Crumbs float into equipment, so bread is swapped for tortillas and salt and pepper come as liquids _(verify)_.
-  - [x] Has a Brazilian been to space? Marcos Pontes flew to the International Space Station in 2006 _(verify)_.
+  - [ ] Has a Brazilian been to space? Dropped 2026-12-03 because the published `marcos_pontes` lesson already covers it.
 
 ---
 
