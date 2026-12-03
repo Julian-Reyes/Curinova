@@ -40,6 +40,8 @@ These notes record source limits, wording decisions, and dedupe results for the 
 - The asteroid impact is presented as the central explanation for the 66-million-year extinction. Deccan volcanism was active, but its contribution remains debated; birds survived as dinosaurs.
 - “Terror bird” refers to a diverse family. Florida Museum and Vienna Natural History Museum support near-three-metre heights for some species, not all of them.
 - The Araripe lesson distinguishes the fossils of pterosaurs from dinosaurs and describes several deposits, rather than a single dinosaur graveyard. UNESCO and Ceará cultural sources document fish, insects, pterosaurs, and preservation.
+- Writer repair after verifier commit `c8142a6` (2026-12-03): Rio Grande do Sul and the gap between oldest known fossils and evolutionary origin now have separate claims. A new bird-survival claim supports the extinction quiz; the T. rex branch has its own claim in the living-birds lesson. The terror-bird size claim now covers only the near-three-metre species; separate claims cover smaller species, flightlessness of the larger forms, and predatory behavior. The quiz now asks specifically about the larger forms because Florida Museum notes uncertainty about flight in some smaller relatives. The Araripe lesson now cites the Natural History Museums in London and Utah for pterosaurs' classification. New and changed claims await a targeted verifier recheck.
+- Repair checks passed. `content:dedupe` found no new overlap; the existing Marcos Pontes pair remains (0.66 pt-BR, 0.62 en).
 - `content:dedupe` found no new near-duplicate. The pre-existing row 6 Marcos Pontes pair remains (0.66 pt-BR, 0.62 en in this run).
 
 ## Row 12 — Life in the ocean

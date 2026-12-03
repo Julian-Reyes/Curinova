@@ -53,9 +53,27 @@
       ],
       "autoVerdict": "supported",
       "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "Some bird lineages survived the extinction that eliminated non-avian dinosaurs.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_nhm_ac_uk_discover_how_an_94dce0",
+          "excerpt": "All of the non-bird dinosaurs died out, but dinosaurs survived as birds. Some types of bird did go extinct, but the lineages that led to modern birds survived."
+        },
+        {
+          "sourceId": "src_floridamuseum_ufl_edu_science_scientists_lay_4cf2dc",
+          "excerpt": "Ten million years earlier, an asteroid impact killed off all the non-avian dinosaurs, but birds stuck around and, with their keen eyesight, they soon cornered the daytime aerial hunting market."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
     }
   ],
   "sourceIds": [
+    "src_floridamuseum_ufl_edu_science_scientists_lay_4cf2dc",
     "src_nhm_ac_uk_discover_how_an_94dce0",
     "src_profiles_si_edu_display_sro_135460_300814"
   ],
@@ -72,5 +90,5 @@
   "reviewedAt": null,
   "reviewAfter": null,
   "publishedAt": null,
-  "updatedAt": "2026-12-02T21:05:24.285Z"
+  "updatedAt": "2026-12-03T11:51:45.964Z"
 }

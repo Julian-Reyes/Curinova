@@ -53,10 +53,29 @@
       ],
       "autoVerdict": "supported",
       "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "Pterosaurs were flying reptiles related to dinosaurs, but they were not dinosaurs.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_nhm_ac_uk_discover_the_truth_2208dc",
+          "excerpt": "Pterosaurs and dinosaurs are both members of a group called the archosaurs, which means they’re related to one another. But dinosaurs didn’t evolve into pterosaurs, and pterosaurs didn’t evolve into dinosaurs."
+        },
+        {
+          "sourceId": "src_nhmu_utah_edu_articles_why_arent_779902",
+          "excerpt": "It wasn’t a dinosaur. It was a flying reptile."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
     }
   ],
   "sourceIds": [
     "src_centroculturaldocariri_cultura_ce_gov_br_pedras_da0b9b",
+    "src_nhm_ac_uk_discover_the_truth_2208dc",
+    "src_nhmu_utah_edu_articles_why_arent_779902",
     "src_unesco_org_en_iggp_araripe_unesco_fc7c07"
   ],
   "quizIds": ["q_araripe_fossils_1__en", "q_araripe_fossils_2__en"],
@@ -72,5 +91,5 @@
   "reviewedAt": null,
   "reviewAfter": null,
   "publishedAt": null,
-  "updatedAt": "2026-12-02T21:05:24.285Z"
+  "updatedAt": "2026-12-03T11:51:45.988Z"
 }

@@ -53,6 +53,19 @@
       ],
       "autoVerdict": "supported",
       "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "T. rex was a theropod relative of birds, not a direct ancestor of living birds.",
+      "highStakes": false,
+      "support": [
+        {
+          "sourceId": "src_nhm_ac_uk_discover_why_are_e095c3",
+          "excerpt": "That’s the same group that Tyrannosaurus rex belonged to, although birds evolved from small theropods, not huge ones like T. rex."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
     }
   ],
   "sourceIds": [
@@ -72,5 +85,5 @@
   "reviewedAt": null,
   "reviewAfter": null,
   "publishedAt": null,
-  "updatedAt": "2026-12-02T21:05:24.285Z"
+  "updatedAt": "2026-12-03T11:51:45.974Z"
 }

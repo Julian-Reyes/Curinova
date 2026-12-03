@@ -21,7 +21,7 @@
     ],
     "correctOptionId": "a",
     "explanation": "The name covers a diverse group.",
-    "claimIds": ["c1"],
+    "claimIds": ["c1", "c2"],
     "status": "draft"
   },
   {
@@ -29,7 +29,7 @@
     "questionGroupId": "qg_terror_bird_2",
     "conceptId": "concept_terror_bird",
     "locale": "en",
-    "prompt": "Could these birds fly?",
+    "prompt": "Could the largest terror birds fly?",
     "options": [
       {
         "id": "a",
@@ -45,8 +45,8 @@
       }
     ],
     "correctOptionId": "a",
-    "explanation": "Phorusrhacids were flightless ground birds.",
-    "claimIds": ["c1"],
+    "explanation": "The larger phorusrhacids were flightless ground birds.",
+    "claimIds": ["c3"],
     "status": "draft"
   }
 ]

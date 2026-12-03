@@ -21,7 +21,7 @@
     ],
     "correctOptionId": "a",
     "explanation": "O nome cobre um grupo diverso.",
-    "claimIds": ["c1"],
+    "claimIds": ["c1", "c2"],
     "status": "draft"
   },
   {
@@ -29,7 +29,7 @@
     "questionGroupId": "qg_terror_bird_2",
     "conceptId": "concept_terror_bird",
     "locale": "pt-BR",
-    "prompt": "Essas aves voavam?",
+    "prompt": "As maiores aves do terror voavam?",
     "options": [
       {
         "id": "a",
@@ -45,8 +45,8 @@
       }
     ],
     "correctOptionId": "a",
-    "explanation": "Os forusracídeos eram aves terrestres não voadoras.",
-    "claimIds": ["c1"],
+    "explanation": "Os forusracídeos maiores eram aves terrestres não voadoras.",
+    "claimIds": ["c3"],
     "status": "draft"
   }
 ]

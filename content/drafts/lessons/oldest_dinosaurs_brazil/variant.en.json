@@ -53,6 +53,32 @@
       ],
       "autoVerdict": "supported",
       "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "The Santa Maria Formation in Rio Grande do Sul preserves some of Brazil’s early dinosaur fossils.",
+      "highStakes": false,
+      "support": [
+        {
+          "sourceId": "src_ufsm_br_midias_arco_o_maior_31afd8",
+          "excerpt": "No Brasil, tais fósseis são encontrados na Formação Santa Maria, que se estende de Leste a Oeste ao longo da depressão central do Rio Grande do Sul."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c3",
+      "text": "The oldest known dinosaur fossils do not establish where or when the first dinosaur evolved.",
+      "highStakes": false,
+      "support": [
+        {
+          "sourceId": "src_nhm_ac_uk_discover_news_2025_de53f5",
+          "excerpt": "However, these animals are already recognisably dinosaurs, which suggests that they had already been evolving for millions of years before."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
     }
   ],
   "sourceIds": [
@@ -72,5 +98,5 @@
   "reviewedAt": null,
   "reviewAfter": null,
   "publishedAt": null,
-  "updatedAt": "2026-12-02T21:05:24.285Z"
+  "updatedAt": "2026-12-03T11:51:45.953Z"
 }

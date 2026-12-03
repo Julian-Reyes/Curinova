@@ -21,7 +21,7 @@
     ],
     "correctOptionId": "a",
     "explanation": "The Santa Maria Formation is in Rio Grande do Sul.",
-    "claimIds": ["c1"],
+    "claimIds": ["c2"],
     "status": "draft"
   },
   {
@@ -46,7 +46,7 @@
     ],
     "correctOptionId": "a",
     "explanation": "Evolution may predate the fossils we have.",
-    "claimIds": ["c1"],
+    "claimIds": ["c3"],
     "status": "draft"
   }
 ]
