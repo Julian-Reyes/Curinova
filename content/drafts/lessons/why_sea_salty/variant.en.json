@@ -13,7 +13,7 @@
     },
     {
       "type": "paragraph",
-      "text": "That does not mean salinity rises forever. Organisms use some ions, others enter sediments, and inputs and losses can balance over long periods. Rainfall, rivers, and evaporation also differ from place to place, so seawater does not have exactly the same salinity everywhere."
+      "text": "Not every dissolved ion simply accumulates. Marine organisms use and remove some, while reactions with seafloor rock remove others. These processes partly offset the incoming minerals. Salinity also differs between places: rainfall and river water dilute some areas, while evaporation concentrates salts in others."
     },
     {
       "type": "takeaway",
@@ -27,7 +27,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Rocks release ions, water moves them, and marine processes remove them. Salinity reflects this balance."
+      "text": "Rocks release ions, water moves them, and marine life and seafloor reactions remove some. Salinity reflects both salt and freshwater changes."
     }
   ],
   "heroMedia": {
@@ -53,10 +53,93 @@
       ],
       "autoVerdict": "supported",
       "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "Hydrothermal vents in the seafloor add dissolved minerals to ocean water.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_oceanservice_noaa_gov_facts_whysalty_html_4aadcf",
+          "excerpt": "Another source of salts in the ocean is hydrothermal fluids, which come from vents in the seafloor."
+        },
+        {
+          "sourceId": "src_usgs_gov_special_topics_water_science_77bad6",
+          "excerpt": "Hydrothermal vents are recently-discovered features on the crest of oceanic ridges that contribute dissolved minerals to the oceans."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c3",
+      "text": "When seawater evaporates, water leaves while dissolved salts remain.",
+      "highStakes": false,
+      "support": [
+        {
+          "sourceId": "src_divediscover_whoi_edu_archives_expedition14_activities_022d57",
+          "excerpt": "Every cubic meter of seawater contains more than 2 pounds (0.9 kilograms or 900 grams) of salt, and when the water evaporates, all that salt is left behind."
+        },
+        {
+          "sourceId": "src_seagrant_whoi_edu_regional_topics_water_a06e4d",
+          "excerpt": "Conversely, the salt concentration may be increased by evaporation or drought."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c4",
+      "text": "Ocean organisms use and remove some dissolved ions.",
+      "highStakes": false,
+      "support": [
+        {
+          "sourceId": "src_oceanservice_noaa_gov_facts_whysalty_html_4aadcf",
+          "excerpt": "Many of the dissolved ions are used by organisms in the ocean and are removed from the water."
+        },
+        {
+          "sourceId": "src_usgs_gov_special_topics_water_science_77bad6",
+          "excerpt": "Many of the dissolved ions are used by organisms in the ocean and are removed from the water."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c5",
+      "text": "Chemical reactions with seafloor rock remove some dissolved salts from seawater.",
+      "highStakes": false,
+      "support": [
+        {
+          "sourceId": "src_usgs_gov_special_topics_water_science_77bad6",
+          "excerpt": "The reactions between seawater and oceanic basalt, the rock of ocean crust, are not one-way, however; some of the dissolved salts react with the rock and are removed from seawater."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c6",
+      "text": "Ocean salinity varies by location with evaporation and freshwater input.",
+      "highStakes": false,
+      "support": [
+        {
+          "sourceId": "src_oceanservice_noaa_gov_facts_whysalty_html_4aadcf",
+          "excerpt": "The concentration of salt in seawater (salinity) varies with temperature, evaporation, and precipitation."
+        },
+        {
+          "sourceId": "src_seagrant_whoi_edu_regional_topics_water_a06e4d",
+          "excerpt": "The percentage of salts dissolved in full strength seawater is approximately 3.5% (or 35 ppt) and can vary slightly depending on location, depth and season. Factors that may dilute or lower salt concentrations include precipitation, river or storm water runoff, and ice melt."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
     }
   ],
   "sourceIds": [
+    "src_divediscover_whoi_edu_archives_expedition14_activities_022d57",
     "src_oceanservice_noaa_gov_facts_whysalty_html_4aadcf",
+    "src_seagrant_whoi_edu_regional_topics_water_a06e4d",
     "src_usgs_gov_special_topics_water_science_77bad6"
   ],
   "quizIds": ["q_why_sea_salty_1__en", "q_why_sea_salty_2__en"],
@@ -72,5 +155,5 @@
   "reviewedAt": null,
   "reviewAfter": null,
   "publishedAt": null,
-  "updatedAt": "2026-12-02T22:52:50.029Z"
+  "updatedAt": "2026-12-03T12:22:39.269Z"
 }

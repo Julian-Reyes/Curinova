@@ -21,7 +21,7 @@
     ],
     "correctOptionId": "a",
     "explanation": "A palavra “mapeado” pode indicar resoluções diferentes.",
-    "claimIds": ["c1"],
+    "claimIds": ["c1", "c3"],
     "status": "draft"
   },
   {
@@ -29,7 +29,7 @@
     "questionGroupId": "qg_seafloor_moon_mapping_2",
     "conceptId": "concept_seafloor_moon_mapping",
     "locale": "pt-BR",
-    "prompt": "Qual parcela tinha cobertura moderna em abril de 2026?",
+    "prompt": "Qual parcela o Seabed 2030 informou como mapeada em abril de 2026?",
     "options": [
       {
         "id": "a",
@@ -45,7 +45,7 @@
       }
     ],
     "correctOptionId": "a",
-    "explanation": "Esse é o dado divulgado pelo Seabed 2030.",
+    "explanation": "Os 28,7% são cobertura mapeada, não apenas cobertura por sonar.",
     "claimIds": ["c2"],
     "status": "draft"
   }

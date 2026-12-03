@@ -21,7 +21,7 @@
     ],
     "correctOptionId": "a",
     "explanation": "“Mapped” can mean different resolutions.",
-    "claimIds": ["c1"],
+    "claimIds": ["c1", "c3"],
     "status": "draft"
   },
   {
@@ -29,7 +29,7 @@
     "questionGroupId": "qg_seafloor_moon_mapping_2",
     "conceptId": "concept_seafloor_moon_mapping",
     "locale": "en",
-    "prompt": "What share had modern coverage in April 2026?",
+    "prompt": "What share did Seabed 2030 report as mapped in April 2026?",
     "options": [
       {
         "id": "a",
@@ -45,7 +45,7 @@
       }
     ],
     "correctOptionId": "a",
-    "explanation": "Seabed 2030 reported that figure.",
+    "explanation": "The 28.7% figure is mapped coverage, not a sonar-only share.",
     "claimIds": ["c2"],
     "status": "draft"
   }
