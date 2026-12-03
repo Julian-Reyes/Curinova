@@ -77,7 +77,7 @@
           "excerpt": "Astronauts work and sleep according to a daily time plan."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     }
   ],
