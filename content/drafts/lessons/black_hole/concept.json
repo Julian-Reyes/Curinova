@@ -23,5 +23,78 @@
       }
     }
   ],
-  "variants": ["pt-BR", "en"]
+  "variants": ["pt-BR", "en"],
+  "media": {
+    "deeper": {
+      "width": 1200,
+      "height": 700,
+      "alt": {
+        "pt-BR": "Simulação de computador da NASA de um buraco negro: um centro escuro dentro de um anel fino e brilhante, envolto por um disco de gás quente cuja parte de trás aparece curvada para cima",
+        "en": "NASA computer simulation of a black hole: a dark centre inside a thin bright ring, wrapped in a glowing disc of hot gas whose far side is bent up into view"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "NASA’s Scientific Visualization Studio",
+        "platform": "Wikimedia Commons",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beyond_the_Brink-_Tracking_a_Simulated_Plunge_into_a_Black_Hole_(SVS14585_-_1_BH_Viz_20_rg_019c).jpg"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-03",
+      "hash": "a979cb5c"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "Um buraco negro como uma esfera totalmente preta dentro de um círculo tracejado que marca o ponto sem volta, cercada por um disco laranja brilhante de gás quente. Três raios de luz vêm da esquerda: o mais distante se curva um pouco em direção ao buraco negro e escapa, o mais próximo se curva mais e ainda escapa, e o que mira o círculo tracejado o atravessa e se enrola para dentro. Mais longe, um pequeno planeta segue tranquilo numa grande órbita tracejada.",
+        "en": "A black hole as a perfectly black sphere inside a dashed circle marking the point of no return, ringed by a glowing orange disc of hot gas. Three rays of light come from the left: the farthest bends slightly towards the black hole and escapes, the closer one bends more and still escapes, and the one aimed at the dashed circle crosses it and curls inside. Farther out, a small planet travels safely along a large dashed orbit."
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-12-03"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-03",
+      "hash": "121e1a9b"
+    },
+    "discover": {
+      "width": 1024,
+      "height": 1821,
+      "alt": {
+        "pt-BR": "A primeira imagem de um buraco negro, no centro da galáxia M87: um anel laranja brilhante de gás quente em volta de um centro escuro, feita pelo Event Horizon Telescope",
+        "en": "The first image of a black hole, at the centre of the galaxy M87: a glowing orange ring of hot gas around a dark centre, taken by the Event Horizon Telescope"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Event Horizon Telescope Collaboration",
+        "platform": "Wikimedia Commons",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Black_hole_-_Messier_87_crop_max_res.jpg"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-03",
+      "hash": "b5d8f2ad"
+    },
+    "review": {
+      "width": 1000,
+      "height": 562,
+      "alt": {
+        "pt-BR": "Imagem do Hubble da galáxia M87: um núcleo brilhante com um longo jato branco-azulado de gás saindo dele",
+        "en": "Hubble view of the galaxy M87, a glowing core with a long blue-white jet of gas shooting out of it"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "NASA and The Hubble Heritage Team (STScI/AURA)",
+        "platform": "Wikimedia Commons",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:M87_jet.jpg"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-03",
+      "hash": "f2e9dbb4"
+    }
+  }
 }

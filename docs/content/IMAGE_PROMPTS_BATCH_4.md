@@ -6,11 +6,31 @@ Pictures for the 14 batch 4 trails, done one trail at a time. Same slots and rul
 
 **How it works:** option 1 for each slot goes into the draft through `pnpm media:add`, with its credit and alt text filled in. All options, option 1 included, are saved in `.media-candidates/<lesson>/` (git-ignored) with `candidates.json`. To switch to another option, pick it in `/_review`, then press **Images checked**.
 
-## Still to do (12 trails)
+## Still to do (11 trails)
 
-Thinking traps · Sleep and dreams · Brain myths · Stars and black holes (in progress) · Your senses, up close · Germs and immune system · Food, caffeine, sleepiness · Plants are smarter · Dinosaurs in Brazil · Life in the ocean · Brazil's landscapes · Weather and our planet.
+Thinking traps · Sleep and dreams · Brain myths · Your senses, up close · Germs and immune system · Food, caffeine, sleepiness · Plants are smarter · Dinosaurs in Brazil · Life in the ocean · Brazil's landscapes · Weather and our planet.
 
 ## Done
+
+### Stars and black holes (2026-12-03, waiting for review)
+
+All 15 photo slots have 3 options, from Wikimedia Commons: Webb, Hubble, ESO and NASA pictures plus a few by photographers (licences in each credit; several are CC BY 4.0 or CC BY-SA 4.0). The five diagrams are ChatGPT pictures.
+
+| Lesson                  | Discover (option 1)               | Deeper (option 1)                     | Review (option 1)              | Why the Review picture gives nothing away   |
+| ----------------------- | --------------------------------- | ------------------------------------- | ------------------------------ | ------------------------------------------- |
+| `black_hole`            | First black hole image, M87 (EHT) | NASA simulation of a black hole (SVS) | M87 galaxy and its jet, Hubble | No event horizon or orbit shown             |
+| `stars_twinkle`         | Milky Way over the Atacama (ESO)  | Laser guide star at Paranal (ESO)     | Star trails over Kitt Peak     | Trails come from Earth turning, not the air |
+| `made_of_stardust`      | Pillars of Creation, Webb         | Crab Nebula, Webb (CC BY)             | Cosmic Cliffs, Webb            | A star nursery, not an exploding star       |
+| `seeing_starlight_past` | Alpha Centauri (ESO, CC BY)       | Webb's First Deep Field               | Pleiades cluster               | No distance or travel time shown            |
+| `expanding_universe`    | Hubble Ultra Deep Field           | Stephan's Quintet, Webb               | Pinwheel Galaxy (CC BY)        | One galaxy alone, no redshift               |
+
+**Points to check:**
+
+- `black_hole` Discover option 3 and Deeper option 1 are a NASA computer simulation, not a photo; the alt text says so.
+- `made_of_stardust` Discover option 2 (Cas A) is a square picture at the top of the card with plain black below it.
+- `expanding_universe` Review option 3 (Sombrero in infrared) has a red ring of dust that could make someone think of redshift; it is option 3 for that reason.
+- `seeing_starlight_past` Deeper option 3 is 1026 px wide, slightly under the 1200 target.
+- Several sources appear in two slots (Crab, Cas A, Andromeda, the deep fields), framed differently.
 
 ### Living in space (2026-12-03, waiting for review)
 
