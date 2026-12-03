@@ -53,11 +53,63 @@
       ],
       "autoVerdict": "supported",
       "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "A floresta amazônica armazena uma grande quantidade de carbono.",
+      "highStakes": false,
+      "support": [
+        {
+          "sourceId": "src_nature_ox_ac_uk_research_stories_612af2",
+          "excerpt": "Our tropical forests are undoubtedly one of the most precious resources of our planet, for a multitude of reasons including being a hotspot for biodiversity and life on earth, storing carbon, climate regulation, water regulation, social and economic resilience, and much more."
+        },
+        {
+          "sourceId": "src_factcheck_org_2019_09_amazon_doesnt_a58b65",
+          "excerpt": "In terms of limiting climate change, preserving the Amazon is incredibly important because of the immense amount of carbon stored within the forest."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c3",
+      "text": "A floresta amazônica devolve vapor de água à atmosfera e influencia as chuvas.",
+      "highStakes": false,
+      "support": [
+        {
+          "sourceId": "src_factcheck_org_2019_09_amazon_doesnt_a58b65",
+          "excerpt": "The Amazon also fuels the local wet climate, as trees absorb water and then release much of it into the atmosphere as water vapor."
+        },
+        {
+          "sourceId": "src_wwf_org_br_nossosconteudos_conceitos_rios_983c64",
+          "excerpt": "O abate das árvores também reduz a evapotranspiração, ou seja, parte da água do solo não retorna para a atmosfera. Isso diminui a quantidade de água presente nos rios voadores, desequilibrando o regime de chuvas."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c4",
+      "text": "A floresta amazônica abriga uma biodiversidade rica.",
+      "highStakes": false,
+      "support": [
+        {
+          "sourceId": "src_nature_ox_ac_uk_research_stories_612af2",
+          "excerpt": "Our tropical forests are undoubtedly one of the most precious resources of our planet, for a multitude of reasons including being a hotspot for biodiversity and life on earth, storing carbon, climate regulation, water regulation, social and economic resilience, and much more."
+        },
+        {
+          "sourceId": "src_factcheck_org_2019_09_amazon_doesnt_a58b65",
+          "excerpt": "Instead, it’s because of the area’s rich biodiversity, its vast stores of carbon and the way the forest influences the local and global climate."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
     }
   ],
   "sourceIds": [
     "src_factcheck_org_2019_09_amazon_doesnt_a58b65",
-    "src_nature_ox_ac_uk_research_stories_612af2"
+    "src_nature_ox_ac_uk_research_stories_612af2",
+    "src_wwf_org_br_nossosconteudos_conceitos_rios_983c64"
   ],
   "quizIds": ["q_amazon_lungs_myth_1__pt-BR", "q_amazon_lungs_myth_2__pt-BR"],
   "contentLicense": "pending",

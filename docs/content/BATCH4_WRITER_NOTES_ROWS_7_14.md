@@ -29,6 +29,8 @@ These notes record source limits, wording decisions, and dedupe results for the 
 - The tall-tree lesson distinguishes transpiration pull and cohesion from capillary action or root pressure alone. OpenStax and Georgia Tech support the mechanism.
 - Leaf colors are described for deciduous trees, not every leaf or climate. Yellow/orange pigments can be revealed as chlorophyll falls, while red anthocyanins may form in autumn.
 - Sunflower tracking is limited to growing plants; mature heads face east. The Amazon “lungs” claim is treated as a net-oxygen myth while retaining the forest’s carbon, water, and biodiversity importance.
+- Writer repair after verifier commit `42835a2` (2026-12-03): the Amazon lesson now has separate claims for carbon storage, water-vapor/rainfall influence, and biodiversity in both locales. Oxford Nature Network and FactCheck.org support carbon and biodiversity; FactCheck.org and WWF Brazil support water and rainfall. The second quiz question now cites all three claims. The verifier's oxygen verdict is preserved; the new claims await a targeted recheck.
+- Repair checks passed. `content:dedupe` found no new overlap; the existing Marcos Pontes pair remains (0.66 pt-BR, 0.62 en in this run).
 - `content:dedupe` found no new near-duplicate. The pre-existing row 6 Marcos Pontes pair remains (0.66 pt-BR, 0.63 en in this run).
 
 ## Row 11 — Dinosaurs and ancient life in Brazil
