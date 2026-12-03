@@ -51,7 +51,7 @@
           "excerpt": "The airborne chemicals are also noticed by undamaged neighboring plants, warning them to produce their own chemical defenses so they are ready for approaching enemies."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     }
   ],

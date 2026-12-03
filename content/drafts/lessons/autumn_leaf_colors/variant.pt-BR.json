@@ -51,7 +51,7 @@
           "excerpt": "In the fall, chlorophyll breaks down more quickly, revealing the yellow and orange of the carotenoids as these pigments continue to process energy for the resorption process."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     },
     {
@@ -68,7 +68,7 @@
           "excerpt": "Anthocyanin forms as plant sugars accumulate in the leaves because of the ever-constricting abscission layer, which slowly narrows the tubes that allow the tree to resorb nutrients."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     }
   ],
