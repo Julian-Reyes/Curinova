@@ -199,6 +199,29 @@ Same style as batch 3: use the batch 3 style line after each prompt. Each lesson
 - **Prompt:** `Brain-training games make you better at the game, but not smarter in general. On the left, a friendly adult sits holding a tablet showing a simple colourful matching game made of shapes. Above them, a series of three small rising steps made of the same coloured shapes, getting higher from left to right, with a small gold star on the top step: their game skill keeps improving. On the right side, separated by a gentle gap, three very different everyday challenges stand in a row: a chess board, a stack of books, and a map with a winding route. Above each of these, a small flat level bar that stays exactly the same height, not rising. A dashed arrow from the person's rising steps tries to reach these three challenges but fades out halfway, showing the skill does not carry over. Light neutral background.`
 - **Check:** Game skill rises; the bars over the untrained tasks stay flat.
 
+### Your senses, up close
+
+#### more_than_five_senses
+
+- **Prompt:** `We have more than five senses. In the centre, a calm person standing on one leg with eyes closed, arms out, balancing on a low wooden beam in a garden. Around them, eight small round picture badges in a ring, each linked to the right body part by a thin dashed line: an eye (sight), an ear (hearing), a nose (smell), a tongue (taste), a fingertip touching a leaf (touch); and three extra badges drawn with a soft gold glow to show they are the ones missing from the classic five: the inside of the ear with its small looping balance canals (balance), a hand with a faint ghost outline showing where it is without looking (body position), and a thermometer with a snowflake and a sun (temperature). Light neutral background.`
+- **Check:** The three extra senses glow gold.
+
+#### cold_food_bland
+
+- **Prompt:** `Why food tastes bland with a blocked nose. Two matching side-view cut-away heads of the same person eating a spoonful of strawberry soup, side by side. In each, the inside of the mouth, the nose passage and the smell area high up behind the nose are drawn simply. Left head, healthy: soft pink aroma swirls rise from the food in the mouth, up the back of the throat into the nose passage, and reach the smell area, which glows warmly; a small bright strawberry icon floats beside the head, full of colour. Right head, with a cold: the nose passage is blocked by a soft grey-green plug, the aroma swirls rise but stop at the blockage, the smell area stays dark; only the tongue glows a little, and the small strawberry icon beside the head is pale and washed out. A tissue box sits beside the right person. Light neutral background.`
+- **Check:** Aroma reaches the smell area only when the nose is clear; the tongue still works.
+
+#### inverted_color_experience
+
+- **Prompt:** `Could your blue be my yellow? Two friendly people stand side by side looking at the same real blue ball on a small table between them. Above each person's head is a large thought bubble showing how the ball looks to them: the left person's bubble shows the ball blue, the right person's bubble shows the same ball yellow. Between the two thought bubbles, a solid wall-like barrier with a small closed padlock separates them, showing no one can look inside another person's experience. Below, both people point to the same colour on a matching colour chart of plain swatches held by a scientist, showing they still agree when naming and sorting colours. Light neutral background.`
+- **Check:** The two private views differ, but both people point at the same swatch.
+
+#### carrots_night_vision
+
+- **Prompt:** `Carrots help night vision only if you lack vitamin A. Two side-by-side night scenes of the same dim garden path under a crescent moon. Left scene: a person who lacks vitamin A walks along the path squinting, and the scene around them is very dark and blurry, with a faint grey haze; in a small round inset, a plate with a single carrot is shown being eaten, and a gentle arrow leads to the right scene. Right scene: the same person after eating carrots now sees the path, a bench and a cat clearly in the moonlight, as a normal healthy person does. In the far right corner, a second healthy person surrounded by a huge pile of carrots sees exactly the same as the right scene and no more, with no glowing or super-vision eyes. Calm night colours.`
+- **Fix sent:** Resent the same prompt in a fresh chat; the first chat had picked up an old draft and gave a picture for another lesson.
+- **Check:** Carrots restore normal vision; the carrot pile gives no extra night vision.
+
 ## Batch 3 (36 lessons, started 2026-11-24)
 
 The founder asked for a style between realistic and cartoon this time, not the realistic house style below. Use the batch 3 style line instead. The founder asked for **one** ChatGPT chat for all of batch 3 (2026-11-24), but a chat stops answering after about 8 to 10 images (the prompt is sent and no reply ever comes, even after a reload), so after `when_rome_fell` each lesson got its own fresh chat, with its fixes sent there.

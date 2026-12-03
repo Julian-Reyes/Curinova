@@ -6,11 +6,28 @@ Pictures for the 14 batch 4 trails, done one trail at a time. Same slots and rul
 
 **How it works:** option 1 for each slot goes into the draft through `pnpm media:add`, with its credit and alt text filled in. All options, option 1 included, are saved in `.media-candidates/<lesson>/` (git-ignored) with `candidates.json`. To switch to another option, pick it in `/_review`, then press **Images checked**.
 
-## Still to do (8 trails)
+## Still to do (7 trails)
 
-Your senses, up close · Germs and immune system · Food, caffeine, sleepiness · Plants are smarter · Dinosaurs in Brazil · Life in the ocean · Brazil's landscapes · Weather and our planet.
+Germs and immune system · Food, caffeine, sleepiness · Plants are smarter · Dinosaurs in Brazil · Life in the ocean · Brazil's landscapes · Weather and our planet.
 
 ## Done
+
+### Your senses, up close (2026-12-03, waiting for review)
+
+All 12 photo slots have 3 options, all from Pexels (Pexels License). The four diagrams are ChatGPT pictures.
+
+| Lesson                      | Discover (option 1)           | Deeper (option 1)           | Review (option 1)              | Why the Review picture gives nothing away   |
+| --------------------------- | ----------------------------- | --------------------------- | ------------------------------ | ------------------------------------------- |
+| `more_than_five_senses`     | Slackliner against a blue sky | Yoga balance pose in a park | Sand trickling through fingers | Touch only, no balance or body-position cue |
+| `cold_food_bland`           | Woman in red blowing her nose | Woman smelling a hot drink  | Steam over a bowl of soup      | No nose, tongue or senses                   |
+| `inverted_color_experience` | Spray paint cans from above   | Brown eye close-up          | Watercolour box with swatches  | No people or vision tests                   |
+| `carrots_night_vision`      | Heap of orange carrots        | Misty street at night       | Gloved hands planting lettuce  | No carrots, eyes or darkness                |
+
+**Points to check:**
+
+- `carrots_night_vision` Deeper option 2 has a readable shop sign.
+- `carrots_night_vision` diagram: the person with the carrot pile looks like the same young man; the point (no extra night vision) still reads.
+- `cold_food_bland` Discover options 1 and 3 come from Pexels photos titled "crying woman"; in the crops they read as blowing the nose or holding a tissue.
 
 ### Brain myths (2026-12-03, waiting for review)
 
