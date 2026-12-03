@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_pororoca_1__pt-BR",
+    "questionGroupId": "qg_pororoca_1",
+    "conceptId": "concept_pororoca",
+    "locale": "pt-BR",
+    "prompt": "O que empurra a pororoca?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Maré que entra"
+      },
+      {
+        "id": "b",
+        "text": "Um terremoto sempre"
+      },
+      {
+        "id": "c",
+        "text": "A rotação de um barco"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "É uma onda de maré.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_pororoca_2__pt-BR",
+    "questionGroupId": "qg_pororoca_2",
+    "conceptId": "concept_pororoca",
+    "locale": "pt-BR",
+    "prompt": "Em que direção a onda avança?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Rio acima"
+      },
+      {
+        "id": "b",
+        "text": "Só para o mar"
+      },
+      {
+        "id": "c",
+        "text": "Para o céu"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Ela pode contrariar a corrente habitual.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  }
+]

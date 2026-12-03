@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_amazon_flying_rivers_1__en",
+    "questionGroupId": "qg_amazon_flying_rivers_1",
+    "conceptId": "concept_amazon_flying_rivers",
+    "locale": "en",
+    "prompt": "What travels in “flying rivers”?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Water vapor"
+      },
+      {
+        "id": "b",
+        "text": "Fish"
+      },
+      {
+        "id": "c",
+        "text": "Water in pipes"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Moisture moves with air.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_amazon_flying_rivers_2__en",
+    "questionGroupId": "qg_amazon_flying_rivers_2",
+    "conceptId": "concept_amazon_flying_rivers",
+    "locale": "en",
+    "prompt": "Which plant process adds moisture?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Evapotranspiration"
+      },
+      {
+        "id": "b",
+        "text": "Rock erosion"
+      },
+      {
+        "id": "c",
+        "text": "Magnetism"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Leaves release water vapor.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_sugarloaf_formation_1__pt-BR",
+    "questionGroupId": "qg_sugarloaf_formation_1",
+    "conceptId": "concept_sugarloaf_formation",
+    "locale": "pt-BR",
+    "prompt": "Qual processo ajudou a destacar o morro?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Erosão diferencial"
+      },
+      {
+        "id": "b",
+        "text": "Uma enchente única"
+      },
+      {
+        "id": "c",
+        "text": "Um meteoro recente"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Rochas vizinhas se desgastaram de modo desigual.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_sugarloaf_formation_2__pt-BR",
+    "questionGroupId": "qg_sugarloaf_formation_2",
+    "conceptId": "concept_sugarloaf_formation",
+    "locale": "pt-BR",
+    "prompt": "O Pão de Açúcar é um vulcão jovem?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Não"
+      },
+      {
+        "id": "b",
+        "text": "Sim"
+      },
+      {
+        "id": "c",
+        "text": "Só quando chove"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Seu relevo foi modelado sobre rocha antiga.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  }
+]

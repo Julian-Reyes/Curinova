@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_brazil_earthquakes_1__pt-BR",
+    "questionGroupId": "qg_brazil_earthquakes_1",
+    "conceptId": "concept_brazil_earthquakes",
+    "locale": "pt-BR",
+    "prompt": "Onde grandes terremotos são mais comuns?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Nas bordas de placas"
+      },
+      {
+        "id": "b",
+        "text": "No centro de toda placa"
+      },
+      {
+        "id": "c",
+        "text": "Apenas em desertos"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "As bordas concentram muitos sismos.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_brazil_earthquakes_2__pt-BR",
+    "questionGroupId": "qg_brazil_earthquakes_2",
+    "conceptId": "concept_brazil_earthquakes",
+    "locale": "pt-BR",
+    "prompt": "Isso significa que o Brasil nunca treme?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Não"
+      },
+      {
+        "id": "b",
+        "text": "Sim"
+      },
+      {
+        "id": "c",
+        "text": "Só quando há furacão"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Falhas internas também podem gerar tremores.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  }
+]

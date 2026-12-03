@@ -1,0 +1,108 @@
+{
+  "id": "lesson_amazon_no_bridge__pt-BR",
+  "conceptId": "concept_amazon_no_bridge",
+  "locale": "pt-BR",
+  "slug": "por-que-sem-ponte-rio-amazonas",
+  "title": "Por que não há ponte sobre o rio Amazonas?",
+  "hook": "A travessia do canal principal envolve demanda, distância e uma várzea móvel.",
+  "summary": "O canal principal do Amazonas não tem ponte; poucas conexões rodoviárias, travessias largas e variação sazonal ajudam a explicar a escolha de usar barcos.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "O rio Amazonas é uma via de transporte, mas nenhuma ponte atravessa seu canal principal. Isso não significa que seja impossível construí-la. Grande parte do curso passa por áreas com poucas estradas para ligar de um lado ao outro, enquanto embarcações já levam pessoas e cargas. Uma ponte só faz sentido se a ligação justificar o custo de construir e manter acessos longos."
+    },
+    {
+      "type": "paragraph",
+      "text": "Há desafios físicos também: trechos largos, áreas que alagam sazonalmente e mudanças no nível da água complicam o projeto. A decisão seria econômica e ambiental, além de técnica. Uma distinção evita confusão: existe uma ponte sobre o rio Negro em Manaus, mas o Negro é um afluente, não o canal principal do Amazonas. “Sem ponte” se refere a esse curso principal."
+    },
+    {
+      "type": "takeaway",
+      "text": "Não há ponte no canal principal; a região usa muito a navegação fluvial."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Canal principal e afluentes"
+    },
+    {
+      "type": "paragraph",
+      "text": "A ponte de Manaus cruza o Negro. O Amazonas principal continua sem travessia por ponte; o custo e a utilidade dependem das estradas que ela conectaria."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Ilustração temporária.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Nenhuma ponte atravessa o canal principal do rio Amazonas, embora haja pontes em afluentes como o Negro.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_livescience_com_why_no_bridges_over_4a4e29",
+          "excerpt": "Yet, despite its many and varied qualities, there is something that cannot be found on the Amazon River: bridges."
+        },
+        {
+          "sourceId": "src_deccanherald_com_dhie_environment_2025_09_02bfb3",
+          "excerpt": "But across the main Amazon itself? None at all.This makes the Amazon unique among the world’s great rivers."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "A pouca rede rodoviária e a importância das hidrovias reduzem a demanda por uma ponte sobre o canal principal.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_deccanherald_com_dhie_environment_2025_09_02bfb3",
+          "excerpt": "Building bridges where there are few roads or towns simply isn’t useful.The second reason is size."
+        },
+        {
+          "sourceId": "src_blogs_worldbank_org_en_transport_infrastructure_8097c2",
+          "excerpt": "Despite most cities in the Brazilian Amazon being connected by rivers, waterway services suffer from low frequency, inconsistent water levels, and reliance on expensive, polluting fuel."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c3",
+      "text": "O nível dos rios amazônicos sobe e recua sazonalmente, mudando áreas alagadas.",
+      "highStakes": false,
+      "support": [
+        {
+          "sourceId": "src_gov_br_dnit_pt_br_assuntos_761f07",
+          "excerpt": "O nível da água sobe, avança sobre a floresta, ocupa lagos e áreas alagáveis e, meses depois, recua, deixando praias, bancos de areia e canais mais estreitos."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_blogs_worldbank_org_en_transport_infrastructure_8097c2",
+    "src_deccanherald_com_dhie_environment_2025_09_02bfb3",
+    "src_gov_br_dnit_pt_br_assuntos_761f07",
+    "src_livescience_com_why_no_bridges_over_4a4e29"
+  ],
+  "quizIds": ["q_amazon_no_bridge_1__pt-BR", "q_amazon_no_bridge_2__pt-BR"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_brazil_landscapes"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T23:33:30.370Z"
+}

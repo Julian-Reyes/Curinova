@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_amazon_flying_rivers_1__pt-BR",
+    "questionGroupId": "qg_amazon_flying_rivers_1",
+    "conceptId": "concept_amazon_flying_rivers",
+    "locale": "pt-BR",
+    "prompt": "O que viaja nos “rios voadores”?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Vapor d’água"
+      },
+      {
+        "id": "b",
+        "text": "Peixes"
+      },
+      {
+        "id": "c",
+        "text": "Água em canos"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "A umidade se move com o ar.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_amazon_flying_rivers_2__pt-BR",
+    "questionGroupId": "qg_amazon_flying_rivers_2",
+    "conceptId": "concept_amazon_flying_rivers",
+    "locale": "pt-BR",
+    "prompt": "Qual processo das árvores alimenta essa umidade?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Evapotranspiração"
+      },
+      {
+        "id": "b",
+        "text": "Erosão das rochas"
+      },
+      {
+        "id": "c",
+        "text": "Magnetismo"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "As folhas liberam vapor d’água.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  }
+]

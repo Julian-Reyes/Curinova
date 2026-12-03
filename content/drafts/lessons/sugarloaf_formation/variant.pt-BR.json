@@ -1,0 +1,76 @@
+{
+  "id": "lesson_sugarloaf_formation__pt-BR",
+  "conceptId": "concept_sugarloaf_formation",
+  "locale": "pt-BR",
+  "slug": "formacao-pao-de-acucar",
+  "title": "Como se formou o Pão de Açúcar do Rio?",
+  "hook": "A rocha antiga resistiu enquanto o terreno ao redor se desgastou.",
+  "summary": "O Pão de Açúcar expõe gnaisse antigo; intemperismo e erosão desgastaram rochas vizinhas de modo desigual, deixando o morro em destaque.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "O Pão de Açúcar não é um vulcão jovem. Suas rochas têm uma história antiga de formação e transformação dentro da crosta. O morro que vemos hoje resultou de muito desgaste: água, clima e fraturas atuaram sobre rochas diferentes de modos diferentes. Na região, partes de gnaisse menos resistente se alteraram e foram removidas mais depressa, deixando o corpo de gnaisse facoidal do Pão de Açúcar em relevo."
+    },
+    {
+      "type": "paragraph",
+      "text": "Esse processo se chama erosão diferencial. Ele também ajuda a explicar o vale entre o Pão de Açúcar e o Morro da Urca, onde uma rocha mais frágil foi desgastada. Fraturas orientaram a formação de paredes íngremes e quedas de blocos também modelaram o contorno. Portanto, a forma atual foi esculpida ao longo do tempo, não moldada de uma vez como um cone de areia."
+    },
+    {
+      "type": "takeaway",
+      "text": "O relevo reflete rochas com resistências diferentes e erosão prolongada."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Rochas de resistências diferentes"
+    },
+    {
+      "type": "paragraph",
+      "text": "No Rio, o gnaisse facoidal mais resistente permaneceu alto enquanto rochas próximas se alteraram mais facilmente. Fraturas influenciaram o formato final."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Ilustração temporária.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "A erosão diferencial deixou o gnaisse mais resistente do Pão de Açúcar em relevo em relação a rochas vizinhas.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_iugs_geoheritage_org_geoheritage_sites_the_346114",
+          "excerpt": "The metasedimentary gneiss was preferentially weathered and eroded, leaving the fresher augen gneiss making up the higher local relief."
+        },
+        {
+          "sourceId": "src_mjournal_clipclap_com_br_clipping_crea_f67c9c",
+          "excerpt": "O SGB explica que o vale entre os dois morros se deve à erosão diferencial: ali predomina o biotita gnaisse, menos resistente ao intemperismo, o desgaste causado pela água e pelo clima, do que o gnaisse facoidal que forma os paredões."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_iugs_geoheritage_org_geoheritage_sites_the_346114",
+    "src_mjournal_clipclap_com_br_clipping_crea_f67c9c"
+  ],
+  "quizIds": ["q_sugarloaf_formation_1__pt-BR", "q_sugarloaf_formation_2__pt-BR"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_brazil_landscapes"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T23:33:30.370Z"
+}

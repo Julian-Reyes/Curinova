@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_sugarloaf_formation_1__en",
+    "questionGroupId": "qg_sugarloaf_formation_1",
+    "conceptId": "concept_sugarloaf_formation",
+    "locale": "en",
+    "prompt": "What helped make the peak stand out?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Differential erosion"
+      },
+      {
+        "id": "b",
+        "text": "One flood"
+      },
+      {
+        "id": "c",
+        "text": "A recent meteor"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Neighboring rocks wore down unevenly.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_sugarloaf_formation_2__en",
+    "questionGroupId": "qg_sugarloaf_formation_2",
+    "conceptId": "concept_sugarloaf_formation",
+    "locale": "en",
+    "prompt": "Is Sugarloaf a young volcano?",
+    "options": [
+      {
+        "id": "a",
+        "text": "No"
+      },
+      {
+        "id": "b",
+        "text": "Yes"
+      },
+      {
+        "id": "c",
+        "text": "Only when it rains"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "The landform was shaped from ancient rock.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  }
+]

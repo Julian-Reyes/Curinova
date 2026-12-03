@@ -1,0 +1,76 @@
+{
+  "id": "lesson_lencois_lagoons__pt-BR",
+  "conceptId": "concept_lencois_lagoons",
+  "locale": "pt-BR",
+  "slug": "lencois-maranhenses-lagoas",
+  "title": "Como os Lençóis Maranhenses têm lagoas num “deserto”?",
+  "hook": "As dunas lembram deserto, mas a chuva enche os espaços entre elas.",
+  "summary": "Chuvas sazonais formam lagoas de água doce entre as dunas dos Lençóis; a paisagem arenosa não significa clima desértico.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "À primeira vista, os Lençóis Maranhenses parecem um deserto de areia branca. Mas a paisagem recebe uma estação chuvosa importante. A água das chuvas se acumula entre as dunas e cria lagoas de água doce, muitas temporárias. Por isso, o melhor jeito de entender o parque é imaginar dunas costeiras e chuva sazonal atuando juntas."
+    },
+    {
+      "type": "paragraph",
+      "text": "O vento move a areia e muda a forma das dunas; quando a estação seca chega, muitas lagoas diminuem ou desaparecem. Outras áreas mantêm água por mais tempo. A presença de manguezais, restinga e outros ambientes também mostra que não se trata apenas de areia vazia. “Deserto” descreve o visual, mas não explica o ciclo de água que faz as lagoas surgirem."
+    },
+    {
+      "type": "takeaway",
+      "text": "Nos Lençóis, a chuva sazonal preenche espaços entre dunas."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Dunas e água doce"
+    },
+    {
+      "type": "paragraph",
+      "text": "A areia e o vento criam depressões; na estação úmida, a chuva forma lagoas entre as dunas."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Ilustração temporária.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Chuvas sazonais formam lagoas de água doce entre as dunas dos Lençóis Maranhenses.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_turismo_ma_gov_br_programas_ou_a505d8",
+          "excerpt": "por mais de 70 Km de praias desertas.Em determinada época do ano, em função das chuvas intensas que se estendem de janeiro a julho, se formam, em meio as suas montanhas de areia branca, inúmeras lagoas de água doce e cristalina, em tons de azul e verde, parada obrigatória de quem caminha ali."
+        },
+        {
+          "sourceId": "src_science_nasa_gov_earth_earth_observatory_8a5743",
+          "excerpt": "This place receives about 125 centimeters (50 inches) of rain per year—slightly more than Seattle and double what falls in London."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_science_nasa_gov_earth_earth_observatory_8a5743",
+    "src_turismo_ma_gov_br_programas_ou_a505d8"
+  ],
+  "quizIds": ["q_lencois_lagoons_1__pt-BR", "q_lencois_lagoons_2__pt-BR"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_brazil_landscapes"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T23:33:30.370Z"
+}

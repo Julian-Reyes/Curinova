@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_lencois_lagoons_1__en",
+    "questionGroupId": "qg_lencois_lagoons_1",
+    "conceptId": "concept_lencois_lagoons",
+    "locale": "en",
+    "prompt": "Where does the lagoon water come from?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Rain"
+      },
+      {
+        "id": "b",
+        "text": "A volcano"
+      },
+      {
+        "id": "c",
+        "text": "Annual snow"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "The rainy season fills hollows.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_lencois_lagoons_2__en",
+    "questionGroupId": "qg_lencois_lagoons_2",
+    "conceptId": "concept_lencois_lagoons",
+    "locale": "en",
+    "prompt": "Do all lagoons last all year?",
+    "options": [
+      {
+        "id": "a",
+        "text": "No"
+      },
+      {
+        "id": "b",
+        "text": "Yes"
+      },
+      {
+        "id": "c",
+        "text": "Only blue ones"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Many are temporary.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  }
+]

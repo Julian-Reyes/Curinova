@@ -1,0 +1,108 @@
+{
+  "id": "lesson_amazon_no_bridge__en",
+  "conceptId": "concept_amazon_no_bridge",
+  "locale": "en",
+  "slug": "why-no-bridge-amazon-river",
+  "title": "Why is there no bridge over the Amazon River?",
+  "hook": "Crossing the main channel involves demand, distance, and a changing floodplain.",
+  "summary": "No bridge spans the Amazon’s main channel; sparse road links, wide crossings, and seasonal changes help explain reliance on boats.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "The Amazon River is a transport route, but no bridge spans its main channel. That does not mean building one is impossible. Much of the river passes through areas with few roads to connect across it, while boats already move people and cargo. A bridge only makes sense if the connection justifies long approaches and maintenance costs."
+    },
+    {
+      "type": "paragraph",
+      "text": "There are physical challenges too: wide reaches, seasonally flooded land, and changing water levels complicate a project. Any decision would be economic and environmental as well as technical. One distinction matters: a bridge crosses the Negro River at Manaus, but the Negro is a tributary, not the Amazon’s main channel. “No bridge” refers to that main course."
+    },
+    {
+      "type": "takeaway",
+      "text": "No bridge spans the main channel; river transport is central to the region."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Main channel and tributaries"
+    },
+    {
+      "type": "paragraph",
+      "text": "Manaus’s bridge crosses the Negro. The Amazon’s main stem remains unbridged; cost and value depend on the roads a new bridge would connect."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Temporary illustration.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "No bridge crosses the Amazon River’s main channel, though tributaries such as the Negro have bridges.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_livescience_com_why_no_bridges_over_4a4e29",
+          "excerpt": "Yet, despite its many and varied qualities, there is something that cannot be found on the Amazon River: bridges."
+        },
+        {
+          "sourceId": "src_deccanherald_com_dhie_environment_2025_09_02bfb3",
+          "excerpt": "But across the main Amazon itself? None at all.This makes the Amazon unique among the world’s great rivers."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c2",
+      "text": "Sparse roads and the importance of waterways reduce demand for a bridge across the main channel.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_deccanherald_com_dhie_environment_2025_09_02bfb3",
+          "excerpt": "Building bridges where there are few roads or towns simply isn’t useful.The second reason is size."
+        },
+        {
+          "sourceId": "src_blogs_worldbank_org_en_transport_infrastructure_8097c2",
+          "excerpt": "Despite most cities in the Brazilian Amazon being connected by rivers, waterway services suffer from low frequency, inconsistent water levels, and reliance on expensive, polluting fuel."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    },
+    {
+      "id": "c3",
+      "text": "Amazonian river levels rise and fall seasonally, changing flooded areas.",
+      "highStakes": false,
+      "support": [
+        {
+          "sourceId": "src_gov_br_dnit_pt_br_assuntos_761f07",
+          "excerpt": "O nível da água sobe, avança sobre a floresta, ocupa lagos e áreas alagáveis e, meses depois, recua, deixando praias, bancos de areia e canais mais estreitos."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_blogs_worldbank_org_en_transport_infrastructure_8097c2",
+    "src_deccanherald_com_dhie_environment_2025_09_02bfb3",
+    "src_gov_br_dnit_pt_br_assuntos_761f07",
+    "src_livescience_com_why_no_bridges_over_4a4e29"
+  ],
+  "quizIds": ["q_amazon_no_bridge_1__en", "q_amazon_no_bridge_2__en"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_brazil_landscapes"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T23:33:30.370Z"
+}

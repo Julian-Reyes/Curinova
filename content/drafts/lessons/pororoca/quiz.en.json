@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_pororoca_1__en",
+    "questionGroupId": "qg_pororoca_1",
+    "conceptId": "concept_pororoca",
+    "locale": "en",
+    "prompt": "What drives the pororoca?",
+    "options": [
+      {
+        "id": "a",
+        "text": "An incoming tide"
+      },
+      {
+        "id": "b",
+        "text": "Always an earthquake"
+      },
+      {
+        "id": "c",
+        "text": "A boat turning"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "It is a tidal bore.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  },
+  {
+    "id": "q_pororoca_2__en",
+    "questionGroupId": "qg_pororoca_2",
+    "conceptId": "concept_pororoca",
+    "locale": "en",
+    "prompt": "Which way does the wave move?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Upriver"
+      },
+      {
+        "id": "b",
+        "text": "Only toward the sea"
+      },
+      {
+        "id": "c",
+        "text": "Into the sky"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "It can oppose the usual current.",
+    "claimIds": ["c1"],
+    "status": "draft"
+  }
+]

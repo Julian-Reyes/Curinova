@@ -47,3 +47,12 @@ These notes record source limits, wording decisions, and dedupe results for the 
 - Challenger Deep is rounded to about 11 km; NOAA's modern estimate is 10,935 m, while JAMSTEC's older figure is 10,911 m. The difference does not change the lesson's rounded scale.
 - The Moon comparison explicitly distinguishes global coarse seafloor maps from direct, more detailed sonar surveys. Seabed 2030's **28.7%** figure is dated April 2026; it is not a claim that 71.3% of the seafloor is wholly unmapped. GEBCO and NASA directly support the comparative topography claim.
 - `content:dedupe` found no new near-duplicate. The pre-existing row 6 Marcos Pontes pair remains (0.66 pt-BR, 0.62 en in this run).
+
+## Row 13 — Brazil's strange landscapes
+
+- Brazil's low frequency of large earthquakes is inferred from its location inside the South American plate and the concentration of most earthquakes at plate boundaries. This does not say Brazil has no earthquakes.
+- Sugarloaf is described as resistant gneiss exposed by differential erosion, as supported by IUGS and a Brazilian Geological Survey account. Rock fractures and past geological processes make a one-sentence formation story incomplete.
+- The Lençóis rain-and-lagoon claim is supported directly by Maranhão tourism and NASA Earth Observatory snapshots. A federal tourism page was found but could not be saved as a usable snapshot, so it is not cited.
+- “Flying rivers” names atmospheric water-vapor transport; the draft says it can contribute to rainfall elsewhere, not that it supplies all such rain. The pororoca is a tidal bore, with the Araguari example tied to tidal conditions.
+- “No bridge” refers to the Amazon's main channel, not tributaries such as the Negro. Sparse roads, river navigation, width, and changing water levels are separate factors; no claim says construction is impossible. The seasonal floodplain detail is supported by a separate DNIT snapshot.
+- `content:dedupe` found no new near-duplicate. The pre-existing row 6 Marcos Pontes pair remains (0.66 pt-BR, 0.62 en).

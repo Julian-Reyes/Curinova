@@ -1,0 +1,76 @@
+{
+  "id": "lesson_sugarloaf_formation__en",
+  "conceptId": "concept_sugarloaf_formation",
+  "locale": "en",
+  "slug": "how-sugarloaf-formed",
+  "title": "How did Rio’s Sugarloaf Mountain form?",
+  "hook": "Ancient rock endured as surrounding ground wore away.",
+  "summary": "Sugarloaf exposes ancient gneiss; uneven weathering and erosion wore down neighboring rock, leaving the peak prominent.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "Sugarloaf is not a young volcano. Its rocks have a long history of formation and change within Earth’s crust. The peak visible today resulted from prolonged wear: water, climate, and fractures affected different rocks in different ways. Nearby, less resistant gneiss altered and eroded faster, leaving Sugarloaf’s more resistant augen gneiss standing prominently."
+    },
+    {
+      "type": "paragraph",
+      "text": "This is differential erosion. It also helps explain the valley between Sugarloaf and Urca Hill, where weaker rock wore away. Fractures guided the steep walls, and rockfalls helped shape the outline. The present form was carved over time rather than molded at once like a cone of sand."
+    },
+    {
+      "type": "takeaway",
+      "text": "Different rock strengths and long erosion shaped the peak."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Rocks of different strengths"
+    },
+    {
+      "type": "paragraph",
+      "text": "In Rio, more resistant augen gneiss remained high while nearby rocks weathered more easily. Fractures influenced the final shape."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Temporary illustration.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Differential erosion left Sugarloaf’s more resistant gneiss standing above neighboring rocks.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_iugs_geoheritage_org_geoheritage_sites_the_346114",
+          "excerpt": "The metasedimentary gneiss was preferentially weathered and eroded, leaving the fresher augen gneiss making up the higher local relief."
+        },
+        {
+          "sourceId": "src_mjournal_clipclap_com_br_clipping_crea_f67c9c",
+          "excerpt": "O SGB explica que o vale entre os dois morros se deve à erosão diferencial: ali predomina o biotita gnaisse, menos resistente ao intemperismo, o desgaste causado pela água e pelo clima, do que o gnaisse facoidal que forma os paredões."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_iugs_geoheritage_org_geoheritage_sites_the_346114",
+    "src_mjournal_clipclap_com_br_clipping_crea_f67c9c"
+  ],
+  "quizIds": ["q_sugarloaf_formation_1__en", "q_sugarloaf_formation_2__en"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_brazil_landscapes"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T23:33:30.370Z"
+}

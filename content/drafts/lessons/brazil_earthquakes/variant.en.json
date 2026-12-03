@@ -1,0 +1,73 @@
+{
+  "id": "lesson_brazil_earthquakes__en",
+  "conceptId": "concept_brazil_earthquakes",
+  "locale": "en",
+  "slug": "why-brazil-few-big-earthquakes",
+  "title": "Why does Brazil have almost no big earthquakes?",
+  "hook": "The country is far from the most active plate edges.",
+  "summary": "Brazil lies inside the South American plate, where strong earthquakes are less frequent, though smaller quakes still occur.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "Most large earthquakes happen where tectonic plates meet and build up stress. Brazil sits inside the South American plate, far from its active edge in the Andes. Very strong quakes are therefore uncommon here compared with countries on plate boundaries. Location explains much of the difference; it is not absolute protection."
+    },
+    {
+      "type": "paragraph",
+      "text": "The crust within a plate also contains old fractures. Stress transmitted across long distances can reactivate them and produce Brazilian quakes, usually smaller ones. Waves from a distant earthquake can also be felt in the country. Saying “Brazil never has earthquakes” would erase these events and obscure the real pattern of risk."
+    },
+    {
+      "type": "takeaway",
+      "text": "Away from plate edges, big quakes are rare; smaller tremors still occur."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Interior does not mean motionless"
+    },
+    {
+      "type": "paragraph",
+      "text": "Stress from plate boundaries can reach old faults within a plate and cause less frequent quakes."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Temporary illustration.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Brazil lies within the South American plate, where large earthquakes are less common than at tectonic boundaries.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_sgb_gov_br_terremotos_712d4c",
+          "excerpt": "Terremotos no Brasil Embora se situe no interior de uma placa litosférica e, portanto, em área tectonicamente estável, o Brasil tem uma atividade sísmica que não pode ser ignorada."
+        },
+        {
+          "sourceId": "src_usgs_gov_faqs_why_do_earthquakes_4804ca",
+          "excerpt": "Most earthquakes occur near tectonic plate boundaries, where the Earth's crust is composed of large fragments that interact with one another."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": ["src_sgb_gov_br_terremotos_712d4c", "src_usgs_gov_faqs_why_do_earthquakes_4804ca"],
+  "quizIds": ["q_brazil_earthquakes_1__en", "q_brazil_earthquakes_2__en"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_brazil_landscapes"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T23:33:30.370Z"
+}

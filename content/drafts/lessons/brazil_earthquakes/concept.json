@@ -1,0 +1,27 @@
+{
+  "id": "concept_brazil_earthquakes",
+  "topicId": "everyday_science",
+  "clusterId": "cluster_brazil_landscapes",
+  "clusterOrder": 1,
+  "tags": ["brazil", "earthquakes", "tectonics"],
+  "difficulty": "beginner",
+  "related": [
+    {
+      "conceptId": "concept_sugarloaf_formation",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Explore outra paisagem brasileira.",
+        "en": "Explore another Brazilian landscape."
+      }
+    },
+    {
+      "conceptId": "concept_lencois_lagoons",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Explore outra paisagem brasileira.",
+        "en": "Explore another Brazilian landscape."
+      }
+    }
+  ],
+  "variants": ["pt-BR", "en"]
+}

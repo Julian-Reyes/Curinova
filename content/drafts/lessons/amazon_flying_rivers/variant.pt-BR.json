@@ -1,0 +1,76 @@
+{
+  "id": "lesson_amazon_flying_rivers__pt-BR",
+  "conceptId": "concept_amazon_flying_rivers",
+  "locale": "pt-BR",
+  "slug": "rios-voadores-amazonia",
+  "title": "O que são os “rios voadores” da Amazônia?",
+  "hook": "Vapor d’água viaja pela atmosfera, não por um canal no céu.",
+  "summary": "Árvores amazônicas liberam água por evapotranspiração; ventos transportam parte dessa umidade e influenciam chuvas em outras regiões.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "Os “rios voadores” não têm margens nem leito. São fluxos de vapor d’água transportados pelos ventos. A umidade chega à Amazônia também vinda do Atlântico; a floresta recicla parte da água pela evapotranspiração, liberando vapor pelas folhas. Esse ar úmido pode seguir para outras regiões da América do Sul."
+    },
+    {
+      "type": "paragraph",
+      "text": "Parte do fluxo é desviada pela Cordilheira dos Andes e alcança o Centro-Oeste, Sudeste e Sul do Brasil. Quando as condições atmosféricas favorecem, o vapor contribui para formar chuva. Isso não significa que cada chuva dessas regiões venha só da Amazônia: frentes frias, oceano e outros processos também participam. O apelido ajuda a imaginar a escala do transporte, mas a água viaja como vapor misturado ao ar."
+    },
+    {
+      "type": "takeaway",
+      "text": "A floresta ajuda a reciclar umidade que os ventos podem levar para longe."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Reciclagem de água"
+    },
+    {
+      "type": "paragraph",
+      "text": "Evapotranspiração devolve água da vegetação ao ar. Ventos transportam o vapor, que pode condensar e chover longe da floresta."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Ilustração temporária.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "A evapotranspiração amazônica contribui para fluxos de umidade que chegam a outras regiões do Brasil.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_gov_br_dnit_pt_br_assuntos_421c54",
+          "excerpt": "os hídricos e produção agrícola em amplas regiões do paísNa floresta amazônica, cada árvore libera pequenas quantidades de água para o ar."
+        },
+        {
+          "sourceId": "src_wwf_org_br_nossosconteudos_conceitos_rios_983c64",
+          "excerpt": "Outra parcela da água segue, pela atmosfera, para estados do Centro-Oeste, Sudeste e Sul do Brasil, além de países como Bolívia, Paraguai e Argentina."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_gov_br_dnit_pt_br_assuntos_421c54",
+    "src_wwf_org_br_nossosconteudos_conceitos_rios_983c64"
+  ],
+  "quizIds": ["q_amazon_flying_rivers_1__pt-BR", "q_amazon_flying_rivers_2__pt-BR"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_brazil_landscapes"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T23:33:30.370Z"
+}

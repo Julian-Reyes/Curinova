@@ -1,0 +1,76 @@
+{
+  "id": "lesson_amazon_flying_rivers__en",
+  "conceptId": "concept_amazon_flying_rivers",
+  "locale": "en",
+  "slug": "amazon-flying-rivers",
+  "title": "What are the Amazon’s “flying rivers”?",
+  "hook": "Water vapor travels through air, with no channel in the sky.",
+  "summary": "Amazon trees release water by evapotranspiration; winds carry some of that moisture and influence rainfall elsewhere.",
+  "cardBlocks": [
+    {
+      "type": "paragraph",
+      "text": "“Flying rivers” have no banks or channel. They are flows of water vapor carried by winds. Moisture also reaches the Amazon from the Atlantic; the forest recycles part of this water through evapotranspiration, releasing vapor from leaves. That humid air can continue toward other parts of South America."
+    },
+    {
+      "type": "paragraph",
+      "text": "Some of the flow is steered by the Andes toward central, southeastern, and southern Brazil. When atmospheric conditions allow, the vapor contributes to rain. This does not mean every rainfall there comes only from the Amazon: weather fronts, the ocean, and other processes matter too. The nickname conveys the scale of transport, but the water travels as vapor mixed with air."
+    },
+    {
+      "type": "takeaway",
+      "text": "The forest helps recycle moisture that winds can carry far away."
+    }
+  ],
+  "deepDiveBlocks": [
+    {
+      "type": "heading",
+      "text": "Water recycling"
+    },
+    {
+      "type": "paragraph",
+      "text": "Evapotranspiration returns water from vegetation to air. Winds move the vapor, which may condense and rain far from the forest."
+    }
+  ],
+  "heroMedia": {
+    "type": "illustration",
+    "illustrationId": "fixture",
+    "alt": "Temporary illustration.",
+    "license": "original"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Amazon evapotranspiration contributes to moisture flows reaching other parts of Brazil.",
+      "highStakes": true,
+      "support": [
+        {
+          "sourceId": "src_gov_br_dnit_pt_br_assuntos_421c54",
+          "excerpt": "os hídricos e produção agrícola em amplas regiões do paísNa floresta amazônica, cada árvore libera pequenas quantidades de água para o ar."
+        },
+        {
+          "sourceId": "src_wwf_org_br_nossosconteudos_conceitos_rios_983c64",
+          "excerpt": "Outra parcela da água segue, pela atmosfera, para estados do Centro-Oeste, Sudeste e Sul do Brasil, além de países como Bolívia, Paraguai e Argentina."
+        }
+      ],
+      "autoVerdict": "pending",
+      "humanVerdict": "pending"
+    }
+  ],
+  "sourceIds": [
+    "src_gov_br_dnit_pt_br_assuntos_421c54",
+    "src_wwf_org_br_nossosconteudos_conceitos_rios_983c64"
+  ],
+  "quizIds": ["q_amazon_flying_rivers_1__en", "q_amazon_flying_rivers_2__en"],
+  "contentLicense": "pending",
+  "generation": {
+    "model": "codex (gpt-6)",
+    "promptVersion": "write-v1",
+    "runId": "2026-12-02-cluster_brazil_landscapes"
+  },
+  "reviewStatus": "draft",
+  "publicationStatus": "draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "reviewAfter": null,
+  "publishedAt": null,
+  "updatedAt": "2026-12-02T23:33:30.370Z"
+}
