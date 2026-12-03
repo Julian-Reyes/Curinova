@@ -64,7 +64,7 @@
           "excerpt": "No Brasil, tais fósseis são encontrados na Formação Santa Maria, que se estende de Leste a Oeste ao longo da depressão central do Rio Grande do Sul."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     },
     {
@@ -77,7 +77,7 @@
           "excerpt": "However, these animals are already recognisably dinosaurs, which suggests that they had already been evolving for millions of years before."
         }
       ],
-      "autoVerdict": "pending",
+      "autoVerdict": "supported",
       "humanVerdict": "pending"
     }
   ],
