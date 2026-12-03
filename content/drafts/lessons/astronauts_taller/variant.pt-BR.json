@@ -6,6 +6,7 @@
   "title": "Por que astronautas voltam mais altos?",
   "hook": "A coluna se alonga sem a compressão usual.",
   "summary": "A coluna pode se alongar alguns centímetros na microgravidade; o ganho de altura é temporário.",
+  "cardText": "Sem o peso do corpo comprimindo, a coluna pode se alongar alguns centímetros. Não é osso novo: de volta à Terra, a gravidade comprime a coluna e a altura extra some.",
   "cardBlocks": [
     {
       "type": "paragraph",

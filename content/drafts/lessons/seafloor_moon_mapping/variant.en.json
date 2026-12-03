@@ -6,6 +6,7 @@
   "title": "Is less of the ocean floor mapped than the Moon’s surface?",
   "hook": "The answer depends on what detail counts as a “map.”",
   "summary": "A global seafloor map exists, and Seabed 2030 reported 28.7% mapped in April 2026; lunar topography is mapped more completely.",
+  "cardText": "In detail, yes. A rough global seafloor map exists, but Seabed 2030 reported only 28.7% of the ocean floor mapped in April 2026. The Moon’s terrain is mapped more completely.",
   "cardBlocks": [
     {
       "type": "paragraph",

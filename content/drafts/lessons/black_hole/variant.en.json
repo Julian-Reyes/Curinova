@@ -6,6 +6,7 @@
   "title": "What is a black hole?",
   "hook": "There is a boundary beyond which even light cannot return.",
   "summary": "A black hole is a region where gravity prevents even light from escaping beyond the event horizon.",
+  "cardText": "A region where gravity is so strong that, past a boundary called the event horizon, not even light can get back out. That’s why it doesn’t shine.",
   "cardBlocks": [
     {
       "type": "paragraph",

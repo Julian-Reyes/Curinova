@@ -6,6 +6,7 @@
   "title": "Why do leaves change colour in autumn?",
   "hook": "Green fades and other colors become visible.",
   "summary": "In many trees, chlorophyll fades, exposing hidden yellows while some reds form anew in autumn.",
+  "cardText": "Green chlorophyll breaks down, revealing yellows and oranges that were there all along. The reds are different: some trees make them fresh in autumn.",
   "cardBlocks": [
     {
       "type": "paragraph",

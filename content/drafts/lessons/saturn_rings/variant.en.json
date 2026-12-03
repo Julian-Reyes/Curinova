@@ -6,6 +6,7 @@
   "title": "Why does Saturn have rings?",
   "hook": "A swarm of particles orbits the planet.",
   "summary": "Saturn’s rings are countless particles, mostly ice, orbiting the planet; their origin remains debated.",
+  "cardText": "The rings are countless separate particles, mostly water ice, from tiny grains to chunks meters across, all orbiting the planet. How they formed is still debated.",
   "cardBlocks": [
     {
       "type": "paragraph",

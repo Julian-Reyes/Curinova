@@ -6,6 +6,7 @@
   "title": "Ao olhar uma estrela, você vê o passado?",
   "hook": "A luz leva tempo para chegar até nós.",
   "summary": "Sim: vemos a luz que partiu da estrela antes de chegar à Terra.",
+  "cardText": "Sim. A luz leva tempo para viajar. A estrela mais próxima depois do Sol está a mais de quatro anos-luz, então a luz que você vê saiu dela há mais de quatro anos.",
   "cardBlocks": [
     {
       "type": "paragraph",

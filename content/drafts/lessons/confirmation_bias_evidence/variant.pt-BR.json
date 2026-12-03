@@ -6,6 +6,7 @@
   "title": "Por que notamos mais as provas que confirmam nossas ideias?",
   "hook": "Ao testar uma ideia, é fácil procurar o que combina com ela.",
   "summary": "O viés de confirmação favorece informações que apoiam crenças anteriores.",
+  "cardText": "O viés de confirmação nos puxa para exemplos que combinam com o que já pensamos. Um teste melhor pergunta o que mostraria que a ideia está errada.",
   "cardBlocks": [
     {
       "type": "paragraph",

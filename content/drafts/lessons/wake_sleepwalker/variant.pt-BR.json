@@ -6,6 +6,7 @@
   "title": "É perigoso acordar um sonâmbulo?",
   "hook": "O risco está mais no trajeto da pessoa do que no ato de acordá-la.",
   "summary": "Acordar um sonâmbulo não é perigoso por si só, mas pode deixá-lo confuso; o melhor é guiá-lo com calma para longe de riscos.",
+  "cardText": "Não. Acordá-lo pode deixá-lo confuso, mas o perigo real é tropeçar ou sair andando. Leve-o com calma de volta à cama ou acorde-o com delicadeza, se preciso.",
   "cardBlocks": [
     {
       "type": "paragraph",

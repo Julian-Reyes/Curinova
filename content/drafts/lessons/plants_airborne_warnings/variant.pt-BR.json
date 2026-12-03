@@ -6,6 +6,7 @@
   "title": "As plantas avisam umas às outras?",
   "hook": "Um aviso pode viajar pelo ar como moléculas.",
   "summary": "Algumas plantas danificadas liberam compostos voláteis que fazem vizinhas ativarem defesas.",
+  "cardText": "De certa forma. Algumas plantas atacadas liberam substâncias no ar, e vizinhas que as captam reforçam suas defesas e podem sofrer menos danos. Sem decisão consciente.",
   "cardBlocks": [
     {
       "type": "paragraph",

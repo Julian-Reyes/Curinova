@@ -6,6 +6,7 @@
   "title": "Como nuvens pesadas flutuam?",
   "hook": "O peso total está espalhado por incontáveis gotículas minúsculas.",
   "summary": "Nuvens contêm gotículas de água ou cristais de gelo muito pequenos, distribuídos por grande volume de ar; correntes ascendentes ajudam a mantê-los suspensos.",
+  "cardText": "A água está dividida em incontáveis gotículas espalhadas por um enorme volume de ar. Cada uma cai muito devagar, e o ar que sobe as sustenta até virarem gotas de chuva.",
   "cardBlocks": [
     {
       "type": "paragraph",

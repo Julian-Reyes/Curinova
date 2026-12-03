@@ -6,6 +6,7 @@
   "title": "How does caffeine keep you awake?",
   "hook": "It interrupts a sleepiness signal.",
   "summary": "Caffeine blocks adenosine’s action in the brain, temporarily reducing sleepiness.",
+  "cardText": "It blocks adenosine, a brain signal that builds sleep pressure through the day. You feel more alert, but the need for sleep is still there when it wears off.",
   "cardBlocks": [
     {
       "type": "paragraph",

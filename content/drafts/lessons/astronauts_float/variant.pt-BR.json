@@ -6,6 +6,7 @@
   "title": "Por que astronautas flutuam?",
   "hook": "A estação e a tripulação caem juntas ao redor da Terra.",
   "summary": "Astronautas flutuam porque eles e a estação estão em queda livre contínua, embora a gravidade ainda seja forte ali.",
+  "cardText": "Na estação espacial, a gravidade ainda tem cerca de 90% da força que sentimos no chão. Astronautas flutuam porque eles e a estação caem juntos ao redor da Terra.",
   "cardBlocks": [
     {
       "type": "paragraph",

@@ -6,6 +6,7 @@
   "title": "What does space do to the body?",
   "hook": "Lack of constant weight-bearing changes muscles, bones, and fluids.",
   "summary": "In microgravity, muscles and bones can weaken, fluids shift toward the head, and vision may change.",
+  "cardText": "Without the daily work of carrying their weight, astronauts can lose muscle and bone. Body fluids shift toward the head, which can change some crew members’ vision.",
   "cardBlocks": [
     {
       "type": "paragraph",

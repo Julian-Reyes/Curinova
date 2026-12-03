@@ -6,6 +6,7 @@
   "title": "Why is the sky blue?",
   "hook": "Air molecules scatter more blue sunlight.",
   "summary": "Sunlight contains many colors; air molecules scatter short wavelengths more than long ones, sending blue light toward our eyes from many directions.",
+  "cardText": "Sunlight holds many colors, and air molecules scatter short blue wavelengths more than long red ones. So blue light reaches your eyes from all across the sky.",
   "cardBlocks": [
     {
       "type": "paragraph",

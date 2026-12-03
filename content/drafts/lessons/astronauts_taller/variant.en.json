@@ -6,6 +6,7 @@
   "title": "Why do astronauts come back taller?",
   "hook": "The spine lengthens without its usual compression.",
   "summary": "The spine can lengthen by a few centimeters in microgravity; the height gain is temporary.",
+  "cardText": "Without body weight pressing down, the spine can stretch by a few centimeters. It’s not new bone, and back on Earth gravity squeezes the extra height away.",
   "cardBlocks": [
     {
       "type": "paragraph",

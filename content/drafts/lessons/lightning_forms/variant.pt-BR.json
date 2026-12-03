@@ -6,6 +6,7 @@
   "title": "Como se formam os raios?",
   "hook": "Colisões dentro da tempestade separam cargas elétricas.",
   "summary": "Em nuvens de tempestade, colisões entre partículas de gelo, granizo mole e água ajudam a separar cargas; quando a diferença fica grande, ocorre uma descarga elétrica: o raio.",
+  "cardText": "Partículas de gelo e granizo mole se chocam dentro da nuvem de tempestade e separam cargas elétricas. Quando a diferença fica grande, uma descarga rápida atravessa o ar: o raio.",
   "cardBlocks": [
     {
       "type": "paragraph",

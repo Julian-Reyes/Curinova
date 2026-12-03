@@ -6,6 +6,7 @@
   "title": "Temos mesmo só cinco sentidos?",
   "hook": "Seu corpo sente posição, equilíbrio, temperatura e dor.",
   "summary": "Não: os cinco sentidos clássicos são apenas uma forma simples de agrupar vários sistemas sensoriais.",
+  "cardText": "Não. De olhos fechados, você ainda sabe onde está sua mão: isso é propriocepção. Equilíbrio, temperatura e dor também ficam fora da lista dos cinco.",
   "cardBlocks": [
     {
       "type": "paragraph",

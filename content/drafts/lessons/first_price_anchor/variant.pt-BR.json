@@ -6,6 +6,7 @@
   "title": "Por que o primeiro preço que você vê fica na cabeça?",
   "hook": "Um número inicial pode puxar sua estimativa, mesmo quando é irrelevante.",
   "summary": "A ancoragem faz o primeiro número influenciar estimativas posteriores.",
+  "cardText": "Ele vira um ponto de referência. Num experimento, um número aleatório de uma roleta mudou os palpites sobre quantos países africanos estavam na ONU.",
   "cardBlocks": [
     {
       "type": "paragraph",

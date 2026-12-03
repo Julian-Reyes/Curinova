@@ -6,6 +6,7 @@
   "title": "Por que Saturno tem anéis?",
   "hook": "Um enxame de partículas orbita o planeta.",
   "summary": "Os anéis de Saturno são incontáveis partículas, sobretudo de gelo, que giram ao redor do planeta; sua origem ainda é debatida.",
+  "cardText": "Os anéis são incontáveis partículas separadas, principalmente gelo de água, de grãos minúsculos a pedaços de metros, girando ao redor do planeta. Como se formaram ainda é debatido.",
   "cardBlocks": [
     {
       "type": "paragraph",

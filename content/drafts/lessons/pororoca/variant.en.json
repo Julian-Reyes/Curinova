@@ -3,9 +3,10 @@
   "conceptId": "concept_pororoca",
   "locale": "en",
   "slug": "what-is-pororoca",
-  "title": "What is the pororoca?",
+  "title": "How can a wave travel up a river?",
   "hook": "A strong incoming tide can drive a wave upriver.",
   "summary": "The pororoca is a tidal bore moving against river flow in Amazon-coast estuaries, including in Amapá.",
+  "cardText": "On the Amazon coast, a strong high tide can push into shallow, narrowing rivers and form a wave that runs upstream. In Brazil it’s called the pororoca.",
   "cardBlocks": [
     {
       "type": "paragraph",

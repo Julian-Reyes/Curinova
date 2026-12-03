@@ -6,6 +6,7 @@
   "title": "How does a tall tree get water to the top?",
   "hook": "Water leaves the leaves and pulls the next molecule along.",
   "summary": "Evaporation from leaves creates tension that pulls water through xylem; cohesion keeps the column together.",
+  "cardText": "Water evaporating from the leaves pulls on the water below, and molecules clinging together carry that pull down narrow tubes to the roots. There’s no pump in the trunk.",
   "cardBlocks": [
     {
       "type": "paragraph",

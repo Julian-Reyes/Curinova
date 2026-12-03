@@ -6,6 +6,7 @@
   "title": "How does lightning form?",
   "hook": "Collisions inside storms separate electric charges.",
   "summary": "In storm clouds, collisions among ice particles, soft hail, and water help separate charge; when the difference grows large, an electrical discharge occurs: lightning.",
+  "cardText": "Ice particles and soft hail collide inside storm clouds, separating electric charge. When the difference grows big enough, a rapid discharge rips through the air: lightning.",
   "cardBlocks": [
     {
       "type": "paragraph",

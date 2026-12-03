@@ -6,6 +6,7 @@
   "title": "As aves são dinossauros?",
   "hook": "O pombo na janela pertence à árvore dos dinossauros.",
   "summary": "As aves evoluíram de pequenos terópodes com penas; por isso são o ramo vivo dos dinossauros.",
+  "cardText": "Sim. As aves evoluíram de pequenos terópodes com penas, parentes distantes do T. rex. Quando os outros dinossauros sumiram, algumas aves sobreviveram: são os dinossauros que ainda vivem.",
   "cardBlocks": [
     {
       "type": "paragraph",

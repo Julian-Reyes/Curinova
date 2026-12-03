@@ -6,6 +6,7 @@
   "title": "Por que temos febre?",
   "hook": "A febre envolve uma mudança regulada no termostato do corpo.",
   "summary": "Na febre, sinais da resposta imune elevam o ajuste de temperatura do cérebro; isso pode dificultar a vida de micróbios.",
+  "cardText": "Sinais da defesa imune fazem o cérebro subir o ajuste de temperatura, como quem aumenta um termostato. O calor extra pode dificultar a vida de alguns micróbios.",
   "cardBlocks": [
     {
       "type": "paragraph",

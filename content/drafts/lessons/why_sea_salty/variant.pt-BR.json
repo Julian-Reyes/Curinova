@@ -6,6 +6,7 @@
   "title": "Por que o mar é salgado?",
   "hook": "Rochas, rios e evaporação ajudam a explicar o sabor do mar.",
   "summary": "A chuva desgasta rochas; rios levam íons ao oceano e a evaporação retira água, deixando sais dissolvidos.",
+  "cardText": "A chuva desgasta rochas, e os rios levam os minerais dissolvidos até o mar. Quando a água do mar evapora, só a água sai; os sais ficam.",
   "cardBlocks": [
     {
       "type": "paragraph",

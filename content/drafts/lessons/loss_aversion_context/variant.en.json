@@ -6,6 +6,7 @@
   "title": "Why does losing hurt more than winning feels good?",
   "hook": "Losses can weigh more in choices, but feelings have no fixed loss-to-gain ratio.",
   "summary": "Loss aversion appears in many decisions, but its size depends on context and is not a universal measure of pain.",
+  "cardText": "In choices, a possible loss can weigh more than an equal gain. But it’s not a fixed “twice as painful”: the effect changes with context and can even reverse.",
   "cardBlocks": [
     {
       "type": "paragraph",

@@ -6,6 +6,7 @@
   "title": "Girassóis acompanham o Sol?",
   "hook": "Os jovens se movem; as flores maduras ficam voltadas para leste.",
   "summary": "Girassóis jovens acompanham o Sol durante o dia e voltam para leste à noite; quando florescem, as cabeças param voltadas para leste.",
+  "cardText": "Só quando jovens. As plantas em crescimento seguem o Sol de dia e voltam para leste à noite. Depois de florir, ficam viradas para leste, onde o sol da manhã atrai mais polinizadores.",
   "cardBlocks": [
     {
       "type": "paragraph",

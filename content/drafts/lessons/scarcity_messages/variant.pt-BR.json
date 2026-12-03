@@ -6,6 +6,7 @@
   "title": "Por que avisos como “só restam 3” funcionam?",
   "hook": "A ideia de perder uma oportunidade pode mudar o valor que damos a ela.",
   "summary": "A escassez percebida pode aumentar o desejo e a urgência, mas o efeito depende do contexto.",
+  "cardText": "Quando algo parece estar acabando, podemos valorizá-lo mais e sentir pressa. Mas o efeito varia, e um limite não prova que o produto vale a compra.",
   "cardBlocks": [
     {
       "type": "paragraph",

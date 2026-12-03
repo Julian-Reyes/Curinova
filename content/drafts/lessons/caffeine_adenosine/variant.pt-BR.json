@@ -6,6 +6,7 @@
   "title": "Como a cafeína nos mantém acordados?",
   "hook": "Ela atrapalha um sinal de sonolência.",
   "summary": "A cafeína bloqueia a ação da adenosina no cérebro, reduzindo temporariamente a sensação de sono.",
+  "cardText": "Ela bloqueia a adenosina, um sinal que aumenta a pressão para dormir ao longo do dia. Você se sente mais desperto, mas o sono continua lá quando o efeito passa.",
   "cardBlocks": [
     {
       "type": "paragraph",

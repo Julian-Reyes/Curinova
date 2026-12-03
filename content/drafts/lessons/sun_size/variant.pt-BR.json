@@ -6,6 +6,7 @@
   "title": "Qual é o tamanho do Sol?",
   "hook": "Cerca de 109 Terras caberiam lado a lado em seu diâmetro.",
   "summary": "O Sol tem cerca de 1,4 milhão de quilômetros de diâmetro e concentra 99,8% da massa do Sistema Solar.",
+  "cardText": "Cerca de 1,4 milhão de quilômetros de diâmetro, umas 109 Terras lado a lado. E concentra cerca de 99,8% de toda a massa do Sistema Solar.",
   "cardBlocks": [
     {
       "type": "paragraph",

@@ -18,6 +18,7 @@
 - **Split into two batches** (see below). All four spare trails go in batch 4.
 - **Content size step 2 (D16) comes before batch 4 is published.** Lesson text will load when a lesson opens, not on the first visit. Writing can start before it's done: the budget only counts published lessons.
 - **Living in space revision (2026-12-03):** Drop `brazilian_in_space`, which duplicates the published `marcos_pontes` lesson. The trail ends with `eating_in_space` at five lessons; its link to `cluster_brazil_in_space` stays. No replacement is planned. Batch 4 now has 72 lessons (118 picks across batches 4 and 5).
+- **Discover headlines and card text written (2026-12-03).** Claude added `cardText` to all 144 batch 4 variants, using only facts already in each lesson's verified card body. Two titles were sharpened (slugs unchanged): the pororoca lesson is now "How can a wave travel up a river?" and the sleep paralysis lesson "Why do you sometimes wake up unable to move?".
 
 ### Batch 4 and batch 5
 

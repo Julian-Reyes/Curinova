@@ -3,9 +3,10 @@
   "conceptId": "concept_pororoca",
   "locale": "pt-BR",
   "slug": "o-que-e-pororoca",
-  "title": "O que é a pororoca?",
+  "title": "Como uma onda pode subir um rio?",
   "hook": "Uma maré forte pode empurrar uma onda rio acima.",
   "summary": "A pororoca é uma onda de maré que avança contra o fluxo de rios e estuários da costa amazônica, como no Amapá.",
+  "cardText": "Na costa amazônica, uma maré alta forte pode entrar em rios rasos e estreitos e formar uma onda que corre rio acima. No Brasil, ela se chama pororoca.",
   "cardBlocks": [
     {
       "type": "paragraph",

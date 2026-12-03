@@ -6,6 +6,7 @@
   "title": "When you look at a star, are you seeing the past?",
   "hook": "Light takes time to reach us.",
   "summary": "Yes: we see light that left the star before reaching Earth.",
+  "cardText": "Yes. Light takes time to travel. The nearest star beyond the Sun is over four light-years away, so its light left more than four years before you see it.",
   "cardBlocks": [
     {
       "type": "paragraph",

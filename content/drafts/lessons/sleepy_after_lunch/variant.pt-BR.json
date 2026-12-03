@@ -6,6 +6,7 @@
   "title": "Por que sentimos sono depois do almoço?",
   "hook": "O relógio biológico já prevê uma queda de alerta.",
   "summary": "O início da tarde traz uma queda natural de alerta, mesmo sem almoço; certos tipos ou tamanhos de refeição podem acrescentar sonolência.",
+  "cardText": "Em parte, é o relógio biológico: o alerta cai no começo da tarde, mesmo sem almoço. Certos alimentos ou refeições maiores podem aumentar a sonolência.",
   "cardBlocks": [
     {
       "type": "paragraph",

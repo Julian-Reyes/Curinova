@@ -6,6 +6,7 @@
   "title": "O verão é quente porque a Terra está mais perto do Sol?",
   "hook": "A inclinação da Terra muda o ângulo da luz e a duração do dia.",
   "summary": "As estações resultam principalmente da inclinação do eixo terrestre: no verão, um hemisfério recebe luz mais direta e dias mais longos.",
+  "cardText": "Não. Quando é verão no Brasil, é inverno em boa parte do norte. As estações vêm da inclinação da Terra: o hemisfério voltado para o Sol recebe luz mais direta e dias mais longos.",
   "cardBlocks": [
     {
       "type": "paragraph",

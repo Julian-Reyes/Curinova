@@ -6,6 +6,7 @@
   "title": "O que é um buraco negro?",
   "hook": "Há uma fronteira de onde nem a luz volta.",
   "summary": "Um buraco negro é uma região cuja gravidade impede até a luz de escapar depois de cruzar o horizonte de eventos.",
+  "cardText": "Uma região onde a gravidade é tão forte que, depois de uma fronteira chamada horizonte de eventos, nem a luz consegue sair. Por isso ele não brilha.",
   "cardBlocks": [
     {
       "type": "paragraph",

@@ -6,6 +6,7 @@
   "title": "How do you eat in space?",
   "hook": "Even crumbs need a plan.",
   "summary": "In microgravity, crumbly foods are avoided; tortillas and liquid seasonings help keep the cabin clean.",
+  "cardText": "Without crumbs, which would float into equipment. Tortillas stand in for ordinary bread, and salt and pepper come as liquid and oil so no grains drift around.",
   "cardBlocks": [
     {
       "type": "paragraph",

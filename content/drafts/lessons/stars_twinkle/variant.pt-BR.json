@@ -6,6 +6,7 @@
   "title": "Por que as estrelas piscam?",
   "hook": "O ar entre nós e elas muda o caminho da luz.",
   "summary": "As estrelas parecem piscar porque o ar turbulento da atmosfera terrestre desvia sua luz.",
+  "cardText": "Não são as estrelas que piscam: é o nosso ar. Bolsões de ar em movimento desviam a luz como lentes irregulares, e o ponto brilhante parece tremer.",
   "cardBlocks": [
     {
       "type": "paragraph",

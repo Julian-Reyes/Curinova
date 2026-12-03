@@ -6,6 +6,7 @@
   "title": "Why do we catch more colds in cold weather?",
   "hook": "Cold air is not a germ: a cold requires a virus.",
   "summary": "Indoor contact aids transmission; temperature and humidity may also affect some viruses, with effects that vary.",
+  "cardText": "Cold air doesn’t cause colds; viruses do. In colder months we gather indoors, where they spread more easily, and temperature and humidity may also affect some of them.",
   "cardBlocks": [
     {
       "type": "paragraph",

@@ -6,6 +6,7 @@
   "title": "Do you really need 8 glasses of water a day?",
   "hook": "The number is memorable, but it does not fit everyone.",
   "summary": "There is no universal requirement for eight glasses of plain water; drinks and food also supply water, and needs vary.",
+  "cardText": "Not as a universal rule. Food and other drinks supply water too, and needs change with heat, exercise and illness. Six to eight cups of fluid is a practical guide.",
   "cardBlocks": [
     {
       "type": "paragraph",

@@ -6,6 +6,7 @@
   "title": "Why isn’t Pluto a planet anymore?",
   "hook": "The rule changed in 2006.",
   "summary": "The IAU now requires a planet to have cleared its orbital neighborhood; Pluto does not meet that criterion.",
+  "cardText": "Pluto didn’t change; the rules did. Since 2006, a planet must clear the neighborhood around its orbit, and Pluto shares its region with other icy bodies.",
   "cardBlocks": [
     {
       "type": "paragraph",

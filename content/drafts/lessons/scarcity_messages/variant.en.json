@@ -6,6 +6,7 @@
   "title": "Why do “only 3 left!” messages work?",
   "hook": "The thought of missing an opportunity can change how valuable it feels.",
   "summary": "Perceived scarcity can increase desire and urgency, though the effect depends on context.",
+  "cardText": "When something seems about to run out, we can value it more and feel rushed. But the effect varies, and a limit doesn’t prove the item is worth buying.",
   "cardBlocks": [
     {
       "type": "paragraph",
