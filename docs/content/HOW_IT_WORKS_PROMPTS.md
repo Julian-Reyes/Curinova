@@ -268,6 +268,34 @@ Same style as batch 3: use the batch 3 style line after each prompt. Each lesson
 - **Prompt:** `Why we feel sleepy in the early afternoon. Across the top, a wide gentle curve of daytime alertness drawn as a soft glowing line over a strip of sky moving from sunrise on the left to night on the right: it rises through the morning, dips gently in the early afternoon, rises again in the late afternoon, and falls at night. Under the dip, two people at desks are both yawning: one has just finished a large plate of lunch, the other has skipped lunch and has only a glass of water, showing the dip happens either way. A little clock icon above the dip points to early afternoon without numbers. Light neutral background.`
 - **Check:** The dip happens with or without lunch.
 
+### Plants are smarter
+
+#### plants_airborne_warnings
+
+- **Prompt:** `How some plants warn their neighbours through the air. A sunny meadow with two leafy wild plants of the same kind a short distance apart. The left plant is being eaten by green caterpillars, with chewed holes in its leaves; soft pale-green wisps of scent rise from its damaged leaves and drift on a gentle breeze to the right plant. The right plant, where the wisps arrive, has a faint protective golden glow along its leaves, and a caterpillar on it turns away from the leaf. A small magnified round inset shows the wisps as tiny clusters of molecules, drawn as small linked balls, entering a leaf's tiny pores. The plants have no faces. Light neutral background.`
+- **Check:** An attacked plant releases airborne chemicals; the neighbour that senses them raises its defences.
+
+#### water_up_tree
+
+- **Prompt:** `How water climbs a tall tree with no pump. A tall tree in cut-away view under a warm sun: inside the trunk, narrow see-through tubes run from the roots all the way up to the leaves, filled with blue water, with small upward arrows along them. At the top, tiny wisps of water vapour leave the undersides of the leaves into the dry air. Two magnified round insets linked to the tree by dashed lines: one at a leaf, showing a tiny pore with water vapour escaping; one at the trunk, showing a tube with a chain of small blue water droplets linked together like beads, the whole chain being pulled upward. At the bottom, the roots take up water from damp soil. Light neutral background.`
+- **Check:** Evaporation at the leaves pulls a linked chain of water up narrow tubes; no pump in the trunk.
+
+#### autumn_leaf_colors
+
+- **Prompt:** `Why leaves change colour in autumn. A large leaf of a broadleaf tree shown in steps from left to right, joined by gentle arrows. Step 1, summer: a deep green leaf, with one corner peeled back like a sticker to show yellow and orange colour already hidden underneath the green. Step 2, early autumn: the green is fading away in patches and the yellow and orange that were underneath show through. From step 2 the path splits into two final leaves: an upper one that is fully golden yellow, and a lower one that is bright red, with tiny sparkling sugar crystals inside it, showing the red is newly made. A small tree beside each step shows the season changing. Light neutral background.`
+- **Fix sent:** The first two sends failed ("treated as an edit"). Resent as a shorter prompt with a hidden yellow layer showing faintly through the green, instead of a peeled-back corner.
+- **Check:** Green fades to reveal yellows that were already there; some reds are newly made from sugars.
+
+#### sunflowers_follow_sun
+
+- **Prompt:** `Young sunflowers follow the sun, mature ones face east. Left half: a young sunflower plant with a small green bud, shown three times under a sky arc as the sun moves: in the morning it bends toward the rising sun on the left, at midday it points upward, and in the evening it bends toward the setting sun on the right; a curved dashed arrow under a crescent moon shows it swinging back to the left during the night. Right half: a fully bloomed mature sunflower with its big yellow head facing the rising morning sun on the left, warm light on its face, with several bees flying to it; a faint midday sun and an evening sun on the right show that it no longer turns. Light neutral background.`
+- **Check:** Young plants track the sun and reset at night; open flowers stay facing the morning sun.
+
+#### amazon_lungs_myth
+
+- **Prompt:** `Why the Amazon is not the world's lungs. A cut-away view of a lush rainforest patch beside a wide brown river. The trees release many small soft blue oxygen bubbles upward. But almost all the bubbles curve back down and are used up: some go back into the trees themselves at night under a moon, many go to tiny fungi, insects and microbes breaking down fallen logs and leaves on the forest floor, and some to animals such as a jaguar and monkeys. Only one or two bubbles float free up into the sky. Around the forest, three small round badges show what the forest really matters for: rain clouds forming above the trees, a toucan and a frog for the variety of life, and dark carbon stored in tree trunks and soil. Light neutral background.`
+- **Check:** The forest makes oxygen but uses nearly all of it; it matters for rain, life and carbon.
+
 ## Batch 3 (36 lessons, started 2026-11-24)
 
 The founder asked for a style between realistic and cartoon this time, not the realistic house style below. Use the batch 3 style line instead. The founder asked for **one** ChatGPT chat for all of batch 3 (2026-11-24), but a chat stops answering after about 8 to 10 images (the prompt is sent and no reply ever comes, even after a reload), so after `when_rome_fell` each lesson got its own fresh chat, with its fixes sent there.

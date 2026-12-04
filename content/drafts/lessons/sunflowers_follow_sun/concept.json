@@ -23,5 +23,78 @@
       }
     }
   ],
-  "variants": ["pt-BR", "en"]
+  "variants": ["pt-BR", "en"],
+  "media": {
+    "deeper": {
+      "width": 1200,
+      "height": 700,
+      "alt": {
+        "pt-BR": "Um campo de girassóis em plena floração",
+        "en": "A field of sunflowers in full bloom"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Nikolett Emmert",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/vibrant-sunflower-field-in-full-bloom-33093157/"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-04",
+      "hash": "3c0d74dd"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "Um botão de girassol jovem se inclina para o sol nascente, aponta para cima ao meio-dia e se inclina para o sol poente, depois volta durante a noite, sob a lua. Ao lado, um girassol já aberto fica virado para o sol da manhã o dia todo enquanto abelhas voam até ele",
+        "en": "A young sunflower bud bends toward the rising sun, points up at midday and bends toward the setting sun, then swings back during the night under the moon. Beside it, a fully open sunflower keeps facing the morning sun all day while bees fly to it"
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-12-03"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-04",
+      "hash": "6478c618"
+    },
+    "discover": {
+      "width": 1024,
+      "height": 1820,
+      "alt": {
+        "pt-BR": "Um girassol num campo sob o céu azul",
+        "en": "A sunflower in a field under a blue sky"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Teodor Buhl",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/vibrant-sunflower-field-under-blue-sky-40193368/"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-04",
+      "hash": "1d08ac61"
+    },
+    "review": {
+      "width": 1000,
+      "height": 562,
+      "alt": {
+        "pt-BR": "Uma abelha em flores amarelas",
+        "en": "A honeybee on yellow flowers"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Phil Mitchell",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/bee-on-yellow-flowers-17737840/"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-04",
+      "hash": "53ed2e51"
+    }
+  }
 }

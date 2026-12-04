@@ -6,11 +6,28 @@ Pictures for the 14 batch 4 trails, done one trail at a time. Same slots and rul
 
 **How it works:** option 1 for each slot goes into the draft through `pnpm media:add`, with its credit and alt text filled in. All options, option 1 included, are saved in `.media-candidates/<lesson>/` (git-ignored) with `candidates.json`. To switch to another option, pick it in `/_review`, then press **Images checked**.
 
-## Still to do (5 trails)
+## Still to do (4 trails)
 
-Plants are smarter · Dinosaurs in Brazil · Life in the ocean · Brazil's landscapes · Weather and our planet.
+Dinosaurs in Brazil · Life in the ocean · Brazil's landscapes · Weather and our planet.
 
 ## Done
+
+### Plants are smarter (2026-12-04, waiting for review)
+
+All 15 photo slots have 3 options, all from Pexels (Pexels License). The five diagrams are ChatGPT pictures. I checked each Amazon photo's location on its Pexels page and replaced two that had none.
+
+| Lesson                     | Discover (option 1)               | Deeper (option 1)                | Review (option 1)                   | Why the Review picture gives nothing away |
+| -------------------------- | --------------------------------- | -------------------------------- | ----------------------------------- | ----------------------------------------- |
+| `plants_airborne_warnings` | Caterpillars eating a leaf        | Green tomatoes on the vine       | Creeper leaves against dark foliage | No insects, chemicals or neighbours       |
+| `water_up_tree`            | Looking up a tall pine            | Sunlight through feathery leaves | Path through a summer forest        | No leaves up close, tubes or water        |
+| `autumn_leaf_colors`       | Yellow maple leaves on the ground | Red maple leaves against the sky | Road through an autumn forest       | No pigments or leaf close-ups             |
+| `sunflowers_follow_sun`    | Sunflower under a blue sky        | Field of sunflowers              | Honeybee on yellow flowers          | No sunflowers, sun or direction           |
+| `amazon_lungs_myth`        | Giant water lilies near Manaus    | Boat on the Amazon in Peru       | Green leaves in the rain            | No forest, oxygen or animals              |
+
+**Points to check:**
+
+- `amazon_lungs_myth` Discover option 3 is in the Colombian Amazon (Putumayo) and Deeper option 1 in the Peruvian Amazon; the others are in Brazil.
+- `sunflowers_follow_sun` Discover photos are close-ups with no sky direction, so none of them hints at east or west.
 
 ### Food, caffeine, sleepiness (2026-12-03, waiting for review)
 
