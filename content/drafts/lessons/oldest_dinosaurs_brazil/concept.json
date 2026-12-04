@@ -23,5 +23,78 @@
       }
     }
   ],
-  "variants": ["pt-BR", "en"]
+  "variants": ["pt-BR", "en"],
+  "media": {
+    "deeper": {
+      "width": 1200,
+      "height": 700,
+      "alt": {
+        "pt-BR": "Uma pintura de Gnathovorax, um dinossauro predador antigo do Rio Grande do Sul, numa floresta do Triássico",
+        "en": "A painting of Gnathovorax, an early predatory dinosaur from Rio Grande do Sul, in a Triassic forest"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Marcio L. Castro",
+        "platform": "Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gnathovorax.jpg"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-04",
+      "hash": "324e6866"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "Um vale de rio do Triássico, há cerca de 230 milhões de anos: dois dinossauros pequenos e esguios correm sobre as patas traseiras entre samambaias e coníferas, enquanto répteis maiores de outros tipos ficam por perto. Um detalhe mostra um paleontólogo limpando um pequeno esqueleto numa rocha avermelhada",
+        "en": "A Triassic river valley about 230 million years ago: two small, slender early dinosaurs run on their hind legs among ferns and conifers, while bigger reptiles of other kinds stand nearby. An inset shows a palaeontologist brushing a small skeleton out of reddish rock"
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-12-03"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-04",
+      "hash": "69514ca6"
+    },
+    "discover": {
+      "width": 1024,
+      "height": 1820,
+      "alt": {
+        "pt-BR": "O bloco de rocha com o Buriolestes, encontrado em 2009 em São João do Polêsine, no Rio Grande do Sul",
+        "en": "The rock block holding Buriolestes, found in 2009 at São João do Polêsine, Rio Grande do Sul"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "ULBRA Canoas",
+        "platform": "Wikimedia Commons",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Foto_do_bloco_com_o_buriolestes_Foto_Flavio_Lopes_(Ufrgs).jpg"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-04",
+      "hash": "1111d8a8"
+    },
+    "review": {
+      "width": 1000,
+      "height": 562,
+      "alt": {
+        "pt-BR": "Um paleontólogo examinando um esqueleto de réptil",
+        "en": "A palaeontologist examining a reptile skeleton"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Los Muertos Crew",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/photography-of-paleontologist-10041634/"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-04",
+      "hash": "cd361a46"
+    }
+  }
 }

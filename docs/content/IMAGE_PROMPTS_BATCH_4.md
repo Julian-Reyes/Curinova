@@ -6,11 +6,34 @@ Pictures for the 14 batch 4 trails, done one trail at a time. Same slots and rul
 
 **How it works:** option 1 for each slot goes into the draft through `pnpm media:add`, with its credit and alt text filled in. All options, option 1 included, are saved in `.media-candidates/<lesson>/` (git-ignored) with `candidates.json`. To switch to another option, pick it in `/_review`, then press **Images checked**.
 
-## Still to do (1 trails)
+## Still to do (0 trails)
 
-Dinosaurs in Brazil.
+None.
 
 ## Done
+
+### Dinosaurs in Brazil (2026-12-04, waiting for review)
+
+All 18 photo slots have 3 options. Real fossils and museum mounts come from Wikimedia Commons (public domain, CC0, CC BY and CC BY-SA, with each creator credited); museum skeletons, herons and feathers come from Pexels (Pexels License). The six diagrams are ChatGPT pictures.
+
+| Lesson                    | Discover (option 1)                               | Deeper (option 1)                  | Review (option 1)                                     | Why the Review picture gives nothing away |
+| ------------------------- | ------------------------------------------------- | ---------------------------------- | ----------------------------------------------------- | ----------------------------------------- |
+| `oldest_dinosaurs_brazil` | Rock block holding Buriolestes, Rio Grande do Sul | Painting of Gnathovorax            | Palaeontologist examining a reptile skeleton (Mexico) | No state, age or place                    |
+| `dinosaur_colors`         | Sinosauropteryx fossil with feather traces        | Psittacosaurus with preserved skin | Allosaurus skeleton                                   | Bones only: no pigment or colour          |
+| `dinosaur_extinction`     | T. rex skeleton                                   | Chicxulub crater relief map        | Fossil skull on rock                                  | No asteroid or birds                      |
+| `birds_are_dinosaurs`     | Great blue heron, California                      | Berlin Archaeopteryx               | Wing feathers close-up                                | No family tree or T. rex                  |
+| `terror_bird`             | Paraphysornis skeleton, Museu Nacional            | Painting of Paraphysornis          | Red-legged seriema walking                            | No size or flight                         |
+| `araripe_fossils`         | Fossil giant water bug, Chapada do Araripe        | Fossil guitarfish (Iansan)         | Vinctifer fossil fish                                 | No basin name or pterosaur                |
+
+**Points to check:**
+
+- Low resolution (under 1000 px on the short side): `oldest_dinosaurs_brazil` Discover 3 and Deeper 3, `dinosaur_colors` Discover 3, and `terror_bird` Deeper 2 and 3. They're kept as options because no better free photos were found.
+- Not from Brazil, and said in the alt: `oldest_dinosaurs_brazil` Discover 2 (Herrerasaurus) and Deeper 2 (Herrerasaurus and Eoraptor in a Utah museum, with small labels in the case). Both are Argentine early dinosaurs.
+- Artist's reconstructions, not photos: `oldest_dinosaurs_brazil` Deeper 1 (Gnathovorax) and `terror_bird` Deeper 1 (Paraphysornis). Each alt says "painting".
+- Cropped from a two-panel figure: `dinosaur_colors` Deeper 1 shows only the photo panel of the Psittacosaurus figure. `dinosaur_extinction` Deeper 1 shows only the top panel of the Chicxulub image.
+- `terror_bird` Discover 1's Commons title doesn't name the species. Its Commons category ("Paraphysornis fossils") confirms it.
+- `dinosaur_colors` Deeper 2 shows small museum labels on the slab.
+- Species and places in the Pexels alts follow Pexels' own captions.
 
 ### Weather and our planet (2026-12-04, waiting for review)
 

@@ -389,6 +389,38 @@ Same style as batch 3: use the batch 3 style line after each prompt. Each lesson
 - **Prompt:** `How lightning forms. A tall thunderstorm cloud drawn in cut-away against a dusky sky, filling the middle of a wide picture. Inside it, strong rising air arrows carry small ice crystals upward while bigger soft hail pellets fall, and they bump into each other with tiny sparkles. The collisions leave the top of the cloud filled with small glowing red dots and the bottom with blue dots, showing separated charge. A bright lightning bolt jumps from the bottom of the cloud to a lone tree on the ground, and a second bolt flashes between two parts of the cloud. Calm dusky colours.`
 - **Check:** Ice and hail collide in rising air, separating charge; a big enough difference discharges as lightning.
 
+### Dinosaurs in Brazil
+
+#### oldest_dinosaurs_brazil
+
+- **Prompt:** `Some of the oldest dinosaurs lived in what is now southern Brazil. A wide scene of a Triassic landscape about 230 million years ago: a dry river valley with ferns and early conifer trees. Two small, slender early dinosaurs run on their hind legs, one chasing a large dragonfly; nearby stand bigger reptiles of other kinds, a stocky beaked plant-eater and a crocodile-like animal, showing dinosaurs were still a small part of life then. In the lower right corner, a round inset shows a palaeontologist brushing a small dinosaur skeleton out of reddish rock. Warm natural colours.`
+- **Check:** Small early dinosaurs among other, larger reptiles; fossils dug from reddish rock.
+
+#### dinosaur_colors
+
+- **Prompt:** `How scientists find a dinosaur's colours. Left: a fossil of a small feathered dinosaur on a rock slab, with dark feather traces around the bones. A magnifying glass over the feathers leads to a large round microscope view showing tiny sausage-shaped and round pigment grains. In the middle, those grains are matched by arrows with the same shapes found in the feathers of a living bird. Right: the dinosaur brought back to life as a small animal with a darker reddish-brown back and a pale belly, and a striped ringed tail. Light neutral background.`
+- **Check:** Tiny pigment structures in fossil feathers, matched with living birds, reveal some colours and patterns.
+
+#### dinosaur_extinction
+
+- **Prompt:** `How the non-avian dinosaurs died out. A wide scene, left to right. Left: a large asteroid streaks toward the sea near a coastline; a giant fiery impact explodes, and dark clouds of dust spread across the sky. Middle: the dark, dusty sky blocks the sun, plants wither and a big dinosaur stands among dying ferns. Far in the background, a volcanic region pours out lava and grey gas, drawn smaller and fainter to show its role is still debated. Right: small birds perched on a branch survive, along with a small furry mammal. Muted natural colours.`
+- **Check:** The asteroid's dust blocked sunlight; eruptions also played a part; birds survived.
+
+#### birds_are_dinosaurs
+
+- **Prompt:** `Birds are living dinosaurs. A branching evolutionary tree drawn as a gentle curving branch from left to right. At its base, a small feathered two-legged theropod dinosaur. One side branch leads to a large Tyrannosaurus rex, ending at a dashed line where it goes extinct. The main branch continues through a feathered dinosaur with wings and a long bony tail, then an early bird with teeth and clawed wings, and ends at a modern sparrow, pigeon and heron on the right, all still alive. A faint dashed vertical line marks the asteroid extinction, which only the bird branch crosses. Light neutral background.`
+- **Check:** Birds branched from small feathered theropods; T. rex was a cousin branch that died out.
+
+#### terror_bird
+
+- **Prompt:** `The terror birds of South America. A wide grassland scene after the age of dinosaurs. A huge flightless terror bird with a giant hooked beak, powerful running legs and small useless wings strides through the grass; beside it, for scale, a person's silhouette shows it standing taller than the person. Next to it are two smaller terror bird species, one waist-high and one knee-high, showing the group came in many sizes. In the background, a small grey seriema bird, its living relative, watches from a bush. Warm natural colours.`
+- **Check:** The largest terror birds were taller than a person, but many species were small; flightless runners.
+
+#### araripe_fossils
+
+- **Prompt:** `The Araripe fossils of Ceará. A wide cut-away view of layered rock in a hillside, with a few distinct layers. In the lower layer, an ancient lake scene is shown as it was: fish swimming, a dragonfly and other insects at the surface, ferns on the shore and a pterosaur with a tall head crest gliding overhead. Above, the same animals are shown as fossils in the rock layers: flat fish in limestone slabs, an insect fossil and a pterosaur skeleton with its long wing bones. A paleontologist splits open a limestone slab to reveal a fish fossil. Warm natural colours.`
+- **Check:** Rock layers preserving an ancient lake: fish, insects, plants and pterosaurs.
+
 ## Batch 3 (36 lessons, started 2026-11-24)
 
 The founder asked for a style between realistic and cartoon this time, not the realistic house style below. Use the batch 3 style line instead. The founder asked for **one** ChatGPT chat for all of batch 3 (2026-11-24), but a chat stops answering after about 8 to 10 images (the prompt is sent and no reply ever comes, even after a reload), so after `when_rome_fell` each lesson got its own fresh chat, with its fixes sent there.

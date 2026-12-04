@@ -23,5 +23,78 @@
       }
     }
   ],
-  "variants": ["pt-BR", "en"]
+  "variants": ["pt-BR", "en"],
+  "media": {
+    "deeper": {
+      "width": 1200,
+      "height": 700,
+      "alt": {
+        "pt-BR": "Um peixe-viola fóssil, Iansan, da Formação Santana",
+        "en": "A fossil guitarfish, Iansan, from the Santana Formation"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "James St. John",
+        "platform": "Wikimedia Commons",
+        "license": "CC BY 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Iansan_beurleni_(fossil_guitarfish)_(Santana_Formation,_Lower_Cretaceous;_northeastern_Brazil)_2_(33620082591).jpg"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-04",
+      "hash": "4ca5f876"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "Um morro em corte com camadas de rocha clara. Embaixo, um lago antigo como era: peixes nadando, uma libélula e insetos sobre a água, samambaias na margem e um pterossauro com crista planando no alto. Setas tracejadas sobem até os mesmos animais como fósseis nas camadas de cima, enquanto uma paleontóloga abre uma placa de rocha e revela um peixe fóssil",
+        "en": "A cut-away hillside of pale rock layers. Below, an ancient lake as it was: fish swimming, a dragonfly and insects on the water, ferns on the shore and a crested pterosaur gliding overhead. Dashed arrows lead up to the same animals as fossils in the layers above, while a palaeontologist splits open a slab to reveal a fossil fish"
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-12-03"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-04",
+      "hash": "8aa08f3e"
+    },
+    "discover": {
+      "width": 1024,
+      "height": 1821,
+      "alt": {
+        "pt-BR": "Um fóssil de barata-d’água gigante da Formação Crato, na Chapada do Araripe",
+        "en": "A fossil giant water bug from the Crato Formation, Chapada do Araripe"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "James St. John",
+        "platform": "Wikimedia Commons",
+        "license": "CC BY 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fossil_giant_water_bug_(Crato_Formation,_Lower_Cretaceous;_Chapada_do_Araripe,_Brazil)_1_(47576999752).jpg"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-04",
+      "hash": "7e6934bf"
+    },
+    "review": {
+      "width": 1000,
+      "height": 562,
+      "alt": {
+        "pt-BR": "Um peixe fóssil Vinctifer da Formação Santana",
+        "en": "A Vinctifer fossil fish from the Santana Formation"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "James St. John",
+        "platform": "Wikimedia Commons",
+        "license": "CC BY 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vinctifer_comptoni_(fossil_fish)_(Santana_Formation,_Lower_Cretaceous;_northeastern_Brazil)_3_(33626152392).jpg"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-04",
+      "hash": "19d190ba"
+    }
+  }
 }
