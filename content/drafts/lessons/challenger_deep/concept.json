@@ -23,5 +23,78 @@
       }
     }
   ],
-  "variants": ["pt-BR", "en"]
+  "variants": ["pt-BR", "en"],
+  "media": {
+    "deeper": {
+      "width": 1200,
+      "height": 700,
+      "alt": {
+        "pt-BR": "O batiscafo Trieste no mar ao lado de um navio da marinha em 1960, antes do mergulho",
+        "en": "The bathyscaphe Trieste at sea beside a navy ship in 1960, before its dive"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "U.S. Navy (Naval History and Heritage Command, NH 96797)",
+        "platform": "Wikimedia Commons",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bathyscaphe_Trieste_with_USS_Lewis_(DE-535)_over_the_Marianas_Trench,_23_January_1960_(NH_96797).jpg"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-04",
+      "hash": "5a414fbf"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "Um navio flutua sobre uma fossa muito funda e estreita e manda ondas sonoras até o fundo. Uma montanha alta e nevada apoiada no fundo da fossa sobe acima do nível do fundo oceânico comum, marcado por uma linha tracejada, mas seu pico continua debaixo d’água. Um pequeno submersível paira perto do fundo",
+        "en": "A ship floats above a very deep, narrow trench and sends sound waves down to the bottom. A tall snowy mountain standing on the trench floor rises higher than the ordinary seafloor, marked by a dashed line, yet its summit is still under water. A small submersible hovers near the bottom"
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-12-03"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-04",
+      "hash": "3eaa06c6"
+    },
+    "discover": {
+      "width": 1024,
+      "height": 1820,
+      "alt": {
+        "pt-BR": "A luz do sol sumindo no azul profundo do oceano",
+        "en": "Sunlight fading into the deep blue ocean"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Ludvig Hedenborg",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/serene-underwater-ocean-depths-exploration-39726974/"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-04",
+      "hash": "0fb351a4"
+    },
+    "review": {
+      "width": 1000,
+      "height": 562,
+      "alt": {
+        "pt-BR": "Um horizonte de mar calmo sob o céu limpo",
+        "en": "A calm ocean horizon under a clear sky"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Anton Massalov",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/serene-ocean-horizon-under-clear-blue-sky-31434495/"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-04",
+      "hash": "4b01b3ad"
+    }
+  }
 }

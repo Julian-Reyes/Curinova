@@ -6,11 +6,30 @@ Pictures for the 14 batch 4 trails, done one trail at a time. Same slots and rul
 
 **How it works:** option 1 for each slot goes into the draft through `pnpm media:add`, with its credit and alt text filled in. All options, option 1 included, are saved in `.media-candidates/<lesson>/` (git-ignored) with `candidates.json`. To switch to another option, pick it in `/_review`, then press **Images checked**.
 
-## Still to do (4 trails)
+## Still to do (3 trails)
 
-Dinosaurs in Brazil · Life in the ocean · Brazil's landscapes · Weather and our planet.
+Dinosaurs in Brazil · Brazil's landscapes · Weather and our planet.
 
 ## Done
+
+### Life in the ocean (2026-12-04, waiting for review)
+
+All 15 photo slots have 3 options. Most are from Pexels (Pexels License); `deep_sea_glow` Deeper uses NOAA deep-sea photos and `challenger_deep` Deeper uses the Trieste and Deepsea Challenger from Wikimedia Commons (public domain and CC BY-SA). The five diagrams are ChatGPT pictures.
+
+| Lesson                   | Discover (option 1)                     | Deeper (option 1)                        | Review (option 1)          | Why the Review picture gives nothing away |
+| ------------------------ | --------------------------------------- | ---------------------------------------- | -------------------------- | ----------------------------------------- |
+| `why_sea_salty`          | Blue and white ocean waves              | River winding across sand to the sea     | Seashells at low tide      | No rivers, rocks or evaporation           |
+| `sea_turtle_natal_beach` | Sea turtle in turquoise water           | Hatchling heading for the waves          | Tropical beach with palms  | No turtles, nests or magnetic cues        |
+| `deep_sea_glow`          | Glowing blue plankton in waves at night | NOAA deep-sea jellyfish                  | Dark blue water from above | No animals or light                       |
+| `challenger_deep`        | Sunlight fading into deep blue          | Bathyscaphe Trieste before its 1960 dive | Calm ocean horizon         | Surface only: no trench, depth or place   |
+| `seafloor_moon_mapping`  | Full moon                               | Ship crossing the ocean from above       | Coral reef                 | No maps, ships or percentages             |
+
+**Points to check:**
+
+- `deep_sea_glow` Discover option 3 is aquarium jellyfish lit by lamps, not their own light; the alt says so. Options 1 and 2 are real glowing plankton at the shore.
+- `challenger_deep` Discover option 3 has no known location and may not be the sea. Deeper option 3 (Deepsea Challenger) shows the sub's own name and warning markings.
+- `why_sea_salty` Deeper options 2 and 3 are in Malaysia and the Faroe Islands (any river meeting the sea fits the lesson).
+- The `deep_sea_glow` diagram's inset uses a small "+" between the two molecules.
 
 ### Plants are smarter (2026-12-04, waiting for review)
 

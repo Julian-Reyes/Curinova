@@ -23,5 +23,78 @@
       }
     }
   ],
-  "variants": ["pt-BR", "en"]
+  "variants": ["pt-BR", "en"],
+  "media": {
+    "deeper": {
+      "width": 1200,
+      "height": 700,
+      "alt": {
+        "pt-BR": "Um rio serpenteando pela areia até o mar, visto de cima",
+        "en": "A river winding across sand to the sea, seen from above"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Pok Rie",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/boats-sailing-in-water-in-wild-landscape-8613530/"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-04",
+      "hash": "59b5338c"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "A chuva cai nas montanhas e leva grãos coloridos de minerais para um rio, que os carrega até o mar. Sobre o mar, só o vapor d’água sobe para as nuvens, enquanto os grãos ficam na água; uma fenda no fundo do mar acrescenta mais alguns",
+        "en": "Rain falls on mountains and washes coloured mineral specks into a river, which carries them to the sea. Over the sea, only plain water vapour rises into clouds, while the specks stay in the water; a crack in the seafloor adds a few more"
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-12-03"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-04",
+      "hash": "6f2505ce"
+    },
+    "discover": {
+      "width": 1024,
+      "height": 1820,
+      "alt": {
+        "pt-BR": "Ondas do mar, azuis e brancas",
+        "en": "Blue and white ocean waves"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Şeyhmus Kino",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/dynamic-ocean-waves-in-blue-and-white-28706140/"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-04",
+      "hash": "e14f3863"
+    },
+    "review": {
+      "width": 1000,
+      "height": 562,
+      "alt": {
+        "pt-BR": "Conchas numa praia de areia na maré baixa",
+        "en": "Seashells on a sandy beach at low tide"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Stéphane Pruzsina",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/scattered-seashells-on-sandy-beach-at-low-tide-32152163/"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-04",
+      "hash": "9a0d900d"
+    }
+  }
 }

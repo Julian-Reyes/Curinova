@@ -296,6 +296,34 @@ Same style as batch 3: use the batch 3 style line after each prompt. Each lesson
 - **Prompt:** `Why the Amazon is not the world's lungs. A cut-away view of a lush rainforest patch beside a wide brown river. The trees release many small soft blue oxygen bubbles upward. But almost all the bubbles curve back down and are used up: some go back into the trees themselves at night under a moon, many go to tiny fungi, insects and microbes breaking down fallen logs and leaves on the forest floor, and some to animals such as a jaguar and monkeys. Only one or two bubbles float free up into the sky. Around the forest, three small round badges show what the forest really matters for: rain clouds forming above the trees, a toucan and a frog for the variety of life, and dark carbon stored in tree trunks and soil. Light neutral background.`
 - **Check:** The forest makes oxygen but uses nearly all of it; it matters for rain, life and carbon.
 
+### Life in the ocean
+
+#### why_sea_salty
+
+- **Prompt:** `Why the sea is salty. A wide cut-away landscape from left to right. Left: grey mountains under rain clouds; raindrops fall on the rocks and tiny coloured mineral specks wash out of them into a stream. Middle: a river carries the coloured specks downhill to the sea. Right: the ocean, where the coloured specks spread through the water; above the sea, under a warm sun, only plain pale-blue wisps of water vapour rise to form clouds, while the coloured specks stay behind in the water. On the seafloor at the bottom right, a small crack releases a few more coloured specks. A gentle curved arrow from the clouds back over the mountains shows the rain returning. Light neutral background.`
+- **Check:** Rain and rivers carry minerals to the sea; evaporation takes only the water.
+
+#### sea_turtle_natal_beach
+
+- **Prompt:** `How a sea turtle finds her way back to the beach where she hatched. A wide ocean scene with a curved coastline on the left. On the beach, tiny hatchlings crawl from a nest into the sea. A long dashed path loops far out across the open ocean and back to the same beach, where a large adult female turtle, years later, crawls up the sand to dig a nest. Soft glowing curved lines of Earth's magnetic field run across the sea and the coast, and the stretch of coast where she hatched has its own distinct pattern of lines. Near the shore, small scent wisps and a distinctive rock hint at the final cues. Light neutral background.`
+- **Check:** A hatchling leaves, an adult returns; magnetic lines mark her home coast, with smell and landmarks near shore.
+
+#### deep_sea_glow
+
+- **Prompt:** `Light made by living things in the deep sea. A cross-section of the ocean: at the very top, a thin band of faint sunlight fades quickly into deep navy darkness. In the dark below, three small scenes: an anglerfish with a glowing lure dangling in front of its mouth, and a small fish swimming toward the lure; a small fish with a row of soft lights along its belly matching the faint light from above, so a predator looking up from below cannot see its outline; and a jellyfish giving off a bright blue flash that startles a predator. A small round inset shows two molecules meeting and releasing a glowing spark, showing the light comes from a chemical reaction. Calm deep-blue colours.`
+- **Check:** Chemical light used to lure prey, hide the silhouette and startle predators.
+
+#### challenger_deep
+
+- **Prompt:** `How deep the ocean's deepest point is. A wide cut-away view of the ocean: a ship floats on the surface, and the seafloor drops into a very deep, narrow trench in the middle of the picture. For scale, a tall snowy mountain peak stands with its base on the trench floor, and its summit is still far below the waves. The ship sends curved sound waves down to the bottom and they echo back up. A small deep-diving submersible hovers near the trench floor. A dashed line across the picture marks the depth of a typical ocean floor, about a third of the way down the trench. Calm blue colours, light background above the sea.`
+- **Fix sent:** The first picture showed the mountain reaching less than half-way up the trench. Resent with real proportions: the mountain fills about four fifths of the depth and its summit rises above the ordinary-seafloor line, still under water.
+- **Check:** The trench is far deeper than the usual ocean floor, deeper than a tall mountain is high; measured by sound and submersibles.
+
+#### seafloor_moon_mapping
+
+- **Prompt:** `Why the Moon's surface is mapped better than our own seafloor. Left: the grey Moon in space with a small spacecraft orbiting it and scanning its cratered surface, which is drawn sharp and detailed everywhere. Right: a cut-away of the ocean; most of the seafloor is drawn as a smooth, blurry, faint outline, with only a few narrow strips drawn sharp and detailed where ships have passed, shown by a ship sending fan-shaped sound beams down to the bottom. A satellite above the ocean sees only the sea surface, which has a gentle bump over an underwater mountain, giving a rough guess of the shape below. Light neutral background.`
+- **Check:** The Moon is seen directly from orbit; the seafloor is sharp only where sonar ships have passed.
+
 ## Batch 3 (36 lessons, started 2026-11-24)
 
 The founder asked for a style between realistic and cartoon this time, not the realistic house style below. Use the batch 3 style line instead. The founder asked for **one** ChatGPT chat for all of batch 3 (2026-11-24), but a chat stops answering after about 8 to 10 images (the prompt is sent and no reply ever comes, even after a reload), so after `when_rome_fell` each lesson got its own fresh chat, with its fixes sent there.

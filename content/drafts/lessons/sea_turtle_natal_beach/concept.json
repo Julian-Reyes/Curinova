@@ -23,5 +23,78 @@
       }
     }
   ],
-  "variants": ["pt-BR", "en"]
+  "variants": ["pt-BR", "en"],
+  "media": {
+    "deeper": {
+      "width": 1200,
+      "height": 700,
+      "alt": {
+        "pt-BR": "Um filhote de tartaruga-marinha indo em direção às ondas",
+        "en": "A baby sea turtle heading for the waves"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Atlantic Ambience",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/black-turtle-on-brown-sand-beach-11827013/"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-04",
+      "hash": "63f94d0e"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "Filhotes saem de um ninho e vão para o mar; uma trilha tracejada dá a volta pelo oceano e retorna à mesma praia, onde, anos depois, uma fêmea adulta sobe para desovar. Linhas do campo magnético da Terra cruzam o mar e a costa, brilhando em amarelo no trecho de origem, e uma rocha marcante fica perto da praia",
+        "en": "Tiny hatchlings crawl from a nest into the sea; a dashed path loops across the ocean and back to the same beach, where an adult female comes ashore years later to nest. Lines of Earth's magnetic field cross the sea and coast, glowing yellow at her home stretch, and a distinctive rock stands near the shore"
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-12-03"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-04",
+      "hash": "11e868e7"
+    },
+    "discover": {
+      "width": 1024,
+      "height": 1820,
+      "alt": {
+        "pt-BR": "Uma tartaruga-marinha nadando em água azul-turquesa",
+        "en": "A sea turtle swimming in clear turquoise water"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "OMerchMedia",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/turle-under-water-4423599/"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-04",
+      "hash": "f7fd2d7e"
+    },
+    "review": {
+      "width": 1000,
+      "height": 562,
+      "alt": {
+        "pt-BR": "Uma praia tropical com coqueiros",
+        "en": "A tropical beach with palm trees"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Lucas Gramatica",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/tropical-beach-with-palm-trees-under-clear-blue-sky-36840682/"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-04",
+      "hash": "1e9d68e7"
+    }
+  }
 }
