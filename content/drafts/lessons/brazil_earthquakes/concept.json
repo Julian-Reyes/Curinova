@@ -23,5 +23,78 @@
       }
     }
   ],
-  "variants": ["pt-BR", "en"]
+  "variants": ["pt-BR", "en"],
+  "media": {
+    "deeper": {
+      "width": 1200,
+      "height": 700,
+      "alt": {
+        "pt-BR": "Morros verdes e ondulados no Brasil",
+        "en": "Rolling green hills in Brazil"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Jonathan Borba",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/scenic-green-hills-under-blue-sky-landscape-36410547/"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-04",
+      "hash": "d894a618"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "Um bloco da América do Sul em corte: na borda oeste, uma placa oceânica mergulha sob os Andes e grandes terremotos se concentram ali; bem a leste, no meio da placa, o terreno é calmo, com apenas pequenos tremores fracos sobre fraturas antigas",
+        "en": "A cut-away slab of South America: along the western edge an ocean plate slides under the Andes and big earthquake bursts cluster there; far to the east, in the middle of the plate, the land is calm, with only small faint tremors over old cracks"
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-12-03"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-04",
+      "hash": "2be1eeb8"
+    },
+    "discover": {
+      "width": 1024,
+      "height": 1820,
+      "alt": {
+        "pt-BR": "Picos nevados dos Andes perto de Cusco, no Peru",
+        "en": "Snow-capped Andes peaks near Cusco, Peru"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Alex Aparicio",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/mountains-covered-with-snow-19501180/"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-04",
+      "hash": "d093ec79"
+    },
+    "review": {
+      "width": 1000,
+      "height": 562,
+      "alt": {
+        "pt-BR": "A praia de Ipanema e os prédios do Rio",
+        "en": "Ipanema Beach and the Rio skyline"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Vinícius Vieira ft",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/scenic-view-of-ipanema-beach-and-city-skyline-32644181/"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-04",
+      "hash": "5392a7aa"
+    }
+  }
 }

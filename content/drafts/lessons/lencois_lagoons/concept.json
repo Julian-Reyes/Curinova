@@ -23,5 +23,78 @@
       }
     }
   ],
-  "variants": ["pt-BR", "en"]
+  "variants": ["pt-BR", "en"],
+  "media": {
+    "deeper": {
+      "width": 1200,
+      "height": 700,
+      "alt": {
+        "pt-BR": "Uma lagoa azul-turquesa ao lado de uma duna nos Lençóis Maranhenses",
+        "en": "A turquoise lagoon beside a dune in Lençóis Maranhenses"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Marian Sol Miranda",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/brown-sand-beach-under-the-blue-sky-9571511/"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-04",
+      "hash": "d122193c"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "As mesmas dunas brancas duas vezes: na estação chuvosa, nuvens cinzentas derramam chuva e os vales entre as dunas se enchem de lagoas azuis e verdes; na estação seca, o sol forte as reduz a pequenas poças ou areia seca enquanto o vento sopra as cristas das dunas",
+        "en": "The same white dunes twice: in the rainy season grey clouds pour rain and the hollows between dunes fill with blue and green lagoons; in the dry season a bright sun shrinks them to small pools or dry sand while wind blows the dune crests"
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-12-03"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-04",
+      "hash": "0349fa34"
+    },
+    "discover": {
+      "width": 1024,
+      "height": 1820,
+      "alt": {
+        "pt-BR": "Uma lagoa azul entre dunas brancas nos Lençóis Maranhenses",
+        "en": "A blue lagoon between white dunes in Lençóis Maranhenses"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Italo Melo",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/scenic-lagoon-in-lencois-maranhenses-national-park-33500583/"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-04",
+      "hash": "0af7b0c0"
+    },
+    "review": {
+      "width": 1000,
+      "height": 562,
+      "alt": {
+        "pt-BR": "Dunas de areia ondulada a perder de vista",
+        "en": "Rippled sand dunes stretching away"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Dirk Pothen",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/serene-expanses-of-endless-sand-dunes-30682253/"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-04",
+      "hash": "74093e3b"
+    }
+  }
 }

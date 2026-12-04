@@ -6,11 +6,32 @@ Pictures for the 14 batch 4 trails, done one trail at a time. Same slots and rul
 
 **How it works:** option 1 for each slot goes into the draft through `pnpm media:add`, with its credit and alt text filled in. All options, option 1 included, are saved in `.media-candidates/<lesson>/` (git-ignored) with `candidates.json`. To switch to another option, pick it in `/_review`, then press **Images checked**.
 
-## Still to do (3 trails)
+## Still to do (2 trails)
 
-Dinosaurs in Brazil · Brazil's landscapes · Weather and our planet.
+Dinosaurs in Brazil · Weather and our planet.
 
 ## Done
+
+### Brazil's landscapes (2026-12-04, waiting for review)
+
+All 18 photo slots have 3 options. Most are from Pexels (Pexels License). The `pororoca` photos and two `amazon_no_bridge` Deeper photos are from Wikimedia Commons (public domain, CC0, CC BY and CC BY-SA, with real credits). The six diagrams are ChatGPT pictures.
+
+| Lesson                 | Discover (option 1)                            | Deeper (option 1)                       | Review (option 1)                    | Why the Review picture gives nothing away |
+| ---------------------- | ---------------------------------------------- | --------------------------------------- | ------------------------------------ | ----------------------------------------- |
+| `sugarloaf_formation`  | Sugarloaf rising from the bay                  | Sugarloaf and Urca Hill with a sailboat | Rio coastline from a hilltop         | No volcano or erosion                     |
+| `lencois_lagoons`      | Blue lagoon between white dunes                | Turquoise lagoon beside a dune          | Dry rippled dunes                    | No water, rain or season                  |
+| `brazil_earthquakes`   | Snowy Andes near Cusco, Peru                   | Rolling green hills in Brazil           | Ipanema and the Rio skyline          | No plates, faults or tremors              |
+| `amazon_flying_rivers` | Mist over Brazilian forest at dawn             | Mist over rainforest hills, Guarujá     | Raindrops on a window                | No forest, vapour or wind                 |
+| `pororoca`             | The real pororoca on the Araguari River (USGS) | Qiantang tidal bore, China              | Wooden boat on a calm river, Paraíba | Calm water: no tide or wave               |
+| `amazon_no_bridge`     | Boat on the Rio Negro at Manaus                | Rio Negro Bridge at Manaus              | Riverboats at a Manaus dock          | No bridge in frame                        |
+
+**Points to check:**
+
+- `pororoca`: only Discover option 1 shows the real pororoca (a USGS aerial photo of the Araguari River). No free photo of it close up was found, so Discover 2–3 and all three Deeper options are tidal bores in China (Qiantang) and Canada (Petitcodiac); each alt names the country.
+- `amazon_no_bridge` Review option 3 is cropped so the bridge (the quiz answer) is out of frame. The Deeper options all show the Rio Negro Bridge, which crosses a tributary, as the lesson explains.
+- `brazil_earthquakes` Discover options are the Andes in Peru, on purpose: the lesson contrasts them with Brazil.
+- `amazon_flying_rivers` Discover option 3 is in the Peruvian Amazon foothills; the alt says so.
+- `sugarloaf_formation` Review option 3 shows Sugarloaf from the air. It names no rock type or process, but swap it if a question asks which mountain it is.
 
 ### Life in the ocean (2026-12-04, waiting for review)
 

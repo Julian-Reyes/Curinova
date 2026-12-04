@@ -324,6 +324,38 @@ Same style as batch 3: use the batch 3 style line after each prompt. Each lesson
 - **Prompt:** `Why the Moon's surface is mapped better than our own seafloor. Left: the grey Moon in space with a small spacecraft orbiting it and scanning its cratered surface, which is drawn sharp and detailed everywhere. Right: a cut-away of the ocean; most of the seafloor is drawn as a smooth, blurry, faint outline, with only a few narrow strips drawn sharp and detailed where ships have passed, shown by a ship sending fan-shaped sound beams down to the bottom. A satellite above the ocean sees only the sea surface, which has a gentle bump over an underwater mountain, giving a rough guess of the shape below. Light neutral background.`
 - **Check:** The Moon is seen directly from orbit; the seafloor is sharp only where sonar ships have passed.
 
+### Brazil's landscapes
+
+#### sugarloaf_formation
+
+- **Prompt:** `How Sugarloaf Mountain was carved, not erupted. Three cross-section scenes side by side from left to right, joined by arrows, showing a very long time passing. Scene 1: a broad block of land made of rock, with one large rounded body of hard, pale, speckled rock inside it, surrounded by softer, darker rock. Scene 2: rain, rivers and weather wear away the softer rock faster, lowering the land around the hard rock, which begins to stand out; small pieces of rock tumble away. Scene 3: today, the hard rock stands alone as a tall rounded peak beside a bay, next to a smaller hill, with a dip between them where weaker rock wore away. No volcano and no lava. Light neutral background.`
+- **Check:** Softer rock wore away faster around a body of hard rock, leaving the peak; no volcano.
+
+#### lencois_lagoons
+
+- **Prompt:** `Why Lençóis Maranhenses has lagoons. Two side-by-side views of the same white sand dunes near the coast. Left, rainy season: grey clouds pour rain, and the hollows between the dunes fill with clear blue and green freshwater lagoons; a small fish swims in one. Right, dry season: a bright sun, the lagoons have shrunk to small pools or vanished, leaving damp sand, while wind blows sand along the dune crests. A curved arrow between the scenes shows the cycle repeating every year. Light neutral background.`
+- **Check:** Rain fills the hollows between dunes; many lagoons shrink or vanish in the dry season.
+
+#### brazil_earthquakes
+
+- **Prompt:** `Why Brazil has few big earthquakes. A cut-away view of South America seen at an angle, with the Earth's crust drawn as a thick slab. On the western edge, an ocean plate slides under the continent beneath the Andes mountains, and bright jagged earthquake bursts and stress lines cluster along that edge. Far to the east, in the middle of the plate, the land is calm, with only one or two small, faint tremor rings over old cracks deep in the crust. Light neutral background.`
+- **Check:** Big quakes cluster at the plate edge under the Andes; the plate's interior has only small ones.
+
+#### amazon_flying_rivers
+
+- **Prompt:** `The Amazon's flying rivers. A wide aerial view of the Amazon rainforest seen at an angle from high above. On the right, moist air flows in from the Atlantic Ocean. Over the forest, the trees release soft white wisps of water vapour from their leaves, which join into a broad, glowing, see-through ribbon of vapour flowing through the sky like a river without banks. The ribbon reaches the tall wall of the Andes mountains on the left, bends, and flows south-east, where it drops rain over farmland and a distant city. Light natural colours.`
+- **Check:** Vapour from the forest's leaves joins winds from the Atlantic, is turned by the Andes and brings rain further south.
+
+#### pororoca
+
+- **Prompt:** `The pororoca, a tide wave that runs upriver. A wide view of a broad brown river mouth on the Amazon coast, with forest along both banks. On the right, the ocean at high tide pushes in, shown with big arrows; the river flows toward the sea, shown with small arrows. Where the river narrows and gets shallow, the incoming tide rises into a long rolling wave front stretching from bank to bank and moving upriver against the current, with a surfer riding it. A small round inset shows a cross-section of the shallow river bed with the tide water piling up into a wave. Light natural colours.`
+- **Check:** The incoming tide piles up in a shallow, narrowing river and runs upriver as a wave.
+
+#### amazon_no_bridge
+
+- **Prompt:** `Why there is no bridge over the Amazon. A wide aerial view of the very wide main Amazon River, with dense forest on both banks and only a single small dirt road ending at each bank. Riverboats and ferries carry people, cars and cargo across and along the river. Some forest on the banks is flooded, with water between the trees, and a faint dashed line shows the much higher water level of the wet season. In a small round inset in a top corner, a long cable-stayed bridge crosses a narrower dark-water river beside a city. Light natural colours.`
+- **Check:** A very wide river, few roads to link, boats doing the job and big seasonal floods; the Manaus bridge is over a tributary.
+
 ## Batch 3 (36 lessons, started 2026-11-24)
 
 The founder asked for a style between realistic and cartoon this time, not the realistic house style below. Use the batch 3 style line instead. The founder asked for **one** ChatGPT chat for all of batch 3 (2026-11-24), but a chat stops answering after about 8 to 10 images (the prompt is sent and no reply ever comes, even after a reload), so after `when_rome_fell` each lesson got its own fresh chat, with its fixes sent there.
