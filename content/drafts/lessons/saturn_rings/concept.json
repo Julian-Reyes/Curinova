@@ -29,19 +29,19 @@
       "width": 1200,
       "height": 700,
       "alt": {
-        "pt-BR": "Saturno iluminado por trás pelo Sol, visto pela Cassini de dentro da sombra do planeta, com os anéis brilhando em muitas faixas",
-        "en": "Saturn backlit by the Sun, seen by Cassini from inside the planet’s shadow, its rings glowing in many bands"
+        "pt-BR": "Os anéis de Saturno em cores naturais, vistos acima do lado noturno do planeta: centenas de aneizinhos separados se afastam da sua borda escura",
+        "en": "Saturn's rings in natural colour from above the planet's night side: hundreds of separate ringlets sweep away from its dark edge"
       },
       "origin": {
         "kind": "licensed",
-        "creator": "NASA/JPL-Caltech/Space Science Institute",
+        "creator": "Justin Cowart",
         "platform": "Wikimedia Commons",
         "license": "Public domain",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:PIA17172_Saturn_eclipse_mosaic_bright_crop_(cropped).jpg"
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saturn_Rings_-_Rev_263_(45999390812).png"
       },
       "accuracyReviewedBy": null,
-      "addedAt": "2026-12-03",
-      "hash": "199ee034"
+      "addedAt": "2026-12-04",
+      "hash": "4babe3bb"
     },
     "diagram": {
       "width": 1200,
@@ -64,19 +64,19 @@
       "width": 1024,
       "height": 1820,
       "alt": {
-        "pt-BR": "Saturno e seus anéis largos vistos do alto pela Cassini, em cores naturais, com a sombra do planeta sobre os anéis",
-        "en": "Saturn and its broad rings seen from high above by Cassini, in natural colour, the planet’s shadow falling across the rings"
+        "pt-BR": "O lado iluminado de Saturno com seus anéis se abrindo no espaço, do maior retrato da Cassini do planeta em cores naturais",
+        "en": "Saturn's sunlit side with its rings sweeping out into space, from Cassini's largest natural-colour portrait of the planet"
       },
       "origin": {
         "kind": "licensed",
-        "creator": "NASA/JPL-Caltech/Space Science Institute/Cornell",
+        "creator": "NASA/JPL/Space Science Institute",
         "platform": "Wikimedia Commons",
         "license": "Public domain",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Top_view_of_the_rings_of_Saturn_by_Cassini_-_October_10,_2013.jpg"
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saturn_from_Cassini_Orbiter_(2004-10-06).jpg"
       },
       "accuracyReviewedBy": null,
-      "addedAt": "2026-12-03",
-      "hash": "43c06613"
+      "addedAt": "2026-12-04",
+      "hash": "f714cae4"
     },
     "review": {
       "width": 1000,
