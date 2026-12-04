@@ -216,6 +216,10 @@ export function LessonScreen({
     if (i !== -1) setFocusIndex(i);
   };
   const position = order.indexOf(lessonKey);
+  const textWaiting = locales.some((l) => {
+    const lv = view.locales[l];
+    return lv !== undefined && lv.fromDraft && lv.state === 'waiting';
+  });
 
   return (
     <div className="min-h-dvh">
@@ -234,6 +238,19 @@ export function LessonScreen({
               {position !== -1 && ` · ${String(position + 1)} of ${String(order.length)} to review`}
             </p>
           </div>
+          {textWaiting && (
+            <button
+              type="button"
+              className={BTN_PRIMARY}
+              disabled={readOnly || busy}
+              title="Approves every claim and the lesson text in Portuguese and English. Pictures are not approved: check them separately."
+              onClick={() => {
+                void run({ type: 'approve-text', key: view.key });
+              }}
+            >
+              Approve all text (pt-BR + en)
+            </button>
+          )}
           <button
             type="button"
             className={BTN}
