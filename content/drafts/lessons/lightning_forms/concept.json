@@ -23,5 +23,78 @@
       }
     }
   ],
-  "variants": ["pt-BR", "en"]
+  "variants": ["pt-BR", "en"],
+  "media": {
+    "deeper": {
+      "width": 1200,
+      "height": 700,
+      "alt": {
+        "pt-BR": "Vários raios sobre uma cidade à noite",
+        "en": "Several lightning bolts over a town at night"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Thibaut Lassignardie",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/lightnings-on-night-sky-9970485/"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-04",
+      "hash": "91749c75"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "Uma nuvem de tempestade alta, em corte, ao entardecer. O ar subindo leva pequenos cristais de gelo para cima enquanto pedrinhas de granizo maiores caem, e eles se chocam com pequenas faíscas; o topo da nuvem se enche de pontos vermelhos e a base de pontos azuis. Um raio salta da base da nuvem para uma árvore solitária, e outro brilha dentro da nuvem",
+        "en": "A tall thunderstorm cloud in cut-away at dusk. Rising air carries small ice crystals up while bigger hail pellets fall, and they bump with tiny sparks; the top of the cloud fills with red dots and the bottom with blue dots. A lightning bolt jumps from the cloud's base to a lone tree, and another flashes inside the cloud"
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-12-03"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-04",
+      "hash": "8bf8a888"
+    },
+    "discover": {
+      "width": 1024,
+      "height": 1821,
+      "alt": {
+        "pt-BR": "Um raio atravessando o céu noturno",
+        "en": "A lightning bolt crossing the night sky"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Anton Kudryashov",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/lightning-crossing-night-sky-9841946/"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-04",
+      "hash": "9a968067"
+    },
+    "review": {
+      "width": 1000,
+      "height": 562,
+      "alt": {
+        "pt-BR": "Nuvens de tempestade se formando sobre o campo",
+        "en": "Storm clouds gathering over farmland"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Vladimir Srajber",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/dramatic-storm-clouds-over-rural-landscape-28830829/"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-04",
+      "hash": "46c07782"
+    }
+  }
 }

@@ -356,6 +356,39 @@ Same style as batch 3: use the batch 3 style line after each prompt. Each lesson
 - **Prompt:** `Why there is no bridge over the Amazon. A wide aerial view of the very wide main Amazon River, with dense forest on both banks and only a single small dirt road ending at each bank. Riverboats and ferries carry people, cars and cargo across and along the river. Some forest on the banks is flooded, with water between the trees, and a faint dashed line shows the much higher water level of the wet season. In a small round inset in a top corner, a long cable-stayed bridge crosses a narrower dark-water river beside a city. Light natural colours.`
 - **Check:** A very wide river, few roads to link, boats doing the job and big seasonal floods; the Manaus bridge is over a tributary.
 
+### Weather and our planet
+
+#### sky_blue
+
+- **Prompt:** `Why the sky is blue and sunsets are red. A wide cut-away view of the Earth's curved surface with a thin glowing layer of air above it. Left: a person standing at midday under the high sun; a white beam of sunlight, drawn as a bundle of rainbow-coloured lines, comes straight down through a short path of air, and tiny air molecules scatter the blue lines in all directions, so blue light reaches the person from all over the sky. Right: a second person at sunset with the sun low on the horizon; the beam crosses a much longer path through the air, the blue lines are scattered away along the way, and only orange and red lines reach the person. Light neutral background.`
+- **Check:** Air scatters blue light all over the sky; at sunset the long path leaves mostly red.
+
+#### earth_seasons
+
+- **Prompt:** `Why seasons happen: Earth's tilt, not its distance from the Sun. A wide picture with a bright Sun in the centre and the Earth shown twice on a gentle oval orbit, at the left and at the right, both tilted the same way with a visible slanted axis line. On the left Earth, the southern half leans toward the Sun and is bathed in warm, direct light, with a small sunny beach scene beside it; the northern half gets slanted light, with a small snowy scene beside it. On the right Earth, the opposite: the northern half leans toward the Sun with a summer scene, the southern half with a winter scene. Faint parallel sunbeams show direct versus slanted light. Dark navy space background with soft stars.`
+- **Fix sent:** The first picture drew both axes with the north pole leaning toward the right, which contradicted its season scenes. Resent saying that both axes lean toward the upper left, so the left Earth has northern winter and the right Earth northern summer.
+- **Check:** The tilted axis makes one hemisphere lean toward the Sun; the seasons are opposite in north and south.
+
+#### brazil_hurricanes
+
+- **Prompt:** `Why hurricanes are rare near Brazil. A wide cut-away view over the ocean. Left: a warm tropical sea with gentle winds blowing the same way at all heights, shown by matching arrows stacked one above another, and a tall, neat spiral storm cloud growing over it. Right: the South Atlantic, cooler blue-grey water, with winds blowing in different directions and strengths at different heights, shown by mismatched stacked arrows, tearing the top off a young storm cloud and tilting it over so it cannot organise. Faint coastline of a green continent in the far right background. Light neutral background.`
+- **Check:** Warm water and steady winds build a hurricane; cool water and wind shear tear storms apart.
+
+#### el_nino_brazil
+
+- **Prompt:** `What El Niño does to Brazil's rain. A wide stylised view of the globe tilted to show South America and the Pacific Ocean. To the left of South America, a broad patch of the equatorial Pacific glows warm orange and red, with curved wind arrows shifting above it. Over the north and north-east of the continent, the sky is clear with a hot sun over dry cracked ground and a thin river. Over the south of the continent, dark rain clouds pour heavy rain over green fields. Gentle arrows link the warm ocean patch to the changed weather. No borders or text. Light neutral background.`
+- **Check:** A warm equatorial Pacific shifts the winds: drier north and north-east, wetter south (a tendency, not a promise).
+
+#### clouds_float
+
+- **Prompt:** `Why clouds float. Left: a big fluffy white cloud in a blue sky, with soft rising air arrows coming up from the warm ground beneath it. A round magnified inset taken from the cloud shows countless tiny water droplets spread far apart in the air, each with a small up-arrow from the rising air balancing its slow fall. Right: a dark grey rain cloud where the droplets have joined into much bigger drops, shown in a second inset, and they fall as rain onto the ground. Light neutral background.`
+- **Check:** Countless tiny droplets fall slowly and rising air holds them up; grown drops fall as rain.
+
+#### lightning_forms
+
+- **Prompt:** `How lightning forms. A tall thunderstorm cloud drawn in cut-away against a dusky sky, filling the middle of a wide picture. Inside it, strong rising air arrows carry small ice crystals upward while bigger soft hail pellets fall, and they bump into each other with tiny sparkles. The collisions leave the top of the cloud filled with small glowing red dots and the bottom with blue dots, showing separated charge. A bright lightning bolt jumps from the bottom of the cloud to a lone tree on the ground, and a second bolt flashes between two parts of the cloud. Calm dusky colours.`
+- **Check:** Ice and hail collide in rising air, separating charge; a big enough difference discharges as lightning.
+
 ## Batch 3 (36 lessons, started 2026-11-24)
 
 The founder asked for a style between realistic and cartoon this time, not the realistic house style below. Use the batch 3 style line instead. The founder asked for **one** ChatGPT chat for all of batch 3 (2026-11-24), but a chat stops answering after about 8 to 10 images (the prompt is sent and no reply ever comes, even after a reload), so after `when_rome_fell` each lesson got its own fresh chat, with its fixes sent there.

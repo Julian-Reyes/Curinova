@@ -23,5 +23,78 @@
       }
     }
   ],
-  "variants": ["pt-BR", "en"]
+  "variants": ["pt-BR", "en"],
+  "media": {
+    "deeper": {
+      "width": 1200,
+      "height": 700,
+      "alt": {
+        "pt-BR": "Um pôr do sol laranja e vermelho sobre o horizonte escuro",
+        "en": "An orange and red sunset over a dark horizon"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Cara Denison",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/stunning-sunset-over-silhouetted-horizon-34638990/"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-04",
+      "hash": "6138d118"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "Duas pessoas sobre a Terra curva. Ao meio-dia, a luz do Sol, desenhada como um feixe de linhas coloridas, desce em linha reta por um caminho curto de ar, e minúsculas moléculas do ar espalham a luz azul em todas as direções. Ao pôr do sol, a luz atravessa um caminho muito mais longo, o azul se espalha pelo caminho e só o laranja e o vermelho chegam à segunda pessoa",
+        "en": "Two people on the curved Earth. At midday, sunlight drawn as a bundle of rainbow lines comes straight down through a short path of air, and tiny air molecules scatter the blue light in every direction. At sunset, the light crosses a much longer path, the blue is scattered away along the way, and only orange and red reach the second person"
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-12-03"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-04",
+      "hash": "6790ee6c"
+    },
+    "discover": {
+      "width": 1024,
+      "height": 1820,
+      "alt": {
+        "pt-BR": "Um céu azul brilhante com nuvens brancas e fofas",
+        "en": "A bright blue sky with fluffy white clouds"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Büşranur",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/bright-blue-sky-with-fluffy-white-clouds-38459847/"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-04",
+      "hash": "59566448"
+    },
+    "review": {
+      "width": 1000,
+      "height": 562,
+      "alt": {
+        "pt-BR": "Uma grande nuvem branca num céu claro",
+        "en": "A large white cloud in a pale sky"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Nothing Ahead",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/fluffy-white-clouds-against-blue-sky-35650887/"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-04",
+      "hash": "efc7ec39"
+    }
+  }
 }

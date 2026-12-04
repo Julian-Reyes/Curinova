@@ -23,5 +23,78 @@
       }
     }
   ],
-  "variants": ["pt-BR", "en"]
+  "variants": ["pt-BR", "en"],
+  "media": {
+    "deeper": {
+      "width": 1200,
+      "height": 700,
+      "alt": {
+        "pt-BR": "Nuvens cúmulo vistas de cima",
+        "en": "Cumulus clouds seen from above"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Konevi",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/aerial-view-of-cumulus-clouds-in-blue-sky-36127992/"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-04",
+      "hash": "2a681df3"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "À esquerda, o ar quente sobe dos campos ensolarados para uma nuvem branca, e uma lupa mostra gotículas minúsculas bem afastadas, cada uma sustentada por uma pequena seta de ar subindo. À direita, numa nuvem cinza-escura, as gotículas se juntaram em gotas bem maiores, mostradas na lupa, que caem como chuva",
+        "en": "Left, warm air rises from sunny fields into a white cloud, and a magnified view shows tiny droplets spread far apart, each held up by a small rising-air arrow. Right, in a dark grey cloud the droplets have joined into much bigger drops, shown magnified, that fall as rain"
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-12-03"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-04",
+      "hash": "ac9d3a50"
+    },
+    "discover": {
+      "width": 1024,
+      "height": 1820,
+      "alt": {
+        "pt-BR": "Uma nuvem cúmulo fofa no céu azul",
+        "en": "A puffy cumulus cloud in a blue sky"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Afitab",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/view-of-a-cloud-15329151/"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-04",
+      "hash": "4b9d4c12"
+    },
+    "review": {
+      "width": 1000,
+      "height": 562,
+      "alt": {
+        "pt-BR": "Pipas rosa e roxas num céu azul limpo",
+        "en": "Pink and purple kites in a clear blue sky"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Jan van der Wolf",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/pink-and-purple-kites-on-the-background-of-clear-blue-sky-17056455/"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-04",
+      "hash": "532a0327"
+    }
+  }
 }

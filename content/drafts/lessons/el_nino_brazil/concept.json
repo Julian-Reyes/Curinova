@@ -23,5 +23,78 @@
       }
     }
   ],
-  "variants": ["pt-BR", "en"]
+  "variants": ["pt-BR", "en"],
+  "media": {
+    "deeper": {
+      "width": 1200,
+      "height": 700,
+      "alt": {
+        "pt-BR": "Uma casa quase submersa por uma enchente no Brasil (em preto e branco)",
+        "en": "A house almost under floodwater in Brazil (black and white)"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Jens Hackradt",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/12998606/"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-04",
+      "hash": "9c639afc"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "Um globo inclinado mostrando a América do Sul e o Pacífico. Uma faixa larga do Pacífico equatorial brilha em laranja e vermelho, e setas partem dela através do continente: para um sol forte sobre chão seco e rachado e um rio fino no Nordeste, e para nuvens escuras despejando chuva sobre campos verdes no Sul",
+        "en": "A globe tilted to show South America and the Pacific. A broad band of the equatorial Pacific glows warm orange and red, and arrows lead from it across the continent: to a hot sun over dry, cracked ground and a thin river in the north-east, and to dark clouds pouring rain over green fields in the south"
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-12-03"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-04",
+      "hash": "1d46ffa5"
+    },
+    "discover": {
+      "width": 1024,
+      "height": 1820,
+      "alt": {
+        "pt-BR": "Terra seca e rachada durante uma seca no Brasil",
+        "en": "Cracked dry earth during a drought in Brazil"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "MELQUIZEDEQUE ALMEIDA",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/31547114/"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-04",
+      "hash": "cbb4ce92"
+    },
+    "review": {
+      "width": 1000,
+      "height": 562,
+      "alt": {
+        "pt-BR": "Pessoas com guarda-chuvas numa rua molhada à noite",
+        "en": "People with umbrellas on a wet street at night"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Mateus Rodrigues",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/women-with-umbrellas-standing-on-sidewalk-12348815/"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-04",
+      "hash": "db5e5112"
+    }
+  }
 }

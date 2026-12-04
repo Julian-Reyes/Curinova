@@ -6,11 +6,31 @@ Pictures for the 14 batch 4 trails, done one trail at a time. Same slots and rul
 
 **How it works:** option 1 for each slot goes into the draft through `pnpm media:add`, with its credit and alt text filled in. All options, option 1 included, are saved in `.media-candidates/<lesson>/` (git-ignored) with `candidates.json`. To switch to another option, pick it in `/_review`, then press **Images checked**.
 
-## Still to do (2 trails)
+## Still to do (1 trails)
 
-Dinosaurs in Brazil · Weather and our planet.
+Dinosaurs in Brazil.
 
 ## Done
+
+### Weather and our planet (2026-12-04, waiting for review)
+
+All 18 photo slots have 3 options. Most are from Pexels (Pexels License). The `earth_seasons` Review photos (Apollo 17, Apollo 8 Earthrise, Blue Marble) and the Hurricane Catarina photos in `brazil_hurricanes` are NASA public-domain images from Wikimedia Commons. The six diagrams are ChatGPT pictures.
+
+| Lesson              | Discover (option 1)                                | Deeper (option 1)                       | Review (option 1)          | Why the Review picture gives nothing away |
+| ------------------- | -------------------------------------------------- | --------------------------------------- | -------------------------- | ----------------------------------------- |
+| `sky_blue`          | Bright blue sky with clouds                        | Orange and red sunset                   | Large white cloud          | No light path or sunset                   |
+| `earth_seasons`     | Maple in autumn colour                             | Rio beach with Sugarloaf                | Whole Earth from Apollo 17 | No axis, Sun or seasons                   |
+| `brazil_hurricanes` | Hurricane Catarina off southern Brazil (NASA Aqua) | Catarina's eye from the ISS             | Calm ocean at twilight     | No storm or winds                         |
+| `el_nino_brazil`    | Cracked dry earth in Brazil                        | House almost under floodwater in Brazil | Umbrellas on a wet street  | No ocean, map or region                   |
+| `clouds_float`      | Puffy cumulus cloud                                | Cumulus seen from above                 | Kites in a clear sky       | No clouds, droplets or rain               |
+| `lightning_forms`   | Lightning bolt at night                            | Lightning over a town                   | Storm clouds over farmland | No lightning, ice or charge               |
+
+**Points to check:**
+
+- `brazil_hurricanes` Deeper option 1's Commons "author" field holds only a caption, so the credit is taken from it: "NASA Johnson Space Center, Earth Observations Laboratory (ISS008-E-19646)". Discover option 2 is in Tennessee, and Deeper option 3 (palms in a storm) has no known location.
+- `earth_seasons` Review option 2 (Earthrise) is cropped tighter so Earth isn't a dot; it is 1600 px wide.
+- The `el_nino_brazil` diagram shows faint country borders, although the prompt asked for none. There is no text.
+- The `earth_seasons` diagram's continents stay upright while the axis tilts. The tilt and the season scenes agree.
 
 ### Brazil's landscapes (2026-12-04, waiting for review)
 
