@@ -25,6 +25,24 @@
   ],
   "variants": ["pt-BR", "en"],
   "media": {
+    "discover": {
+      "width": 1024,
+      "height": 1820,
+      "alt": {
+        "pt-BR": "Esqueleto da ave-do-terror Kelenken, com seu bico enorme",
+        "en": "A Kelenken terror bird skeleton with its huge beak"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "ケラトプスユウタ",
+        "platform": "Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kelenken_skeleton.jpg"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-04",
+      "hash": "4c8f4e44"
+    },
     "deeper": {
       "width": 1200,
       "height": 700,
@@ -41,42 +59,7 @@
       },
       "accuracyReviewedBy": null,
       "addedAt": "2026-12-04",
-      "hash": "768ecd51"
-    },
-    "diagram": {
-      "width": 1200,
-      "height": 600,
-      "alt": {
-        "pt-BR": "Num campo aberto, uma enorme ave-do-terror que não voava, com bico curvo gigante e asas minúsculas, caminha ao lado da silhueta de uma pessoa e é bem mais alta que ela. Duas aves-do-terror menores, de outras espécies, vêm atrás, uma na altura do peito e outra bem menor, enquanto uma seriema esguia, parente atual, observa de um arbusto",
-        "en": "On a grassland, a huge flightless terror bird with a giant hooked beak and tiny wings strides beside a person's silhouette and stands much taller. Two smaller terror birds of other species follow, one about chest-high and one much smaller, while a slim seriema, a living relative, watches from a bush"
-      },
-      "origin": {
-        "kind": "generated",
-        "tool": "ChatGPT (Plus)",
-        "createdBy": "Claude Code, on the founder’s ChatGPT account",
-        "createdAt": "2026-12-03"
-      },
-      "accuracyReviewedBy": null,
-      "addedAt": "2026-12-04",
-      "hash": "d159a6f2"
-    },
-    "discover": {
-      "width": 1024,
-      "height": 1820,
-      "alt": {
-        "pt-BR": "Esqueleto da ave-do-terror Paraphysornis no Museu Nacional",
-        "en": "A Paraphysornis terror bird skeleton at Brazil's Museu Nacional"
-      },
-      "origin": {
-        "kind": "licensed",
-        "creator": "DanielBBrandt",
-        "platform": "Wikimedia Commons",
-        "license": "CC BY-SA 4.0",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Foto_de_Esqueleto_no_Museu_Nacional.jpg"
-      },
-      "accuracyReviewedBy": null,
-      "addedAt": "2026-12-04",
-      "hash": "07620b45"
+      "hash": "a47f3326"
     },
     "review": {
       "width": 1000,
@@ -95,6 +78,23 @@
       "accuracyReviewedBy": null,
       "addedAt": "2026-12-04",
       "hash": "beb3aed9"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "Num campo aberto, uma enorme ave-do-terror que não voava, com bico curvo gigante e asas minúsculas, caminha ao lado da silhueta de uma pessoa e é bem mais alta que ela. Duas aves-do-terror menores, de outras espécies, vêm atrás, uma na altura do peito e outra bem menor, enquanto uma seriema esguia, parente atual, observa de um arbusto",
+        "en": "On a grassland, a huge flightless terror bird with a giant hooked beak and tiny wings strides beside a person's silhouette and stands much taller. Two smaller terror birds of other species follow, one about chest-high and one much smaller, while a slim seriema, a living relative, watches from a bush"
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-12-03"
+      },
+      "accuracyReviewedBy": null,
+      "addedAt": "2026-12-04",
+      "hash": "d159a6f2"
     }
   }
 }
