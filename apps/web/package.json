@@ -8,7 +8,7 @@
     "build": "react-router build",
     "build:app": "LUMEN_PUBLIC_PLATFORM=ios LUMEN_PUBLIC_CONTENT_CHANNEL=production react-router build",
     "preview": "vite preview --host --outDir build/client",
-    "preview:app": "LUMEN_PUBLIC_PLATFORM=ios vite preview --host --outDir build/ios/client",
+    "preview:app": "LUMEN_PUBLIC_PLATFORM=ios vite preview --host --outDir build-ios/client",
     "typecheck": "react-router typegen && tsc -p tsconfig.json",
     "test:e2e": "playwright test",
     "perf": "playwright test -c playwright.perf.config.ts",

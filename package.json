@@ -10,6 +10,8 @@
     "dev": "pnpm --filter @lumen/web dev",
     "preview": "pnpm --filter @lumen/web preview",
     "preview:app": "pnpm --filter @lumen/web preview:app",
+    "mobile:sync": "pnpm --filter @lumen/mobile sync",
+    "mobile:build": "pnpm build:app && pnpm mobile:sync",
     "typecheck": "pnpm -r --if-present run typecheck",
     "lint": "eslint . --max-warnings=0 && prettier --check .",
     "format": "prettier --write .",

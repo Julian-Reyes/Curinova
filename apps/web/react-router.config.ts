@@ -17,15 +17,16 @@ interface PwaPlugin {
 const CONTENT_DIR = join(import.meta.dirname, 'public/content');
 
 /**
- * The iPhone app's build (D35, `pnpm build:app`): the app screens only,
- * in build/ios/client, with no public pages, link previews, sitemaps or service worker.
+ * The iPhone app's build (D35, `pnpm build:app`): the app screens only, in build-ios/client
+ * (not inside build/, which the website's build empties), with no public pages, link
+ * previews, sitemaps or service worker.
  */
 const NATIVE = process.env.LUMEN_PUBLIC_PLATFORM === 'ios';
 
 export default {
   appDirectory: 'app',
   ssr: false,
-  buildDirectory: NATIVE ? 'build/ios' : 'build',
+  buildDirectory: NATIVE ? 'build-ios' : 'build',
   // The app shell, plus a static page for every published lesson, topic and trail (§7.1).
   // The iPhone app has no public pages (D35).
   prerender: NATIVE ? ['/'] : () => ['/', ...listSitePages(CONTENT_DIR).map((p) => p.path)],
