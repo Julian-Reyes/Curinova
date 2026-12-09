@@ -1,0 +1,92 @@
+{
+  "id": "concept_eating_in_space",
+  "topicId": "space",
+  "clusterId": "cluster_living_in_space",
+  "clusterOrder": 5,
+  "tags": ["iss", "food", "daily-life"],
+  "difficulty": "beginner",
+  "related": [
+    {
+      "conceptId": "concept_astronauts_float",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Veja outro aspecto da vida em órbita.",
+        "en": "Explore another part of life in orbit."
+      }
+    }
+  ],
+  "variants": ["pt-BR", "en"],
+  "media": {
+    "discover": {
+      "width": 1024,
+      "height": 1820,
+      "alt": {
+        "pt-BR": "Uma mão segurando um ‘cheeseburguer espacial’ na estação espacial: carne e queijo sobre uma tortilha em vez de pão",
+        "en": "A hand holding up a ‘space cheeseburger’ on the space station: meat and cheese on a tortilla instead of a bun"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "NASA",
+        "platform": "NASA Image and Video Library",
+        "license": "Public domain",
+        "sourceUrl": "https://images.nasa.gov/details/iss042e277408"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-08",
+      "hash": "65e5eccf"
+    },
+    "deeper": {
+      "width": 1200,
+      "height": 700,
+      "alt": {
+        "pt-BR": "Um ‘cheeseburguer espacial’ erguido na estação espacial: carne e queijo sobre uma tortilha, com embalagens flutuando em volta",
+        "en": "A ‘space cheeseburger’ held up on the space station: meat and cheese on a tortilla, floating packets all around"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "NASA",
+        "platform": "NASA Image and Video Library",
+        "license": "Public domain",
+        "sourceUrl": "https://images.nasa.gov/details/iss042e277408"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-08",
+      "hash": "a306d8c8"
+    },
+    "review": {
+      "width": 1000,
+      "height": 562,
+      "alt": {
+        "pt-BR": "O astronauta Mike Fincke observando uma fileira de frutas frescas flutuando à sua frente na estação espacial",
+        "en": "Astronaut Mike Fincke watching a column of fresh fruit float in front of him in the space station"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "NASA",
+        "platform": "NASA Image and Video Library",
+        "license": "Public domain",
+        "sourceUrl": "https://images.nasa.gov/details/iss009e08882"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-08",
+      "hash": "21242b20"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "Duas cenas dentro da estação espacial. À esquerda: uma astronauta surpresa vê uma fatia de pão se desfazer, com as migalhas indo por linhas tracejadas em direção a uma saída de ar e a um painel de controle. À direita: a mesma astronauta, sorrindo, com uma tortilha dobrada flutuando inteira e uma embalagem de comida presa à parede por uma tira de velcro.",
+        "en": "Two scenes inside the space station. Left: a surprised astronaut watches a slice of bread break apart, its crumbs drifting along dashed lines towards an air vent and a control panel. Right: the same astronaut, smiling, with a folded tortilla floating in one piece and a food pouch held to the wall by a velcro strip."
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-12-03"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-03",
+      "hash": "9b263336"
+    }
+  }
+}

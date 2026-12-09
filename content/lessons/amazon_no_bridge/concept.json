@@ -1,0 +1,100 @@
+{
+  "id": "concept_amazon_no_bridge",
+  "topicId": "everyday_science",
+  "clusterId": "cluster_brazil_landscapes",
+  "clusterOrder": 6,
+  "tags": ["brazil", "amazon", "infrastructure"],
+  "difficulty": "beginner",
+  "related": [
+    {
+      "conceptId": "concept_brazil_earthquakes",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Explore outra paisagem brasileira.",
+        "en": "Explore another Brazilian landscape."
+      }
+    },
+    {
+      "conceptId": "concept_sugarloaf_formation",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Explore outra paisagem brasileira.",
+        "en": "Explore another Brazilian landscape."
+      }
+    }
+  ],
+  "variants": ["pt-BR", "en"],
+  "media": {
+    "discover": {
+      "width": 1024,
+      "height": 1821,
+      "alt": {
+        "pt-BR": "Um barco de dois andares atravessando a água dourada ao pôr do sol perto de Belém, com mata na outra margem",
+        "en": "A two-deck riverboat crossing golden water at sunset near Belém, with forest on the far shore"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Danilo Gomes",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/sunset-boat-on-the-amazon-river-belem-39971812/"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-08",
+      "hash": "362dd4e9"
+    },
+    "deeper": {
+      "width": 1200,
+      "height": 700,
+      "alt": {
+        "pt-BR": "A Ponte Rio Negro, em Manaus",
+        "en": "The Rio Negro Bridge at Manaus"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Lucia Barreiros Silva",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/rio-negro-bridge-over-the-rio-negro-in-brazil-12292788/"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-04",
+      "hash": "274247c8"
+    },
+    "review": {
+      "width": 1000,
+      "height": 562,
+      "alt": {
+        "pt-BR": "Barcos num porto de Manaus",
+        "en": "Riverboats at a dock in Manaus"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Daniel Magalhães",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/riverboats-at-manaus-dock-in-amazonas-brazil-32940351/"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-04",
+      "hash": "5cb8e12a"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "O larguíssimo canal principal do Amazonas corre entre a mata fechada, com apenas uma estradinha de terra terminando em cada margem; barcos e balsas levam pessoas, carros e carga, árvores alagadas e uma linha tracejada mostram a época da cheia, e um detalhe mostra a ponte sobre um afluente mais estreito ao lado de uma cidade",
+        "en": "The very wide main Amazon River runs between dense forest, with only a short dirt road ending on each bank; boats and ferries carry people, cars and cargo, flooded trees and a dashed line show the high-water season, and an inset shows the bridge over a narrower tributary beside a city"
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-12-03"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-04",
+      "hash": "76bbe478"
+    }
+  }
+}

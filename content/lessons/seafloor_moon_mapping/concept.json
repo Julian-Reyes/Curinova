@@ -1,0 +1,100 @@
+{
+  "id": "concept_seafloor_moon_mapping",
+  "topicId": "nature",
+  "clusterId": "cluster_ocean_life",
+  "clusterOrder": 5,
+  "tags": ["ocean", "mapping", "moon"],
+  "difficulty": "beginner",
+  "related": [
+    {
+      "conceptId": "concept_why_sea_salty",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Explore outra pergunta sobre o oceano.",
+        "en": "Explore another ocean question."
+      }
+    },
+    {
+      "conceptId": "concept_sea_turtle_natal_beach",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Explore outra pergunta sobre o oceano.",
+        "en": "Explore another ocean question."
+      }
+    }
+  ],
+  "variants": ["pt-BR", "en"],
+  "media": {
+    "discover": {
+      "width": 1024,
+      "height": 1820,
+      "alt": {
+        "pt-BR": "As crateras da Lua em close, à noite",
+        "en": "The Moon's craters in close-up at night"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Silent Angel Clicks",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/detailed-view-of-the-moon-s-craters-at-night-40589927/"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-08",
+      "hash": "b0c90e87"
+    },
+    "deeper": {
+      "width": 1200,
+      "height": 700,
+      "alt": {
+        "pt-BR": "Um navio atravessando o mar aberto, visto de cima",
+        "en": "A ship crossing the open ocean, seen from above"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Lio Voo",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/vessel-cruising-the-ocean-14810111/"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-04",
+      "hash": "80375cce"
+    },
+    "review": {
+      "width": 1000,
+      "height": 562,
+      "alt": {
+        "pt-BR": "Um recife de coral debaixo d’água",
+        "en": "A coral reef underwater"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "wewe yang",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/brown-coral-reef-in-the-ocean-4795197/"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-04",
+      "hash": "35bda0b5"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "Uma nave em órbita da Lua escaneia sua superfície cheia de crateras, nítida em toda parte. Ao lado, um bloco de oceano: a maior parte do fundo do mar é um contorno borrado, nítido só em faixas estreitas por onde passou o leque de sonar de um navio, enquanto um satélite lá em cima vê apenas uma leve elevação na superfície do mar",
+        "en": "A spacecraft orbiting the Moon scans its cratered surface, which is sharp everywhere. Beside it, a block of ocean: most of the seafloor is a blurry outline, sharp only in narrow strips where a ship's fan of sonar beams has passed, while a satellite above sees only a gentle bump in the sea surface"
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-12-03"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-04",
+      "hash": "d20c22cd"
+    }
+  }
+}

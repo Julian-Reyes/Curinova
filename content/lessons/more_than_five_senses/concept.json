@@ -1,0 +1,100 @@
+{
+  "id": "concept_more_than_five_senses",
+  "topicId": "body",
+  "clusterId": "cluster_senses_up_close",
+  "clusterOrder": 1,
+  "tags": ["senses", "proprioception", "balance"],
+  "difficulty": "beginner",
+  "related": [
+    {
+      "conceptId": "concept_cold_food_bland",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Explore outra forma de perceber o mundo.",
+        "en": "Explore another way we perceive the world."
+      }
+    },
+    {
+      "conceptId": "concept_inverted_color_experience",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Explore outra forma de perceber o mundo.",
+        "en": "Explore another way we perceive the world."
+      }
+    }
+  ],
+  "variants": ["pt-BR", "en"],
+  "media": {
+    "discover": {
+      "width": 1024,
+      "height": 1820,
+      "alt": {
+        "pt-BR": "A silhueta de uma pessoa andando numa corda bamba ao entardecer",
+        "en": "The silhouette of a person walking a slackline at dusk"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Sandro Tedeschini",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/silhouette-of-a-person-balancing-on-a-tightrope-at-dusk-18200381/"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-08",
+      "hash": "8ad7477e"
+    },
+    "deeper": {
+      "width": 1200,
+      "height": 700,
+      "alt": {
+        "pt-BR": "Uma mulher numa postura de equilíbrio de ioga num parque",
+        "en": "A woman holding a yoga balance pose in a park"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Anselma I",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/woman-practicing-yoga-outdoors-in-jakarta-park-40213555/"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-08",
+      "hash": "b5d66307"
+    },
+    "review": {
+      "width": 1000,
+      "height": 562,
+      "alt": {
+        "pt-BR": "Areia escorrendo entre os dedos de uma pessoa",
+        "en": "Sand trickling through a person's fingers"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Kindel Media",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/sand-falling-from-a-person-s-hands-7527876/"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-03",
+      "hash": "baec6162"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "Uma mulher se equilibra numa perna só sobre uma trave de madeira num jardim, de olhos fechados, cercada por ícones de visão, audição, olfato, paladar e tato. Três ícones extras brilham em dourado: os canais de equilíbrio do ouvido interno, uma mão com um contorno fantasma para saber onde ela está e um termômetro com um floco de neve e um sol",
+        "en": "A woman balances on one leg on a wooden beam in a garden, eyes closed, ringed by picture badges for sight, hearing, smell, taste and touch. Three extra badges glow gold: the inner ear's balance canals, a hand with a ghost outline for knowing where it is, and a thermometer with a snowflake and a sun"
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-12-03"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-03",
+      "hash": "9ad54773"
+    }
+  }
+}

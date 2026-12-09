@@ -1,0 +1,100 @@
+{
+  "id": "concept_sugarloaf_formation",
+  "topicId": "everyday_science",
+  "clusterId": "cluster_brazil_landscapes",
+  "clusterOrder": 2,
+  "tags": ["brazil", "geology", "erosion"],
+  "difficulty": "beginner",
+  "related": [
+    {
+      "conceptId": "concept_lencois_lagoons",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Explore outra paisagem brasileira.",
+        "en": "Explore another Brazilian landscape."
+      }
+    },
+    {
+      "conceptId": "concept_amazon_flying_rivers",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Explore outra paisagem brasileira.",
+        "en": "Explore another Brazilian landscape."
+      }
+    }
+  ],
+  "variants": ["pt-BR", "en"],
+  "media": {
+    "discover": {
+      "width": 1024,
+      "height": 1820,
+      "alt": {
+        "pt-BR": "O Pão de Açúcar se erguendo da baía no Rio de Janeiro",
+        "en": "Sugarloaf Mountain rising from the bay in Rio de Janeiro"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Jonathan Borba",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/sugarloaf-mountain-in-rio-de-janeiro-brazil-37022048/"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-04",
+      "hash": "f55c98c2"
+    },
+    "deeper": {
+      "width": 1200,
+      "height": 700,
+      "alt": {
+        "pt-BR": "O Pão de Açúcar e o Morro da Urca do outro lado da baía, com um veleiro",
+        "en": "Sugarloaf Mountain and Urca Hill across the bay, with a sailboat"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Arnaldo Silva",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/sailboat-sailing-near-town-on-sea-coast-in-brazil-18337868/"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-04",
+      "hash": "ad879f1b"
+    },
+    "review": {
+      "width": 1000,
+      "height": 562,
+      "alt": {
+        "pt-BR": "O litoral do Rio de Janeiro visto do alto de um morro",
+        "en": "Rio de Janeiro's coastline seen from a hilltop"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Elaine - A Brasileira",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/stunning-aerial-view-of-rio-de-janeiro-s-coastline-28499222/"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-04",
+      "hash": "f9bf5ea4"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "Três cortes ao longo de muito tempo: um bloco de rocha dura e clara fica dentro de uma rocha mais mole; a chuva e os rios desgastam a rocha mole mais depressa; hoje a rocha dura se ergue como um pico arredondado junto a uma baía, ao lado de um morro menor. Nada de vulcão",
+        "en": "Three cross-sections over a very long time: a body of hard, pale rock sits inside softer rock; rain and rivers wear the softer rock away faster; today the hard rock stands as a tall rounded peak by a bay, beside a smaller hill. No volcano"
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-12-03"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-04",
+      "hash": "eb79e6e3"
+    }
+  }
+}

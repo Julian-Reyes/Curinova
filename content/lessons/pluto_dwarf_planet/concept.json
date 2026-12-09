@@ -1,0 +1,100 @@
+{
+  "id": "concept_pluto_dwarf_planet",
+  "topicId": "space",
+  "clusterId": "cluster_solar_system_strange",
+  "clusterOrder": 5,
+  "tags": ["pluto", "dwarf-planet", "classification"],
+  "difficulty": "beginner",
+  "related": [
+    {
+      "conceptId": "concept_sun_size",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Continue explorando o Sistema Solar.",
+        "en": "Keep exploring the Solar System."
+      }
+    },
+    {
+      "conceptId": "concept_venus_hotter_than_mercury",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Continue explorando o Sistema Solar.",
+        "en": "Keep exploring the Solar System."
+      }
+    }
+  ],
+  "variants": ["pt-BR", "en"],
+  "media": {
+    "discover": {
+      "width": 1024,
+      "height": 1820,
+      "alt": {
+        "pt-BR": "Plutão visto pela New Horizons em 2015, em cores de aparência natural, com sua enorme planície de gelo clara em forma de coração",
+        "en": "Pluto seen by New Horizons in 2015, in natural-looking colour, with its huge pale heart-shaped plain of ice"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute",
+        "platform": "Wikimedia Commons",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pluto_in_True_Color_-_High-Res.jpg"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-04",
+      "hash": "3cc2dcbb"
+    },
+    "deeper": {
+      "width": 1200,
+      "height": 700,
+      "alt": {
+        "pt-BR": "Plutão visto por trás enquanto a New Horizons se afastava: um disco escuro contornado por uma fina névoa azul brilhante de atmosfera",
+        "en": "Pluto seen from behind as New Horizons flew away, a dark disc ringed by a thin glowing blue haze of atmosphere"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute",
+        "platform": "Wikimedia Commons",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:PIA21590_%E2%80%93_Blue_Rays,_New_Horizons%27_High-Res_Farewell_to_Pluto.jpg"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-03",
+      "hash": "1a8aaf25"
+    },
+    "review": {
+      "width": 1000,
+      "height": 562,
+      "alt": {
+        "pt-BR": "Caronte em cores realçadas pela New Horizons, com o polo norte avermelhado e longos cânions em destaque",
+        "en": "Charon in enhanced colour from New Horizons, its reddish north pole and long canyons standing out"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "NASA/JHUAPL/SwRI",
+        "platform": "Wikimedia Commons",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Charon_in_Enhanced_Color.jpg"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-04",
+      "hash": "714ca1f0"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "O Sistema Solar exterior, com o Sol brilhando na borda esquerda. O grande Netuno azul segue sozinho sua órbita tracejada, enquanto a órbita do pequeno Plutão atravessa um cinturão largo, cheio de incontáveis corpos gelados que ele não varreu.",
+        "en": "The outer Solar System with the Sun glowing at the left edge. Big blue Neptune travels alone along its dashed orbit, while small Pluto’s orbit runs through a wide belt crowded with countless icy bodies that it has not cleared away."
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-12-03"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-03",
+      "hash": "c5f72122"
+    }
+  }
+}

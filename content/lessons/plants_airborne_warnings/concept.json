@@ -1,0 +1,100 @@
+{
+  "id": "concept_plants_airborne_warnings",
+  "topicId": "nature",
+  "clusterId": "cluster_smart_plants",
+  "clusterOrder": 1,
+  "tags": ["plants", "chemical-signals", "insects"],
+  "difficulty": "beginner",
+  "related": [
+    {
+      "conceptId": "concept_water_up_tree",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Explore outro processo vegetal.",
+        "en": "Explore another plant process."
+      }
+    },
+    {
+      "conceptId": "concept_autumn_leaf_colors",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Explore outro processo vegetal.",
+        "en": "Explore another plant process."
+      }
+    }
+  ],
+  "variants": ["pt-BR", "en"],
+  "media": {
+    "discover": {
+      "width": 1024,
+      "height": 1821,
+      "alt": {
+        "pt-BR": "Lagartas comendo uma folha roída",
+        "en": "Caterpillars feeding on a chewed leaf"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Shyamli Kashyap",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/close-up-of-caterpillars-on-leaf-in-bilaspur-39393601/"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-04",
+      "hash": "e4193c7f"
+    },
+    "deeper": {
+      "width": 1200,
+      "height": 700,
+      "alt": {
+        "pt-BR": "Tomates verdes no pé",
+        "en": "Green tomatoes on the vine"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "H La Kor",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/close-up-shot-of-fresh-green-tomatoes-in-the-garden-12845412/"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-04",
+      "hash": "8bd6db29"
+    },
+    "review": {
+      "width": 1000,
+      "height": 562,
+      "alt": {
+        "pt-BR": "Folhas verdes de uma trepadeira contra a folhagem escura",
+        "en": "Green creeper leaves against dark foliage"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Wyxina Tresse",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/close-up-of-japanese-creeper-leaves-in-nature-30004620/"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-04",
+      "hash": "fcaba804"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "Lagartas fazem furos numa planta num campo, e fios verde-claros de cheiro saem dela e vão com a brisa até uma planta vizinha, que brilha de leve ao reforçar suas defesas; uma lagarta nela se afasta. Um detalhe mostra as moléculas do cheiro entrando em pequenos poros da folha",
+        "en": "Caterpillars chew holes in one plant in a meadow, and pale green wisps of scent drift from it on the breeze to a neighbouring plant, which glows faintly as it boosts its defences; a caterpillar on it turns away. An inset shows the scent molecules entering tiny pores in the leaf"
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-12-03"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-04",
+      "hash": "2b381aff"
+    }
+  }
+}

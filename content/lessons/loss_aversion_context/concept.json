@@ -1,0 +1,100 @@
+{
+  "id": "concept_loss_aversion_context",
+  "topicId": "brain",
+  "clusterId": "cluster_thinking_traps",
+  "clusterOrder": 2,
+  "tags": ["loss-aversion", "decisions", "emotion"],
+  "difficulty": "beginner",
+  "related": [
+    {
+      "conceptId": "concept_confirmation_bias_evidence",
+      "type": "next",
+      "reason": {
+        "pt-BR": "A próxima armadilha mostra outra forma de decidir.",
+        "en": "The next trap shows another way a decision can be shaped."
+      }
+    },
+    {
+      "conceptId": "concept_first_price_anchor",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Compare esta armadilha com a anterior.",
+        "en": "Compare this trap with the previous one."
+      }
+    }
+  ],
+  "variants": ["pt-BR", "en"],
+  "media": {
+    "discover": {
+      "width": 1024,
+      "height": 1820,
+      "alt": {
+        "pt-BR": "Uma mão segurando duas moedas entre dois dedos, com o fundo desfocado",
+        "en": "A hand holding up two coins between two fingers against a blurred background"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Jaime Reimer",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/coins-between-index-and-middle-finger-14380341/"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-03",
+      "hash": "32b827b3"
+    },
+    "deeper": {
+      "width": 1200,
+      "height": 700,
+      "alt": {
+        "pt-BR": "Uma mão segurando duas fichas de pôquer, com uma bebida desfocada ao fundo",
+        "en": "A hand holding two poker chips, a drink blurred behind"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Dylann Hendricks",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/close-up-of-man-holding-casino-tokens-on-the-background-of-a-glass-with-a-cocktail-16144690/"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-08",
+      "hash": "a6b59192"
+    },
+    "review": {
+      "width": 1000,
+      "height": 562,
+      "alt": {
+        "pt-BR": "Um dado vermelho sobre uma mesa de cassino",
+        "en": "A red die on a casino table"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Dovydas Pranka",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/red-dice-on-black-surface-15017562/"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-08",
+      "hash": "64b00d87"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "Uma balança tem duas pilhas iguais de moedas douradas: o prato da esquerda, com brilho verde e seta para cima, é o que se pode ganhar; o da direita, com brilho vermelho e seta para baixo, é o que se pode perder. A balança pende para o lado da perda, enquanto uma pessoa pensativa joga uma moeda para o alto",
+        "en": "A balance scale holds two identical stacks of gold coins: the left pan, glowing green with an up arrow, is what could be won; the right pan, glowing red with a down arrow, is what could be lost. The scale tips down on the loss side, while a thoughtful person tosses a coin"
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-12-03"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-03",
+      "hash": "9a78ca6a"
+    }
+  }
+}

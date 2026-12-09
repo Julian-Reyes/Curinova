@@ -1,0 +1,100 @@
+{
+  "id": "concept_amazon_flying_rivers",
+  "topicId": "everyday_science",
+  "clusterId": "cluster_brazil_landscapes",
+  "clusterOrder": 4,
+  "tags": ["amazon", "climate", "water-cycle"],
+  "difficulty": "beginner",
+  "related": [
+    {
+      "conceptId": "concept_pororoca",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Explore outra paisagem brasileira.",
+        "en": "Explore another Brazilian landscape."
+      }
+    },
+    {
+      "conceptId": "concept_amazon_no_bridge",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Explore outra paisagem brasileira.",
+        "en": "Explore another Brazilian landscape."
+      }
+    }
+  ],
+  "variants": ["pt-BR", "en"],
+  "media": {
+    "discover": {
+      "width": 1024,
+      "height": 1820,
+      "alt": {
+        "pt-BR": "Névoa sobre uma floresta tropical no Brasil ao amanhecer",
+        "en": "Mist over a tropical forest in Brazil at dawn"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "shubhankar saha",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/36836529/"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-04",
+      "hash": "e008b81a"
+    },
+    "deeper": {
+      "width": 1200,
+      "height": 700,
+      "alt": {
+        "pt-BR": "Névoa sobre morros de mata em Guarujá, São Paulo",
+        "en": "Mist over rainforest hills in Guarujá, São Paulo"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Matheus Lara",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/30893641/"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-04",
+      "hash": "8b50f41f"
+    },
+    "review": {
+      "width": 1000,
+      "height": 562,
+      "alt": {
+        "pt-BR": "Gotas de chuva numa janela",
+        "en": "Raindrops on a window"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Cihan Yüce",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/raindrops-on-window-creating-moody-atmosphere-30427235/"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-04",
+      "hash": "e1c96d18"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "Sobre a floresta amazônica, o ar úmido chega do Atlântico e as árvores soltam vapor pelas folhas; ele se junta numa larga faixa transparente que corre pelo céu, faz a curva nos Andes e leva chuva para o sudeste, até fazendas e uma cidade ao longe",
+        "en": "Over the Amazon rainforest, moist air arrives from the Atlantic and the trees release vapour from their leaves; it gathers into a broad see-through ribbon flowing through the sky, which turns at the Andes and carries rain south-east to farms and a distant city"
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-12-03"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-04",
+      "hash": "b9bd5d24"
+    }
+  }
+}

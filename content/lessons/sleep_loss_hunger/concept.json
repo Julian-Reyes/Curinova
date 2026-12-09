@@ -1,0 +1,100 @@
+{
+  "id": "concept_sleep_loss_hunger",
+  "topicId": "brain",
+  "clusterId": "cluster_sleep_and_dreams",
+  "clusterOrder": 5,
+  "tags": ["sleep-loss", "appetite", "hormones"],
+  "difficulty": "beginner",
+  "related": [
+    {
+      "conceptId": "concept_wake_sleepwalker",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Relembre outra experiência durante o sono.",
+        "en": "Revisit another sleep experience."
+      }
+    },
+    {
+      "conceptId": "concept_sleep_memory",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Compare com o efeito do sono nas lembranças.",
+        "en": "Compare with sleep’s effect on memory."
+      }
+    }
+  ],
+  "variants": ["pt-BR", "en"],
+  "media": {
+    "discover": {
+      "width": 1024,
+      "height": 1820,
+      "alt": {
+        "pt-BR": "Uma mulher procurando algo na geladeira aberta à noite, iluminada pela luz dela",
+        "en": "A woman searching an open fridge at night in its warm light"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Mohit Sharma",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/woman-searching-fridge-at-night-for-snack-32577114/"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-08",
+      "hash": "2e713bbb"
+    },
+    "deeper": {
+      "width": 1200,
+      "height": 700,
+      "alt": {
+        "pt-BR": "Uma pessoa comendo uma fatia de pizza num quarto aconchegante",
+        "en": "A person eating a slice of pizza in a cosy bedroom"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Sarah Dietz",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/faceless-man-enjoying-delicious-pizza-lying-in-bed-at-home-4234939/"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-03",
+      "hash": "45630af4"
+    },
+    "review": {
+      "width": 1000,
+      "height": 562,
+      "alt": {
+        "pt-BR": "Uma mesa de cabeceira com um despertador e um abajur",
+        "en": "A bedside table with an alarm clock and a lamp"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Justyna Grochowska",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/bedroom-in-scandinavian-style-9819651/"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-03",
+      "hash": "4aeb9a59"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "Duas cenas iguais na cozinha com a mesma mulher: depois de uma noite inteira, descansada, com um pequeno sinal verde e calmo no estômago, ela pega frutas e aveia; depois de uma noite curta, cansada, com um grande sinal laranja de fome e o verde fraco, ela vai até um armário iluminado de donuts, salgadinhos e doces",
+        "en": "Two matching kitchen scenes of the same woman: after a full night, rested, with a small calm green signal in her stomach, she reaches for fruit and oats; after a short night, tired, with a large orange hunger signal and a dim green one, she reaches for a glowing cupboard of doughnuts, crisps and sweets"
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-12-03"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-03",
+      "hash": "0da2b460"
+    }
+  }
+}

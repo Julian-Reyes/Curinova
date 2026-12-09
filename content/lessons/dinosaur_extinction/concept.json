@@ -1,0 +1,100 @@
+{
+  "id": "concept_dinosaur_extinction",
+  "topicId": "nature",
+  "clusterId": "cluster_dinosaurs_brazil",
+  "clusterOrder": 3,
+  "tags": ["dinosaurs", "extinction", "asteroid"],
+  "difficulty": "beginner",
+  "related": [
+    {
+      "conceptId": "concept_birds_are_dinosaurs",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Explore outra pista do passado.",
+        "en": "Explore another clue to the past."
+      }
+    },
+    {
+      "conceptId": "concept_terror_bird",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Explore outra pista do passado.",
+        "en": "Explore another clue to the past."
+      }
+    }
+  ],
+  "variants": ["pt-BR", "en"],
+  "media": {
+    "discover": {
+      "width": 1024,
+      "height": 1820,
+      "alt": {
+        "pt-BR": "Um esqueleto de Tiranossauro rex num museu",
+        "en": "A Tyrannosaurus rex skeleton in a museum"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Diego F. Parra",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/dinosaur-skeleton-in-a-museum-16923102/"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-04",
+      "hash": "b20d2af5"
+    },
+    "deeper": {
+      "width": 1200,
+      "height": 700,
+      "alt": {
+        "pt-BR": "Mapa em relevo da Península de Yucatán, no México, onde um leve sulco curvo marca a cratera soterrada de Chicxulub",
+        "en": "A relief map of Mexico's Yucatán Peninsula, where a faint curved trough marks the buried Chicxulub crater"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Shuttle Radar Topography Mission",
+        "platform": "Wikimedia Commons",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chicxulub.jpg"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-04",
+      "hash": "691d846a"
+    },
+    "review": {
+      "width": 1000,
+      "height": 562,
+      "alt": {
+        "pt-BR": "Um crânio fóssil de dinossauro sobre a rocha",
+        "en": "A fossil dinosaur skull on rock"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "James Lee",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/a-skull-is-shown-in-a-cave-28288844/"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-04",
+      "hash": "2fb900a8"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "À esquerda, um asteroide em chamas atinge o mar junto a uma costa e nuvens escuras de poeira se espalham pelo céu. No meio, um tiranossauro está entre samambaias murchas sob o céu sombrio, com pequenos vulcões fumegando bem ao fundo. À direita, pequenas aves num galho e um pequeno mamífero peludo sobrevivem",
+        "en": "Left, a fiery asteroid strikes the sea by a coast and dark dust clouds spread across the sky. In the middle, a Tyrannosaurus stands among withered ferns under the gloomy sky, with small volcanoes smoking far in the background. Right, small birds on a branch and a small furry mammal survive"
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-12-03"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-04",
+      "hash": "7596816e"
+    }
+  }
+}

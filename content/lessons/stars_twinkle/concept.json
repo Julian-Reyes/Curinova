@@ -1,0 +1,100 @@
+{
+  "id": "concept_stars_twinkle",
+  "topicId": "space",
+  "clusterId": "cluster_stars_and_universe",
+  "clusterOrder": 2,
+  "tags": ["stars", "atmosphere", "light"],
+  "difficulty": "beginner",
+  "related": [
+    {
+      "conceptId": "concept_made_of_stardust",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Continue explorando estrelas e o Universo.",
+        "en": "Keep exploring stars and the universe."
+      }
+    },
+    {
+      "conceptId": "concept_seeing_starlight_past",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Continue explorando estrelas e o Universo.",
+        "en": "Keep exploring stars and the universe."
+      }
+    }
+  ],
+  "variants": ["pt-BR", "en"],
+  "media": {
+    "discover": {
+      "width": 1024,
+      "height": 1820,
+      "alt": {
+        "pt-BR": "A Via Láctea se estendendo num céu escuro cheio de estrelas sobre o deserto do Atacama, no Chile",
+        "en": "The Milky Way stretching up a dark sky full of stars above the Atacama Desert in Chile"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "ESO/B. Tafreshi (twanight.org)",
+        "platform": "Wikimedia Commons",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Atacama_Milky_Way_panorama_(uhd_img_3803p-cc).jpg"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-03",
+      "hash": "ef32a816"
+    },
+    "deeper": {
+      "width": 1200,
+      "height": 700,
+      "alt": {
+        "pt-BR": "Um telescópio do Observatório Paranal, do ESO, lançando um laser ao céu em direção ao centro da Via Láctea, para criar uma estrela-guia artificial",
+        "en": "A telescope at ESO’s Paranal Observatory shining a laser into the sky towards the centre of the Milky Way, to make an artificial guide star"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "ESO/Yuri Beletsky",
+        "platform": "Wikimedia Commons",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Laser_Towards_Milky_Ways_Centre.jpg"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-03",
+      "hash": "4bd82fac"
+    },
+    "review": {
+      "width": 1000,
+      "height": 562,
+      "alt": {
+        "pt-BR": "Rastros circulares de estrelas em volta do polo celeste sobre o Observatório Nacional de Kitt Peak, feitos por uma fotografia de longa exposição",
+        "en": "Circular star trails around the celestial pole above Kitt Peak National Observatory, made by a long-exposure photograph"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "DESI Collaboration/DOE/KPNO/NOIRLab/NSF/AURA/L. Tyas",
+        "platform": "Wikimedia Commons",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kitt_Peak_National_Observatory_Beneath_Star_Trails_(noirlab2512ae).jpg"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-03",
+      "hash": "7f73e9b2"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "A luz de uma estrela distante viaja em linha reta pelo espaço escuro até chegar à atmosfera da Terra, desenhada como uma faixa de ar azul-claro cheia de bolsões que se movem e rodopiam. Dentro do ar o feixe ziguezagueia, desviado por cada bolsão, e chega ao olho de uma pessoa num morro à noite, por isso a estrela parece tremeluzir.",
+        "en": "Light from a distant star travels in a straight line through black space until it reaches Earth's atmosphere, drawn as a band of pale blue air full of drifting, swirling pockets. Inside the air the beam zigzags as each pocket bends it, and it reaches the eye of a person standing on a hilltop at night, so the star seems to shimmer."
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-12-03"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-03",
+      "hash": "44246977"
+    }
+  }
+}

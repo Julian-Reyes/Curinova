@@ -1,0 +1,100 @@
+{
+  "id": "concept_araripe_fossils",
+  "topicId": "nature",
+  "clusterId": "cluster_dinosaurs_brazil",
+  "clusterOrder": 6,
+  "tags": ["brazil", "fossils", "araripe"],
+  "difficulty": "beginner",
+  "related": [
+    {
+      "conceptId": "concept_oldest_dinosaurs_brazil",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Explore outra pista do passado.",
+        "en": "Explore another clue to the past."
+      }
+    },
+    {
+      "conceptId": "concept_dinosaur_colors",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Explore outra pista do passado.",
+        "en": "Explore another clue to the past."
+      }
+    }
+  ],
+  "variants": ["pt-BR", "en"],
+  "media": {
+    "discover": {
+      "width": 1024,
+      "height": 1820,
+      "alt": {
+        "pt-BR": "O planalto da Chapada do Araripe acima de uma estrada de terra e uma capelinha",
+        "en": "The Chapada do Araripe plateau above a dirt road and a small chapel"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Paulohenrique.fotografias",
+        "platform": "Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C3%81rea_de_Prote%C3%A7%C3%A3o_Ambiental_Chapada_do_Araripe_por_Paulohenrique.fotografias_(02).jpg"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-08",
+      "hash": "0e21b9ec"
+    },
+    "deeper": {
+      "width": 1200,
+      "height": 700,
+      "alt": {
+        "pt-BR": "Um fóssil do pterossauro Anhanguera santanae em exposição",
+        "en": "A fossil of the pterosaur Anhanguera santanae on display"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Tim Evanson",
+        "platform": "Wikimedia Commons",
+        "license": "CC BY-SA 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anhanguera_santanae_-_Pterosaurs_Flight_in_the_Age_of_Dinosaurs.jpg"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-04",
+      "hash": "a4f88102"
+    },
+    "review": {
+      "width": 1000,
+      "height": 562,
+      "alt": {
+        "pt-BR": "Um longo peixe fóssil Vinctifer",
+        "en": "A long Vinctifer fossil fish"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "James St. John",
+        "platform": "Wikimedia Commons",
+        "license": "CC BY 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vinctifer_comptoni_(fossil_fish)_(Santana_Formation,_Lower_Cretaceous;_northeastern_Brazil)_1_(32939649574).jpg"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-04",
+      "hash": "bcba3fae"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "Um morro em corte com camadas de rocha clara. Embaixo, um lago antigo como era: peixes nadando, uma libélula e insetos sobre a água, samambaias na margem e um pterossauro com crista planando no alto. Setas tracejadas sobem até os mesmos animais como fósseis nas camadas de cima, enquanto uma paleontóloga abre uma placa de rocha e revela um peixe fóssil",
+        "en": "A cut-away hillside of pale rock layers. Below, an ancient lake as it was: fish swimming, a dragonfly and insects on the water, ferns on the shore and a crested pterosaur gliding overhead. Dashed arrows lead up to the same animals as fossils in the layers above, while a palaeontologist splits open a slab to reveal a fossil fish"
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-12-03"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-04",
+      "hash": "8aa08f3e"
+    }
+  }
+}

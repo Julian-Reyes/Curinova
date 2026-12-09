@@ -1,0 +1,100 @@
+{
+  "id": "concept_coffee_tolerance",
+  "topicId": "body",
+  "clusterId": "cluster_food_caffeine",
+  "clusterOrder": 2,
+  "tags": ["caffeine", "tolerance", "coffee"],
+  "difficulty": "beginner",
+  "related": [
+    {
+      "conceptId": "concept_eight_glasses_water",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Veja outro efeito da alimentação ou do sono.",
+        "en": "Explore another food or sleep effect."
+      }
+    },
+    {
+      "conceptId": "concept_sugar_kids_hyper",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Veja outro efeito da alimentação ou do sono.",
+        "en": "Explore another food or sleep effect."
+      }
+    }
+  ],
+  "variants": ["pt-BR", "en"],
+  "media": {
+    "discover": {
+      "width": 1024,
+      "height": 1821,
+      "alt": {
+        "pt-BR": "Uma caneca laranja de café sobre uma mesa de trabalho",
+        "en": "A bright orange mug of coffee on a desk"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "mehmetakifarts",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/bright-orange-coffee-mug-on-work-desk-28734623/"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-04",
+      "hash": "e34f7b1a"
+    },
+    "deeper": {
+      "width": 1200,
+      "height": 700,
+      "alt": {
+        "pt-BR": "Uma mão servindo café numa mesa cheia de xícaras",
+        "en": "A hand pouring coffee on a table full of cups"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Lucas Andrade",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/hand-of-man-pouring-coffee-20643648/"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-04",
+      "hash": "8e93e0bc"
+    },
+    "review": {
+      "width": 1000,
+      "height": 562,
+      "alt": {
+        "pt-BR": "Um cappuccino com desenho de espuma numa xícara azul",
+        "en": "A cappuccino with latte art in a blue cup"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Pixabay",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/cup-of-coffee-on-saucer-459489/"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-03",
+      "hash": "ef819a0c"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "O mesmo rapaz toma a mesma caneca de café à mesa enquanto um calendário de parede perde folhas ao longo das semanas. Na primeira vez, uma grande explosão de energia o envolve e uma barra verde comprida aparece acima dele; depois, o brilho e a barra diminuem, mas nunca chegam a zero",
+        "en": "The same young man drinks the same mug of coffee at his desk while a wall calendar loses its pages over the weeks. The first time, a big burst of energy surrounds him and a long green bar sits above him; later, the glow and the bar shrink, but never to nothing"
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-12-03"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-03",
+      "hash": "1579a945"
+    }
+  }
+}

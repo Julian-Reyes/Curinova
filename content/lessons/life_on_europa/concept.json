@@ -1,0 +1,100 @@
+{
+  "id": "concept_life_on_europa",
+  "topicId": "space",
+  "clusterId": "cluster_solar_system_strange",
+  "clusterOrder": 4,
+  "tags": ["europa", "ocean", "habitability"],
+  "difficulty": "beginner",
+  "related": [
+    {
+      "conceptId": "concept_pluto_dwarf_planet",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Continue explorando o Sistema Solar.",
+        "en": "Keep exploring the Solar System."
+      }
+    },
+    {
+      "conceptId": "concept_sun_size",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Continue explorando o Sistema Solar.",
+        "en": "Keep exploring the Solar System."
+      }
+    }
+  ],
+  "variants": ["pt-BR", "en"],
+  "media": {
+    "discover": {
+      "width": 1024,
+      "height": 1820,
+      "alt": {
+        "pt-BR": "Europa, lua de Júpiter, vista pela sonda Galileo: um globo gelado e pálido cortado por longas rachaduras marrom-avermelhadas",
+        "en": "Jupiter’s moon Europa seen by the Galileo spacecraft, a pale icy globe criss-crossed by long reddish-brown cracks"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "NASA/JPL-Caltech/SETI Institute",
+        "platform": "Wikimedia Commons",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:PIA19048_realistic_color_Europa_mosaic_edited.jpg"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-03",
+      "hash": "9a7f857a"
+    },
+    "deeper": {
+      "width": 1200,
+      "height": 700,
+      "alt": {
+        "pt-BR": "Close da crosta de Europa: blocos de gelo de até 13 quilômetros, partidos e deslocados como gelo marinho",
+        "en": "Close-up of Europa’s crust: blocks of ice up to 13 kilometres across, broken apart and shifted like pack ice"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "NASA/JPL",
+        "platform": "Wikimedia Commons",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Europa_Ice_Rafts.jpg"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-03",
+      "hash": "037d8965"
+    },
+    "review": {
+      "width": 1000,
+      "height": 562,
+      "alt": {
+        "pt-BR": "Júpiter e suas faixas de nuvens vistos pela Voyager 1 em 1979, com as luas Europa, Ganimedes e Io ao lado",
+        "en": "Jupiter and its banded clouds seen by Voyager 1 in 1979, with the moons Europa, Ganymede and Io beside it"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Justin Cowart, from NASA Voyager 1 data",
+        "platform": "Wikimedia Commons",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jupiter_-_Voyager_1_(46027301945).png"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-03",
+      "hash": "271fee4c"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "Europa em corte, ao lado do gigante Júpiter: uma casca externa de gelo rachado, um oceano azul profundo por baixo e um núcleo de rocha no centro. Uma seta tracejada mostra água subindo do oceano através do gelo até uma mancha avermelhada na superfície.",
+        "en": "Europa cut open beside giant Jupiter: an outer shell of cracked ice, a deep blue ocean beneath it, and a rocky core at the centre. A dashed arrow traces water rising from the ocean up through the ice to a reddish patch on the surface."
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-12-03"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-03",
+      "hash": "58240ac7"
+    }
+  }
+}
