@@ -312,7 +312,7 @@
     "offline": "Offline use",
     "offlineDownload": "Download lessons for offline use",
     "offlineDownloadHint": "Saves the photos for your first lessons (up to 3 MB), so they work without internet. Skipped when data saver is on. Lessons you open are saved too.",
-    "offlineInApp": "Every lesson is saved on this device, so the app works without internet.",
+    "offlineInApp": "Lessons are saved on this device, so the app works without internet. New lessons arrive by themselves when you're online.",
     "privacy": "Privacy and data",
     "privacyBody": "Without an account, everything stays on this device: preferences, progress, saved lessons and reviews. None of it is sent to any server.",
     "exportSoon": "Export and import your data: coming soon.",

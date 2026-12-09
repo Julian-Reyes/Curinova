@@ -35,6 +35,11 @@ export const ContentManifestSchema = z.object({
   topics: z.record(z.string(), z.partialRecord(z.enum(LOCALES), fileName)),
   /** Lessons whose Discover photos are saved for offline use, per language (D28). */
   starterPack: z.partialRecord(z.enum(LOCALES), z.array(z.string())).optional(),
+  /**
+   * When the content was made: the commit time of the build's source (ISO 8601). The iPhone
+   * app takes the site's content only when it is newer than its own (D35).
+   */
+  generatedAt: z.string().optional(),
 });
 export type ContentManifest = z.infer<typeof ContentManifestSchema>;
 

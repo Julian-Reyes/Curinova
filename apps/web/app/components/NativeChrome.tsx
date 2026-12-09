@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import { useLocation } from 'react-router';
+import { nativeContent } from '../data/library';
 import { nativeCapabilities } from '../platform/native';
 
 /** Screens where a full-bleed photo card sits under the status bar. */
@@ -23,6 +24,7 @@ export function externalLink(target: EventTarget | null, origin: string): string
  * - Links to other sites (sources, Credits) open in the in-app browser, not Safari.
  * - The status bar text is light over dark screens and the photo feed, dark otherwise.
  * - `data-platform="ios"` on <html> lets the styles drop web-only touches (link callouts).
+ * - Newer lessons are downloaded from the live site, for the next launch.
  */
 export function NativeChrome() {
   const { pathname } = useLocation();
@@ -37,6 +39,19 @@ export function NativeChrome() {
     observer.observe(html, { attributes: true, attributeFilter: ['data-theme'] });
     return () => {
       observer.disconnect();
+    };
+  }, []);
+
+  // New lessons from the live site, for the next launch.
+  useEffect(() => {
+    let stop: (() => void) | undefined;
+    let cancelled = false;
+    void nativeContent()?.then((content) => {
+      if (!cancelled) stop = content.startContentUpdates();
+    });
+    return () => {
+      cancelled = true;
+      stop?.();
     };
   }, []);
 

@@ -61,6 +61,8 @@ export function buildContent(
   raw: ContentLibrary,
   channel: ContentChannel,
   photoBytes: (conceptId: string) => number | undefined = () => undefined,
+  /** When the content was made (the source's commit time), written into the manifest. */
+  generatedAt?: string,
 ): BuildResult {
   const lib = selectContent(raw, channel);
   const files = new Map<string, string>();
@@ -115,6 +117,7 @@ export function buildContent(
     media: mediaName,
     topics,
     starterPack: Object.fromEntries(LOCALES.map((l) => [l, packs[l].conceptIds])),
+    ...(generatedAt === undefined ? {} : { generatedAt }),
   };
   const manifestText = JSON.stringify(manifest);
   files.set(MANIFEST_FILE, manifestText);
