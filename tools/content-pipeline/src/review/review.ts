@@ -806,6 +806,10 @@ export async function runAction(ctx: ReviewContext, action: ReviewAction): Promi
       break;
     }
 
+    case 'approve-text':
+      // Runs the steps below as separate, logged actions once nothing would stop them.
+      return approveText(ctx, state, key, action.ms);
+
     case 'edit': {
       const l = action.locale;
       const v = variantIn(state.drafts, key, l);
@@ -976,6 +980,56 @@ export async function runAction(ctx: ReviewContext, action: ReviewAction): Promi
     'note' in action ? action.note.trim() : action.type === 'use-candidate' ? action.file : null;
   await log(locale, claimId, logNote);
   return { ok: true, message };
+}
+
+/**
+ * Approves every open claim, then the text, of each locale still waiting (founder,
+ * 2026-12-04). Everything that would stop it is checked first, so it never leaves a lesson
+ * half-approved. It doesn't touch pictures: those keep their own check.
+ */
+async function approveText(
+  ctx: ReviewContext,
+  state: State,
+  key: string,
+  ms: number,
+): Promise<ActionResult> {
+  const drafts = Object.fromEntries(
+    LOCALES.map((x) => [x, variantIn(state.drafts, key, x)]).filter(([, d]) => d),
+  ) as Partial<Record<Locale, LessonVariant>>;
+  const waiting = LOCALES.filter((l) => drafts[l] && drafts[l].reviewStatus !== 'reviewed');
+  if (waiting.length === 0) return fail(`no text left to approve in ${key}`);
+  for (const l of waiting)
+    if (!quizIn(state.drafts, key, l) || !conceptIn(state.drafts, key))
+      return fail(`no complete ${l} draft for ${key}`);
+  const blockers = blockersFor(drafts, lessonErrors(await errorsOf(state, ctx), key));
+  if (blockers.length > 0) return fail(`can't approve: ${blockers.join('; ')}`);
+  const stuck = waiting.flatMap((l) =>
+    (drafts[l]?.claims ?? [])
+      .filter(
+        (c) =>
+          c.humanVerdict === 'rejected' ||
+          (c.humanVerdict === 'pending' &&
+            (c.autoVerdict === 'unsupported' || c.autoVerdict === 'pending')),
+      )
+      .map((c) => `${c.id} (${l}, ${c.humanVerdict === 'rejected' ? 'rejected' : c.autoVerdict})`),
+  );
+  if (stuck.length > 0)
+    return fail(`nothing approved: these claims need a decision first: ${stuck.join(', ')}`);
+
+  const steps: ReviewAction[] = [
+    ...waiting
+      .filter((l) => drafts[l]?.claims.some((c) => c.humanVerdict === 'pending'))
+      .map((l) => ({ type: 'approve-claims' as const, key, locale: l, ms })),
+    ...waiting.map((l) => ({ type: 'approve-locale' as const, key, locale: l, ms })),
+  ];
+  for (const step of steps) {
+    const r = await runAction(ctx, step);
+    if (!r.ok) return r;
+  }
+  return {
+    ok: true,
+    message: `Approved all text in ${waiting.join(' and ')}: claims and lesson. Pictures still need their own check.`,
+  };
 }
 
 // ---- Editing ---------------------------------------------------------------------------

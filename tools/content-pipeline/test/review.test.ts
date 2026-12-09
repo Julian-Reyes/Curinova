@@ -159,6 +159,41 @@ describe('review queue and lesson', () => {
     expect((await act(ctx, { type: 'approve-locale', key: 'a2', locale: 'pt-BR' })).ok).toBe(true);
   });
 
+  it('approves all text in both locales at once, leaving the pictures unchecked', async () => {
+    const { ctx, root } = await setup();
+    const r = await act(ctx, { type: 'approve-text', key: 'a2' });
+    expect(r).toMatchObject({ ok: true, message: expect.stringMatching(/pt-BR and en/) });
+    expect(r.message).toMatch(/Pictures still need their own check/);
+    for (const l of ['pt-BR', 'en'])
+      expect(await read(root, `content/lessons/a2/variant.${l}.json`)).toMatchObject({
+        reviewStatus: 'reviewed',
+      });
+    expect(existsSync(join(root, 'content/drafts/lessons/a2'))).toBe(false);
+    expect((await readLog(root)).map((l) => [l.action, l.locale])).toEqual([
+      ['approve-claims', 'pt-BR'],
+      ['approve-claims', 'en'],
+      ['approve-locale', 'pt-BR'],
+      ['approve-locale', 'en'],
+    ]);
+    expect(await libraryErrors(root)).toEqual([]);
+    // Nothing left.
+    expect((await act(ctx, { type: 'approve-text', key: 'a2' })).ok).toBe(false);
+  });
+
+  it('approves no text at all when one claim needs a decision', async () => {
+    const { ctx, root } = await setup();
+    const path = 'content/drafts/lessons/a2/variant.en.json';
+    const v = await read(root, path);
+    (v.claims as Json[])[0]!.humanVerdict = 'rejected';
+    await writeFile(join(root, path), JSON.stringify(v));
+    const r = await act(ctx, { type: 'approve-text', key: 'a2' });
+    expect(r).toMatchObject({ ok: false, message: expect.stringMatching(/c1 \(en, rejected\)/) });
+    const pt = await read(root, 'content/drafts/lessons/a2/variant.pt-BR.json');
+    expect((pt.claims as Json[]).every((c) => c.humanVerdict === 'pending')).toBe(true);
+    expect(existsSync(join(root, 'content/lessons/a2'))).toBe(false);
+    expect(await readLog(root)).toEqual([]);
+  });
+
   it('shows each excerpt with the snapshot text around it, or says the snapshot is missing', async () => {
     const { ctx } = await setup();
     const lesson = await loadLesson(ctx, 'a2');

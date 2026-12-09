@@ -1,0 +1,100 @@
+{
+  "id": "concept_astronauts_float",
+  "topicId": "space",
+  "clusterId": "cluster_living_in_space",
+  "clusterOrder": 1,
+  "tags": ["iss", "microgravity", "gravity"],
+  "difficulty": "beginner",
+  "related": [
+    {
+      "conceptId": "concept_space_effects_on_body",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Veja outro aspecto da vida em órbita.",
+        "en": "Explore another part of life in orbit."
+      }
+    },
+    {
+      "conceptId": "concept_astronauts_taller",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Veja outro aspecto da vida em órbita.",
+        "en": "Explore another part of life in orbit."
+      }
+    }
+  ],
+  "variants": ["pt-BR", "en"],
+  "media": {
+    "discover": {
+      "width": 1024,
+      "height": 1820,
+      "alt": {
+        "pt-BR": "O astronauta Ed Lu flutuando de cabeça através do laboratório Destiny da estação espacial, entre prateleiras de equipamentos",
+        "en": "Astronaut Ed Lu floating head-first through the Destiny laboratory of the space station, among racks of equipment"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "NASA",
+        "platform": "NASA Image and Video Library",
+        "license": "Public domain",
+        "sourceUrl": "https://images.nasa.gov/details/iss007e05845"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-08",
+      "hash": "6938af0d"
+    },
+    "deeper": {
+      "width": 1200,
+      "height": 700,
+      "alt": {
+        "pt-BR": "Um astronauta em caminhada espacial, minúsculo ao lado dos enormes painéis solares da estação, com a curva da Terra acima",
+        "en": "A spacewalking astronaut dwarfed by the space station’s huge solar arrays, with the curve of Earth above"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "NASA",
+        "platform": "NASA Image and Video Library",
+        "license": "Public domain",
+        "sourceUrl": "https://images.nasa.gov/details/iss053e079613"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-03",
+      "hash": "1b459173"
+    },
+    "review": {
+      "width": 1000,
+      "height": 562,
+      "alt": {
+        "pt-BR": "Uma bola de futebol gasta flutuando na Cupola da estação espacial, emoldurada pelas janelas com a Terra abaixo",
+        "en": "A worn soccer ball floating in the space station’s Cupola, framed by the windows with Earth below"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "NASA",
+        "platform": "NASA Image and Video Library",
+        "license": "Public domain",
+        "sourceUrl": "https://images.nasa.gov/details/iss050e033912"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-03",
+      "hash": "f5f67ca1"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "A estação espacial numa órbita tracejada em volta da Terra, com uma seta longa puxando-a para baixo, em direção à Terra, e uma seta curta mostrando sua grande velocidade para a frente. Uma lupa redonda mostra o interior: um astronauta de roupa comum flutua, e o astronauta e as paredes da estação têm a mesma pequena seta para baixo, porque caem juntos.",
+        "en": "The space station on a dashed orbit around Earth, with a long arrow pulling it down towards Earth and a short arrow showing its fast speed forward. A round magnified view shows the inside: an astronaut in ordinary clothes floats, and the astronaut and the station walls both have the same small downward arrow, because they fall together."
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-12-03"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-03",
+      "hash": "b9e3359b"
+    }
+  }
+}

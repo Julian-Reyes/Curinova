@@ -1,0 +1,108 @@
+{
+  "id": "concept_hypnic_jerks",
+  "topicId": "brain",
+  "clusterId": "cluster_sleep_and_dreams",
+  "clusterOrder": 3,
+  "tags": ["hypnic-jerks", "sleep-onset", "muscle-movement"],
+  "difficulty": "beginner",
+  "related": [
+    {
+      "conceptId": "concept_wake_sleepwalker",
+      "type": "next",
+      "reason": {
+        "pt-BR": "Continue explorando o que acontece durante o sono.",
+        "en": "Keep exploring what happens during sleep."
+      }
+    },
+    {
+      "conceptId": "concept_sleep_paralysis",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Relembre outra experiência durante o sono.",
+        "en": "Revisit another sleep experience."
+      }
+    },
+    {
+      "conceptId": "concept_sleep_memory",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Compare com o efeito do sono nas lembranças.",
+        "en": "Compare with sleep’s effect on memory."
+      }
+    }
+  ],
+  "variants": ["pt-BR", "en"],
+  "media": {
+    "discover": {
+      "width": 1024,
+      "height": 1820,
+      "alt": {
+        "pt-BR": "Uma mulher cansada cochilando no sofá com um notebook",
+        "en": "A tired woman dozing on a sofa with a laptop"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Mikhail Nilov",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/woman-sleeping-on-a-brown-couch-with-laptop-on-her-chest-6894281/"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-09",
+      "hash": "90fc669d"
+    },
+    "deeper": {
+      "width": 1200,
+      "height": 700,
+      "alt": {
+        "pt-BR": "Um homem dormindo encostado na janela de um trem",
+        "en": "A man asleep against a train window"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Leah Newhouse",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/man-sitting-near-window-325525/"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-08",
+      "hash": "3e3aead8"
+    },
+    "review": {
+      "width": 1000,
+      "height": 562,
+      "alt": {
+        "pt-BR": "Travesseiros e roupa de cama brancos e macios",
+        "en": "Soft white pillows and bedding"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Castorly Stock",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/white-pillows-on-bed-3755585/"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-03",
+      "hash": "5a60989c"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "A mesma pessoa aparece três vezes numa cama comprida, com a cor passando do amarelo quente ao azul da noite: acordada lendo, depois pegando no sono quando o braço e a perna dão um tranco enquanto ela sonha com o pé escorregando de um degrau, e por fim dormindo tranquila",
+        "en": "The same person appears three times in a long bed, with colour fading from warm yellow to night blue: awake reading, then drifting off as their arm and leg suddenly jerk while they dream of a foot slipping off a step, then peacefully asleep"
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-12-03"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-03",
+      "hash": "a5df2181"
+    }
+  }
+}

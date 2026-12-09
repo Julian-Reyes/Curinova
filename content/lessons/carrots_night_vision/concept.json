@@ -1,0 +1,100 @@
+{
+  "id": "concept_carrots_night_vision",
+  "topicId": "body",
+  "clusterId": "cluster_senses_up_close",
+  "clusterOrder": 4,
+  "tags": ["carrots", "vision", "myth"],
+  "difficulty": "beginner",
+  "related": [
+    {
+      "conceptId": "concept_more_than_five_senses",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Explore outra forma de perceber o mundo.",
+        "en": "Explore another way we perceive the world."
+      }
+    },
+    {
+      "conceptId": "concept_cold_food_bland",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Explore outra forma de perceber o mundo.",
+        "en": "Explore another way we perceive the world."
+      }
+    }
+  ],
+  "variants": ["pt-BR", "en"],
+  "media": {
+    "discover": {
+      "width": 1024,
+      "height": 1821,
+      "alt": {
+        "pt-BR": "Cenouras laranja enfileiradas lado a lado sobre uma superfície escura",
+        "en": "Orange carrots lined up side by side on a dark surface"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Eva Bronzini",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/orange-carrots-on-the-table-5740403/"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-09",
+      "hash": "bb56c5e5"
+    },
+    "deeper": {
+      "width": 1200,
+      "height": 700,
+      "alt": {
+        "pt-BR": "Uma rua com neblina à noite, iluminada por postes amarelos",
+        "en": "A misty street at night lit by yellow street lamps"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Lukas Kosc",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/misty-night-street-with-fog-in-bratislava-35192684/"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-03",
+      "hash": "862e9d4e"
+    },
+    "review": {
+      "width": 1000,
+      "height": 562,
+      "alt": {
+        "pt-BR": "Mãos de luvas plantando mudas de alface",
+        "en": "Gloved hands planting lettuce seedlings"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Helena Lopes",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/gardener-hands-over-plants-on-ground-27176054/"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-03",
+      "hash": "c4048305"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "Um rapaz aperta os olhos num caminho de jardim escuro e borrado, à noite. Depois de comer uma cenoura, ele vê com clareza o caminho, um banco e um gato sob o luar. Ao lado, alguém com uma enorme pilha de cenouras vê a mesma cena, sem visão noturna extra",
+        "en": "A young man squints on a dark, blurry garden path at night. After eating a carrot, he sees the path, a bench and a cat clearly in the moonlight. Beside him, someone with a huge pile of carrots sees the same scene, with no extra night vision"
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-12-03"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-03",
+      "hash": "6f5508ce"
+    }
+  }
+}

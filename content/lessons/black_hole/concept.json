@@ -1,0 +1,100 @@
+{
+  "id": "concept_black_hole",
+  "topicId": "space",
+  "clusterId": "cluster_stars_and_universe",
+  "clusterOrder": 1,
+  "tags": ["black-hole", "gravity", "stars"],
+  "difficulty": "beginner",
+  "related": [
+    {
+      "conceptId": "concept_stars_twinkle",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Continue explorando estrelas e o Universo.",
+        "en": "Keep exploring stars and the universe."
+      }
+    },
+    {
+      "conceptId": "concept_made_of_stardust",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Continue explorando estrelas e o Universo.",
+        "en": "Keep exploring stars and the universe."
+      }
+    }
+  ],
+  "variants": ["pt-BR", "en"],
+  "media": {
+    "discover": {
+      "width": 1024,
+      "height": 1821,
+      "alt": {
+        "pt-BR": "Simulação de computador da NASA de um buraco negro: uma esfera escura cercada por um redemoinho laranja brilhante de gás quente, com a luz curvada num halo em volta",
+        "en": "NASA computer simulation of a black hole: a dark sphere ringed by a bright orange swirl of hot gas, its light bent into a halo around it"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "NASA’s Scientific Visualization Studio",
+        "platform": "Wikimedia Commons",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beyond_the_Brink-_Tracking_a_Simulated_Plunge_into_a_Black_Hole_(SVS14585_-_1_BH_Viz_20_rg_019c).jpg"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-04",
+      "hash": "f65122b5"
+    },
+    "deeper": {
+      "width": 1200,
+      "height": 700,
+      "alt": {
+        "pt-BR": "Simulação de computador da NASA de um buraco negro: um centro escuro dentro de um anel fino e brilhante, envolto por um disco de gás quente cuja parte de trás aparece curvada para cima",
+        "en": "NASA computer simulation of a black hole: a dark centre inside a thin bright ring, wrapped in a glowing disc of hot gas whose far side is bent up into view"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "NASA’s Scientific Visualization Studio",
+        "platform": "Wikimedia Commons",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beyond_the_Brink-_Tracking_a_Simulated_Plunge_into_a_Black_Hole_(SVS14585_-_1_BH_Viz_20_rg_019c).jpg"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-03",
+      "hash": "a979cb5c"
+    },
+    "review": {
+      "width": 1000,
+      "height": 562,
+      "alt": {
+        "pt-BR": "A galáxia Centaurus A, uma bola brilhante de estrelas cortada por uma faixa escura de poeira",
+        "en": "The galaxy Centaurus A, a glowing ball of stars crossed by a dark lane of dust"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "ESO",
+        "platform": "Wikimedia Commons",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Centaurus_A.jpg"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-04",
+      "hash": "1914b333"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "Um buraco negro como uma esfera totalmente preta dentro de um círculo tracejado que marca o ponto sem volta, cercada por um disco laranja brilhante de gás quente. Três raios de luz vêm da esquerda: o mais distante se curva um pouco em direção ao buraco negro e escapa, o mais próximo se curva mais e ainda escapa, e o que mira o círculo tracejado o atravessa e se enrola para dentro. Mais longe, um pequeno planeta segue tranquilo numa grande órbita tracejada.",
+        "en": "A black hole as a perfectly black sphere inside a dashed circle marking the point of no return, ringed by a glowing orange disc of hot gas. Three rays of light come from the left: the farthest bends slightly towards the black hole and escapes, the closer one bends more and still escapes, and the one aimed at the dashed circle crosses it and curls inside. Farther out, a small planet travels safely along a large dashed orbit."
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-12-03"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-03",
+      "hash": "121e1a9b"
+    }
+  }
+}

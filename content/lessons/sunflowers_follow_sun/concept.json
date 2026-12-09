@@ -1,0 +1,100 @@
+{
+  "id": "concept_sunflowers_follow_sun",
+  "topicId": "nature",
+  "clusterId": "cluster_smart_plants",
+  "clusterOrder": 4,
+  "tags": ["sunflowers", "circadian-rhythm", "pollination"],
+  "difficulty": "beginner",
+  "related": [
+    {
+      "conceptId": "concept_amazon_lungs_myth",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Explore outro processo vegetal.",
+        "en": "Explore another plant process."
+      }
+    },
+    {
+      "conceptId": "concept_plants_airborne_warnings",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Explore outro processo vegetal.",
+        "en": "Explore another plant process."
+      }
+    }
+  ],
+  "variants": ["pt-BR", "en"],
+  "media": {
+    "discover": {
+      "width": 1024,
+      "height": 1820,
+      "alt": {
+        "pt-BR": "Fileiras de girassóis num campo, todos com a cabeça virada para o mesmo lado",
+        "en": "Rows of sunflowers in a field, their heads all facing the same way"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Jesús Esteban San José",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/a-sunflower-field-at-sunset-17843976/"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-09",
+      "hash": "1aa28143"
+    },
+    "deeper": {
+      "width": 1200,
+      "height": 700,
+      "alt": {
+        "pt-BR": "Um campo de girassóis sob o céu nublado",
+        "en": "A sunflower field under a cloudy sky"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Good Free Photos.com",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/sunflower-field-1312017/"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-08",
+      "hash": "3e14b533"
+    },
+    "review": {
+      "width": 1000,
+      "height": 562,
+      "alt": {
+        "pt-BR": "Uma abelha em flores amarelas",
+        "en": "A honeybee on yellow flowers"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Phil Mitchell",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/bee-on-yellow-flowers-17737840/"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-04",
+      "hash": "53ed2e51"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "Um botão de girassol jovem se inclina para o sol nascente, aponta para cima ao meio-dia e se inclina para o sol poente, depois volta durante a noite, sob a lua. Ao lado, um girassol já aberto fica virado para o sol da manhã o dia todo enquanto abelhas voam até ele",
+        "en": "A young sunflower bud bends toward the rising sun, points up at midday and bends toward the setting sun, then swings back during the night under the moon. Beside it, a fully open sunflower keeps facing the morning sun all day while bees fly to it"
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-12-03"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-04",
+      "hash": "6478c618"
+    }
+  }
+}

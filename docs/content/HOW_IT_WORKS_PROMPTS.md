@@ -1,4 +1,4 @@
-# "How it works" diagram prompts (53 lessons, plus batch 3)
+# "How it works" diagram prompts (53 lessons, plus batches 3 and 4)
 
 ChatGPT prompts for the pictures in Go Deeper's **How it works** box. All 53 were generated on 2026-11-10 by Claude Code on the founder's ChatGPT account and checked for accuracy before being kept; the prompts below are the versions that worked, with any correction folded in.
 
@@ -15,6 +15,411 @@ ChatGPT prompts for the pictures in Go Deeper's **How it works** box. All 53 wer
 4. Save as `<lesson>_diagram.png` and run `pnpm media:add <folder>`; then fill in alt text and the origin in the lesson's `concept.json`.
 
 The old SVG reference pictures stay in `docs/content/how-it-works/` for comparison.
+
+## Batch 4 (72 lessons, started 2026-12-03)
+
+Same style as batch 3: use the batch 3 style line after each prompt. Each lesson gets a fresh ChatGPT chat. Originals are in `~/Downloads/lumen-diagrams-b4/final/` (every try in `tries/`).
+
+- **Check sizes in space scenes.** ChatGPT drew Pluto almost as big as Neptune, then too small to find. It also drew Earths far too big next to the Sun. Give sizes as fractions or pixel widths ("each Earth about 14 pixels wide"), not "smaller".
+- **Ancient Mars got grass.** Say "no green, no vegetation" in the first prompt.
+
+### Solar system's strangest
+
+#### venus_hotter_than_mercury
+
+- **Prompt:** `Why Venus is hotter than Mercury, as one picture in three parts from left to right. At the far left edge, part of the bright yellow Sun. Next to it, small grey cratered Mercury, close to the Sun, with no atmosphere: wavy yellow sunlight arrows hit its surface and wavy red heat arrows leave the surface and go straight back out to space. Further to the right, farther from the Sun, Venus, a bit larger, wrapped in a very thick pale yellow-cream cloudy atmosphere shown as a cutaway so the glowing orange-red rocky surface is visible underneath: yellow sunlight arrows pass through the clouds to the surface, and wavy red heat arrows rise from the surface but bend back down inside the thick atmosphere, trapped, with only one small red arrow escaping. Black starry space background.`
+- **Check:** Mercury's heat escapes; Venus's heat curls back down.
+
+#### water_on_mars
+
+- **Prompt:** `Water on Mars, then and now, as one picture split into two halves joined by a long curved arrow from left to right showing the passage of time. Left half, ancient Mars billions of years ago: a reddish landscape with no green and no vegetation, with a winding blue river flowing down into a crater that holds a blue lake, building a fan-shaped delta where it enters, under a hazy pale bluish-tan sky. Right half, Mars today: the same crater, now dry and red, the old river channel and delta still visible as dry dusty ground, under a thin butterscotch-pink sky; the front edge of the ground is shown as a cutaway slice revealing a bright white layer of ice buried just beneath the red soil, and a flat, low white polar ice cap lies on the far curved horizon in the upper right, like a thin white band at the edge of the planet. No rivers or lakes in the right half.`
+- **Check:** No green anywhere. The polar cap is a band on the horizon, not snow on a peak.
+
+#### saturn_rings
+
+- **Prompt:** `What Saturn's rings are made of. On the left, the planet Saturn with its broad rings, seen from slightly above at a gentle tilt, pale gold bands on the planet, against black space. A small dashed circle on the rings leads with a dashed line to a large round magnified inset on the right: inside it, countless separate pieces of white and slightly bluish water ice of very different sizes, from tiny sparkling grains and pebbles to a few rough chunks like small boulders, spread apart with black space between them, all drifting in the same direction along thin curved dashed orbit arrows. The inset shows clearly that the ring is not a solid sheet but many separate orbiting pieces.`
+- **Check:** The pieces are separate, and the arrows all point the same way.
+
+#### life_on_europa
+
+- **Prompt:** `Inside Jupiter's moon Europa, as a cutaway. In the centre-left, Europa shown as a sphere with a wedge cut out like a slice of cake, revealing its layers: on the outside, a thin bright white-and-pale-tan icy shell criss-crossed by long reddish-brown cracks; beneath the ice, a thick deep-blue liquid water ocean layer; at the centre, a brown-grey rocky interior. Behind it on the right, the giant banded planet Jupiter, large and partly cut off, glowing softly. A small dashed circle on Europa's surface marks a reddish-brown patch, and a thin dashed arrow rises from the blue ocean up through the ice to that patch. No living things, no fish, no creatures, no spacecraft. Black starry space background.`
+- **Check:** No life drawn, since none has been found.
+
+#### pluto_dwarf_planet
+
+- **Prompt:** `Why Pluto is a dwarf planet: comparing two orbits around the Sun, seen from above at a slight angle. A small glowing Sun at the far left edge. Two long gently curved orbit paths drawn as thin dashed lines arcing from left to right across the picture, one above the other. The lower, inner orbit belongs to Neptune, a large blue planet sitting on its path; its lane is completely clear and empty, with nothing else near it. The upper, outer orbit belongs to Pluto, a small round tan-and-cream world with a pale heart-shaped patch, the same size as the largest icy bodies around it, with a soft thin glowing ring around it so the eye finds it; its lane is crowded with many other small icy bodies of different sizes, scattered all along and around Pluto's path in a wide band, so Pluto clearly shares its neighbourhood. Black starry space background.`
+- **Check:** Neptune is much bigger than Pluto. Pluto is about the size of the largest icy bodies and still easy to find.
+
+#### sun_size
+
+- **Prompt:** `How big the Sun is compared with Earth, at true relative scale. The Sun as a huge glowing orange-yellow disc so big that only its left part fits in the picture: its round edge curves down through the middle of the image and it fills the left half, with soft surface granules and a few small dark sunspots. On the right half, in black space, a single tiny blue-and-white Earth. A thin horizontal dashed line runs straight across the Sun's visible part from its edge towards its hidden centre, with a short row of tiny Earths lined up edge to edge along the start of this line, starting a little in from the left edge of the picture. The Sun's full diameter is about 1600 pixels, so each Earth must be only about 14 pixels wide. Black space background with a few faint stars.`
+- **Check:** Measure it: Earth's width × 109 ≈ the Sun's diameter. The kept version comes to about 100.
+
+### Stars and black holes
+
+#### black_hole
+
+- **Prompt:** `What a black hole is, seen side-on against black starry space. In the centre, a perfectly black round sphere with no light coming from it, surrounded by a thin dashed circle just at its edge marking the boundary of no return. Around it, a glowing orange-and-gold disc of hot swirling gas seen at a slight tilt. Three thin light-ray arrows coming in from the left. The two upper rays pass above the black hole: each enters already high, runs perfectly flat and straight until it is directly above the black hole, then curves only downward, towards it, and leaves to the right on a straight line sloping gently downward; the closer ray bends more sharply than the far one, and neither ever rises. The third ray, aimed at the dashed circle, crosses it and curls inward, ending inside, never coming back out. Farther out, a small rocky planet travels safely along a large dashed circular orbit around the black hole.`
+- **Check:** Gravity bends light towards the black hole. ChatGPT twice drew the escaping rays bulging away from it.
+
+#### stars_twinkle
+
+- **Prompt:** `Why stars twinkle, as a side view from space down to the ground. At the top left, in black space, a small bright white star sending one thin straight beam of light down and to the right. The beam reaches Earth's atmosphere, shown as a wide band of pale blue air across the middle of the picture, filled with soft swirling translucent pockets of air of slightly different shades, like wavy lenses drifting sideways (small curved arrows show them moving). Inside this band the beam stops being straight: it zigzags and wobbles gently as each pocket bends it a little. Below the air band, at the bottom right, a dark night-time hilltop where a person stands looking up; the wobbly beam reaches their eye, and a small four-pointed sparkle by the star's position shows the star seeming to shimmer. Above the atmosphere the beam is perfectly straight and calm.`
+- **Check:** The beam is straight in space and wobbles only in the air.
+
+#### made_of_stardust
+
+- **Prompt:** `Where the atoms in your body came from, as one story in four scenes from left to right, joined by gentle curved arrows. Scene 1, far left: the young universe as a soft glowing haze filled with many tiny pale blue balls (hydrogen atoms), no stars yet. Scene 2: a huge old star in its final explosion, a bright burst throwing outward a spray of new coloured balls: black balls (carbon) and red balls (oxygen), mixed with some pale blue ones. Scene 3: a dark cloud of gas and dust holding these coloured balls, with a young yellow Sun and small planets forming in its centre. Scene 4, far right: a simple friendly person standing on a small curved piece of green Earth, with a few tiny black, red and pale blue balls floating around them to show these atoms are now in their body. Black-blue space background across the picture.`
+- **Check:** Only blue (hydrogen) balls before the first stars; black and red ones appear in the explosion.
+
+#### seeing_starlight_past
+
+- **Prompt:** `Why looking at the sky means seeing the past: light takes time to travel. At the right side, the small blue Earth with a tiny person standing on top, looking up and left through a small telescope. Two paths of light come to the person from the left, each drawn as a thin dashed line with small glowing light pulses spaced along it, all heading right towards the person. Upper path: short, from a bright white star fairly close by in the middle of the picture, with only a few pulses on the way. Lower path: much longer, starting at the far left from a small faint spiral galaxy far away, with many pulses spread along the whole long way. In both paths, the pulse nearest the Earth is just reaching the telescope. Black starry space background.`
+- **Check:** The galaxy's path is much longer than the star's.
+
+#### expanding_universe
+
+- **Prompt:** `The expanding universe, as three panels side by side from left to right showing the same patch of space at three times, joined by arrows. In each panel, the same five small spiral and elliptical galaxies sit on a faint four-by-four square grid drawn with thin dashed lines. Left panel: the grid squares are small and the galaxies close together. Middle panel: the grid squares are bigger and the galaxies farther apart. Right panel: the grid squares are much bigger and the galaxies much farther apart. Every galaxy is exactly the same size in all three panels: only the space between them grows. Along the bottom of the picture, one long wavy line of light runs under all three panels: under the left panel its waves are short and tightly packed and coloured blue, under the middle panel longer and yellow, under the right panel long, stretched out and red.`
+- **Check:** The galaxies don't grow (ChatGPT enlarged them at first), and all three grids are four by four.
+
+### Living in space
+
+#### astronauts_float
+
+- **Prompt:** `Why astronauts float: they are falling around Earth together with their space station. On the left, a large part of the blue Earth, its curved edge filling the lower left. Around it, a dashed circular orbit path, and on it the International Space Station, small but recognisable with its solar panels. From the station, two arrows: a long thick arrow pointing straight down towards the centre of the Earth (gravity, still strong), and an arrow pointing forward along the orbit (its very fast sideways speed). On the right, a large round magnified bubble connected to the station by a dashed line, showing a cutaway of the inside of the station with an astronaut floating in mid-air; the astronaut and the station walls each have an identical small arrow pointing in the same direction towards Earth, showing they fall together at the same rate. Black space background with a few stars.`
+- **Fix sent:** inside the station astronauts wear ordinary clothes, not spacesuits (polo shirt, cargo trousers, socks).
+- **Check:** The astronaut and the walls have the same arrow; nobody wears a spacesuit indoors.
+
+#### space_effects_on_body
+
+- **Prompt:** `What long stays in space do to the body, as two matching side-view figures of the same astronaut standing side by side on a plain soft grey background, joined by a gentle arrow from left to right. Left figure, on Earth: normal proportions, with a see-through view showing solid white leg and hip bones, full red thigh and calf muscles, and body fluid shown as soft blue shading spread evenly through the body, mostly in the legs. Right figure, after months in space, floating slightly off the ground: the face a little puffier and rounder, the blue fluid shading now gathered in the chest and head, with small upward arrows along the body showing fluid moving towards the head; the legs thinner, the thigh and calf muscles visibly smaller, and the leg and hip bones drawn paler and more porous. A small round inset by the right figure's eye shows the back of the eye slightly flattened.`
+- **Check:** Smaller muscles, more porous bones, fluid moving up, flattened eye. First try kept.
+
+#### astronauts_taller
+
+- **Prompt:** `Why astronauts come back slightly taller: their spine stretches without gravity. Two side views of the same astronaut in a simple polo shirt and trousers, with a see-through view of the spine showing the vertebrae as pale bones and the soft discs between them as small blue cushions. Left, on Earth: standing on the ground, a few downward arrows pressing on the head and shoulders, the blue discs slightly squashed flat and the vertebrae close together. Right, floating inside the space station: the same person floating upright, no arrows, the blue discs thicker and rounder and the vertebrae spread a little further apart, so the whole spine is a little longer. A thin horizontal dashed line runs across the picture at the top of the left figure's head, and the right figure's head rises just a little above that line, with a small double-headed arrow showing the small gain in height. Light neutral background.`
+- **Fix sent:** remove the planet from the Earth side (plain room instead), and put both figures' feet at the same height so only body length differs.
+- **Check:** The comparison is fair: the feet are nearly level and the head is only slightly higher.
+
+#### astronauts_sleep
+
+- **Prompt:** `How astronauts sleep on the space station, in two parts. Left part: a cutaway of a small crew cabin on the space station, about the size of a phone booth, with an astronaut asleep inside a sleeping bag that is strapped flat against the wall with straps at the top and bottom, arms floating gently in front, a small laptop and a lamp fixed to the wall beside them. Right part: the Earth seen from space, half in sunlight and half in night shadow, with the space station small on a dashed circular orbit around it; arrows along the orbit show it going round and round, and at the points where the orbit crosses from the night side into the sunlit side, a small bright sunrise burst marks each new sunrise. Black space background.`
+- **Fix sent:** a much smaller station inside the frame, the night half as the same globe in shadow (the first try showed a second copy of the Americas), and sunlight glowing from the left.
+- **Check:** One Earth, lit from the left; the station isn't cut off.
+
+#### eating_in_space
+
+- **Prompt:** `Why astronauts eat tortillas instead of bread, as two side-by-side scenes inside the space station, separated by a soft vertical divider. Left scene: a slice of bread floating in the air breaking apart, with a cloud of small crumbs drifting away in all directions, some of the crumbs heading towards an air vent grille and towards a control panel with small switches on the wall; a few thin dashed lines show the crumbs drifting. Right scene: a round flat tortilla holding a filling, neatly folded, floating calmly in one piece next to a strip of velcro on the wall holding a sealed food pouch, with no crumbs at all. Light, clean station interior with handrails.`
+- **Check:** Crumbs drift towards the vent and the switches; the tortilla has none. First try kept.
+
+### Thinking traps
+
+#### first_price_anchor
+
+- **Prompt:** `The anchoring effect: a first number pulls later guesses towards it, even when it is random. Two matching scenes side by side, each with the same friendly person in casual clothes. In each scene, a colourful prize wheel stands on a small table; the wheel's segments are not numbers but small bars of different heights, from very short to very tall. Left scene: the wheel's pointer has stopped on a very short bar, which glows. Next to the wheel, the person is drawing their own guess as a bar on a small easel board, and the bar they draw is also short; a gentle dashed curved arrow runs from the glowing short bar on the wheel to their short guess bar. Right scene: the wheel's pointer has stopped on a very tall bar, which glows, and the same person draws a tall guess bar on the easel, with the same dashed arrow from the wheel to the guess. Above both people, a small identical thought bubble shows the same simple globe, to show they are guessing about the same question. Soft neutral background.`
+- **Fix sent:** `Very good; the left scene is perfect, keep it exactly. Fix the right scene only: rotate its wheel so that the very tall bar sits directly under the red pointer at the top and glows, and the dashed arrow must start from that tall bar and end at the tall bar he is drawing. In the right scene the short bar must not be under the pointer.`
+- **Check:** Bars instead of numbers keep the picture text-free. The first try pointed both wheels at the short bar.
+
+#### loss_aversion_context
+
+- **Prompt:** `Loss aversion: in a choice, a possible loss can weigh more than an equal gain. In the centre, a large old-fashioned balance scale on a wooden table. On the left pan, a small stack of five gold coins with a soft green glow and a small green upward arrow above it (the coins you could win). On the right pan, an identical stack of five gold coins with a soft red glow and a small red downward arrow (the same coins you could lose). Even though the two stacks are exactly the same size, the scale tips clearly down on the right, loss side, as if the lost coins were heavier. Beside the table, a thoughtful person in casual clothes stands looking at the tipped scale, one hand on their chin, about to decide whether to accept a coin-toss bet; a single coin spins in the air above their other hand. Soft neutral background.`
+- **Check:** The two stacks are the same size; only the loss side is heavier.
+
+#### confirmation_bias_evidence
+
+- **Prompt:** `Confirmation bias: we tend to look only for evidence that fits what we already believe. A dark, wide room seen from the side. In the middle, a curious person in casual clothes holds a torch (flashlight). Above their head, a small thought bubble shows one blue circle: the idea they believe. The torch's bright cone of light falls only on a cluster of blue circles on the floor and wall in front of them, which fit their idea, and they smile at them. All around the edges of the room, outside the beam and only dimly visible in the shadows, there are many orange triangles that do not fit the idea; some are even right behind the person. A faint dashed arc shows where the torch could turn to light them up.`
+- **Check:** Only fitting evidence (blue circles) is lit; the rest stays in shadow.
+
+#### sunk_cost_trap
+
+- **Prompt:** `The sunk-cost trap: money already spent is gone whichever way you choose, so only the options ahead should count. A person in casual clothes, holding a paper ticket, stands where a path splits in two, seen from the side. Behind them, back where they came from, a deep round pit holds a pile of gold coins they already spent; a dashed arrow tries to curve back up out of the pit but stops, showing the coins cannot come back either way. Ahead, the path forks: the upper-left branch leads to a grey, gloomy theatre building under a little rain cloud (the event they paid for but no longer want to attend); the lower-right branch leads to a bright, sunny park with friends having a picnic (what they would actually enjoy now). The person looks thoughtfully between the two branches, not back at the pit.`
+- **Check:** The spent coins stay in the pit whichever branch is chosen.
+
+#### scarcity_messages
+
+- **Prompt:** `Why 'only a few left' makes things seem more valuable. Two matching scenes side by side in a simple shop, separated by a soft vertical divider, with the same shopper in casual clothes. Left scene: a wooden shelf completely full of identical round glass jars of honey; the shopper strolls past calmly, glancing at them with a relaxed face and hands in pockets. Right scene: the very same shelf, now almost empty, with just three of the identical honey jars left at one end; a soft golden glow surrounds the three jars, the shopper's eyes are wide, and they hurry towards them reaching out a hand, with small motion lines behind them. The jars are exactly the same in both scenes: only how many are left has changed.`
+- **Check:** Same jars in both scenes; only the number left changes.
+
+#### placebo_pain
+
+- **Prompt:** `How a placebo trial works, as three groups of people side by side, each group of three seated adults on a simple bench, separated by soft gaps. Every person has a sore knee, shown as a soft red glow on one knee. Group one, on the left: each person holds a small white pill and a glass of water; their red knee glows have shrunk to small faint spots. Group two, in the middle: each holds an identical-looking small white pill, and a small round magnified bubble beside them shows the pill cut open, plain white inside with nothing active (a sugar pill); their red glows have also shrunk, a little less than group one but clearly. Group three, on the right: no pills at all; their red glows have shrunk only slightly. A researcher in a white coat with a clipboard stands at the far right edge, looking across all three groups. Light neutral background.`
+- **Check:** Glows go from faintest (real pill) to medium (sugar pill) to strongest (no pill). The differences are gentle, as in real trials.
+
+### Sleep and dreams
+
+#### why_we_dream
+
+- **Prompt:** `Why we dream: scientists have several ideas and no single settled answer. At the bottom centre, a person asleep in bed at night, eyes closed, in a calm bedroom lit by soft moonlight. From their head rises a large soft dream cloud that splits into three separate rounded bubbles side by side, each showing a different idea. Left bubble (memory): floating photographs and a small open book, with gentle glowing threads linking them, like the day's memories being sorted. Middle bubble (emotion): a soft glowing heart surrounded by gentle swirls of warm and cool colours. Right bubble (rehearsal): the same person practising a situation, such as jumping safely over a puddle on a path or giving a speech to a small audience. Between the three bubbles, faint dashed lines connect them, showing the ideas may overlap. Night-blue background with a few stars.`
+- **Check:** Three ideas side by side, none shown as the winner.
+
+#### sleep_paralysis
+
+- **Prompt:** `Sleep paralysis: the mind wakes up while the body is still in sleep mode. Three matching side-view panels of the same person lying in the same bed at night, each with a see-through view of the brain and the body. Panel 1, dreaming (REM sleep): eyes closed, the brain glows soft purple with a tiny dream cloud above the head, and the whole body is tinted calm blue to show the muscles are switched to stillness. Panel 2, fully awake: eyes open, the brain glows warm yellow, the body is its normal warm colour, and the person is stretching an arm up. Panel 3, sleep paralysis: eyes open and aware, the brain glows warm yellow like panel 2, but the body is still tinted calm blue like panel 1 and lies completely still; in the dark doorway of the room a very faint, soft dashed outline of a figure hints at the feeling that someone is there, drawn gently, not scary. Thin arrows join panel 1 to panel 2 and panel 1 to panel 3. Night-blue background.`
+- **Check:** Awake (yellow) brain with a still (blue) body in panel 3. The doorway figure is a faint dashed outline, not frightening.
+
+#### hypnic_jerks
+
+- **Prompt:** `A hypnic jerk: a sudden jolt just as you drift off to sleep. One wide scene showing the journey from awake to asleep from left to right, like a timeline. Across the whole bottom of the picture runs a long soft band of colour that fades smoothly from warm evening yellow on the left to deep night blue on the right. Above it, the same person appears three times lying on the same long bed: on the left, awake, eyes open, reading a book under a lamp; in the middle, exactly where the yellow turns into blue, the person is drifting off with eyes half closed, but their leg and arm suddenly kick up with small motion lines around them, and a small thought bubble shows a foot slipping off a step, the feeling of falling; on the right, peacefully asleep with eyes closed under the night-blue part. Gentle arrows join the three.`
+- **Check:** The jolt happens at the edge of sleep, between yellow and blue.
+
+#### wake_sleepwalker
+
+- **Prompt:** `How to help a sleepwalker safely: gently guide them back to bed rather than shaking them awake. A calm night-time home seen in a wide cut-away side view. On the left, a person in pyjamas is sleepwalking down a dim hallway, eyes half open and blank, arms relaxed, walking slowly. Beside them, a family member in a dressing gown walks calmly, one hand lightly on the sleepwalker's elbow, guiding them with a soft gesture. A gentle dashed path with arrows curves from the sleepwalker back to the right, into a cosy bedroom where a bed with turned-down covers waits under a soft lamp. Along the hallway, safety touches are visible: a small safety gate closed at the top of a staircase in the background, and a few things moved out of the way onto a shelf. Soft moonlight through a window.`
+- **Check:** Gentle guiding, no shaking; a closed stair gate.
+
+#### sleep_loss_hunger
+
+- **Prompt:** `Short sleep can shift the body's hunger signals. Two matching scenes side by side of the same person standing in the same kitchen in the morning, separated by a soft vertical divider. Left scene, after a good night's sleep: the person looks fresh and rested, a small full moon and bed icon in a soft bubble above their head; inside their see-through tummy, a small green 'full' signal glows calmly; they reach for a simple balanced breakfast of fruit and a bowl of oats, and an open fridge or snack cupboard behind them does not tempt them. Right scene, after a short night: the person looks tired with heavy eyelids and messy hair, a small thin crescent moon with a short bed icon in their bubble; inside their see-through tummy, a large orange 'hungry' signal glows strongly while the small green 'full' signal is dim; they reach eagerly towards a snack cupboard full of doughnuts, crisps and sweets, which glow invitingly.`
+- **Check:** Strong orange hunger signal and dim green fullness signal after the short night. The snack packets carry no brands or text.
+
+### Brain myths
+
+#### left_right_brain_myth
+
+- **Prompt:** `Left-brain versus right-brain is a myth: both halves work together. In the centre, a large human brain seen from above, its two halves clearly visible. Only two small separate patches glow: a soft blue patch on the left half near the side (the language area, with a tiny speech-bubble icon beside it) and a soft orange patch on the right half (with a tiny face icon beside it, for recognising faces). Many fine glowing threads cross the thick bridge in the middle between the halves, showing both sides constantly working together. On the far left and far right, two different friendly people (one painting at an easel, one solving a puzzle), each with a small see-through head in which both halves of the brain glow equally, the same in both people. Light neutral background.`
+- **Check:** Local specialisation (two small spots), no "left-brained" or "right-brained" person.
+
+#### mozart_babies_myth
+
+- **Prompt:** `What the famous 'Mozart effect' study really tested. Left side: a calm baby in a crib wearing small headphones, with a large soft grey dashed outline around the crib and a faded look, to show babies were never part of the study. Right side, in full bright colour: three young adult university students sitting at a table, wearing headphones with small music notes floating from them; in front of each student, a paper-folding and cutting puzzle (a folded paper square with holes punched). Above the students, a small gentle glow that rises like a little bump and then fades back down along a soft curved line from left to right, showing a small boost that lasts only a short time. Light neutral background.`
+- **Check:** The baby is faded out; the boost is small and brief.
+
+#### learning_styles_myth
+
+- **Prompt:** `The 'learning styles' test: does matching lessons to a person's preferred style help them learn more? Two friendly students side by side. The left student has a small thought bubble with a picture icon (prefers pictures); the right student has a thought bubble with an ear and sound waves (prefers listening). In front of each student are two identical lesson stations: one is a large illustrated poster, the other is a pair of headphones playing. Below each station is a simple glowing growth plant in a pot, showing how much was learned. For both students, the plants under the poster and under the headphones have grown to exactly the same height, whichever style each student prefers. A gentle dashed line runs level across the tops of all four plants to show they are equal. Light neutral background.`
+- **Check:** All four plants are the same height.
+
+#### adult_human_neurogenesis
+
+- **Prompt:** `New brain cells in adults: studies find new neurons forming in one small region, the hippocampus, but how many and what they do is still being studied. On the left, a calm adult person seen from the side with a see-through head; inside, the brain is drawn softly, and deep in its middle a small curved seahorse-shaped region (the hippocampus) glows warm gold. A dashed circle around that region connects with a dashed line to a large round magnified view on the right. Inside the magnified view: a network of mature nerve cells drawn in calm blue, with branching connections, and among them a few small young nerve cells glowing gold, with short new branches just starting to reach towards the blue cells. Next to them, a few faint dotted outlines of possible young cells show that the numbers are uncertain. Light neutral background.`
+- **Check:** One small region only; dotted outlines show the uncertainty.
+
+#### brain_training_transfer
+
+- **Prompt:** `Brain-training games make you better at the game, but not smarter in general. On the left, a friendly adult sits holding a tablet showing a simple colourful matching game made of shapes. Above them, a series of three small rising steps made of the same coloured shapes, getting higher from left to right, with a small gold star on the top step: their game skill keeps improving. On the right side, separated by a gentle gap, three very different everyday challenges stand in a row: a chess board, a stack of books, and a map with a winding route. Above each of these, a small flat level bar that stays exactly the same height, not rising. A dashed arrow from the person's rising steps tries to reach these three challenges but fades out halfway, showing the skill does not carry over. Light neutral background.`
+- **Check:** Game skill rises; the bars over the untrained tasks stay flat.
+
+### Your senses, up close
+
+#### more_than_five_senses
+
+- **Prompt:** `We have more than five senses. In the centre, a calm person standing on one leg with eyes closed, arms out, balancing on a low wooden beam in a garden. Around them, eight small round picture badges in a ring, each linked to the right body part by a thin dashed line: an eye (sight), an ear (hearing), a nose (smell), a tongue (taste), a fingertip touching a leaf (touch); and three extra badges drawn with a soft gold glow to show they are the ones missing from the classic five: the inside of the ear with its small looping balance canals (balance), a hand with a faint ghost outline showing where it is without looking (body position), and a thermometer with a snowflake and a sun (temperature). Light neutral background.`
+- **Check:** The three extra senses glow gold.
+
+#### cold_food_bland
+
+- **Prompt:** `Why food tastes bland with a blocked nose. Two matching side-view cut-away heads of the same person eating a spoonful of strawberry soup, side by side. In each, the inside of the mouth, the nose passage and the smell area high up behind the nose are drawn simply. Left head, healthy: soft pink aroma swirls rise from the food in the mouth, up the back of the throat into the nose passage, and reach the smell area, which glows warmly; a small bright strawberry icon floats beside the head, full of colour. Right head, with a cold: the nose passage is blocked by a soft grey-green plug, the aroma swirls rise but stop at the blockage, the smell area stays dark; only the tongue glows a little, and the small strawberry icon beside the head is pale and washed out. A tissue box sits beside the right person. Light neutral background.`
+- **Check:** Aroma reaches the smell area only when the nose is clear; the tongue still works.
+
+#### inverted_color_experience
+
+- **Prompt:** `Could your blue be my yellow? Two friendly people stand side by side looking at the same real blue ball on a small table between them. Above each person's head is a large thought bubble showing how the ball looks to them: the left person's bubble shows the ball blue, the right person's bubble shows the same ball yellow. Between the two thought bubbles, a solid wall-like barrier with a small closed padlock separates them, showing no one can look inside another person's experience. Below, both people point to the same colour on a matching colour chart of plain swatches held by a scientist, showing they still agree when naming and sorting colours. Light neutral background.`
+- **Check:** The two private views differ, but both people point at the same swatch.
+
+#### carrots_night_vision
+
+- **Prompt:** `Carrots help night vision only if you lack vitamin A. Two side-by-side night scenes of the same dim garden path under a crescent moon. Left scene: a person who lacks vitamin A walks along the path squinting, and the scene around them is very dark and blurry, with a faint grey haze; in a small round inset, a plate with a single carrot is shown being eaten, and a gentle arrow leads to the right scene. Right scene: the same person after eating carrots now sees the path, a bench and a cat clearly in the moonlight, as a normal healthy person does. In the far right corner, a second healthy person surrounded by a huge pile of carrots sees exactly the same as the right scene and no more, with no glowing or super-vision eyes. Calm night colours.`
+- **Fix sent:** Resent the same prompt in a fresh chat; the first chat had picked up an old draft and gave a picture for another lesson.
+- **Check:** Carrots restore normal vision; the carrot pile gives no extra night vision.
+
+### Germs and immune system
+
+#### soap_virus_envelope
+
+- **Prompt:** `How soap breaks some viruses. A wide magnified close-up in four steps from left to right, joined by gentle arrows. Step 1: a round virus particle with a fatty outer coat drawn as a smooth yellow double-layer bubble with little spikes on it, sitting on skin. Step 2: many small soap molecules, each drawn as a round head with a short wiggly tail, approach the virus. Step 3: the soap molecules push their tails into the fatty coat, which starts to crack and split open. Step 4: the coat has broken into small pieces, each wrapped in soap molecules, and the virus contents are spilled and harmless; water drops wash all the pieces away down a soft stream. Calm blue and soft yellow colours, light background.`
+- **Check:** The fatty coat breaks apart and is rinsed away.
+
+#### why_fever
+
+- **Prompt:** `Why you get a fever: immune signals turn up the brain's thermostat. Left: a person lying in bed with a see-through head; deep in the brain a small region glows, and beside it a large wall thermostat dial is shown being turned up from a cool blue zone to a warm orange zone. Small glowing messenger particles travel from a cluster of white immune cells (in the person's chest area, fighting a few green germs) up a dashed path to the brain. Right: a magnified round view of a few green germs drawn smaller and slower in the warm orange heat, struggling, while white immune cells move in around them. The person shivers under a blanket as the body heats up to the new setting. Light neutral background.`
+- **Check:** The thermostat is turned up by immune signals; germs struggle in the heat.
+
+#### winter_colds
+
+- **Prompt:** `Why colds spread more in winter: viruses, not cold air, cause colds. A wide cut-away scene. On the left, outside in the snow, a single person walks alone in a scarf, breathing out a little puff of clean white breath, with no germs around them. On the right, inside a warm cosy room with closed windows, several people sit close together around a table drinking hot drinks; one person sneezes into their elbow, and tiny green virus particles drift through the still indoor air between the people. A small dial on the wall shows a dry-air droplet icon. A gentle arrow from the snowy outside to the warm inside shows people moving indoors in winter. Calm winter colours.`
+- **Check:** Viruses spread indoors, not from cold air itself.
+
+### Food, caffeine, sleepiness
+
+#### caffeine_adenosine
+
+- **Prompt:** `How caffeine keeps you awake. A magnified close-up of a nerve cell's surface with several round receiving docks, shown as cup-shaped receptors. Left half, without caffeine: small soft purple 'sleepiness' molecules (adenosine) slot neatly into the docks, and each filled dock glows sleepy purple; a little drowsy moon icon floats above. Right half, with caffeine: brown coffee-bean-shaped caffeine molecules now sit in the docks instead, blocking them, while the purple sleepiness molecules drift around unable to get in, piling up nearby; a little bright sun icon floats above. A small coffee cup at the top right pours the caffeine molecules in. Calm colours, light background.`
+- **Check:** Caffeine blocks the docks; the sleepiness molecules are still there, piling up.
+
+#### coffee_tolerance
+
+- **Prompt:** `Why daily coffee stops working as well. Three matching side-by-side scenes of the same person at the same desk drinking the same size cup of coffee, joined by gentle arrows like days passing (a small sun moves across a little sky strip above them). Scene 1, first day: after the coffee, a big bright energy glow surrounds the person, and they sit up very alert. Scene 2, a week later: the same cup gives a medium glow. Scene 3, many weeks later: the same cup gives only a small glow, though still some. Above each person, a simple level bar showing alertness gets shorter from scene to scene but never empty. Light neutral background.`
+- **Fix sent:** The first picture showed one sun moving across the sky, which read as a single day. Resent with a tear-off wall calendar that loses pages from scene to scene, with blank pages.
+- **Check:** Same cup, shrinking but never empty effect.
+
+#### eight_glasses_water
+
+- **Prompt:** `Where the body's water comes from: not only plain water. In the centre, a friendly person stands with a large see-through outline of a water tank inside their body, about two thirds full of calm blue water. Around them, several sources pour gentle blue streams into the tank: a glass of water, a cup of tea, a bowl of soup, a slice of watermelon, an orange, a plate of salad with cucumber, and a glass of milk. On the right edge, three small scenes with arrows going out of the tank show times you need more: a person jogging in the sun with sweat drops, a hot sun over a beach, and a person resting in bed with a fever. Light neutral background.`
+- **Check:** Food and other drinks supply water too; needs change with heat, exercise and illness.
+
+#### sugar_kids_hyper
+
+- **Prompt:** `The sugar-rush experiment: expectations change what parents see. Two matching scenes side by side of a mother and her young son in a living room. In both scenes, the boy is drinking from an identical cup and playing calmly with building blocks in exactly the same way. Left scene: the mother has a thought bubble showing a sugar cube, and she imagines the boy bouncing wildly, shown as faint swirly motion lines and a ghostly outline of the boy jumping around, only inside her imagination bubble; she looks worried. Right scene: the mother's thought bubble shows a plain glass of water, and she watches calmly, smiling. A small inset under both cups shows that both cups hold the same sugar-free drink. Light neutral background.`
+- **Fix sent:** The first two attempts returned "Image generation failed" (once read as an edit request). Resent as a simpler, calmer scene, with the boy identical in both halves and the sugar only inside the mother's thought; the cups inset was dropped.
+- **Check:** The boy behaves the same; only the mother's expectation differs.
+
+#### sleepy_after_lunch
+
+- **Prompt:** `Why we feel sleepy in the early afternoon. Across the top, a wide gentle curve of daytime alertness drawn as a soft glowing line over a strip of sky moving from sunrise on the left to night on the right: it rises through the morning, dips gently in the early afternoon, rises again in the late afternoon, and falls at night. Under the dip, two people at desks are both yawning: one has just finished a large plate of lunch, the other has skipped lunch and has only a glass of water, showing the dip happens either way. A little clock icon above the dip points to early afternoon without numbers. Light neutral background.`
+- **Check:** The dip happens with or without lunch.
+
+### Plants are smarter
+
+#### plants_airborne_warnings
+
+- **Prompt:** `How some plants warn their neighbours through the air. A sunny meadow with two leafy wild plants of the same kind a short distance apart. The left plant is being eaten by green caterpillars, with chewed holes in its leaves; soft pale-green wisps of scent rise from its damaged leaves and drift on a gentle breeze to the right plant. The right plant, where the wisps arrive, has a faint protective golden glow along its leaves, and a caterpillar on it turns away from the leaf. A small magnified round inset shows the wisps as tiny clusters of molecules, drawn as small linked balls, entering a leaf's tiny pores. The plants have no faces. Light neutral background.`
+- **Check:** An attacked plant releases airborne chemicals; the neighbour that senses them raises its defences.
+
+#### water_up_tree
+
+- **Prompt:** `How water climbs a tall tree with no pump. A tall tree in cut-away view under a warm sun: inside the trunk, narrow see-through tubes run from the roots all the way up to the leaves, filled with blue water, with small upward arrows along them. At the top, tiny wisps of water vapour leave the undersides of the leaves into the dry air. Two magnified round insets linked to the tree by dashed lines: one at a leaf, showing a tiny pore with water vapour escaping; one at the trunk, showing a tube with a chain of small blue water droplets linked together like beads, the whole chain being pulled upward. At the bottom, the roots take up water from damp soil. Light neutral background.`
+- **Check:** Evaporation at the leaves pulls a linked chain of water up narrow tubes; no pump in the trunk.
+
+#### autumn_leaf_colors
+
+- **Prompt:** `Why leaves change colour in autumn. A large leaf of a broadleaf tree shown in steps from left to right, joined by gentle arrows. Step 1, summer: a deep green leaf, with one corner peeled back like a sticker to show yellow and orange colour already hidden underneath the green. Step 2, early autumn: the green is fading away in patches and the yellow and orange that were underneath show through. From step 2 the path splits into two final leaves: an upper one that is fully golden yellow, and a lower one that is bright red, with tiny sparkling sugar crystals inside it, showing the red is newly made. A small tree beside each step shows the season changing. Light neutral background.`
+- **Fix sent:** The first two sends failed ("treated as an edit"). Resent as a shorter prompt with a hidden yellow layer showing faintly through the green, instead of a peeled-back corner.
+- **Check:** Green fades to reveal yellows that were already there; some reds are newly made from sugars.
+
+#### sunflowers_follow_sun
+
+- **Prompt:** `Young sunflowers follow the sun, mature ones face east. Left half: a young sunflower plant with a small green bud, shown three times under a sky arc as the sun moves: in the morning it bends toward the rising sun on the left, at midday it points upward, and in the evening it bends toward the setting sun on the right; a curved dashed arrow under a crescent moon shows it swinging back to the left during the night. Right half: a fully bloomed mature sunflower with its big yellow head facing the rising morning sun on the left, warm light on its face, with several bees flying to it; a faint midday sun and an evening sun on the right show that it no longer turns. Light neutral background.`
+- **Check:** Young plants track the sun and reset at night; open flowers stay facing the morning sun.
+
+#### amazon_lungs_myth
+
+- **Prompt:** `Why the Amazon is not the world's lungs. A cut-away view of a lush rainforest patch beside a wide brown river. The trees release many small soft blue oxygen bubbles upward. But almost all the bubbles curve back down and are used up: some go back into the trees themselves at night under a moon, many go to tiny fungi, insects and microbes breaking down fallen logs and leaves on the forest floor, and some to animals such as a jaguar and monkeys. Only one or two bubbles float free up into the sky. Around the forest, three small round badges show what the forest really matters for: rain clouds forming above the trees, a toucan and a frog for the variety of life, and dark carbon stored in tree trunks and soil. Light neutral background.`
+- **Check:** The forest makes oxygen but uses nearly all of it; it matters for rain, life and carbon.
+
+### Life in the ocean
+
+#### why_sea_salty
+
+- **Prompt:** `Why the sea is salty. A wide cut-away landscape from left to right. Left: grey mountains under rain clouds; raindrops fall on the rocks and tiny coloured mineral specks wash out of them into a stream. Middle: a river carries the coloured specks downhill to the sea. Right: the ocean, where the coloured specks spread through the water; above the sea, under a warm sun, only plain pale-blue wisps of water vapour rise to form clouds, while the coloured specks stay behind in the water. On the seafloor at the bottom right, a small crack releases a few more coloured specks. A gentle curved arrow from the clouds back over the mountains shows the rain returning. Light neutral background.`
+- **Check:** Rain and rivers carry minerals to the sea; evaporation takes only the water.
+
+#### sea_turtle_natal_beach
+
+- **Prompt:** `How a sea turtle finds her way back to the beach where she hatched. A wide ocean scene with a curved coastline on the left. On the beach, tiny hatchlings crawl from a nest into the sea. A long dashed path loops far out across the open ocean and back to the same beach, where a large adult female turtle, years later, crawls up the sand to dig a nest. Soft glowing curved lines of Earth's magnetic field run across the sea and the coast, and the stretch of coast where she hatched has its own distinct pattern of lines. Near the shore, small scent wisps and a distinctive rock hint at the final cues. Light neutral background.`
+- **Check:** A hatchling leaves, an adult returns; magnetic lines mark her home coast, with smell and landmarks near shore.
+
+#### deep_sea_glow
+
+- **Prompt:** `Light made by living things in the deep sea. A cross-section of the ocean: at the very top, a thin band of faint sunlight fades quickly into deep navy darkness. In the dark below, three small scenes: an anglerfish with a glowing lure dangling in front of its mouth, and a small fish swimming toward the lure; a small fish with a row of soft lights along its belly matching the faint light from above, so a predator looking up from below cannot see its outline; and a jellyfish giving off a bright blue flash that startles a predator. A small round inset shows two molecules meeting and releasing a glowing spark, showing the light comes from a chemical reaction. Calm deep-blue colours.`
+- **Check:** Chemical light used to lure prey, hide the silhouette and startle predators.
+
+#### challenger_deep
+
+- **Prompt:** `How deep the ocean's deepest point is. A wide cut-away view of the ocean: a ship floats on the surface, and the seafloor drops into a very deep, narrow trench in the middle of the picture. For scale, a tall snowy mountain peak stands with its base on the trench floor, and its summit is still far below the waves. The ship sends curved sound waves down to the bottom and they echo back up. A small deep-diving submersible hovers near the trench floor. A dashed line across the picture marks the depth of a typical ocean floor, about a third of the way down the trench. Calm blue colours, light background above the sea.`
+- **Fix sent:** The first picture showed the mountain reaching less than half-way up the trench. Resent with real proportions: the mountain fills about four fifths of the depth and its summit rises above the ordinary-seafloor line, still under water.
+- **Check:** The trench is far deeper than the usual ocean floor, deeper than a tall mountain is high; measured by sound and submersibles.
+
+#### seafloor_moon_mapping
+
+- **Prompt:** `Why the Moon's surface is mapped better than our own seafloor. Left: the grey Moon in space with a small spacecraft orbiting it and scanning its cratered surface, which is drawn sharp and detailed everywhere. Right: a cut-away of the ocean; most of the seafloor is drawn as a smooth, blurry, faint outline, with only a few narrow strips drawn sharp and detailed where ships have passed, shown by a ship sending fan-shaped sound beams down to the bottom. A satellite above the ocean sees only the sea surface, which has a gentle bump over an underwater mountain, giving a rough guess of the shape below. Light neutral background.`
+- **Check:** The Moon is seen directly from orbit; the seafloor is sharp only where sonar ships have passed.
+
+### Brazil's landscapes
+
+#### sugarloaf_formation
+
+- **Prompt:** `How Sugarloaf Mountain was carved, not erupted. Three cross-section scenes side by side from left to right, joined by arrows, showing a very long time passing. Scene 1: a broad block of land made of rock, with one large rounded body of hard, pale, speckled rock inside it, surrounded by softer, darker rock. Scene 2: rain, rivers and weather wear away the softer rock faster, lowering the land around the hard rock, which begins to stand out; small pieces of rock tumble away. Scene 3: today, the hard rock stands alone as a tall rounded peak beside a bay, next to a smaller hill, with a dip between them where weaker rock wore away. No volcano and no lava. Light neutral background.`
+- **Check:** Softer rock wore away faster around a body of hard rock, leaving the peak; no volcano.
+
+#### lencois_lagoons
+
+- **Prompt:** `Why Lençóis Maranhenses has lagoons. Two side-by-side views of the same white sand dunes near the coast. Left, rainy season: grey clouds pour rain, and the hollows between the dunes fill with clear blue and green freshwater lagoons; a small fish swims in one. Right, dry season: a bright sun, the lagoons have shrunk to small pools or vanished, leaving damp sand, while wind blows sand along the dune crests. A curved arrow between the scenes shows the cycle repeating every year. Light neutral background.`
+- **Check:** Rain fills the hollows between dunes; many lagoons shrink or vanish in the dry season.
+
+#### brazil_earthquakes
+
+- **Prompt:** `Why Brazil has few big earthquakes. A cut-away view of South America seen at an angle, with the Earth's crust drawn as a thick slab. On the western edge, an ocean plate slides under the continent beneath the Andes mountains, and bright jagged earthquake bursts and stress lines cluster along that edge. Far to the east, in the middle of the plate, the land is calm, with only one or two small, faint tremor rings over old cracks deep in the crust. Light neutral background.`
+- **Check:** Big quakes cluster at the plate edge under the Andes; the plate's interior has only small ones.
+
+#### amazon_flying_rivers
+
+- **Prompt:** `The Amazon's flying rivers. A wide aerial view of the Amazon rainforest seen at an angle from high above. On the right, moist air flows in from the Atlantic Ocean. Over the forest, the trees release soft white wisps of water vapour from their leaves, which join into a broad, glowing, see-through ribbon of vapour flowing through the sky like a river without banks. The ribbon reaches the tall wall of the Andes mountains on the left, bends, and flows south-east, where it drops rain over farmland and a distant city. Light natural colours.`
+- **Check:** Vapour from the forest's leaves joins winds from the Atlantic, is turned by the Andes and brings rain further south.
+
+#### pororoca
+
+- **Prompt:** `The pororoca, a tide wave that runs upriver. A wide view of a broad brown river mouth on the Amazon coast, with forest along both banks. On the right, the ocean at high tide pushes in, shown with big arrows; the river flows toward the sea, shown with small arrows. Where the river narrows and gets shallow, the incoming tide rises into a long rolling wave front stretching from bank to bank and moving upriver against the current, with a surfer riding it. A small round inset shows a cross-section of the shallow river bed with the tide water piling up into a wave. Light natural colours.`
+- **Check:** The incoming tide piles up in a shallow, narrowing river and runs upriver as a wave.
+
+#### amazon_no_bridge
+
+- **Prompt:** `Why there is no bridge over the Amazon. A wide aerial view of the very wide main Amazon River, with dense forest on both banks and only a single small dirt road ending at each bank. Riverboats and ferries carry people, cars and cargo across and along the river. Some forest on the banks is flooded, with water between the trees, and a faint dashed line shows the much higher water level of the wet season. In a small round inset in a top corner, a long cable-stayed bridge crosses a narrower dark-water river beside a city. Light natural colours.`
+- **Check:** A very wide river, few roads to link, boats doing the job and big seasonal floods; the Manaus bridge is over a tributary.
+
+### Weather and our planet
+
+#### sky_blue
+
+- **Prompt:** `Why the sky is blue and sunsets are red. A wide cut-away view of the Earth's curved surface with a thin glowing layer of air above it. Left: a person standing at midday under the high sun; a white beam of sunlight, drawn as a bundle of rainbow-coloured lines, comes straight down through a short path of air, and tiny air molecules scatter the blue lines in all directions, so blue light reaches the person from all over the sky. Right: a second person at sunset with the sun low on the horizon; the beam crosses a much longer path through the air, the blue lines are scattered away along the way, and only orange and red lines reach the person. Light neutral background.`
+- **Check:** Air scatters blue light all over the sky; at sunset the long path leaves mostly red.
+
+#### earth_seasons
+
+- **Prompt:** `Why seasons happen: Earth's tilt, not its distance from the Sun. A wide picture with a bright Sun in the centre and the Earth shown twice on a gentle oval orbit, at the left and at the right, both tilted the same way with a visible slanted axis line. On the left Earth, the southern half leans toward the Sun and is bathed in warm, direct light, with a small sunny beach scene beside it; the northern half gets slanted light, with a small snowy scene beside it. On the right Earth, the opposite: the northern half leans toward the Sun with a summer scene, the southern half with a winter scene. Faint parallel sunbeams show direct versus slanted light. Dark navy space background with soft stars.`
+- **Fix sent:** The first picture drew both axes with the north pole leaning toward the right, which contradicted its season scenes. Resent saying that both axes lean toward the upper left, so the left Earth has northern winter and the right Earth northern summer.
+- **Check:** The tilted axis makes one hemisphere lean toward the Sun; the seasons are opposite in north and south.
+
+#### brazil_hurricanes
+
+- **Prompt:** `Why hurricanes are rare near Brazil. A wide cut-away view over the ocean. Left: a warm tropical sea with gentle winds blowing the same way at all heights, shown by matching arrows stacked one above another, and a tall, neat spiral storm cloud growing over it. Right: the South Atlantic, cooler blue-grey water, with winds blowing in different directions and strengths at different heights, shown by mismatched stacked arrows, tearing the top off a young storm cloud and tilting it over so it cannot organise. Faint coastline of a green continent in the far right background. Light neutral background.`
+- **Check:** Warm water and steady winds build a hurricane; cool water and wind shear tear storms apart.
+
+#### el_nino_brazil
+
+- **Prompt:** `What El Niño does to Brazil's rain. A wide stylised view of the globe tilted to show South America and the Pacific Ocean. To the left of South America, a broad patch of the equatorial Pacific glows warm orange and red, with curved wind arrows shifting above it. Over the north and north-east of the continent, the sky is clear with a hot sun over dry cracked ground and a thin river. Over the south of the continent, dark rain clouds pour heavy rain over green fields. Gentle arrows link the warm ocean patch to the changed weather. No borders or text. Light neutral background.`
+- **Check:** A warm equatorial Pacific shifts the winds: drier north and north-east, wetter south (a tendency, not a promise).
+
+#### clouds_float
+
+- **Prompt:** `Why clouds float. Left: a big fluffy white cloud in a blue sky, with soft rising air arrows coming up from the warm ground beneath it. A round magnified inset taken from the cloud shows countless tiny water droplets spread far apart in the air, each with a small up-arrow from the rising air balancing its slow fall. Right: a dark grey rain cloud where the droplets have joined into much bigger drops, shown in a second inset, and they fall as rain onto the ground. Light neutral background.`
+- **Check:** Countless tiny droplets fall slowly and rising air holds them up; grown drops fall as rain.
+
+#### lightning_forms
+
+- **Prompt:** `How lightning forms. A tall thunderstorm cloud drawn in cut-away against a dusky sky, filling the middle of a wide picture. Inside it, strong rising air arrows carry small ice crystals upward while bigger soft hail pellets fall, and they bump into each other with tiny sparkles. The collisions leave the top of the cloud filled with small glowing red dots and the bottom with blue dots, showing separated charge. A bright lightning bolt jumps from the bottom of the cloud to a lone tree on the ground, and a second bolt flashes between two parts of the cloud. Calm dusky colours.`
+- **Check:** Ice and hail collide in rising air, separating charge; a big enough difference discharges as lightning.
+
+### Dinosaurs in Brazil
+
+#### oldest_dinosaurs_brazil
+
+- **Prompt:** `Some of the oldest dinosaurs lived in what is now southern Brazil. A wide scene of a Triassic landscape about 230 million years ago: a dry river valley with ferns and early conifer trees. Two small, slender early dinosaurs run on their hind legs, one chasing a large dragonfly; nearby stand bigger reptiles of other kinds, a stocky beaked plant-eater and a crocodile-like animal, showing dinosaurs were still a small part of life then. In the lower right corner, a round inset shows a palaeontologist brushing a small dinosaur skeleton out of reddish rock. Warm natural colours.`
+- **Check:** Small early dinosaurs among other, larger reptiles; fossils dug from reddish rock.
+
+#### dinosaur_colors
+
+- **Prompt:** `How scientists find a dinosaur's colours. Left: a fossil of a small feathered dinosaur on a rock slab, with dark feather traces around the bones. A magnifying glass over the feathers leads to a large round microscope view showing tiny sausage-shaped and round pigment grains. In the middle, those grains are matched by arrows with the same shapes found in the feathers of a living bird. Right: the dinosaur brought back to life as a small animal with a darker reddish-brown back and a pale belly, and a striped ringed tail. Light neutral background.`
+- **Check:** Tiny pigment structures in fossil feathers, matched with living birds, reveal some colours and patterns.
+
+#### dinosaur_extinction
+
+- **Prompt:** `How the non-avian dinosaurs died out. A wide scene, left to right. Left: a large asteroid streaks toward the sea near a coastline; a giant fiery impact explodes, and dark clouds of dust spread across the sky. Middle: the dark, dusty sky blocks the sun, plants wither and a big dinosaur stands among dying ferns. Far in the background, a volcanic region pours out lava and grey gas, drawn smaller and fainter to show its role is still debated. Right: small birds perched on a branch survive, along with a small furry mammal. Muted natural colours.`
+- **Check:** The asteroid's dust blocked sunlight; eruptions also played a part; birds survived.
+
+#### birds_are_dinosaurs
+
+- **Prompt:** `Birds are living dinosaurs. A branching evolutionary tree drawn as a gentle curving branch from left to right. At its base, a small feathered two-legged theropod dinosaur. One side branch leads to a large Tyrannosaurus rex, ending at a dashed line where it goes extinct. The main branch continues through a feathered dinosaur with wings and a long bony tail, then an early bird with teeth and clawed wings, and ends at a modern sparrow, pigeon and heron on the right, all still alive. A faint dashed vertical line marks the asteroid extinction, which only the bird branch crosses. Light neutral background.`
+- **Check:** Birds branched from small feathered theropods; T. rex was a cousin branch that died out.
+
+#### terror_bird
+
+- **Prompt:** `The terror birds of South America. A wide grassland scene after the age of dinosaurs. A huge flightless terror bird with a giant hooked beak, powerful running legs and small useless wings strides through the grass; beside it, for scale, a person's silhouette shows it standing taller than the person. Next to it are two smaller terror bird species, one waist-high and one knee-high, showing the group came in many sizes. In the background, a small grey seriema bird, its living relative, watches from a bush. Warm natural colours.`
+- **Check:** The largest terror birds were taller than a person, but many species were small; flightless runners.
+
+#### araripe_fossils
+
+- **Prompt:** `The Araripe fossils of Ceará. A wide cut-away view of layered rock in a hillside, with a few distinct layers. In the lower layer, an ancient lake scene is shown as it was: fish swimming, a dragonfly and other insects at the surface, ferns on the shore and a pterosaur with a tall head crest gliding overhead. Above, the same animals are shown as fossils in the rock layers: flat fish in limestone slabs, an insect fossil and a pterosaur skeleton with its long wing bones. A paleontologist splits open a limestone slab to reveal a fish fossil. Warm natural colours.`
+- **Check:** Rock layers preserving an ancient lake: fish, insects, plants and pterosaurs.
 
 ## Batch 3 (36 lessons, started 2026-11-24)
 

@@ -1,0 +1,100 @@
+{
+  "id": "concept_brazil_hurricanes",
+  "topicId": "everyday_science",
+  "clusterId": "cluster_weather_planet",
+  "clusterOrder": 3,
+  "tags": ["brazil", "hurricanes", "storms"],
+  "difficulty": "beginner",
+  "related": [
+    {
+      "conceptId": "concept_el_nino_brazil",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Explore outro fenômeno do tempo.",
+        "en": "Explore another weather phenomenon."
+      }
+    },
+    {
+      "conceptId": "concept_clouds_float",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Explore outro fenômeno do tempo.",
+        "en": "Explore another weather phenomenon."
+      }
+    }
+  ],
+  "variants": ["pt-BR", "en"],
+  "media": {
+    "discover": {
+      "width": 1024,
+      "height": 1820,
+      "alt": {
+        "pt-BR": "O furacão Catarina girando na costa do sul do Brasil em março de 2004, visto pelo satélite Aqua da NASA",
+        "en": "Hurricane Catarina spinning off the coast of southern Brazil in March 2004, seen by NASA's Aqua satellite"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Jeff Schmaltz, MODIS Rapid Response Team, NASA/GSFC",
+        "platform": "Wikimedia Commons",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Catarina_2004-03-27_1630Z.jpg"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-04",
+      "hash": "226b701d"
+    },
+    "deeper": {
+      "width": 1200,
+      "height": 700,
+      "alt": {
+        "pt-BR": "O olho do furacão Catarina visto da Estação Espacial Internacional em março de 2004",
+        "en": "Hurricane Catarina's eye seen from the International Space Station in March 2004"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "NASA Johnson Space Center, Earth Observations Laboratory (ISS008-E-19646)",
+        "platform": "Wikimedia Commons",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hurricane_Catarina_from_the_ISS_on_March_26_2004.jpg"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-04",
+      "hash": "0d5d079e"
+    },
+    "review": {
+      "width": 1000,
+      "height": 562,
+      "alt": {
+        "pt-BR": "Um oceano calmo sob o céu do entardecer",
+        "en": "A calm ocean under a twilight sky"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Mathias Reding",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/blue-ocean-under-blue-sky-10878673/"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-04",
+      "hash": "1e03bcdd"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "Duas tempestades sobre o mar. À esquerda, sobre água morna e azul-turquesa, os ventos sopram para o mesmo lado em todas as alturas e cresce uma tempestade alta, em espiral bem formada. À direita, sobre água mais fria perto de uma costa verde, os ventos sopram em direções e forças diferentes em cada altura, arrancando o topo de uma tempestade jovem e tombando-a",
+        "en": "Two storms over the sea. Left, over warm turquoise water, winds blow the same way at every height and a tall, neat spiral storm grows. Right, over cooler blue water near a green coast, winds blow in different directions and strengths at different heights, tearing the top off a young storm and tilting it over"
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-12-03"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-04",
+      "hash": "45c984b8"
+    }
+  }
+}

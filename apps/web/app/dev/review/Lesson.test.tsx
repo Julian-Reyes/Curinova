@@ -344,6 +344,16 @@ describe('review lesson screen', () => {
     expect(scroll).not.toHaveBeenCalled();
   });
 
+  it('"Approve all text" approves both locales\' text in one action, and no pictures', async () => {
+    const { user } = await setup();
+    await user.click(screen.getByRole('button', { name: 'Approve all text (pt-BR + en)' }));
+    await waitFor(() => {
+      expect(actions).toHaveLength(1);
+    });
+    expect(actions[0]).toMatchObject({ type: 'approve-text', key: 'moon' });
+    expect(actions.some((a) => a.type === 'check-images')).toBe(false);
+  });
+
   it('r asks for a required note; n adds a note; ? lists the shortcuts', async () => {
     const { user } = await setup();
     await user.keyboard('j');

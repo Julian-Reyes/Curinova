@@ -22,7 +22,7 @@ describe('size budgets (§15, D28)', () => {
     const { problems, report } = checkBudgets(client(10_000), ['/en/credits/']);
     expect(problems).toEqual([]);
     expect(report).toHaveLength(4);
-    expect(report[3]).toMatch(/^largest public page: 0\.\d KB of 15\.0 KB \(\/en\/credits\/\)$/);
+    expect(report[3]).toMatch(/^largest public page: 0\.\d KB of 25\.0 KB \(\/en\/credits\/\)$/);
   });
 
   it('fails a file over its budget', () => {

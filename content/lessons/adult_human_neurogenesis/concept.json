@@ -1,0 +1,108 @@
+{
+  "id": "concept_adult_human_neurogenesis",
+  "topicId": "brain",
+  "clusterId": "cluster_brain_myths",
+  "clusterOrder": 4,
+  "tags": ["neurogenesis", "hippocampus", "brain-cells"],
+  "difficulty": "beginner",
+  "related": [
+    {
+      "conceptId": "concept_brain_training_transfer",
+      "type": "next",
+      "reason": {
+        "pt-BR": "Compare outra afirmação popular sobre o cérebro.",
+        "en": "Compare another popular claim about the brain."
+      }
+    },
+    {
+      "conceptId": "concept_learning_styles_myth",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Compare outra afirmação popular sobre o cérebro.",
+        "en": "Compare another popular claim about the brain."
+      }
+    },
+    {
+      "conceptId": "concept_sleep_memory",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Veja uma pesquisa sobre memória e atenção.",
+        "en": "Explore research on memory and attention."
+      }
+    }
+  ],
+  "variants": ["pt-BR", "en"],
+  "media": {
+    "discover": {
+      "width": 1024,
+      "height": 1820,
+      "alt": {
+        "pt-BR": "Imagem de microscópio de neurônios com quatro semanas de vida, brilhando em branco, com ramificações subindo a partir de uma faixa de células coradas de azul",
+        "en": "Microscope image of four-week-old nerve cells glowing white, their branches reaching up from a band of blue-stained cells"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Jason Snyder",
+        "platform": "Wikimedia Commons",
+        "license": "CC BY 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:4-week-old_neurons_(7184654817).jpg"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-03",
+      "hash": "149eb987"
+    },
+    "deeper": {
+      "width": 1200,
+      "height": 700,
+      "alt": {
+        "pt-BR": "As mãos de uma pessoa mais velha resolvendo uma página de passatempos com um marcador, numa mesa de madeira",
+        "en": "An older person's hands working on a word puzzle page with a marker on a wooden table"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Matthias Zomer",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/person-writing-on-puzzle-win-paper-233221/"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-04",
+      "hash": "0067d1bf"
+    },
+    "review": {
+      "width": 1000,
+      "height": 562,
+      "alt": {
+        "pt-BR": "Uma mulher mais velha pintando num cavalete na praia",
+        "en": "An older woman painting at an easel on a beach"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Jan van der Wolf",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/artist-painting-the-beach-she-is-standing-on-14632504/"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-03",
+      "hash": "905d0cad"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "Uma mulher vista de lado com a cabeça transparente; uma pequena região curva no fundo do cérebro, o hipocampo, brilha em dourado. Um círculo ampliado mostra neurônios maduros azuis e alguns pequenos neurônios jovens dourados soltando novas ramificações, ao lado de contornos pontilhados fracos que indicam que a quantidade é incerta",
+        "en": "A woman seen from the side with a see-through head; a small curved region deep in her brain, the hippocampus, glows gold. A magnified circle shows blue mature nerve cells with a few small gold young ones reaching out new branches, beside faint dotted outlines showing the numbers are uncertain"
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-12-03"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-03",
+      "hash": "0be223bf"
+    }
+  }
+}

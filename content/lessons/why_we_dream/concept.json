@@ -1,0 +1,100 @@
+{
+  "id": "concept_why_we_dream",
+  "topicId": "brain",
+  "clusterId": "cluster_sleep_and_dreams",
+  "clusterOrder": 1,
+  "tags": ["dreams", "sleep", "uncertainty"],
+  "difficulty": "beginner",
+  "related": [
+    {
+      "conceptId": "concept_sleep_paralysis",
+      "type": "next",
+      "reason": {
+        "pt-BR": "Continue explorando o que acontece durante o sono.",
+        "en": "Keep exploring what happens during sleep."
+      }
+    },
+    {
+      "conceptId": "concept_sleep_memory",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Compare com o efeito do sono nas lembranças.",
+        "en": "Compare with sleep’s effect on memory."
+      }
+    }
+  ],
+  "variants": ["pt-BR", "en"],
+  "media": {
+    "discover": {
+      "width": 1024,
+      "height": 1820,
+      "alt": {
+        "pt-BR": "Uma mulher de cabelo cacheado dormindo tranquila numa cama aconchegante",
+        "en": "A woman with curly hair sleeping peacefully in a cosy bed"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "KATRIN BOLOVTSOVA",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/woman-lying-on-bed-covered-with-blanket-7445268/"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-03",
+      "hash": "635a1996"
+    },
+    "deeper": {
+      "width": 1200,
+      "height": 700,
+      "alt": {
+        "pt-BR": "Uma mulher dormindo na cama abraçada a uma nuvem luminosa",
+        "en": "A woman asleep in bed hugging a glowing cloud"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Ron Lach",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/photo-of-a-woman-sleeping-hugging-a-cloud-8263062/"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-09",
+      "hash": "bc4aa83d"
+    },
+    "review": {
+      "width": 1000,
+      "height": 562,
+      "alt": {
+        "pt-BR": "Nuvens volumosas iluminadas de laranja contra um céu verde-azulado",
+        "en": "Billowing clouds lit warm orange against a blue-green sky"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Dương Nhân",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/white-clouds-and-blue-sky-8439629/"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-03",
+      "hash": "c07a49d9"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "Uma pessoa dorme num quarto iluminado pela lua enquanto três balões de sonho saem da sua cabeça: fotos e um livro aberto ligados por fios brilhantes (organizar memórias), um coração brilhante entre redemoinhos de cor (lidar com emoções) e a pessoa pulando uma poça (ensaiar situações), com setas tracejadas ligando as três ideias",
+        "en": "A person sleeps in a moonlit bedroom while three dream bubbles rise from their head: photos and an open book linked by glowing threads (sorting memories), a glowing heart in swirls of colour (handling emotions), and the person jumping over a puddle (rehearsing), with dashed arrows linking the three ideas"
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-12-03"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-03",
+      "hash": "c1252c66"
+    }
+  }
+}

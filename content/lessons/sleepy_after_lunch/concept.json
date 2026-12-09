@@ -1,0 +1,100 @@
+{
+  "id": "concept_sleepy_after_lunch",
+  "topicId": "body",
+  "clusterId": "cluster_food_caffeine",
+  "clusterOrder": 5,
+  "tags": ["sleepiness", "circadian-rhythm", "food"],
+  "difficulty": "beginner",
+  "related": [
+    {
+      "conceptId": "concept_caffeine_adenosine",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Veja outro efeito da alimentação ou do sono.",
+        "en": "Explore another food or sleep effect."
+      }
+    },
+    {
+      "conceptId": "concept_coffee_tolerance",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Veja outro efeito da alimentação ou do sono.",
+        "en": "Explore another food or sleep effect."
+      }
+    }
+  ],
+  "variants": ["pt-BR", "en"],
+  "media": {
+    "discover": {
+      "width": 1024,
+      "height": 1820,
+      "alt": {
+        "pt-BR": "Uma mulher bocejando no trabalho",
+        "en": "A woman yawning at work"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Mizuno K",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/woman-yawning-during-work-12912006/"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-08",
+      "hash": "cabf6dbc"
+    },
+    "deeper": {
+      "width": 1200,
+      "height": 700,
+      "alt": {
+        "pt-BR": "Uma mesa com vários pratos de comida",
+        "en": "A table set with several plates of food"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Pixabay",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/flat-lay-photography-of-breakfast-foo-262918/"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-08",
+      "hash": "c06d66dd"
+    },
+    "review": {
+      "width": 1000,
+      "height": 562,
+      "alt": {
+        "pt-BR": "Um escritório em casa iluminado pelo sol",
+        "en": "A sunlit home office"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "Connor Scott McManus",
+        "platform": "Pexels",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/sunlit-home-office-with-minimalist-decor-35136019/"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-08",
+      "hash": "1f17196f"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "Uma linha brilhante de atenção atravessa o céu do amanhecer à noite: sobe de manhã, cai no começo da tarde sob um relógio, volta a subir e cai à noite. Embaixo da queda, um homem que almoçou bem e uma mulher que só tomou água bocejam",
+        "en": "A glowing line of alertness runs across a sky from sunrise to night: it rises in the morning, dips in the early afternoon under a clock, rises again and falls at night. Under the dip, a man who ate a big lunch and a woman who had only water both yawn"
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-12-03"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-03",
+      "hash": "8ad21711"
+    }
+  }
+}

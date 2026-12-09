@@ -1,0 +1,100 @@
+{
+  "id": "concept_expanding_universe",
+  "topicId": "space",
+  "clusterId": "cluster_stars_and_universe",
+  "clusterOrder": 5,
+  "tags": ["universe", "expansion", "galaxies"],
+  "difficulty": "beginner",
+  "related": [
+    {
+      "conceptId": "concept_black_hole",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Continue explorando estrelas e o Universo.",
+        "en": "Keep exploring stars and the universe."
+      }
+    },
+    {
+      "conceptId": "concept_stars_twinkle",
+      "type": "related",
+      "reason": {
+        "pt-BR": "Continue explorando estrelas e o Universo.",
+        "en": "Keep exploring stars and the universe."
+      }
+    }
+  ],
+  "variants": ["pt-BR", "en"],
+  "media": {
+    "discover": {
+      "width": 1024,
+      "height": 1820,
+      "alt": {
+        "pt-BR": "O Campo Extremamente Profundo do Hubble: incontáveis galáxias pequenas, vermelhas, brancas e azuis, espalhadas pelo espaço escuro",
+        "en": "The Hubble eXtreme Deep Field: countless small galaxies, red, white and blue, scattered across black space"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "NASA, ESA, G. Illingworth, D. Magee, P. Oesch (UC Santa Cruz), R. Bouwens (Leiden University) and the HUDF09 Team",
+        "platform": "Wikimedia Commons",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Hubble_eXtreme_Deep_Field.jpg"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-04",
+      "hash": "e537f9f4"
+    },
+    "deeper": {
+      "width": 1200,
+      "height": 700,
+      "alt": {
+        "pt-BR": "O Quinteto de Stephan: cinco galáxias vistas pelo telescópio espacial James Webb, com brilho claro contra o espaço escuro",
+        "en": "Stephan’s Quintet: five galaxies seen by the James Webb Space Telescope, glowing pale against black space"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "NASA, ESA, CSA, STScI",
+        "platform": "Wikimedia Commons",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stephan%27s_Quintet_taken_by_James_Webb_Space_Telescope.jpg"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-03",
+      "hash": "fb23e6e5"
+    },
+    "review": {
+      "width": 1000,
+      "height": 562,
+      "alt": {
+        "pt-BR": "A galáxia do Cata-Vento, uma grande galáxia espiral vista de frente, com braços azuis de estrelas jovens curvando-se em volta de um centro amarelo brilhante",
+        "en": "The Pinwheel Galaxy, a large spiral galaxy seen face-on, with blue arms of young stars curling around a bright yellow centre"
+      },
+      "origin": {
+        "kind": "licensed",
+        "creator": "European Space Agency & NASA",
+        "platform": "Wikimedia Commons",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:M101_hires_STScI-PRC2006-10a.jpg"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-03",
+      "hash": "221e9d54"
+    },
+    "diagram": {
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "pt-BR": "O mesmo pedaço do espaço em três momentos, ligados por setas: uma grade tracejada de quatro por quatro que fica maior a cada vez, enquanto as galáxias sobre ela mantêm o mesmo tamanho e se afastam. Embaixo corre uma onda de luz, curta e azul à esquerda, mais longa e amarela no meio, e longa, esticada e vermelha à direita.",
+        "en": "The same patch of space at three times, joined by arrows: a four-by-four dashed grid that grows bigger each time while the galaxies on it stay the same size and drift apart. Below runs one wave of light, short and blue on the left, longer and yellow in the middle, and long, stretched and red on the right."
+      },
+      "origin": {
+        "kind": "generated",
+        "tool": "ChatGPT (Plus)",
+        "createdBy": "Claude Code, on the founder’s ChatGPT account",
+        "createdAt": "2026-12-03"
+      },
+      "accuracyReviewedBy": "Julian",
+      "addedAt": "2026-12-03",
+      "hash": "9dd54a18"
+    }
+  }
+}
