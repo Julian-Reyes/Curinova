@@ -3,7 +3,7 @@ import { useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { useToast } from '../../components/Toast';
 import { useApp, useProgress } from '../../data/app-context';
-import { NATIVE_APP, siteUrl } from '../../platform/native';
+import { NATIVE_APP, nativeCapabilities, siteUrl } from '../../platform/native';
 import { publicPath } from '../../public/paths';
 
 /** Only published lessons have a public page and story image to share (§7.1); drafts have none. */
@@ -25,7 +25,15 @@ export function useShareLesson() {
     const path = publicPath(variant.locale, 'lesson', variant.slug);
     const url = NATIVE_APP ? siteUrl(path) : `${window.location.origin}${path}`;
     progress.record('share_clicked', variant.conceptId, variant.locale).catch(reportStorageError);
-    if (typeof navigator.share === 'function') {
+    if (NATIVE_APP) {
+      // The iPhone share sheet (D35); if it can't open, the link is copied as on the web.
+      try {
+        await (await nativeCapabilities()).shareLink(variant.title, url);
+        return;
+      } catch {
+        // Fall through to copying the link.
+      }
+    } else if (typeof navigator.share === 'function') {
       try {
         await navigator.share({ title: variant.title, text: variant.title, url });
         return;
@@ -68,8 +76,10 @@ export function useStoryImage(variant: LessonVariant, open: boolean): StoryImage
         const file = new File([await response.blob()], `${variant.slug}.jpg`, {
           type: 'image/jpeg',
         });
+        // The iPhone app always has the share sheet for images (D35).
         const shareable =
-          typeof navigator.canShare === 'function' && navigator.canShare({ files: [file] });
+          NATIVE_APP ||
+          (typeof navigator.canShare === 'function' && navigator.canShare({ files: [file] }));
         if (!cancelled) setImage({ url, image: { state: 'ready', file, shareable } });
       })
       .catch(() => {
@@ -91,7 +101,8 @@ export function useShareStoryImage() {
   return async (variant: LessonVariant, file: File) => {
     progress.record('share_clicked', variant.conceptId, variant.locale).catch(reportStorageError);
     try {
-      await navigator.share({ files: [file], title: variant.title });
+      if (NATIVE_APP) await (await nativeCapabilities()).shareImage(file, variant.title);
+      else await navigator.share({ files: [file], title: variant.title });
     } catch (error) {
       if (error instanceof DOMException && error.name === 'AbortError') return;
       toast(t('share.imageFailed'));

@@ -19,3 +19,14 @@ export function siteUrl(path: string, native: boolean = NATIVE_APP): string {
   if (/^https?:\/\//.test(path)) return path;
   return native ? `${SITE_URL}${path}` : path;
 }
+
+/**
+ * The native features (D35), loaded on demand. Call only when `NATIVE_APP` is true: the
+ * check is a build-time constant, so the website's build drops the plugins entirely.
+ */
+export function nativeCapabilities(): Promise<typeof import('./native-capabilities')> {
+  // The literal test (not NATIVE_APP) is what lets the bundler leave the import out.
+  return import.meta.env.LUMEN_PUBLIC_PLATFORM === 'ios'
+    ? import('./native-capabilities')
+    : Promise.reject(new Error('Native features exist only in the iPhone app.'));
+}

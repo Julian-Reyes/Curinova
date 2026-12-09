@@ -67,6 +67,8 @@ export const APP_PREVIEW_PORT = 4274;
 
 export default defineConfig({
   envPrefix: 'LUMEN_PUBLIC_',
+  // Always a literal, so `NATIVE_APP` folds away and the website's build drops native code.
+  define: { 'import.meta.env.LUMEN_PUBLIC_PLATFORM': JSON.stringify(platform()) },
   server: { port: DEV_PORT, strictPort: true },
   preview: { port: NATIVE ? APP_PREVIEW_PORT : PREVIEW_PORT, strictPort: true },
   plugins: [

@@ -50,12 +50,27 @@ importers:
 
   apps/mobile:
     dependencies:
+      '@capacitor/browser':
+        specifier: ^9.0.2
+        version: 9.0.2(@capacitor/core@9.1.1)
       '@capacitor/core':
         specifier: ^9.1.1
         version: 9.1.1
+      '@capacitor/filesystem':
+        specifier: ^9.0.0
+        version: 9.0.0(@capacitor/core@9.1.1)
+      '@capacitor/haptics':
+        specifier: ^9.0.0
+        version: 9.0.0(@capacitor/core@9.1.1)
       '@capacitor/ios':
         specifier: ^9.1.1
         version: 9.1.1(@capacitor/core@9.1.1)
+      '@capacitor/share':
+        specifier: ^9.0.2
+        version: 9.0.2(@capacitor/core@9.1.1)
+      '@capacitor/status-bar':
+        specifier: ^9.0.2
+        version: 9.0.2(@capacitor/core@9.1.1)
     devDependencies:
       '@capacitor/cli':
         specifier: ^9.1.1
@@ -78,6 +93,24 @@ importers:
 
   apps/web:
     dependencies:
+      '@capacitor/browser':
+        specifier: ^9.0.2
+        version: 9.0.2(@capacitor/core@9.1.1)
+      '@capacitor/core':
+        specifier: ^9.1.1
+        version: 9.1.1
+      '@capacitor/filesystem':
+        specifier: ^9.0.0
+        version: 9.0.0(@capacitor/core@9.1.1)
+      '@capacitor/haptics':
+        specifier: ^9.0.0
+        version: 9.0.0(@capacitor/core@9.1.1)
+      '@capacitor/share':
+        specifier: ^9.0.2
+        version: 9.0.2(@capacitor/core@9.1.1)
+      '@capacitor/status-bar':
+        specifier: ^9.0.2
+        version: 9.0.2(@capacitor/core@9.1.1)
       '@fontsource-variable/inter':
         specifier: ^5.3.0
         version: 5.3.0
@@ -768,6 +801,11 @@ packages:
   '@canvas/image-data@1.1.0':
     resolution: {integrity: sha512-QdObRRjRbcXGmM1tmJ+MrHcaz1MftF2+W7YI+MsphnsCrmtyfS0d5qJbk0MeSbUeyM/jCb0hmnkXPsy026L7dA==}
 
+  '@capacitor/browser@9.0.2':
+    resolution: {integrity: sha512-de2tcCwO1f9ITlTJ1oK8kO4zdyMHuvR39g4gMXC3jTeuazg4ckUnU3k8CgPnGAUsZSrkIA4LYmdIECQggilDvQ==}
+    peerDependencies:
+      '@capacitor/core': '>=9.0.0'
+
   '@capacitor/cli@9.1.1':
     resolution: {integrity: sha512-htpcn5//sO5sW3OjlGOVFm3OcKob4esJoAKtK54wNV2II7W/q/EUDRiCxDpZEUfaIFk/IaAebAR+9voqsZTPgA==}
     engines: {node: '>=24.0.0'}
@@ -776,10 +814,33 @@ packages:
   '@capacitor/core@9.1.1':
     resolution: {integrity: sha512-0gHa12oHr3CPG7MzzPY9psCKDJlcyCNNRE3PEJ7ZaiH+TZs9lZM8kve9p/sJM2YPGLSnOzCNUoCoJH2+JtZqzQ==}
 
+  '@capacitor/filesystem@9.0.0':
+    resolution: {integrity: sha512-+vyUuzuWFpBAhzOUF1AbfX4BqnUhRZBRrIDyYsBMjwoW9Y9PgJ/4RXDVQTm8pADasdvpGV6qF9jMJgSV+/GXCg==}
+    peerDependencies:
+      '@capacitor/core': '>=9.0.0'
+
+  '@capacitor/haptics@9.0.0':
+    resolution: {integrity: sha512-WQCYaUm8Mq84JeB7vhfnChZuNjSZsTMa8hYRNhsEVwPKCuToMx3kKe3E2l6p21PjA1eeaEpbG2WXIf3uXjhIbw==}
+    peerDependencies:
+      '@capacitor/core': '>=9.0.0'
+
   '@capacitor/ios@9.1.1':
     resolution: {integrity: sha512-fg4ylRnk52MsxcHdwZrXqw8+TT1oULDXX+eowHIwu68aUahBuz+Wgj1WzM/T+SHc0k6gEsKMNBNLnyeZQ+F2xg==}
     peerDependencies:
       '@capacitor/core': ^9.1.0
+
+  '@capacitor/share@9.0.2':
+    resolution: {integrity: sha512-xWbMyQNSSXX+FXGjJJoYClf86xFlVDjl40A6ucjJmK8h55eFwYA7DobuENOO2EGPYQwEHmPoMa/GFT1DlutAwg==}
+    peerDependencies:
+      '@capacitor/core': '>=9.0.0'
+
+  '@capacitor/status-bar@9.0.2':
+    resolution: {integrity: sha512-hfk/eZ6B6BolsfbR6mtZmzf/5gNoCKsMb2Bn0gg8fDNLcCLoxETOFv5LcWH9VnptlkNQNrPcdGlYv+vdTc8eng==}
+    peerDependencies:
+      '@capacitor/core': '>=9.0.0'
+
+  '@capacitor/synapse@1.0.4':
+    resolution: {integrity: sha512-/C1FUo8/OkKuAT4nCIu/34ny9siNHr9qtFezu4kxm6GY1wNFxrCFWjfYx5C1tUhVGz3fxBABegupkpjXvjCHrw==}
 
   '@csstools/color-helpers@6.1.2':
     resolution: {integrity: sha512-grhRy3OKmniaAEKXMjua5z/EODX0MSqBGjunw8+j/3HQjOnahs2AGhvEOIYVUWcU6ScApbhLhVrQTX8XqrMrow==}
@@ -5044,6 +5105,10 @@ snapshots:
 
   '@canvas/image-data@1.1.0': {}
 
+  '@capacitor/browser@9.0.2(@capacitor/core@9.1.1)':
+    dependencies:
+      '@capacitor/core': 9.1.1
+
   '@capacitor/cli@9.1.1':
     dependencies:
       '@ionic/cli-framework-output': 2.2.8
@@ -5072,9 +5137,28 @@ snapshots:
     dependencies:
       tslib: 2.8.1
 
+  '@capacitor/filesystem@9.0.0(@capacitor/core@9.1.1)':
+    dependencies:
+      '@capacitor/core': 9.1.1
+      '@capacitor/synapse': 1.0.4
+
+  '@capacitor/haptics@9.0.0(@capacitor/core@9.1.1)':
+    dependencies:
+      '@capacitor/core': 9.1.1
+
   '@capacitor/ios@9.1.1(@capacitor/core@9.1.1)':
     dependencies:
       '@capacitor/core': 9.1.1
+
+  '@capacitor/share@9.0.2(@capacitor/core@9.1.1)':
+    dependencies:
+      '@capacitor/core': 9.1.1
+
+  '@capacitor/status-bar@9.0.2(@capacitor/core@9.1.1)':
+    dependencies:
+      '@capacitor/core': 9.1.1
+
+  '@capacitor/synapse@1.0.4': {}
 
   '@csstools/color-helpers@6.1.2': {}
 

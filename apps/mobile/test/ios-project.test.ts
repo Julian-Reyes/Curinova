@@ -1,4 +1,5 @@
 import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { BRAND, CODENAME } from '../../../packages/domain/src/brand.ts';
 import config from '../capacitor.config.ts';
@@ -55,5 +56,23 @@ describe('setPlistString', () => {
 
   it('refuses a key that is not there', () => {
     expect(() => setPlistString(sample, 'CFBundleName', 'X')).toThrow(/no string/);
+  });
+});
+
+describe('native plugins', () => {
+  const deps = (pkg: string) =>
+    (
+      JSON.parse(readFileSync(join(import.meta.dirname, pkg), 'utf8')) as {
+        dependencies: Record<string, string>;
+      }
+    ).dependencies;
+
+  it('every plugin the web app calls is linked into the iOS app, at the same version', () => {
+    const web = Object.entries(deps('../../web/package.json')).filter(([name]) =>
+      name.startsWith('@capacitor/'),
+    );
+    const mobile = deps('../package.json');
+    expect(web.length).toBeGreaterThan(0);
+    for (const [name, version] of web) expect([name, mobile[name]]).toEqual([name, version]);
   });
 });

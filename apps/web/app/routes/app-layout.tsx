@@ -3,6 +3,7 @@ import { useEffect } from 'react';
 import { useTranslation } from 'react-i18next';
 import { data, isRouteErrorResponse, Outlet } from 'react-router';
 import { CrashScreen } from '../components/CrashScreen';
+import { NativeChrome } from '../components/NativeChrome';
 import { OfflineIcon } from '../components/icons';
 import { buttonPrimary } from '../components/Page';
 import { Splash } from '../components/Splash';
@@ -109,6 +110,7 @@ export default function AppLayout({ loaderData }: Route.ComponentProps) {
         {!NATIVE_APP && <UpdatePrompt />}
         <Analytics />
         {!NATIVE_APP && <OfflineSaver />}
+        {NATIVE_APP && <NativeChrome />}
       </ToastProvider>
     </AppProvider>
   );
