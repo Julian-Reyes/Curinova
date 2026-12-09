@@ -1,4 +1,5 @@
 import type { Config } from '@react-router/dev/config';
+import { renameSync, rmSync } from 'node:fs';
 import { join } from 'node:path';
 // Relative imports with extensions: this file is loaded by Node (see vite.config.ts).
 import { SITE_URL } from '../../packages/domain/src/brand.ts';
@@ -15,11 +16,19 @@ interface PwaPlugin {
 /** The content bundle written by the lumen-content plugin at the start of every build. */
 const CONTENT_DIR = join(import.meta.dirname, 'public/content');
 
+/**
+ * The iPhone app's build (D35, `pnpm build:app`): the app screens only,
+ * in build/ios/client, with no public pages, link previews, sitemaps or service worker.
+ */
+const NATIVE = process.env.LUMEN_PUBLIC_PLATFORM === 'ios';
+
 export default {
   appDirectory: 'app',
   ssr: false,
+  buildDirectory: NATIVE ? 'build/ios' : 'build',
   // The app shell, plus a static page for every published lesson, topic and trail (§7.1).
-  prerender: () => ['/', ...listSitePages(CONTENT_DIR).map((p) => p.path)],
+  // The iPhone app has no public pages (D35).
+  prerender: NATIVE ? ['/'] : () => ['/', ...listSitePages(CONTENT_DIR).map((p) => p.path)],
   future: {
     v8_middleware: true,
     v8_passThroughRequests: true,
@@ -29,6 +38,16 @@ export default {
     v8_viteEnvironmentApi: false,
   },
   async buildEnd({ viteConfig, reactRouterConfig }) {
+    if (NATIVE) {
+      const appDir = join(reactRouterConfig.buildDirectory, 'client');
+      // Link-preview images are copied from public/ with everything else; the app has no
+      // public pages to preview (D35), so they'd only make it bigger.
+      rmSync(join(appDir, 'og'), { recursive: true, force: true });
+      // The app serves index.html for every screen, including a reload on /app/discover. The
+      // prerendered "/" carries data for "/" only; the SPA shell hydrates any screen.
+      renameSync(join(appDir, '__spa-fallback.html'), join(appDir, 'index.html'));
+      return;
+    }
     // Sitemaps and robots.txt, then the build check: every public page must have its
     // static HTML with title, description, canonical, hreflang, og:image and JSON-LD (§16).
     const clientDir = join(reactRouterConfig.buildDirectory, 'client');

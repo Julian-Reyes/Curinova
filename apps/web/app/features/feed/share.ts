@@ -3,6 +3,7 @@ import { useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { useToast } from '../../components/Toast';
 import { useApp, useProgress } from '../../data/app-context';
+import { NATIVE_APP, siteUrl } from '../../platform/native';
 import { publicPath } from '../../public/paths';
 
 /** Only published lessons have a public page and story image to share (§7.1); drafts have none. */
@@ -20,7 +21,9 @@ export function useShareLesson() {
   const { reportStorageError } = useApp();
   const progress = useProgress();
   return async (variant: LessonVariant) => {
-    const url = `${window.location.origin}${publicPath(variant.locale, 'lesson', variant.slug)}`;
+    // The iPhone app shares the live site's page (D35); the site shares its own address.
+    const path = publicPath(variant.locale, 'lesson', variant.slug);
+    const url = NATIVE_APP ? siteUrl(path) : `${window.location.origin}${path}`;
     progress.record('share_clicked', variant.conceptId, variant.locale).catch(reportStorageError);
     if (typeof navigator.share === 'function') {
       try {
@@ -52,7 +55,8 @@ export type StoryImage =
  * starts after a network wait.
  */
 export function useStoryImage(variant: LessonVariant, open: boolean): StoryImage {
-  const url = storyImageUrl(variant.locale, variant.slug);
+  // The iPhone app has no story images inside it (D35): it fetches them from the site.
+  const url = siteUrl(storyImageUrl(variant.locale, variant.slug));
   // Keyed by URL, so a card never shows another lesson's image while its own loads.
   const [image, setImage] = useState<{ url: string; image: StoryImage } | null>(null);
   useEffect(() => {

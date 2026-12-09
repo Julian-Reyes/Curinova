@@ -13,7 +13,10 @@ const run = promisify(execFile);
  * It runs as a separate process because Vite loads this config with Node, which cannot
  * resolve the domain package's extensionless TypeScript imports.
  */
-export function lumenContent(channel: ContentChannel): Plugin {
+export function lumenContent(
+  channel: ContentChannel,
+  options: { previews?: boolean } = {},
+): Plugin {
   const repoRoot = resolve(import.meta.dirname, '../..');
   const contentDir = resolve(repoRoot, 'content');
   // Drafts, review notes and the review log never reach the bundle; the review tool (D20)
@@ -41,7 +44,8 @@ export function lumenContent(channel: ContentChannel): Plugin {
       if (built) return;
       built = true;
       this.info(await build());
-      if (channel !== 'fixtures') this.info(await previews());
+      // The iPhone app (D35) has no public pages, so no link previews.
+      if (channel !== 'fixtures' && options.previews !== false) this.info(await previews());
     },
     configureServer(server) {
       server.watcher.add(contentDir);

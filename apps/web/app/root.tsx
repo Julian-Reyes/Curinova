@@ -6,6 +6,7 @@ import type { Route } from './+types/root';
 import { CrashScreen } from './components/CrashScreen';
 import { createI18n } from './i18n';
 import { publicLocaleOf } from './public/paths';
+import { NATIVE_APP } from './platform/native';
 import { BOOT_SCRIPT, BOOT_SCRIPT_ID } from './platform/storage-keys';
 import './styles/app.css';
 
@@ -19,7 +20,8 @@ export const meta: Route.MetaFunction = () => [
 ];
 
 export const links: Route.LinksFunction = () => [
-  { rel: 'manifest', href: '/manifest.webmanifest' },
+  // The iPhone app (D35) is installed already: no web app manifest.
+  ...(NATIVE_APP ? [] : [{ rel: 'manifest', href: '/manifest.webmanifest' }]),
   { rel: 'icon', href: '/favicon.svg', type: 'image/svg+xml' },
   { rel: 'icon', href: '/favicon.ico', sizes: '48x48' },
   { rel: 'apple-touch-icon', href: '/apple-touch-icon-180x180.png' },

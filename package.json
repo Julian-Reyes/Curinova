@@ -9,6 +9,7 @@
   "scripts": {
     "dev": "pnpm --filter @lumen/web dev",
     "preview": "pnpm --filter @lumen/web preview",
+    "preview:app": "pnpm --filter @lumen/web preview:app",
     "typecheck": "pnpm -r --if-present run typecheck",
     "lint": "eslint . --max-warnings=0 && prettier --check .",
     "format": "prettier --write .",
@@ -17,6 +18,7 @@
     "test:e2e": "pnpm --filter @lumen/web test:e2e",
     "perf": "pnpm --filter @lumen/web perf",
     "build": "pnpm -r --if-present run build",
+    "build:app": "pnpm --filter @lumen/web build:app",
     "content:validate": "pnpm --filter @lumen/content-pipeline validate",
     "content:build": "pnpm --filter @lumen/content-pipeline content:build",
     "content:og": "pnpm --filter @lumen/content-pipeline content:og",

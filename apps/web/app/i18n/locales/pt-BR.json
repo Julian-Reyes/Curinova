@@ -312,6 +312,7 @@
     "offline": "Uso offline",
     "offlineDownload": "Baixar lições para usar offline",
     "offlineDownloadHint": "Guarda as fotos das suas primeiras lições (até 3 MB) para funcionarem sem internet. Não baixa com a economia de dados ligada. As lições que você abre também ficam guardadas.",
+    "offlineInApp": "Todas as lições ficam guardadas neste aparelho, então o app funciona sem internet.",
     "privacy": "Privacidade e dados",
     "privacyBody": "Sem conta, tudo fica neste aparelho: preferências, progresso, lições salvas e revisões. Nada disso é enviado para nenhum servidor.",
     "exportSoon": "Exportar e importar seus dados: disponível em breve.",

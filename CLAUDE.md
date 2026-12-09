@@ -41,6 +41,7 @@ pnpm dev                # app at http://localhost:5273 (also on your LAN)
 pnpm typecheck && pnpm lint && pnpm test
 pnpm content:validate   # add --verbose to list every warning
 pnpm build && pnpm preview
+pnpm build:app && pnpm preview:app   # the iPhone app's files (D35) at http://localhost:4274
 pnpm test:e2e           # Playwright; needs a build first
 ```
 
