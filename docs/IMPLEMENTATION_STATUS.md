@@ -1,6 +1,6 @@
 # Implementation status
 
-Last updated: 2026-12-01 (M5 done, D28; batch 3 published, all 36 lessons; lesson text loaded on demand is next, D16; then the accounts milestone, D27).
+Last updated: 2026-12-09 (batch 4 published, all 72 lessons; the iPhone app, D35, built on branch `feature/ios-app`: steps 1–5 done, the store listing waits for the contact email).
 
 | Milestone                            | Status                          |
 | ------------------------------------ | ------------------------------- |
@@ -10,6 +10,22 @@ Last updated: 2026-12-01 (M5 done, D28; batch 3 published, all 36 lessons; lesso
 | M3 — Content pipeline tooling        | Pilot and batch 2 published     |
 | M4 — Public web and growth surface   | ✅ Done (2026-11-13)            |
 | M5 — Offline, polish, beta readiness | ✅ Done (2026-11-16, D28)       |
+| M-iOS — iPhone app (D35)             | In progress (steps 1–5 done)    |
+
+## M-iOS — iPhone app on the App Store (D35, in progress on `feature/ios-app`)
+
+| Step                                                                                                                   | Status                             |
+| ---------------------------------------------------------------------------------------------------------------------- | ---------------------------------- |
+| 1. App build of the web app (`pnpm build:app`, `preview:app` on port 4274)                                             | ✅ Done                            |
+| 2. Capacitor 9 iOS project in `apps/mobile` (bundle ID `dev.julianreyes.lumen`, iPhone portrait only, icon and splash) | ✅ Done                            |
+| 3. Native share sheet, haptics, status bar, in-app browser                                                             | ✅ Done                            |
+| 4. New lessons from the live site, used from the next launch                                                           | ✅ Done                            |
+| 5. Cloud builds (`.github/workflows/ios.yml`): simulator build and screenshot; TestFlight upload by hand               | ✅ Written; first run needs a push |
+| 6. Store listing: Privacy and Support pages, App Privacy answers, age rating, screenshots, descriptions                | Waiting for the contact email      |
+
+- **Founder to do** ([docs/IOS_RELEASE.md](IOS_RELEASE.md)): enroll in the Apple Developer Program, create the app record and the App Store Connect API key, add the four repository secrets.
+- **Not checked on a device yet:** nothing iOS-specific has run outside the browser, since this Mac can't run Xcode. The first `ios` workflow run (simulator build and screenshot) is the first real check; TestFlight on the founder's iPhone is the second. Worth trying there: reading aloud (speech voices in WKWebView), the share sheet with the story image, haptics, and the status bar over the photo feed.
+- **App Store languages:** the app lists only the languages its Xcode project declares. Adding `pt-BR` there (so the store shows Portuguese) is a small follow-up.
 
 ## Next session: start here (handoff from the founder's MacBook, 2026-11-19)
 

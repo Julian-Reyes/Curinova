@@ -42,6 +42,7 @@ These are open and **do not block** M1/M2. They must be settled before the publi
    - every UI string, through the i18n variable `{{appName}}` (`apps/web/app/i18n/index.ts`)
    - the HTML `<title>` and `apple-mobile-web-app-title` (`apps/web/app/root.tsx`)
    - the PWA manifest `name` / `short_name` (`apps/web/vite.config.ts`)
+   - the iPhone app's home-screen name (`CFBundleDisplayName`) and `appName` (D35): run `pnpm mobile:sync` after the rename and commit `apps/mobile/ios`. The App Store listing's name is changed by hand in App Store Connect, and only with a new app version.
 2. Documents that name the product: `README.md`, this file and `WALKTHROUGH.md` (update these by hand). `docs/SPEC.md` is historical; leave it.
 3. **The site's domain** (`curinova.julianreyes.dev`, D13) contains the name. If the rename should change it too: DNS record, repo → Settings → Pages → Custom domain, and `docs/DEPLOYMENT.md`. Remember that changing the domain resets learners' on-device progress (D13).
 
@@ -49,16 +50,18 @@ These are open and **do not block** M1/M2. They must be settled before the publi
 
 **What must NEVER change** (all use the internal codename `lumen`):
 
-| Identifier                                                      | Where                                               | Why it is permanent                                                                    |
-| --------------------------------------------------------------- | --------------------------------------------------- | -------------------------------------------------------------------------------------- |
-| IndexedDB database name `lumen`                                 | `apps/web/app/platform/storage-keys.ts` (`DB_NAME`) | Renaming creates an empty database: every guest loses progress, bookmarks and reviews. |
-| localStorage keys `lumen.theme`, `lumen.locale`, `lumen.motion` | same file (`STORAGE_KEYS`)                          | Same reason; also read by the pre-paint boot script.                                   |
-| Service-worker cache ID `lumen`                                 | `apps/web/vite.config.ts` (`workbox.cacheId`)       | A new ID orphans caches and forces a full re-download.                                 |
-| Package scope `@lumen/*`                                        | every `package.json`                                | Churn in every import; no user impact, but no reason to change.                        |
-| Env var prefix `LUMEN_PUBLIC_`                                  | `apps/web/vite.config.ts` (`envPrefix`)             | Deployment configs depend on it.                                                       |
-| CI workflow/job names `ci`, `verify`, `e2e-smoke`               | `.github/workflows/ci.yml`                          | Branch-protection rules reference job names.                                           |
-| Future Capacitor appId / iOS bundle ID                          | not created yet (P5)                                | Permanent once published to a store.                                                   |
-| Future Docker/image names                                       | none yet                                            | Use `lumen-*`.                                                                         |
+| Identifier                                                      | Where                                                | Why it is permanent                                                                    |
+| --------------------------------------------------------------- | ---------------------------------------------------- | -------------------------------------------------------------------------------------- |
+| IndexedDB database name `lumen`                                 | `apps/web/app/platform/storage-keys.ts` (`DB_NAME`)  | Renaming creates an empty database: every guest loses progress, bookmarks and reviews. |
+| localStorage keys `lumen.theme`, `lumen.locale`, `lumen.motion` | same file (`STORAGE_KEYS`)                           | Same reason; also read by the pre-paint boot script.                                   |
+| Service-worker cache ID `lumen`                                 | `apps/web/vite.config.ts` (`workbox.cacheId`)        | A new ID orphans caches and forces a full re-download.                                 |
+| Package scope `@lumen/*`                                        | every `package.json`                                 | Churn in every import; no user impact, but no reason to change.                        |
+| Env var prefix `LUMEN_PUBLIC_`                                  | `apps/web/vite.config.ts` (`envPrefix`)              | Deployment configs depend on it.                                                       |
+| CI workflow/job names `ci`, `verify`, `e2e-smoke`               | `.github/workflows/ci.yml`                           | Branch-protection rules reference job names.                                           |
+| iOS bundle ID `dev.julianreyes.lumen` (D35)                     | `apps/mobile/capacitor.config.ts`, the Xcode project | Permanent once on the App Store; a new ID is a different app.                          |
+| iPhone app origin `capacitor://localhost` (D35)                 | `apps/mobile/capacitor.config.ts` (`server`)         | The app's progress lives under it; a new origin starts with empty storage.             |
+| Downloaded-content database `lumen-content` (D35)               | `storage-keys.ts` (`CONTENT_DB_NAME`)                | Renaming only re-downloads lessons, but keep it with the others.                       |
+| Future Docker/image names                                       | none yet                                             | Use `lumen-*`.                                                                         |
 
 The PWA manifest `id` is `/` (not the name), so installed apps survive a rename.
 
@@ -416,7 +419,7 @@ The founder wants the app on the Apple App Store. Plan approved 2026-12-09, buil
 - **iPhone only, portrait only.** No iPad build, so no iPad screenshots or iPad review.
 - **Capacitor 9 with Xcode 27 (agent).** Apple has required Xcode 26 or later since 2026-04-28. Capacitor 9 (released 2026-11-30) needs Xcode 27, which GitHub's `xcode-27` runners have; choosing it now avoids a forced upgrade when Apple next raises the minimum.
 - **Cloud builds.** The founder's MacBook Pro (2017, macOS 13) can't run Xcode 26 or 27. GitHub Actions builds on its macOS runners, free for this public repository, and uploads to TestFlight only when started by hand. The founder has a Mac mini, a possible local backup, and an iPhone for TestFlight.
-- **New lessons without an app update** (founder: "doesn't matter", so included). On launch the app checks the live site's content manifest; changed files are downloaded, checked against the same schemas, kept on the device and used from the next launch. Pictures that aren't inside the app load from the site. A file that fails its schema is ignored and the app keeps what it has.
+- **New lessons without an app update** (founder: "doesn't matter", so included). A few seconds after launch, and when the app comes back to the front (at most every 6 hours), it reads the live site's content manifest. The manifest now carries `generatedAt`, the commit time of its source, and the app takes the site's content only if it is newer than what it has, so an app built ahead of the site never steps back. Changed files are downloaded, checked against the same schemas, kept in their own IndexedDB database (`lumen-content`, apart from progress) and used from the next launch, so lessons never change while being read. Pictures that aren't inside the app (compared by file hash) load from the site. Anything that fails a check is thrown away and the app keeps what it has; content that needs a newer app (a new topic icon, say) waits for the next App Store version. An App Store update drops the old download, since its built-in content is newer. The website is unchanged: none of this code is in its build.
 - **Apple Developer Program, $99 a year**, is the one exception to near-zero running cost. The founder enrolls as an Individual with their existing Apple account (the seller name is their legal name), creates the App Store Connect upload key and stores it in GitHub's secrets themselves. Leaving EU countries out at launch keeps the EU trader address and phone off the listing (founder to decide in App Store Connect).
 - **Release below the 250-lesson gate (§16), a spec deviation:** 125 lessons per language at the time of this decision.
 - **Progress doesn't carry over** from the website into the app: they keep separate storage (§9.4 storage caveat), and import is deferred (D27).
