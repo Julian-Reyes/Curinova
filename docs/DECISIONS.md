@@ -251,6 +251,7 @@ Plan: `/Users/apple/.claude/plans/iterative-swinging-rabin.md` (approved). Found
 - **Dedupe: local text similarity** (TF-IDF), no embeddings service.
 - **Content loading (D16): split files, loaded by language.** Done in session 1: `pnpm content:build` writes `apps/web/public/content/` (manifest, hashed index, one file per topic and locale, a separate image list); the app loads only the learner's language and fetches the other on a language switch; the service worker checks the manifest online first and caches hashed files. The build runs before every app build and on content changes in dev, replacing the bundled `virtual:lumen-content` module (B2). First visit today: about 29 KB compressed (budget 350 KB; over budget → load topics on demand).
 - **Budget reached, step 1 (founder, 2026-12-01):** at 355 KB the build failed the 350 KB budget. Topic files no longer ship fact-check `claims` (review data, read by `/_review` from the source files; about 70% of each lesson's size): first visit 238 KB pt-BR, 232 KB en. Step 2, approved: load topics on demand (plan to follow).
+- **Budget raised to 380 KB (founder, 2026-12-09).** Publishing all 72 batch-4 lessons took the first visit to 379 KB in pt-BR, so the founder raised the budget from 350 KB to 380 KB (`FIRST_VISIT_BUDGET_BYTES`) instead of waiting for step 2. Step 2 is still the fix for the next batch: almost no headroom is left. The same day the public-page budget went from 15 KB to 25 KB (`apps/web/budgets.ts`), because batch 4 made the picture-credits page `/pt/creditos/` 21.5 KB; that page grows with every published picture.
 - **New dev dependencies (approved):** `@mozilla/readability`, `jsdom`, `robots-parser` in `tools/content-pipeline`.
 
 ### D19 · Trail batch 2 — Founder (2026-10-30)
@@ -399,7 +400,7 @@ The founder ticked 119 lessons in [`docs/content/TRAILS_BATCH_4.md`](content/TRA
 - **Batch 4:** the 14 trails in existing topics, 73 lessons. **Batch 5:** three new topics (Technology, Art & Music, and Society & Culture), 9 trails, 46 lessons, after the app change that adds them.
 - **Codex runs the writer and verifier sessions** for batch 4, following the handoff section in that file. Writers skip WRITER.md §1 and leave `cardText` out. Claude writes the Discover headline and card text after verification and does a quick review before the founder's.
 - **Trails shorter than 5 lessons are accepted** (§5.3 recommends 5–8; the validator warns, A4).
-- **Publishing batch 4 waits for D16 step 2** (lesson text loaded on demand). The founder chose to keep every lesson's text available offline through a background download, controlled by the offline switch. The plan for step 2 is awaiting approval.
+- **Publishing batch 4 waits for D16 step 2** (lesson text loaded on demand). The founder chose to keep every lesson's text available offline through a background download, controlled by the offline switch. The plan for step 2 is awaiting approval. _Superseded 2026-12-09:_ the founder published batch 4 before step 2 and raised the D16 budget to 380 KB (see D16).
 
 ### D34 · Drop the duplicate Brazilian in space draft — Founder (2026-12-03)
 

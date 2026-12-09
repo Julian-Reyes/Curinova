@@ -16,8 +16,8 @@ export const BUDGETS = {
   jsFile: 100 * 1024,
   /** All stylesheets. */
   css: 25 * 1024,
-  /** Any public page's HTML; public pages load no JavaScript. */
-  publicPage: 15 * 1024,
+  /** Any public page's HTML; public pages load no JavaScript. 15 KB until 2026-12-09, raised to 25 KB by the founder when batch 4 made the credits page 21.5 KB. */
+  publicPage: 25 * 1024,
 } as const;
 
 const gzip = (file: string) => gzipSync(readFileSync(file)).length;

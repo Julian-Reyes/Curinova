@@ -6,8 +6,8 @@ import { loadTree } from '../validate/tree';
 import { validateContent } from '../validate/validate';
 import { buildContent, libraryFromTrees, type BuildResult } from './build';
 
-/** D16 budget: compressed content a first visit downloads (manifest, index, media, topics). */
-export const FIRST_VISIT_BUDGET_BYTES = 350 * 1024;
+/** D16 budget: compressed content a first visit downloads (manifest, index, media, topics). Raised from 350 KB to 380 KB by the founder on 2026-12-09 to publish batch 4. */
+export const FIRST_VISIT_BUDGET_BYTES = 380 * 1024;
 
 /**
  * Validates the content, builds the bundle for `channel` and replaces `outDir` with it.
