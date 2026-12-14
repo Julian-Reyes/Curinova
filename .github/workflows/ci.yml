@@ -114,9 +114,9 @@ jobs:
       # GitHub Pages serves 404.html for unknown paths; the SPA fallback page loads the
       # app at any route, so reloading /app/review works.
       - run: cp apps/web/build/client/__spa-fallback.html apps/web/build/client/404.html
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: apps/web/build/client
       - id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
