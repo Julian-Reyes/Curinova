@@ -6,6 +6,8 @@ import { CODENAME } from '@lumen/domain';
  * never the display name. See docs/DECISIONS.md → "Renaming the product".
  */
 export const DB_NAME = CODENAME;
+/** Content the iPhone app downloaded (D35). Losing it only means downloading again. */
+export const CONTENT_DB_NAME = `${CODENAME}-content`;
 export const STORAGE_KEYS = {
   /** Mirrors of preferences read synchronously before first paint (theme, locale, motion). */
   theme: `${CODENAME}.theme`,

@@ -3,6 +3,7 @@ import { useEffect } from 'react';
 import { useTranslation } from 'react-i18next';
 import { data, isRouteErrorResponse, Outlet } from 'react-router';
 import { CrashScreen } from '../components/CrashScreen';
+import { NativeChrome } from '../components/NativeChrome';
 import { OfflineIcon } from '../components/icons';
 import { buttonPrimary } from '../components/Page';
 import { Splash } from '../components/Splash';
@@ -20,6 +21,7 @@ import {
 import { defaultPreferences, progress } from '../data/progress';
 import { useOnline } from '../hooks/useOnline';
 import { analyticsAllowed, analyticsSink, toAnalyticsEvent } from '../platform/analytics';
+import { NATIVE_APP } from '../platform/native';
 import { readStorage, STORAGE_KEYS } from '../platform/storage-keys';
 import type { Route } from './+types/app-layout';
 
@@ -103,9 +105,12 @@ export default function AppLayout({ loaderData }: Route.ComponentProps) {
     >
       <ToastProvider>
         <Outlet />
-        <UpdatePrompt />
+        {/* The iPhone app (D35) updates through the App Store and keeps every lesson on
+            the device, so it has no update prompt and nothing to save for offline use. */}
+        {!NATIVE_APP && <UpdatePrompt />}
         <Analytics />
-        <OfflineSaver />
+        {!NATIVE_APP && <OfflineSaver />}
+        {NATIVE_APP && <NativeChrome />}
       </ToastProvider>
     </AppProvider>
   );

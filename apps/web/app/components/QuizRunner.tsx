@@ -1,6 +1,7 @@
 import { hashString, seededShuffle, type QuizQuestion } from '@lumen/domain';
 import { useId, useMemo, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
+import { NATIVE_APP, nativeCapabilities } from '../platform/native';
 import { CheckIcon, CloseIcon } from './icons';
 
 type OptionState = 'idle' | 'correct' | 'wrong' | 'dim';
@@ -74,6 +75,9 @@ export function QuizRunner({
     setSelected(optionId);
     setResults((r) => [...r, result]);
     onAnswer(result);
+    // The iPhone app taps back: success or error, like the colours on screen (D35).
+    if (NATIVE_APP)
+      void nativeCapabilities().then((native) => native.answerFeedback(result.correct));
     requestAnimationFrame(() => nextButton.current?.focus());
   };
 

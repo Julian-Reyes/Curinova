@@ -6,6 +6,7 @@ import {
   type MediaSlot,
 } from '@lumen/domain';
 import { useState } from 'react';
+import { imageSrc } from '../platform/media-origin';
 import { Illustration } from './Illustration';
 
 /** How wide each slot is drawn, for the browser to pick the full or "sm" file. */
@@ -27,8 +28,10 @@ export function lessonImageSources(
   image: { width: number; hash: string },
 ): { src: string; srcSet: string; sizes: string } {
   const source = slot === 'thumb' ? 'deeper' : slot;
-  const full = lessonImageUrl(conceptId, source, 'full', image.hash);
-  const sm = lessonImageUrl(conceptId, source, 'sm', image.hash);
+  // The iPhone app loads pictures it doesn't carry from the live site (D35).
+  const key = { conceptId, slot: source };
+  const full = imageSrc(lessonImageUrl(conceptId, source, 'full', image.hash), key, image.hash);
+  const sm = imageSrc(lessonImageUrl(conceptId, source, 'sm', image.hash), key, image.hash);
   return {
     src: full,
     srcSet: `${sm} ${smallWidth(image.width)}w, ${full} ${image.width}w`,

@@ -11,6 +11,7 @@ import { Toggle } from '../components/Toggle';
 import { TopicChip } from '../components/TopicChip';
 import { useApp } from '../data/app-context';
 import { defaultPreferences, progress } from '../data/progress';
+import { NATIVE_APP, siteUrl } from '../platform/native';
 import { publicPagePath } from '../public/paths';
 import { useSpeech } from '../hooks/useSpeech';
 
@@ -188,14 +189,19 @@ export default function Settings() {
 
       <Section title={t('settings.offline')}>
         <Card>
-          <Toggle
-            label={t('settings.offlineDownload')}
-            description={t('settings.offlineDownloadHint')}
-            checked={prefs.offlineDownload}
-            onChange={(offlineDownload) => {
-              updatePrefs({ offlineDownload });
-            }}
-          />
+          {NATIVE_APP ? (
+            // The iPhone app carries every lesson inside it (D35): nothing to switch on.
+            <p className="text-[15px]">{t('settings.offlineInApp')}</p>
+          ) : (
+            <Toggle
+              label={t('settings.offlineDownload')}
+              description={t('settings.offlineDownloadHint')}
+              checked={prefs.offlineDownload}
+              onChange={(offlineDownload) => {
+                updatePrefs({ offlineDownload });
+              }}
+            />
+          )}
         </Card>
       </Section>
 
@@ -203,9 +209,10 @@ export default function Settings() {
         <Card className="flex flex-col gap-3">
           <p className="text-[15px]">{t('settings.privacyBody')}</p>
           <p className="text-sm text-muted">{t('settings.exportSoon')}</p>
-          {/* A public page (§14); a full page load, so it works like any shared link. */}
+          {/* A public page (§14); a full page load, so it works like any shared link. The
+              iPhone app opens the live site's page (D35). */}
           <a
-            href={publicPagePath(prefs.locale, 'credits')}
+            href={siteUrl(publicPagePath(prefs.locale, 'credits'))}
             className="self-start text-sm font-semibold underline underline-offset-2"
           >
             {t('settings.credits')}

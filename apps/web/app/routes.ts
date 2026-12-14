@@ -12,6 +12,9 @@ import {
  */
 const includeReviewTool = process.env.NODE_ENV !== 'production';
 
+/** The iPhone app (D35) has no public pages: it links to the live site's instead. */
+const includePublicPages = process.env.LUMEN_PUBLIC_PLATFORM !== 'ios';
+
 /** Prerendered public pages (§7.1): one route per language, e.g. pt/licao/:slug and en/lesson/:slug. */
 const publicPages = (['lesson', 'topic', 'trail'] as const satisfies readonly PublicKind[]).flatMap(
   (kind) =>
@@ -42,8 +45,7 @@ export default [
       route('app/settings', 'routes/settings.tsx'),
     ]),
   ]),
-  ...publicPages,
-  ...creditsPages,
+  ...(includePublicPages ? [...publicPages, ...creditsPages] : []),
   ...(includeReviewTool ? [route('_review', 'dev/review/route.tsx')] : []),
   route('*', 'routes/not-found.tsx'),
 ] satisfies RouteConfig;

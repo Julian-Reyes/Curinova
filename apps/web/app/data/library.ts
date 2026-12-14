@@ -14,6 +14,7 @@ import {
   type Concept,
   type ContentChannel,
   type ContentLibrary,
+  type ContentManifest,
   type LessonVariant,
   type Locale,
   type QuizQuestion,
@@ -163,6 +164,25 @@ async function fetchJson(name: string, fresh = false): Promise<unknown> {
 }
 
 /**
+ * The iPhone app's content (D35): its own files or newer downloaded ones. The literal test
+ * (not NATIVE_APP) is what lets the bundler leave this out of the website.
+ */
+export function nativeContent(): Promise<typeof import('./native-content')> | null {
+  return import.meta.env.LUMEN_PUBLIC_PLATFORM === 'ios' ? import('./native-content') : null;
+}
+
+/** The manifest to load and a reader for the files it names. */
+async function contentFiles(): Promise<{
+  manifest: ContentManifest;
+  file: (name: string) => Promise<unknown>;
+}> {
+  const native = nativeContent();
+  if (native) return (await native).nativeContentFiles();
+  const manifest = ContentManifestSchema.parse(await fetchJson(MANIFEST_FILE, true));
+  return { manifest, file: (name) => fetchJson(name) };
+}
+
+/**
  * Loads the content bundle for `locale` (D16): the manifest, then the index, the image
  * list and that locale's topic files, each cached by the service worker under its hashed
  * name, so only changed files are ever downloaded again. Cached per locale.
@@ -171,15 +191,15 @@ export function loadLibrary(locale: Locale): Promise<Library> {
   let pending = cache.get(locale);
   if (!pending) {
     pending = (async () => {
-      const manifest = ContentManifestSchema.parse(await fetchJson(MANIFEST_FILE, true));
+      const { manifest, file } = await contentFiles();
       const [rawIndex, media] = await Promise.all([
-        fetchJson(manifest.index).then((d) => ContentIndexSchema.parse(d)),
-        fetchJson(manifest.media).then((d) => MediaFileSchema.parse(d)),
+        file(manifest.index).then((d) => ContentIndexSchema.parse(d)),
+        file(manifest.media).then((d) => MediaFileSchema.parse(d)),
       ]);
       const index = restoreMediaHashes(rawIndex, media);
       const topicFiles = topicFilesFor(manifest, index, locale);
       const files = await Promise.all(
-        topicFiles.map((name) => fetchJson(name).then((d) => TopicFileSchema.parse(d))),
+        topicFiles.map((name) => file(name).then((d) => TopicFileSchema.parse(d))),
       );
       const sources = new Map(files.flatMap((f) => f.sources).map((src) => [src.id, src]));
       const raw: ContentLibrary = {

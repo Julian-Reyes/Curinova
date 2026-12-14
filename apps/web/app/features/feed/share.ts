@@ -3,6 +3,7 @@ import { useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { useToast } from '../../components/Toast';
 import { useApp, useProgress } from '../../data/app-context';
+import { NATIVE_APP, nativeCapabilities, siteUrl } from '../../platform/native';
 import { publicPath } from '../../public/paths';
 
 /** Only published lessons have a public page and story image to share (§7.1); drafts have none. */
@@ -20,9 +21,19 @@ export function useShareLesson() {
   const { reportStorageError } = useApp();
   const progress = useProgress();
   return async (variant: LessonVariant) => {
-    const url = `${window.location.origin}${publicPath(variant.locale, 'lesson', variant.slug)}`;
+    // The iPhone app shares the live site's page (D35); the site shares its own address.
+    const path = publicPath(variant.locale, 'lesson', variant.slug);
+    const url = NATIVE_APP ? siteUrl(path) : `${window.location.origin}${path}`;
     progress.record('share_clicked', variant.conceptId, variant.locale).catch(reportStorageError);
-    if (typeof navigator.share === 'function') {
+    if (NATIVE_APP) {
+      // The iPhone share sheet (D35); if it can't open, the link is copied as on the web.
+      try {
+        await (await nativeCapabilities()).shareLink(variant.title, url);
+        return;
+      } catch {
+        // Fall through to copying the link.
+      }
+    } else if (typeof navigator.share === 'function') {
       try {
         await navigator.share({ title: variant.title, text: variant.title, url });
         return;
@@ -52,7 +63,8 @@ export type StoryImage =
  * starts after a network wait.
  */
 export function useStoryImage(variant: LessonVariant, open: boolean): StoryImage {
-  const url = storyImageUrl(variant.locale, variant.slug);
+  // The iPhone app has no story images inside it (D35): it fetches them from the site.
+  const url = siteUrl(storyImageUrl(variant.locale, variant.slug));
   // Keyed by URL, so a card never shows another lesson's image while its own loads.
   const [image, setImage] = useState<{ url: string; image: StoryImage } | null>(null);
   useEffect(() => {
@@ -64,8 +76,10 @@ export function useStoryImage(variant: LessonVariant, open: boolean): StoryImage
         const file = new File([await response.blob()], `${variant.slug}.jpg`, {
           type: 'image/jpeg',
         });
+        // The iPhone app always has the share sheet for images (D35).
         const shareable =
-          typeof navigator.canShare === 'function' && navigator.canShare({ files: [file] });
+          NATIVE_APP ||
+          (typeof navigator.canShare === 'function' && navigator.canShare({ files: [file] }));
         if (!cancelled) setImage({ url, image: { state: 'ready', file, shareable } });
       })
       .catch(() => {
@@ -87,7 +101,8 @@ export function useShareStoryImage() {
   return async (variant: LessonVariant, file: File) => {
     progress.record('share_clicked', variant.conceptId, variant.locale).catch(reportStorageError);
     try {
-      await navigator.share({ files: [file], title: variant.title });
+      if (NATIVE_APP) await (await nativeCapabilities()).shareImage(file, variant.title);
+      else await navigator.share({ files: [file], title: variant.title });
     } catch (error) {
       if (error instanceof DOMException && error.name === 'AbortError') return;
       toast(t('share.imageFailed'));

@@ -16,6 +16,9 @@ export default tseslint.config(
       '**/coverage/',
       '**/playwright-report/',
       '**/test-results/',
+      // The iPhone app's build and its copy inside the iOS project (D35).
+      '**/build-ios/',
+      'apps/mobile/ios/',
     ],
   },
   js.configs.recommended,

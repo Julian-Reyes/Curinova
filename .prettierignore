@@ -6,3 +6,6 @@ dist/
 coverage/
 playwright-report/
 test-results/
+build-ios/
+# The iOS project (D35): Xcode's files, and the app build copied into it.
+apps/mobile/ios/

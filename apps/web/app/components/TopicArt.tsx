@@ -1,4 +1,5 @@
 import { topicImageUrl, type Topic } from '@lumen/domain';
+import { imageSrc } from '../platform/media-origin';
 import { useState } from 'react';
 import { TopicIcon } from './TopicIcon';
 
@@ -13,7 +14,7 @@ export function TopicArt({ topic, size }: { topic: Topic; size: 'sm' | 'full' })
   if (image && !failed) {
     return (
       <img
-        src={topicImageUrl(topic.id, size, image.hash)}
+        src={imageSrc(topicImageUrl(topic.id, size, image.hash), { topicId: topic.id }, image.hash)}
         width={image.width}
         height={image.height}
         alt=""

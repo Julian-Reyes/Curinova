@@ -345,6 +345,16 @@ Each page reads like an article: the question, the photo, the explanation, the t
 
 **What's left before the public beta.** A new [release checklist](docs/RELEASE_CHECKLIST.md) goes through every launch requirement in the spec. Most of what remains isn't code: about 200 more reviewed lessons per language, a legal review (Brazil's data-protection law and its new law protecting minors online), clearing the final name, choosing an analytics provider, setting up an email address, and trying a few things on real phones. The code that's left (downloading your own data, and the Privacy and Terms pages, which need the email) comes with the accounts milestone, next.
 
+### Step 27: An iPhone app for the App Store (9 December)
+
+**The same app, wrapped.** Nothing was rewritten. A tool called Capacitor puts the web app inside a real iPhone app, the way a picture goes into a frame. A special build of the app (`pnpm build:app`) keeps only the app's screens and carries every published lesson, picture and font inside it, so it works with no internet from the very first launch. The plain web pages, link previews and offline saver stay on the website, where they belong.
+
+**It feels like an iPhone app.** Sharing a lesson opens the iPhone's own share sheet, and the story image can go straight to Instagram. A quiz answer gives a small tap you can feel, different for right and wrong. The clock and battery at the top turn white over dark screens and the photo feed. Links to other websites open in a browser window inside the app instead of throwing you out of it.
+
+**New lessons arrive without an App Store update.** When the phone is online, the app asks the website whether it has newer lessons. If so, it downloads just what changed, checks it with the same rules the app uses, and switches to it the next time the app opens, so nothing changes in the middle of a lesson. New pictures load from the website. Anything that doesn't pass the checks is ignored.
+
+**Built in the cloud.** Making an iPhone app needs Apple's Xcode 27, which doesn't run on the founder's 2017 MacBook. GitHub's cloud computers build it instead, free for this public project: every app change gets a test build with a screenshot from a virtual iPhone, and a button sends a signed build to TestFlight, Apple's way of installing test versions on your own phone. The steps only the founder can do (joining Apple's developer program, $99 a year, and creating the upload key) are in [docs/IOS_RELEASE.md](docs/IOS_RELEASE.md). The store listing (screenshots, descriptions, privacy answers and the Privacy and Support pages Apple requires) comes next, once the contact email is set up.
+
 ---
 
 ---

@@ -54,6 +54,11 @@
     -webkit-tap-highlight-color: transparent;
     overscroll-behavior-y: none;
   }
+  /* The iPhone app (D35): no web-style preview sheet on a long press of a link or photo. */
+  [data-platform='ios'] a,
+  [data-platform='ios'] img {
+    -webkit-touch-callout: none;
+  }
   :focus-visible {
     outline: 3px solid var(--primary);
     outline-offset: 2px;

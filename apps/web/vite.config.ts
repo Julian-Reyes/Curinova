@@ -11,16 +11,17 @@ import { lumenReview } from './review-plugin.ts';
 
 /**
  * `vite preview` mimics a static host: app routes that were not prerendered fall
- * back to the SPA shell, as the production host's rewrite rule will (M5).
+ * back to the SPA shell, as the production host's rewrite rule will (M5). The iPhone app's
+ * build (D35) has no prerendered pages: its index.html is the shell, as in the app itself.
  */
-function spaFallbackInPreview(): Plugin {
+function spaFallbackInPreview(shell: string): Plugin {
   return {
     name: 'lumen-spa-fallback-preview',
     configurePreviewServer(server) {
       server.middlewares.use((req, _res, next) => {
         const url = req.url ?? '/';
         if (req.method === 'GET' && url.startsWith('/app') && !/\.[a-z0-9]+(\?|$)/i.test(url)) {
-          req.url = '/__spa-fallback.html';
+          req.url = shell;
         }
         next();
       });
@@ -43,22 +44,42 @@ function contentChannel(): ContentChannel {
   return value as ContentChannel;
 }
 
+const PLATFORMS = ['web', 'ios'] as const;
+/**
+ * Which build this is (D35): the website ("web", default) or the iPhone app ("ios", with
+ * `pnpm build:app`). The app build has no service worker: it carries its content inside.
+ */
+export function platform(): (typeof PLATFORMS)[number] {
+  const value = process.env.LUMEN_PUBLIC_PLATFORM ?? 'web';
+  if (!(PLATFORMS as readonly string[]).includes(value)) {
+    throw new Error(`LUMEN_PUBLIC_PLATFORM must be one of ${PLATFORMS.join(', ')}; got "${value}"`);
+  }
+  return value as (typeof PLATFORMS)[number];
+}
+const NATIVE = platform() === 'ios';
+
 // Dedicated ports (not Vite's shared default 5173), failing loudly if taken, so
 // "localhost" can never silently show another project's dev server.
 export const DEV_PORT = 5273;
 export const PREVIEW_PORT = 4273;
+/** `pnpm preview:app`: the iPhone app's files in a browser (D35). */
+export const APP_PREVIEW_PORT = 4274;
 
 export default defineConfig({
   envPrefix: 'LUMEN_PUBLIC_',
+  // Always a literal, so `NATIVE_APP` folds away and the website's build drops native code.
+  define: { 'import.meta.env.LUMEN_PUBLIC_PLATFORM': JSON.stringify(platform()) },
   server: { port: DEV_PORT, strictPort: true },
-  preview: { port: PREVIEW_PORT, strictPort: true },
+  preview: { port: NATIVE ? APP_PREVIEW_PORT : PREVIEW_PORT, strictPort: true },
   plugins: [
     tailwindcss(),
-    lumenContent(contentChannel()),
+    lumenContent(contentChannel(), { previews: !NATIVE }),
     lumenReview(),
     reactRouter(),
-    spaFallbackInPreview(),
+    spaFallbackInPreview(NATIVE ? '/index.html' : '/__spa-fallback.html'),
     VitePWA({
+      // The iPhone app (D35) needs no service worker: its files are on the device.
+      disable: NATIVE,
       registerType: 'prompt',
       injectRegister: false,
       includeAssets: ['favicon.ico', 'favicon.svg', 'apple-touch-icon-180x180.png'],
